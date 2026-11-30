@@ -1,0 +1,41 @@
+{
+    "schema_version": 1,
+    "capture_id": "2127304143614181644-20261130T152047Z-89b3adf135e8",
+    "tweet_id": "2127304143614181644",
+    "username": "elonmusk",
+    "source_url": "https://x.com/elonmusk/status/2127304143614181644",
+    "post_published_at_utc": "2026-11-30T07:30:05Z",
+    "capture_requested_at_utc": "2026-11-30T15:20:37Z",
+    "local_archive_completed_at_utc": "2026-11-30T15:20:47Z",
+    "record_prepared_at_utc": "2026-11-30T15:21:01Z",
+    "provider_rendered_at_utc": null,
+    "provider_cache_status": "unknown",
+    "provider": "Microlink Screenshot API",
+    "microlink_asset_url": "https://iad.microlink.io/ZUe-la9ZK5qxv-GvRxqY1mXBVSXk9HUCWa7_XeQgx5qzLBYx5qgvyMKBR58AyeYwNgzR6N8BPejZ_tDsKL5wlA.png",
+    "request_parameters": {
+        "url": "https://x.com/elonmusk/status/2127304143614181644",
+        "screenshot": "true",
+        "meta": "false",
+        "prerender": "true",
+        "screenshot.type": "png",
+        "waitForTimeout": "3s",
+        "styles": "#layers,[role=\"dialog\"],[aria-modal=\"true\"],[data-testid=\"mask\"]{display:none!important}",
+        "viewport.width": 1000,
+        "viewport.height": 1200,
+        "data.pageText.selector": "body",
+        "data.pageText.attr": "text"
+    },
+    "capture_configuration_source": "saved_request_parameters",
+    "image": {
+        "filename": "screenshot.png",
+        "media_type": "image/png",
+        "bytes": 776256,
+        "width": 2000,
+        "height": 2400,
+        "sha256": "89b3adf135e816e1f6be97920eb1da439f3407401556e325a9bde3e5caa3b02d"
+    },
+    "archive_repositories": [
+        "platformalerts/bigtechalert"
+    ],
+    "github_path": "captures/2026/11/30/elonmusk-2127304143614181644/20261130T152047Z-89b3adf135e8"
+}
