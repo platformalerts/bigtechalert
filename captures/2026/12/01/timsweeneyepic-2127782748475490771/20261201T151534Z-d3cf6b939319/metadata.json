@@ -1,0 +1,60 @@
+{
+    "schema_version": 1,
+    "capture_id": "2127782748475490771-20261201T151534Z-d3cf6b939319",
+    "tweet_id": "2127782748475490771",
+    "username": "timsweeneyepic",
+    "source_url": "https://x.com/timsweeneyepic/status/2127782748475490771",
+    "post_published_at_utc": "2026-12-01T15:11:54Z",
+    "capture_requested_at_utc": "2026-12-01T15:15:29Z",
+    "local_archive_completed_at_utc": "2026-12-01T15:15:34Z",
+    "record_prepared_at_utc": "2026-12-01T15:16:02Z",
+    "provider_rendered_at_utc": null,
+    "provider_cache_status": "unknown",
+    "provider": "shot-scraper",
+    "microlink_asset_url": null,
+    "local_asset_url": "https://barredo.work/alerts/tweet_screenshots/2127782748475490771.png",
+    "render_url": "https://platform.twitter.com/embed/Tweet.html?id=2127782748475490771&lang=en&theme=light",
+    "capture_method": "official_x_embed",
+    "request_parameters": {
+        "tool": "shot-scraper",
+        "version": "1.12",
+        "render_url": "https://platform.twitter.com/embed/Tweet.html?id=2127782748475490771&lang=en&theme=light",
+        "viewport": {
+            "width": 1000,
+            "height": 1200,
+            "device_scale_factor": 2
+        },
+        "layout": "adaptive_x_widget_v2",
+        "frame": {
+            "width": 1080,
+            "height": 1478,
+            "padding": 24
+        },
+        "widget": {
+            "width": 1100,
+            "height": 1524,
+            "sha256": "abd37041e66296f9b840314bed0073fb204e01a09094ef4f519bc8f7554e9384"
+        },
+        "content_validation": "post_permalink_and_collected_text_v2",
+        "rendered_post": {
+            "requested_id": "2127782748475490771",
+            "id": "2127712471909638278",
+            "url": "https://x.com/nvidianewsroom/status/2127712471909638278",
+            "relation": "retweet"
+        },
+        "authenticated": false
+    },
+    "capture_configuration_source": "saved_request_parameters",
+    "image": {
+        "filename": "screenshot.png",
+        "media_type": "image/png",
+        "bytes": 640319,
+        "width": 1080,
+        "height": 1478,
+        "sha256": "d3cf6b939319011f358f14c8cd08ba4fdea8e928b2e8957b7b5da59e30f7d968"
+    },
+    "archive_repositories": [
+        "platformalerts/bigtechalert"
+    ],
+    "github_path": "captures/2026/12/01/timsweeneyepic-2127782748475490771/20261201T151534Z-d3cf6b939319"
+}
