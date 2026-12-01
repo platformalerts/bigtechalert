@@ -1,0 +1,60 @@
+{
+    "schema_version": 1,
+    "capture_id": "2125380338083934359-20261201T124039Z-1dc581203ae5",
+    "tweet_id": "2125380338083934359",
+    "username": "timsweeneyepic",
+    "source_url": "https://x.com/timsweeneyepic/status/2125380338083934359",
+    "post_published_at_utc": "2026-11-25T00:05:34Z",
+    "capture_requested_at_utc": "2026-12-01T12:40:34Z",
+    "local_archive_completed_at_utc": "2026-12-01T12:40:39Z",
+    "record_prepared_at_utc": "2026-12-01T12:41:01Z",
+    "provider_rendered_at_utc": null,
+    "provider_cache_status": "unknown",
+    "provider": "shot-scraper",
+    "microlink_asset_url": null,
+    "local_asset_url": "https://barredo.work/alerts/tweet_screenshots/2125380338083934359.png",
+    "render_url": "https://platform.twitter.com/embed/Tweet.html?id=2125380338083934359&lang=en&theme=light",
+    "capture_method": "official_x_embed",
+    "request_parameters": {
+        "tool": "shot-scraper",
+        "version": "1.12",
+        "render_url": "https://platform.twitter.com/embed/Tweet.html?id=2125380338083934359&lang=en&theme=light",
+        "viewport": {
+            "width": 1000,
+            "height": 1200,
+            "device_scale_factor": 2
+        },
+        "layout": "adaptive_x_widget_v2",
+        "frame": {
+            "width": 1080,
+            "height": 1583,
+            "padding": 24
+        },
+        "widget": {
+            "width": 1100,
+            "height": 1636,
+            "sha256": "0b29f6472bbea09bac32c221fe539c4ad9e3b33537fb49d90ad7a75275700706"
+        },
+        "content_validation": "post_permalink_and_collected_text_v2",
+        "rendered_post": {
+            "requested_id": "2125380338083934359",
+            "id": "2125268139189604601",
+            "url": "https://x.com/blizaine/status/2125268139189604601",
+            "relation": "retweet"
+        },
+        "authenticated": false
+    },
+    "capture_configuration_source": "saved_request_parameters",
+    "image": {
+        "filename": "screenshot.png",
+        "media_type": "image/png",
+        "bytes": 507047,
+        "width": 1080,
+        "height": 1583,
+        "sha256": "1dc581203ae5be5870d4022c294c16816547cd13e9f6cc837e9b726e67d269ff"
+    },
+    "archive_repositories": [
+        "platformalerts/bigtechalert"
+    ],
+    "github_path": "captures/2026/12/01/timsweeneyepic-2125380338083934359/20261201T124039Z-1dc581203ae5"
+}
