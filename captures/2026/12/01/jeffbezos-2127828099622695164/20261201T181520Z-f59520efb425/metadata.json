@@ -1,0 +1,60 @@
+{
+    "schema_version": 1,
+    "capture_id": "2127828099622695164-20261201T181520Z-f59520efb425",
+    "tweet_id": "2127828099622695164",
+    "username": "jeffbezos",
+    "source_url": "https://x.com/jeffbezos/status/2127828099622695164",
+    "post_published_at_utc": "2026-12-01T18:12:06Z",
+    "capture_requested_at_utc": "2026-12-01T18:15:15Z",
+    "local_archive_completed_at_utc": "2026-12-01T18:15:20Z",
+    "record_prepared_at_utc": "2026-12-01T18:16:21Z",
+    "provider_rendered_at_utc": null,
+    "provider_cache_status": "unknown",
+    "provider": "shot-scraper",
+    "microlink_asset_url": null,
+    "local_asset_url": "https://barredo.work/alerts/tweet_screenshots/2127828099622695164.png",
+    "render_url": "https://platform.twitter.com/embed/Tweet.html?id=2127828099622695164&lang=en&theme=light",
+    "capture_method": "official_x_embed",
+    "request_parameters": {
+        "tool": "shot-scraper",
+        "version": "1.12",
+        "render_url": "https://platform.twitter.com/embed/Tweet.html?id=2127828099622695164&lang=en&theme=light",
+        "viewport": {
+            "width": 1000,
+            "height": 1200,
+            "device_scale_factor": 2
+        },
+        "layout": "adaptive_x_widget_v2",
+        "frame": {
+            "width": 1600,
+            "height": 900,
+            "padding": 24
+        },
+        "widget": {
+            "width": 1100,
+            "height": 686,
+            "sha256": "f02b42c359fc182f72ced5625776b351f4753e852e01823e50951d094b598a9e"
+        },
+        "content_validation": "post_permalink_and_collected_text_v2",
+        "rendered_post": {
+            "requested_id": "2127828099622695164",
+            "id": "2127828099622695164",
+            "url": "https://x.com/JeffBezos/status/2127828099622695164",
+            "relation": "direct"
+        },
+        "authenticated": false
+    },
+    "capture_configuration_source": "saved_request_parameters",
+    "image": {
+        "filename": "screenshot.png",
+        "media_type": "image/png",
+        "bytes": 274437,
+        "width": 1600,
+        "height": 900,
+        "sha256": "f59520efb425f1964d0eb8d47bd02d3ea614fea830f13735f57e0e70cd333b90"
+    },
+    "archive_repositories": [
+        "platformalerts/bigtechalert"
+    ],
+    "github_path": "captures/2026/12/01/jeffbezos-2127828099622695164/20261201T181520Z-f59520efb425"
+}
