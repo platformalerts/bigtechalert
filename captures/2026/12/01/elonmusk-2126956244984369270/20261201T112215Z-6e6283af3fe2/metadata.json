@@ -1,0 +1,60 @@
+{
+    "schema_version": 1,
+    "capture_id": "2126956244984369270-20261201T112215Z-6e6283af3fe2",
+    "tweet_id": "2126956244984369270",
+    "username": "elonmusk",
+    "source_url": "https://x.com/elonmusk/status/2126956244984369270",
+    "post_published_at_utc": "2026-11-29T08:27:40Z",
+    "capture_requested_at_utc": "2026-12-01T11:22:11Z",
+    "local_archive_completed_at_utc": "2026-12-01T11:22:15Z",
+    "record_prepared_at_utc": "2026-12-01T11:23:38Z",
+    "provider_rendered_at_utc": null,
+    "provider_cache_status": "unknown",
+    "provider": "shot-scraper",
+    "microlink_asset_url": null,
+    "local_asset_url": "https://barredo.work/alerts/tweet_screenshots/2126956244984369270.png",
+    "render_url": "https://platform.twitter.com/embed/Tweet.html?id=2126956244984369270&lang=en&theme=light",
+    "capture_method": "official_x_embed",
+    "request_parameters": {
+        "tool": "shot-scraper",
+        "version": "1.12",
+        "render_url": "https://platform.twitter.com/embed/Tweet.html?id=2126956244984369270&lang=en&theme=light",
+        "viewport": {
+            "width": 1000,
+            "height": 1200,
+            "device_scale_factor": 2
+        },
+        "layout": "adaptive_x_widget_v2",
+        "frame": {
+            "width": 1080,
+            "height": 1214,
+            "padding": 24
+        },
+        "widget": {
+            "width": 1100,
+            "height": 1242,
+            "sha256": "468c8bed765bde4ef6cad1f18d36af82986122cc21dfae325d316e1596a835b9"
+        },
+        "content_validation": "post_permalink_and_collected_text_v2",
+        "rendered_post": {
+            "requested_id": "2126956244984369270",
+            "id": "2126848729541996940",
+            "url": "https://x.com/zerohedge/status/2126848729541996940",
+            "relation": "retweet"
+        },
+        "authenticated": false
+    },
+    "capture_configuration_source": "saved_request_parameters",
+    "image": {
+        "filename": "screenshot.png",
+        "media_type": "image/png",
+        "bytes": 561370,
+        "width": 1080,
+        "height": 1214,
+        "sha256": "6e6283af3fe269eeb625178811848c9bd40a8fefe5202f6bd167a519395e2e6c"
+    },
+    "archive_repositories": [
+        "platformalerts/bigtechalert"
+    ],
+    "github_path": "captures/2026/12/01/elonmusk-2126956244984369270/20261201T112215Z-6e6283af3fe2"
+}
