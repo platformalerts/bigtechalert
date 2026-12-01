@@ -1,0 +1,32 @@
+# Archived X screenshot — @timsweeneyepic
+
+![Screenshot of the X post by @timsweeneyepic](./screenshot.png)
+
+[Full-size image](./screenshot.png) · [Full metadata](./metadata.json)
+
+| Record | Value |
+|---|---|
+| Original post | https://x.com/timsweeneyepic/status/2127836568299966560 |
+| Author | @timsweeneyepic |
+| Post published (UTC) | 2026-12-01T18:45:45Z |
+| Screenshot requested (UTC) | 2026-12-01T18:50:18Z |
+| Image saved locally (UTC) | 2026-12-01T18:50:23Z |
+| Record prepared (UTC) | 2026-12-01T18:51:21Z |
+| File | `screenshot.png` |
+| Dimensions | 1080 × 1795 px |
+
+## Method
+
+Screenshot of X's official embedded-post view, rendered using shot-scraper and Chromium on our server. The post permalink and collected text were verified before capture. The frame adapts to the widget: landscape 16:9 for short posts and proportional height for taller posts, with a minimum 24-pixel margin. Post content is not reconstructed from API data.
+
+X's view may include conversation context or quoted posts, and may shorten long text with Show more. Videos are preserved as a still image. The rendered URL and configuration are recorded in `metadata.json`.
+
+Local screenshot: [PNG](https://barredo.work/alerts/tweet_screenshots/2127836568299966560.png)
+
+## Integrity
+
+SHA-256 (`screenshot.png`):
+
+`7cec65d98cbc2c3137afb4ef436d7c3364ba1ca2076df82f8c3c79c53681e38d`
+
+This fingerprint verifies that a copy matches this image; it does not independently certify the capture time. Each new capture is stored in a separate folder. The first publication of this folder is recorded in GitHub's commit history.
