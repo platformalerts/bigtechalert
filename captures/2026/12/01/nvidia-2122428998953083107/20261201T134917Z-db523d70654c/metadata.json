@@ -1,0 +1,60 @@
+{
+    "schema_version": 1,
+    "capture_id": "2122428998953083107-20261201T134917Z-db523d70654c",
+    "tweet_id": "2122428998953083107",
+    "username": "nvidia",
+    "source_url": "https://x.com/nvidia/status/2122428998953083107",
+    "post_published_at_utc": "2026-11-16T20:38:00Z",
+    "capture_requested_at_utc": "2026-12-01T13:49:11Z",
+    "local_archive_completed_at_utc": "2026-12-01T13:49:17Z",
+    "record_prepared_at_utc": "2026-12-01T13:50:30Z",
+    "provider_rendered_at_utc": null,
+    "provider_cache_status": "unknown",
+    "provider": "shot-scraper",
+    "microlink_asset_url": null,
+    "local_asset_url": "https://barredo.work/alerts/tweet_screenshots/2122428998953083107.png",
+    "render_url": "https://platform.twitter.com/embed/Tweet.html?id=2122428998953083107&lang=en&theme=light",
+    "capture_method": "official_x_embed",
+    "request_parameters": {
+        "tool": "shot-scraper",
+        "version": "1.12",
+        "render_url": "https://platform.twitter.com/embed/Tweet.html?id=2122428998953083107&lang=en&theme=light",
+        "viewport": {
+            "width": 1000,
+            "height": 1200,
+            "device_scale_factor": 2
+        },
+        "layout": "adaptive_x_widget_v2",
+        "frame": {
+            "width": 1080,
+            "height": 1773,
+            "padding": 24
+        },
+        "widget": {
+            "width": 1100,
+            "height": 1838,
+            "sha256": "3be267c0b8248d776637df615827cc4edf5273a74ebb7736c7e886d23249658f"
+        },
+        "content_validation": "post_permalink_and_collected_text_v2",
+        "rendered_post": {
+            "requested_id": "2122428998953083107",
+            "id": "2122429877488169123",
+            "url": "https://x.com/nvidia/status/2122429877488169123",
+            "relation": "edited_version"
+        },
+        "authenticated": false
+    },
+    "capture_configuration_source": "saved_request_parameters",
+    "image": {
+        "filename": "screenshot.png",
+        "media_type": "image/png",
+        "bytes": 981354,
+        "width": 1080,
+        "height": 1773,
+        "sha256": "db523d70654ca26754cdd17fa2354983821b3017806a9f233bacf6143ea3bcc4"
+    },
+    "archive_repositories": [
+        "platformalerts/bigtechalert"
+    ],
+    "github_path": "captures/2026/12/01/nvidia-2122428998953083107/20261201T134917Z-db523d70654c"
+}
