@@ -1,0 +1,60 @@
+{
+    "schema_version": 1,
+    "capture_id": "2129263701010317638-20261205T172007Z-32408f73d613",
+    "tweet_id": "2129263701010317638",
+    "username": "tim_cook",
+    "source_url": "https://x.com/tim_cook/status/2129263701010317638",
+    "post_published_at_utc": "2026-12-05T17:16:40Z",
+    "capture_requested_at_utc": "2026-12-05T17:20:02Z",
+    "local_archive_completed_at_utc": "2026-12-05T17:20:07Z",
+    "record_prepared_at_utc": "2026-12-05T17:21:01Z",
+    "provider_rendered_at_utc": null,
+    "provider_cache_status": "unknown",
+    "provider": "shot-scraper",
+    "microlink_asset_url": null,
+    "local_asset_url": "https://barredo.work/alerts/tweet_screenshots/2129263701010317638.png",
+    "render_url": "https://platform.twitter.com/embed/Tweet.html?id=2129263701010317638&lang=en&theme=light",
+    "capture_method": "official_x_embed",
+    "request_parameters": {
+        "tool": "shot-scraper",
+        "version": "1.12",
+        "render_url": "https://platform.twitter.com/embed/Tweet.html?id=2129263701010317638&lang=en&theme=light",
+        "viewport": {
+            "width": 1000,
+            "height": 1200,
+            "device_scale_factor": 2
+        },
+        "layout": "adaptive_x_widget_v2",
+        "frame": {
+            "width": 1080,
+            "height": 1186,
+            "padding": 24
+        },
+        "widget": {
+            "width": 1100,
+            "height": 1212,
+            "sha256": "74120c2183abea72627c2ece3a5eb72dd32a361e79d5bc6e66451c459fe1c85d"
+        },
+        "content_validation": "post_permalink_and_collected_text_v2",
+        "rendered_post": {
+            "requested_id": "2129263701010317638",
+            "id": "2129263701010317638",
+            "url": "https://x.com/tim_cook/status/2129263701010317638",
+            "relation": "direct"
+        },
+        "authenticated": false
+    },
+    "capture_configuration_source": "saved_request_parameters",
+    "image": {
+        "filename": "screenshot.png",
+        "media_type": "image/png",
+        "bytes": 1100281,
+        "width": 1080,
+        "height": 1186,
+        "sha256": "32408f73d61367792ff88511bc8cf88b3fac5d1b7ed013eadec6c6b30066a39d"
+    },
+    "archive_repositories": [
+        "platformalerts/bigtechalert"
+    ],
+    "github_path": "captures/2026/12/05/tim_cook-2129263701010317638/20261205T172007Z-32408f73d613"
+}
