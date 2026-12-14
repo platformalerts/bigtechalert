@@ -1,0 +1,32 @@
+# Archived X screenshot — @elonmusk
+
+![Screenshot of the X post by @elonmusk](./screenshot.png)
+
+[Full-size image](./screenshot.png) · [Full metadata](./metadata.json)
+
+| Record | Value |
+|---|---|
+| Original post | https://x.com/elonmusk/status/2132275169418952805 |
+| Author | @elonmusk |
+| Post published (UTC) | 2026-12-14T00:43:10Z |
+| Screenshot requested (UTC) | 2026-12-14T00:45:08Z |
+| Image saved locally (UTC) | 2026-12-14T00:45:13Z |
+| Record prepared (UTC) | 2026-12-14T00:46:08Z |
+| File | `screenshot.png` |
+| Dimensions | 1080 × 1167 px |
+
+## Method
+
+Screenshot of X's official embedded-post view, rendered using shot-scraper and Chromium on our server. The post permalink and collected text were verified before capture. The frame adapts to the widget: landscape 16:9 for short posts and proportional height for taller posts, with a minimum 24-pixel margin. Post content is not reconstructed from API data.
+
+X's view may include conversation context or quoted posts, and may shorten long text with Show more. Videos are preserved as a still image. The rendered URL and configuration are recorded in `metadata.json`.
+
+Local screenshot: [PNG](https://barredo.work/alerts/tweet_screenshots/2132275169418952805.png)
+
+## Integrity
+
+SHA-256 (`screenshot.png`):
+
+`8556b56a2ae3f64819ce8e883035b1fe675b86c3db8818892eaf0c896594943a`
+
+This fingerprint verifies that a copy matches this image; it does not independently certify the capture time. Each new capture is stored in a separate folder. The first publication of this folder is recorded in GitHub's commit history.
