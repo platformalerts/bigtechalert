@@ -1,0 +1,23 @@
+Platform Alerts | X following list observation
+Evidence ID: 184811834_FOLLOW_jeffbezos_MaxCRoser_7b988bd99bf0
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @jeffbezos (ID 15506669) https://x.com/jeffbezos
+Target: @MaxCRoser (ID 610659001) https://x.com/MaxCRoser
+X account fields (JSON extract): {"id":"610659001","name":"Max Roser","username":"MaxCRoser"}
+Observed at (UTC): 2026-12-15T18:48:11.834Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 646
+Legacy username list only. File modification time (UTC): 2026-12-14T21:34:10Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 6ba8e758d3a96c5202ff9606755d620e36b140a846e336de535f021fe741dfad
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 647
+GET https://api.twitter.com/2/users/15506669/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T18:48:11.482Z to 2026-12-15T18:48:11.834Z, HTTP 200, SHA-256 2d654272a28cde9284a3217104a409f23dcf7da4162e9097be2dbae10bef3433
+Private snapshot SHA-256 (uncompressed): f25046196a850699bebe102b6771d63345578937efee652ce9f1391ac9dbb3d9
