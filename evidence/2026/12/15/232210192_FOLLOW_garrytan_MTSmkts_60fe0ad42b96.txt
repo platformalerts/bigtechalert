@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 232210192_FOLLOW_garrytan_MTSmkts_60fe0ad42b96
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @garrytan (ID 11768582) https://x.com/garrytan
+Target: @MTSmkts (ID 2125623257650937856) https://x.com/MTSmkts
+X account fields (JSON extract): {"id":"2125623257650937856","name":"MTS Markets","username":"MTSmkts"}
+Observed at (UTC): 2026-12-15T23:22:10.192Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 5719
+Legacy username list only. File modification time (UTC): 2026-12-14T18:00:14Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 6414d67cb806ff2046f36e678adfe03fb56ad4cee4f8eeb361c9c8c90eb0bd7c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 5721
+GET https://api.twitter.com/2/users/11768582/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-15T23:22:07.788Z to 2026-12-15T23:22:08.234Z, HTTP 200, SHA-256 7b086d91e252aa45638ba324e454117bf3df63bba8f0c57887ab01340202daac
+Page 2: 2026-12-15T23:22:08.237Z to 2026-12-15T23:22:08.660Z, HTTP 200, SHA-256 4279c151f0d89fa5fdb0b25ad7f89ce0f4b168832a4c9063415ecf922cd7456f
+Page 3: 2026-12-15T23:22:08.667Z to 2026-12-15T23:22:09.015Z, HTTP 200, SHA-256 7ce0d755e3e7338f1ea99abdca6e50f2222b834866b95b909cdedf1ffe56c256
+Page 4: 2026-12-15T23:22:09.021Z to 2026-12-15T23:22:09.453Z, HTTP 200, SHA-256 ecac29a06b77a12b717cccb8868ab27910f5d7c4ff2231c5cb0ec78fc0d29138
+Page 5: 2026-12-15T23:22:09.459Z to 2026-12-15T23:22:09.853Z, HTTP 200, SHA-256 13351a2cf42ebb3ebbf9cb8ae81e4b8e97e01ef8ab00b8068587e29443b7d56f
+Page 6: 2026-12-15T23:22:09.858Z to 2026-12-15T23:22:10.192Z, HTTP 200, SHA-256 1b6048f9ea64677715b3c5fc3b01f7b6de97c87c0d1ad9efcf3a0521bac96132
+Private snapshot SHA-256 (uncompressed): 234250bbec0f74009da7d4060c4dcc4e4a324327d6f4a4c19f350ec47b44b7c0
