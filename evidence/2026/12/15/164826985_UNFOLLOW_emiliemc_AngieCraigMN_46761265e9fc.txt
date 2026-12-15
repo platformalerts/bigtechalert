@@ -1,0 +1,29 @@
+Platform Alerts | X following list observation
+Evidence ID: 164826985_UNFOLLOW_emiliemc_AngieCraigMN_46761265e9fc
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @emiliemc (ID 21978309) https://x.com/emiliemc
+Target: @AngieCraigMN (ID unknown) https://x.com/AngieCraigMN
+Observed at (UTC): 2026-12-15T16:48:26.985Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 7242
+Legacy username list only. File modification time (UTC): 2026-12-15T06:44:33Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 2427584dbfda7284c98c56ab61413f24823adafae0ceb3287cb495e900efe7fe
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 7241
+GET https://api.twitter.com/2/users/21978309/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-15T16:48:23.744Z to 2026-12-15T16:48:24.221Z, HTTP 200, SHA-256 244622a16e873346dc7ca3836d72f30a5ee4f14fe25704855f74633e9b872cb0
+Page 2: 2026-12-15T16:48:24.226Z to 2026-12-15T16:48:24.714Z, HTTP 200, SHA-256 9bbd086690e0f931a68714e95f34f83c9b87cec9fed2203466515de94c5bcd4b
+Page 3: 2026-12-15T16:48:24.718Z to 2026-12-15T16:48:25.086Z, HTTP 200, SHA-256 e6ef3a3dae9c1c10db91e635a861e7697e51c04adcf593b85761d48a81f3b1b8
+Page 4: 2026-12-15T16:48:25.093Z to 2026-12-15T16:48:25.469Z, HTTP 200, SHA-256 79356c1ac356204975b9d81a6312bf6b16607ab3f92a09b73410fedbaa77e633
+Page 5: 2026-12-15T16:48:25.472Z to 2026-12-15T16:48:25.860Z, HTTP 200, SHA-256 4bc899b5476c2770b8f8a5c467481a257428356df7d2f89e268a7b75d4656a48
+Page 6: 2026-12-15T16:48:25.862Z to 2026-12-15T16:48:26.300Z, HTTP 200, SHA-256 0b55160d11fd914585c53ec9317507277b9b785e627f4daec7e2f84e8d648ec6
+Page 7: 2026-12-15T16:48:26.305Z to 2026-12-15T16:48:26.729Z, HTTP 200, SHA-256 910fca8d6a0dd5cd6ef6fec5007cf3a7522896b5398966a4d5c05d351f7f7467
+Page 8: 2026-12-15T16:48:26.732Z to 2026-12-15T16:48:26.985Z, HTTP 200, SHA-256 dc3071fa97ca1fadb48fce7f052c2a5c5c3bb110c06e9fca226f755d99b60007
+Private snapshot SHA-256 (uncompressed): becf4b51d386102ede3b0ee46c2443b3ec8ec86940341dd8ae1b5618e562c335
