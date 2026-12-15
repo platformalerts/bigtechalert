@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 182815852_FOLLOW_wolfejosh_tobiascarlisle_4e095989e6fc
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @wolfejosh (ID 15370019) https://x.com/wolfejosh
+Target: @tobiascarlisle (ID 20119344) https://x.com/tobiascarlisle
+X account fields (JSON extract): {"id":"20119344","name":"Tobias Carlisle","username":"tobiascarlisle"}
+Observed at (UTC): 2026-12-15T18:28:15.852Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 7966
+Legacy username list only. File modification time (UTC): 2026-12-15T03:55:34Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): d84d3e577fe01b9f1453166627835ad30a004b49e596b55542d6e4949b46f965
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 7965
+GET https://api.twitter.com/2/users/15370019/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-15T18:28:12.041Z to 2026-12-15T18:28:12.438Z, HTTP 200, SHA-256 2a454b5ed98bd16a996258c72c30a3b1292d95d9d3f90a18ada5a78f1e016187
+Page 2: 2026-12-15T18:28:12.443Z to 2026-12-15T18:28:12.817Z, HTTP 200, SHA-256 06de793368b7c281f96043141ebdec44f53e6d5452c45b2347c181fc1502c83e
+Page 3: 2026-12-15T18:28:12.826Z to 2026-12-15T18:28:13.244Z, HTTP 200, SHA-256 dff30e61af235db0557ed273ba8d3ddcf109b60f1843d323d1aafe9c87f6ed1d
+Page 4: 2026-12-15T18:28:13.251Z to 2026-12-15T18:28:14.188Z, HTTP 200, SHA-256 c31336c3df943fd24aa4126d96e0e35723cb61bc3b802a6c72053fd26d389cd1
+Page 5: 2026-12-15T18:28:14.194Z to 2026-12-15T18:28:14.608Z, HTTP 200, SHA-256 52feae9709462d388875ea14b79d974d4a21c98a8b632c20b1a565e1969b6d90
+Page 6: 2026-12-15T18:28:14.613Z to 2026-12-15T18:28:15.079Z, HTTP 200, SHA-256 497fa8f172cda6c7f647327556093f6de322f34f8cd8b02cee2637f7b06423a5
+Page 7: 2026-12-15T18:28:15.083Z to 2026-12-15T18:28:15.465Z, HTTP 200, SHA-256 7c1b7a08c58da3dd979c3749917f2d765cabde19569a082ed690e93568219d94
+Page 8: 2026-12-15T18:28:15.469Z to 2026-12-15T18:28:15.852Z, HTTP 200, SHA-256 734477dba87598487dcaf44570132709f48bdbf862811e1e3bd7c6248a277abb
+Private snapshot SHA-256 (uncompressed): bc0c1b9a2a2642dc1ac133f24f04f8453e43a4c4201a114a72ec929dbe6981f4
