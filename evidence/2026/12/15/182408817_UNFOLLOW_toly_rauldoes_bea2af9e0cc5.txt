@@ -1,0 +1,29 @@
+Platform Alerts | X following list observation
+Evidence ID: 182408817_UNFOLLOW_toly_rauldoes_bea2af9e0cc5
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @toly (ID 2327407569) https://x.com/toly
+Target: @rauldoes (ID unknown) https://x.com/rauldoes
+Observed at (UTC): 2026-12-15T18:24:08.817Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 7491
+Legacy username list only. File modification time (UTC): 2026-12-15T11:20:12Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): eaca8ab72334f08cc0af31373c07be5f4c387a61c03585ce258b18fb99f45582
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 7491
+GET https://api.twitter.com/2/users/2327407569/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-15T18:24:05.020Z to 2026-12-15T18:24:05.419Z, HTTP 200, SHA-256 45b1c5351bb88ae5bf80d926f90604817d4650a1272df2d5b9547c14d92b0c0b
+Page 2: 2026-12-15T18:24:05.426Z to 2026-12-15T18:24:05.846Z, HTTP 200, SHA-256 ae94949c18d6c2f47283dbbee3b6787c6ac2b02af1c11d3b744a8224ddc60f2d
+Page 3: 2026-12-15T18:24:05.860Z to 2026-12-15T18:24:06.334Z, HTTP 200, SHA-256 2bfd3cf9f6863233e7d041258db713392788d30e5498b1749f654e0f6e17719d
+Page 4: 2026-12-15T18:24:06.347Z to 2026-12-15T18:24:06.806Z, HTTP 200, SHA-256 afda9c96eec47173b8a9dbad59f0f3a5b21cdb85b0dc00d1657b2fc3a085e8d9
+Page 5: 2026-12-15T18:24:06.821Z to 2026-12-15T18:24:07.298Z, HTTP 200, SHA-256 95c8a0e8491ef0163482a17b66af04d19e561457006a767ae602469fa5c1ff17
+Page 6: 2026-12-15T18:24:07.309Z to 2026-12-15T18:24:07.753Z, HTTP 200, SHA-256 d500aa8367057058b07d11bfb23ab828ef2ad6a1c299a7223b006bce766f8ac1
+Page 7: 2026-12-15T18:24:07.764Z to 2026-12-15T18:24:08.444Z, HTTP 200, SHA-256 1da50b2e0329227418f201c72fa2b1e89db72983842fc58ecf409757aad5d227
+Page 8: 2026-12-15T18:24:08.455Z to 2026-12-15T18:24:08.817Z, HTTP 200, SHA-256 de5cadedfaf4023e592ec95b16f0bff8119931b5ed63167bf3ee5b86b2f0916d
+Private snapshot SHA-256 (uncompressed): 4f82a9d980f4249caafae983a24be0a22ef026b2aef41bf00c5df590f01416be
