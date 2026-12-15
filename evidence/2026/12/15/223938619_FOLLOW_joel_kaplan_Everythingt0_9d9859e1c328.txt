@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 223938619_FOLLOW_joel_kaplan_Everythingt0_9d9859e1c328
+Change: FOLLOW (inferred from account IDs)
+Source: @joel_kaplan (ID 341468490) https://x.com/joel_kaplan
+Target: @Everythingt0 (ID 2125836984056741888) https://x.com/Everythingt0
+X account fields (JSON extract): {"id":"2125836984056741888","name":"movies 🎥","username":"Everythingt0"}
+Observed at (UTC): 2026-12-15T22:39:38.619Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 150
+GET https://api.twitter.com/2/users/341468490/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T14:30:19.199Z to 2026-12-15T14:30:19.459Z, HTTP 200, SHA-256 a87b0fdde317b2159934d3977eba5e201c20944c7feaf3a0296f1558050ab7d2
+Private snapshot SHA-256 (uncompressed): dd2e2151e3abf0fa113bb045a57ecb3b1df237a5513f0797d8c79769999f61a3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 151
+GET https://api.twitter.com/2/users/341468490/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T22:39:38.380Z to 2026-12-15T22:39:38.619Z, HTTP 200, SHA-256 efb7729b26c26eef9e32e5e4ced18564798c37d992ad0d0d992c6dded0b69400
+Private snapshot SHA-256 (uncompressed): 8b562fe1be90c0f59309dbc49d4dc00189976f4c7ca3ec5de7f1b2ec4d414066
