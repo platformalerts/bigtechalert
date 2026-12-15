@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 182006453_UNFOLLOW_mer__edith_bo_austin__793615b2a95e
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @mer__edith (ID 2492917412) https://x.com/mer__edith
+Target: @bo_austin_ (ID unknown) https://x.com/bo_austin_
+Observed at (UTC): 2026-12-15T18:20:06.453Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4325
+Legacy username list only. File modification time (UTC): 2026-12-14T18:46:08Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 0992afa5005c5a0e05f210ded0896f895079ffd79e17a8decc421a524bd4c5f4
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4324
+GET https://api.twitter.com/2/users/2492917412/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-15T18:20:04.580Z to 2026-12-15T18:20:04.960Z, HTTP 200, SHA-256 baf572c190727f14ed398b970eceef6c4386c3e65315c96a07d2db128d6fc33a
+Page 2: 2026-12-15T18:20:04.969Z to 2026-12-15T18:20:05.360Z, HTTP 200, SHA-256 2f496e455949983c7ed3ba5212f598f2249c173dc60fa0aaf5a2911becc343d6
+Page 3: 2026-12-15T18:20:05.368Z to 2026-12-15T18:20:05.763Z, HTTP 200, SHA-256 e4da7c4ff0afa595573f1bd9b54be300f440c119ef4cb728a97745276d0f28b4
+Page 4: 2026-12-15T18:20:05.766Z to 2026-12-15T18:20:06.139Z, HTTP 200, SHA-256 424f939795851c524f4eb3765b0f603a43697c61941f26823df36e3f7c5d2b47
+Page 5: 2026-12-15T18:20:06.144Z to 2026-12-15T18:20:06.453Z, HTTP 200, SHA-256 896a6a783c83296662d4aabf994c7e4cc40dc4b229a155367ecf14180b489c42
+Private snapshot SHA-256 (uncompressed): c6d55597c577d03ce02438419a3eba42ea3ca12fb6a831ba27ea7862ebd080f1
