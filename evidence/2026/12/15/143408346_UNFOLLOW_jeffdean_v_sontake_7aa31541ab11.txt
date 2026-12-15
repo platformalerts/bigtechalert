@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 143408346_UNFOLLOW_jeffdean_v_sontake_7aa31541ab11
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @jeffdean (ID 911297187664949248) https://x.com/jeffdean
+Target: @v_sontake (ID unknown) https://x.com/v_sontake
+Observed at (UTC): 2026-12-15T14:34:08.346Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 6460
+Legacy username list only. File modification time (UTC): 2026-12-15T08:12:09Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): fce9495f55010f84273499943c57a854762e248e782cf816f41e512760fc585e
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 6458
+GET https://api.twitter.com/2/users/911297187664949248/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-15T14:34:05.460Z to 2026-12-15T14:34:05.828Z, HTTP 200, SHA-256 bf5197bf80bf9b384d3c55cf139edf9d72b3f3c5e54ede253ef30376897cdf45
+Page 2: 2026-12-15T14:34:05.835Z to 2026-12-15T14:34:06.264Z, HTTP 200, SHA-256 a2f2dae64d03e95b66711eb228fddbb7729cee05b313f11186e1d1f1b36bc5b4
+Page 3: 2026-12-15T14:34:06.271Z to 2026-12-15T14:34:06.693Z, HTTP 200, SHA-256 364826d8de9dbca25bb236b3cf5c9e2092681e9632f1326f472e9525178d14c9
+Page 4: 2026-12-15T14:34:06.700Z to 2026-12-15T14:34:07.197Z, HTTP 200, SHA-256 7ef506e7566461df947010c15cad5ad3fbc4f190ef95c6758c9b82cf4edd1e2c
+Page 5: 2026-12-15T14:34:07.203Z to 2026-12-15T14:34:07.583Z, HTTP 200, SHA-256 fc6b9cc616e7ec3e34a3bf34e99b58e773fe11a070da2b48b735087fbffca0a3
+Page 6: 2026-12-15T14:34:07.590Z to 2026-12-15T14:34:08.020Z, HTTP 200, SHA-256 8bccd2b3301cb9145a8a73891aff877bac4d9fe222ed33998a800bc6fa8176ff
+Page 7: 2026-12-15T14:34:08.026Z to 2026-12-15T14:34:08.346Z, HTTP 200, SHA-256 de31f25d7e7013a63cba54e56d535b99582d0a22434a912eb363a9b3d25a3bcb
+Private snapshot SHA-256 (uncompressed): 976e8087454d52bb5d313ad40b0c04fbb4a50f4624c289e870e2e09d3373b91c
