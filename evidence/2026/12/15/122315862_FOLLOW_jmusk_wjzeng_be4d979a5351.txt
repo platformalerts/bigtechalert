@@ -1,0 +1,23 @@
+Platform Alerts | X following list observation
+Evidence ID: 122315862_FOLLOW_jmusk_wjzeng_be4d979a5351
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @jmusk (ID 1845238708779483138) https://x.com/jmusk
+Target: @wjzeng (ID 294188323) https://x.com/wjzeng
+X account fields (JSON extract): {"id":"294188323","name":"Will Zeng","username":"wjzeng"}
+Observed at (UTC): 2026-12-15T12:23:15.862Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 509
+Legacy username list only. File modification time (UTC): 2026-12-14T12:30:23Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 5437fa0abe7ae4cee09539cd52bf6a4c89f01dd8034d72f1267303b96c732286
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 510
+GET https://api.twitter.com/2/users/1845238708779483138/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T12:23:15.558Z to 2026-12-15T12:23:15.862Z, HTTP 200, SHA-256 f30e58cb4dfcd40d1a245faa6f417b0caad48c0960a1696aec7caa95a8fe438e
+Private snapshot SHA-256 (uncompressed): 7dc6f857623254d5908a22eb7c1e79820abbe4415ba616e5322f589613a81bac
