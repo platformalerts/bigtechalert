@@ -1,0 +1,22 @@
+Platform Alerts | X following list observation
+Evidence ID: 230508840_UNFOLLOW_cue_DR_golfdesign_50c652d219ee
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @cue (ID 754500) https://x.com/cue
+Target: @DR_golfdesign (ID unknown) https://x.com/DR_golfdesign
+Observed at (UTC): 2026-12-15T23:05:08.840Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 293
+Legacy username list only. File modification time (UTC): 2026-12-15T04:02:11Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 49d0f861267022ea732c50411ea32d82b5f35799cb0e6d7172b0d207d8ebbf7b
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 292
+GET https://api.twitter.com/2/users/754500/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T23:05:08.549Z to 2026-12-15T23:05:08.840Z, HTTP 200, SHA-256 0fea09b450a98e65f454734e70bd85056cd2017856fea0df422fe72117a1245b
+Private snapshot SHA-256 (uncompressed): 90de1551bb56a77e05ddb4307150b32efdf943c8e1df2cb28e7bfef42ed8ac45
