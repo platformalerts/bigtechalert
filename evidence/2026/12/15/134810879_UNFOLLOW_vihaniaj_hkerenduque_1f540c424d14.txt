@@ -1,0 +1,22 @@
+Platform Alerts | X following list observation
+Evidence ID: 134810879_UNFOLLOW_vihaniaj_hkerenduque_1f540c424d14
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @vihaniaj (ID 1019772541613699072) https://x.com/vihaniaj
+Target: @hkerenduque (ID unknown) https://x.com/hkerenduque
+Observed at (UTC): 2026-12-15T13:48:10.879Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 192
+Legacy username list only. File modification time (UTC): 2026-12-14T10:01:36Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 84b457cd115ded384654e8ee54649681dd89b438f7dbd10881d208866acf6104
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 191
+GET https://api.twitter.com/2/users/1019772541613699072/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T13:48:10.611Z to 2026-12-15T13:48:10.879Z, HTTP 200, SHA-256 9e05dccfc00eca56bde2057fe843d6783680c9b5d552dbb336945bca976f7a51
+Private snapshot SHA-256 (uncompressed): 74ecbaee662178690e2e0b895d5dd45519ec94e3f2562a39de778c26f108c104
