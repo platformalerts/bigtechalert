@@ -1,0 +1,23 @@
+Platform Alerts | X following list observation
+Evidence ID: 144831585_FOLLOW_debliu__DhruvMehrotra_fef44bbe3342
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @debliu_ (ID 1486435330676989960) https://x.com/debliu_
+Target: @DhruvMehrotra (ID 29304601) https://x.com/DhruvMehrotra
+X account fields (JSON extract): {"id":"29304601","name":"Dhruv Mehrotra","username":"DhruvMehrotra"}
+Observed at (UTC): 2026-12-15T14:48:31.585Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 300
+Legacy username list only. File modification time (UTC): 2026-12-15T07:17:48Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): ee038ae4cbf770824cd571d1d71495f17b1327e88ab734b7615d6c5ef250a676
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 302
+GET https://api.twitter.com/2/users/1486435330676989960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T14:48:31.064Z to 2026-12-15T14:48:31.585Z, HTTP 200, SHA-256 9be28d17018c5ea784ac954abe7e5d8d61a28bb1f2294496f3b2e5d50182026b
+Private snapshot SHA-256 (uncompressed): 097778b2607b99d2b7b9b42220f452d4d2dad4050b5a0871fc95d72f73b8cf41
