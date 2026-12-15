@@ -1,0 +1,23 @@
+Platform Alerts | X following list observation
+Evidence ID: 190727503_FOLLOW___alpoge___SethInternet_1c29dc13f2f6
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @__alpoge__ (ID 1824947668763992064) https://x.com/__alpoge__
+Target: @SethInternet (ID 767094649181704192) https://x.com/SethInternet
+X account fields (JSON extract): {"id":"767094649181704192","name":"Seth Neel","username":"SethInternet"}
+Observed at (UTC): 2026-12-15T19:07:27.503Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 256
+Legacy username list only. File modification time (UTC): 2026-12-14T15:06:13Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): e6556ebbd88ced8643290f2a1d9edfa56d5d4c6004d66756d426fce14d7776d2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 258
+GET https://api.twitter.com/2/users/1824947668763992064/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T19:07:27.228Z to 2026-12-15T19:07:27.503Z, HTTP 200, SHA-256 a756728ff9840e0f368702b6d134bb537e6d1a0720e09575d72ad05c45fb41a7
+Private snapshot SHA-256 (uncompressed): 887463e4aafd5f0cb9c2b2c74000a1b2d05dd4e99dfb5b478516818463802b3f
