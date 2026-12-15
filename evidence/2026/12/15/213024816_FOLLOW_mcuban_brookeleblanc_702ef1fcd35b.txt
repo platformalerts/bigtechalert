@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 213024816_FOLLOW_mcuban_brookeleblanc_702ef1fcd35b
+Change: FOLLOW (inferred from account IDs)
+Source: @mcuban (ID 16228398) https://x.com/mcuban
+Target: @brookeleblanc (ID 331382754) https://x.com/brookeleblanc
+X account fields (JSON extract): {"id":"331382754","name":"Brooke LeBlanc","username":"brookeleblanc"}
+Observed at (UTC): 2026-12-15T21:30:24.816Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1805
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T16:48:10.702Z to 2026-12-15T16:48:11.098Z, HTTP 200, SHA-256 7eccf9bca467735a776772b7ccb62f4cc2f544465bf81f529e63db89fbe8ba5e
+Page 2: 2026-12-15T16:48:11.104Z to 2026-12-15T16:48:11.436Z, HTTP 200, SHA-256 4f7303bb28319f280a04002d457e34e87ed6c666d43c249f3a3d0116ea25dbf0
+Private snapshot SHA-256 (uncompressed): 5c20520d8711f6d47cdb33a6a726bcf28c00b961fd48c83647bfd5f0c00271bf
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1807
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T21:30:24.059Z to 2026-12-15T21:30:24.465Z, HTTP 200, SHA-256 99b32117a6289a5b57a2ab9773bce031d12a3de522ec3ead820df6d487eae35b
+Page 2: 2026-12-15T21:30:24.469Z to 2026-12-15T21:30:24.816Z, HTTP 200, SHA-256 0d0214bbf7062c9769f9a63c0ba901294b6f539a3e540784caccee6c7d3b967e
+Private snapshot SHA-256 (uncompressed): 99648e138168098743231f370b9cec919e3ae8c282ddd7aba325f2b16ecfd22d
