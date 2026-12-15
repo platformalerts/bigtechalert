@@ -1,0 +1,23 @@
+Platform Alerts | X following list observation
+Evidence ID: 192408243_UNFOLLOW_applepodcasts_foxnewsradio_f2d97f590397
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @applepodcasts (ID 48436234) https://x.com/applepodcasts
+Target: @foxnewsradio (ID unknown) https://x.com/foxnewsradio
+Observed at (UTC): 2026-12-15T19:24:08.243Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1933
+Legacy username list only. File modification time (UTC): 2026-12-14T01:00:11Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): aeea758dcbfadb63dc62b25ce50599fa58f798df7ba205e49cb5effbf6c3cbad
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1933
+GET https://api.twitter.com/2/users/48436234/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T19:24:07.374Z to 2026-12-15T19:24:07.857Z, HTTP 200, SHA-256 017e0bcf29c56b9b5dc09dcca93eef0256bad387114d112616a1273d20a15ada
+Page 2: 2026-12-15T19:24:07.863Z to 2026-12-15T19:24:08.243Z, HTTP 200, SHA-256 b169ce492cdac35cd14c37fc271238a5eb698b3a5fbde413a38a8a3d251f74e7
+Private snapshot SHA-256 (uncompressed): acdf2400cb9d627059a4b20451e39e70441290bb9c495a175aba215e8601eb95
