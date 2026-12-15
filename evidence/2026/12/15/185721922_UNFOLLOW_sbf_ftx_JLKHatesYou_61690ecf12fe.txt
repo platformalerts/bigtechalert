@@ -1,0 +1,25 @@
+Platform Alerts | X following list observation
+Evidence ID: 185721922_UNFOLLOW_sbf_ftx_JLKHatesYou_61690ecf12fe
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @sbf_ftx (ID 1110877798820777986) https://x.com/sbf_ftx
+Target: @JLKHatesYou (ID unknown) https://x.com/JLKHatesYou
+Observed at (UTC): 2026-12-15T18:57:21.922Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3414
+Legacy username list only. File modification time (UTC): 2026-12-14T18:03:17Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): a35d6dba9d252f248d0cc75dd23027da5027dc714438eb7093d9162902ffb505
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3413
+GET https://api.twitter.com/2/users/1110877798820777986/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-15T18:57:20.119Z to 2026-12-15T18:57:20.546Z, HTTP 200, SHA-256 a10d048aa59e7b55eab541c5f73e598dab8f29d5ef0655276369006212b11eeb
+Page 2: 2026-12-15T18:57:20.553Z to 2026-12-15T18:57:21.180Z, HTTP 200, SHA-256 fae0d7add5fecdfdc01848907542b4391ef061cba770e405a1d7dd794b4f96af
+Page 3: 2026-12-15T18:57:21.189Z to 2026-12-15T18:57:21.626Z, HTTP 200, SHA-256 6153d97f28d7ea236877bdfde4234ea109ec111b94288b35dd7b17fb0d20a0d6
+Page 4: 2026-12-15T18:57:21.631Z to 2026-12-15T18:57:21.922Z, HTTP 200, SHA-256 5db02da87c21f114eecb719bd351d6610dc3e9f6eefa2bf26082a82d7e2c36be
+Private snapshot SHA-256 (uncompressed): beb8a8191fc9ec9693808a6d843bf5cd99c2cd39b394dc9a7f6f1ce28877ebfc
