@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 230012256_FOLLOW_pter_jorilallo_40da5f5e4e3c
+Change: FOLLOW (inferred from account IDs)
+Source: @pter (ID 14472428) https://x.com/pter
+Target: @jorilallo (ID 16849854) https://x.com/jorilallo
+X account fields (JSON extract): {"id":"16849854","name":"Jori Lallo","username":"jorilallo"}
+Observed at (UTC): 2026-12-15T23:00:12.256Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 827
+GET https://api.twitter.com/2/users/14472428/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T15:27:15.517Z to 2026-12-15T15:27:16.238Z, HTTP 200, SHA-256 edbd235f78bee2579795c11229a3028ef975df063166b6cb3847d64f4386575c
+Private snapshot SHA-256 (uncompressed): 7ced50576f62f2f96060878f1156575778fded7dea4f215f4898e1427066ce89
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 828
+GET https://api.twitter.com/2/users/14472428/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T23:00:11.900Z to 2026-12-15T23:00:12.256Z, HTTP 200, SHA-256 586318c8dc1c0491582db1845ee91296c93f2fec7d1643867fcec68b304b08c2
+Private snapshot SHA-256 (uncompressed): 4e832dee003688e01eccf30695d8e14547d0141f414cd164e72cdcc886f36f93
