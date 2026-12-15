@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 153118998_FOLLOW_dok2001_suhailpatel_169656a0bc0f
+Change: FOLLOW (inferred from account IDs)
+Source: @dok2001 (ID 34799361) https://x.com/dok2001
+Target: @suhailpatel (ID 14073821) https://x.com/suhailpatel
+X account fields (JSON extract): {"id":"14073821","name":"Suhail Patel","username":"suhailpatel"}
+Observed at (UTC): 2026-12-15T15:31:18.998Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2277
+GET https://api.twitter.com/2/users/34799361/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-15T13:55:06.397Z to 2026-12-15T13:55:06.915Z, HTTP 200, SHA-256 14de4864c44aeab900c9c892c785799dc5071278ae2b1a235ea00b45ac5126ec
+Page 2: 2026-12-15T13:55:06.921Z to 2026-12-15T13:55:07.368Z, HTTP 200, SHA-256 210c9f2b9d26cbe04b06b2f8debc79e60fc126563958e0e57d047993516e6aaf
+Page 3: 2026-12-15T13:55:07.374Z to 2026-12-15T13:55:07.662Z, HTTP 200, SHA-256 a5ad82315584b6d0e47a8635fad39ef233896eea7097684e81b2a9571047056e
+Private snapshot SHA-256 (uncompressed): 8ec4bd1f9aea0958df2b2cefce640fd857b20b4ecb5de15520f2fb03d939f236
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2278
+GET https://api.twitter.com/2/users/34799361/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-15T15:31:17.754Z to 2026-12-15T15:31:18.187Z, HTTP 200, SHA-256 31e5f9bda7db7124dd19729fea9f02fa2362814fef536a95b99b8dae9f864b62
+Page 2: 2026-12-15T15:31:18.196Z to 2026-12-15T15:31:18.712Z, HTTP 200, SHA-256 e4d7b45f903d3c070227bf727753b959fe7a3b0df28b088b9add06ee028508ae
+Page 3: 2026-12-15T15:31:18.718Z to 2026-12-15T15:31:18.998Z, HTTP 200, SHA-256 2fc8ac8a43af0d9b35351f433e133051dbfc7999da8fcfc5ce517f4bd5cb8f65
+Private snapshot SHA-256 (uncompressed): 5307d4dace1de8c7771209b6bef856e4857e51f9500727dee0ef52ae5ed3b2f4
