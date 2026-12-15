@@ -1,0 +1,23 @@
+Platform Alerts | X following list observation
+Evidence ID: 150415761_FOLLOW_wordpress_PeterAdamsPhoto_b8a5d3d70d48
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @wordpress (ID 685513) https://x.com/wordpress
+Target: @PeterAdamsPhoto (ID 237483035) https://x.com/PeterAdamsPhoto
+X account fields (JSON extract): {"id":"237483035","name":"Peter Adams","username":"PeterAdamsPhoto"}
+Observed at (UTC): 2026-12-15T15:04:15.761Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 249
+Legacy username list only. File modification time (UTC): 2026-12-14T11:34:08Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 56906ce6ecdffed36a1e1a8f9180690e2e32a0c8874a29e0b8b8135229ccdae9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 250
+GET https://api.twitter.com/2/users/685513/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T15:04:15.194Z to 2026-12-15T15:04:15.761Z, HTTP 200, SHA-256 094742ed3e3a57f91dd221007e8bc696961ac580bc676367d9956401156399fb
+Private snapshot SHA-256 (uncompressed): 15fe36bfadc8421ea91dcdffb87e66973d0531b05172d3f6a214443fdd59fd4f
