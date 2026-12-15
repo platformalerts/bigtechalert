@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 131215462_FOLLOW_andymstone_AnnaSpiegs_1256d29e4fae
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @andymstone (ID 40319114) https://x.com/andymstone
+Target: @AnnaSpiegs (ID 351168359) https://x.com/AnnaSpiegs
+X account fields (JSON extract): {"id":"351168359","name":"Anna Spiegel","username":"AnnaSpiegs"}
+Observed at (UTC): 2026-12-15T13:12:15.462Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1804
+Legacy username list only. File modification time (UTC): 2026-12-15T03:30:27Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): e417c410368c5ecfcba340f9907564149810f6ec4a01ca1d6feb38aee0f23085
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1806
+GET https://api.twitter.com/2/users/40319114/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T13:12:14.137Z to 2026-12-15T13:12:14.968Z, HTTP 200, SHA-256 d8f3c9c16c6b8b20c1e0132ba6cd38c5b008f77222fe44658c46ebd07984dfc0
+Page 2: 2026-12-15T13:12:14.971Z to 2026-12-15T13:12:15.462Z, HTTP 200, SHA-256 725161f7d0b8a5b1dc386ee3c40cc59c485c4e2497ee59ff59c789dd1eb3ed25
+Private snapshot SHA-256 (uncompressed): 3063d8d41cd424b8e8f483c6bbf53eb0e92ec7a0f6aa2d38566b1218d35547c4
