@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 145721552_FOLLOW_lisasu_KatieMiller_0090bb50986b
+Change: FOLLOW (inferred from account IDs)
+Source: @lisasu (ID 836224570013138944) https://x.com/lisasu
+Target: @KatieMiller (ID 240504013) https://x.com/KatieMiller
+X account fields (JSON extract): {"id":"240504013","name":"Katie Miller","username":"KatieMiller"}
+Observed at (UTC): 2026-12-15T14:57:21.552Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 487
+GET https://api.twitter.com/2/users/836224570013138944/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T14:33:07.898Z to 2026-12-15T14:33:08.234Z, HTTP 200, SHA-256 a0b1244d8c12bd32d11d30cce73cdfa4edb568b40e9fe182683c4e3be8cf5543
+Private snapshot SHA-256 (uncompressed): e4d8385aaa9624773433179c65de505bada0ee0a9383ff6b69f4d8d6d3d006eb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 488
+GET https://api.twitter.com/2/users/836224570013138944/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T14:57:21.223Z to 2026-12-15T14:57:21.552Z, HTTP 200, SHA-256 69b18ad35169826069f5041e154384bdca6f7975ad6970ba54ed5adf2fa65d7b
+Private snapshot SHA-256 (uncompressed): e2474edd0c3b00489214c818d9574b353931ce00ac8d090285d0981a1e57d301
