@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 175010560_UNFOLLOW_alexolegimas_J2dubyas_0e92c0ac5c3b
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @alexolegimas (ID 1761533439566639105) https://x.com/alexolegimas
+Target: @J2dubyas (ID unknown) https://x.com/J2dubyas
+Observed at (UTC): 2026-12-15T17:50:10.560Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2184
+Legacy username list only. File modification time (UTC): 2026-12-15T11:39:06Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 5afcc0ac26e9c4be8a45f4d48ddb75ba1e85dc62e827e649127793fa0e65e17a
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2183
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-15T17:50:09.502Z to 2026-12-15T17:50:09.885Z, HTTP 200, SHA-256 9e6f3ce0d4ac202f4297b2ed8262912254f7147808d03d10cde342eb1b787d92
+Page 2: 2026-12-15T17:50:09.890Z to 2026-12-15T17:50:10.287Z, HTTP 200, SHA-256 9d202aa9a7b6a06da9212ccfe49438e0644fa126ab512651c61cd4900a1c07e6
+Page 3: 2026-12-15T17:50:10.294Z to 2026-12-15T17:50:10.560Z, HTTP 200, SHA-256 d5e22b0c4868f2a270c5b3eebdd7f0c2fde1069321cebf7cec4f1688e11eb536
+Private snapshot SHA-256 (uncompressed): 933c0fd139abec3c8e8b7c64e5c71da8fb297711a6079fe3b3a0e7069f60c344
