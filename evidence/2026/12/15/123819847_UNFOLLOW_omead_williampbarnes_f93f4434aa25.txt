@@ -1,0 +1,22 @@
+Platform Alerts | X following list observation
+Evidence ID: 123819847_UNFOLLOW_omead_williampbarnes_f93f4434aa25
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @omead (ID 44481652) https://x.com/omead
+Target: @williampbarnes (ID unknown) https://x.com/williampbarnes
+Observed at (UTC): 2026-12-15T12:38:19.847Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 806
+Legacy username list only. File modification time (UTC): 2026-12-14T14:52:05Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 764913d1b3331a44fd672197ca0b8df6225bb0ef9ba061ba12eee60ee1c3ed6e
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 806
+GET https://api.twitter.com/2/users/44481652/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T12:38:19.093Z to 2026-12-15T12:38:19.847Z, HTTP 200, SHA-256 d60958894e287b05c7f13a05398b30405f7637ddc8cb97384fec83c7d3340c6a
+Private snapshot SHA-256 (uncompressed): da7d85db1df48a26bd5d4bc35765d439e2b50fd4d7dce62b5a77a01bfb636f61
