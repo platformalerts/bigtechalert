@@ -1,0 +1,23 @@
+Platform Alerts | X following list observation
+Evidence ID: 173818631_FOLLOW_reedhastings_EvanHub_0c743d2dd3d5
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @reedhastings (ID 15241557) https://x.com/reedhastings
+Target: @EvanHub (ID 138923554) https://x.com/EvanHub
+X account fields (JSON extract): {"id":"138923554","name":"Evan Hubinger","username":"EvanHub"}
+Observed at (UTC): 2026-12-15T17:38:18.631Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 253
+Legacy username list only. File modification time (UTC): 2026-12-15T01:22:30Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 9dea84275cf32bcbbef83990ca1a609b959f1dfab6c480f894f2616eac5abad8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 254
+GET https://api.twitter.com/2/users/15241557/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T17:38:18.334Z to 2026-12-15T17:38:18.631Z, HTTP 200, SHA-256 30542f91514637b476950f8f77b9b0c5196ca0633bda1ca9d26a5b4403ebc9b4
+Private snapshot SHA-256 (uncompressed): 766e8e6f2c7c002cba25bf00ed8f88e80882bb6bb6912a578e8d82d1716f60a5
