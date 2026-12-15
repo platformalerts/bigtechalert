@@ -1,0 +1,23 @@
+Platform Alerts | X following list observation
+Evidence ID: 143308234_FOLLOW_lisasu_JuliaNesheiwat_718116d9f8a6
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @lisasu (ID 836224570013138944) https://x.com/lisasu
+Target: @JuliaNesheiwat (ID 3253664324) https://x.com/JuliaNesheiwat
+X account fields (JSON extract): {"id":"3253664324","name":"Julia Nesheiwat","username":"JuliaNesheiwat"}
+Observed at (UTC): 2026-12-15T14:33:08.234Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 486
+Legacy username list only. File modification time (UTC): 2026-12-15T03:57:12Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): f69bd89d8ba58cd57b8cc16d1e3987e0932be8f219cb3e8af6284af05119a4c8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 487
+GET https://api.twitter.com/2/users/836224570013138944/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T14:33:07.898Z to 2026-12-15T14:33:08.234Z, HTTP 200, SHA-256 a0b1244d8c12bd32d11d30cce73cdfa4edb568b40e9fe182683c4e3be8cf5543
+Private snapshot SHA-256 (uncompressed): e4d8385aaa9624773433179c65de505bada0ee0a9383ff6b69f4d8d6d3d006eb
