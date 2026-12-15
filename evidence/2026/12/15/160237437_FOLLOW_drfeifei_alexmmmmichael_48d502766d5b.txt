@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 160237437_FOLLOW_drfeifei_alexmmmmichael_48d502766d5b
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @drfeifei (ID 130745589) https://x.com/drfeifei
+Target: @alexmmmmichael (ID 1953187927477108738) https://x.com/alexmmmmichael
+X account fields (JSON extract): {"id":"1953187927477108738","name":"Alex Michael","username":"alexmmmmichael"}
+Observed at (UTC): 2026-12-15T16:02:37.437Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1212
+Legacy username list only. File modification time (UTC): 2026-12-14T16:22:14Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): c9517796ffe5fab9cbee41116b9d850421cc7918aa254525cbb42c6aca3efc3c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1213
+GET https://api.twitter.com/2/users/130745589/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T16:02:36.644Z to 2026-12-15T16:02:37.115Z, HTTP 200, SHA-256 9362a995859338c66e046f3fd99d07beaf6a689a5d2d30716829624d7e7dc2a1
+Page 2: 2026-12-15T16:02:37.118Z to 2026-12-15T16:02:37.437Z, HTTP 200, SHA-256 07f3bbaa59091c63786163d7ec0a633ff23ab8ff95c942c656f45f59a410bb9d
+Private snapshot SHA-256 (uncompressed): e3dde9b98cc15e0fa11cacf8bc29890da3c0742c8c527e756081165211c304e2
