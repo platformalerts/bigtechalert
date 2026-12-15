@@ -1,0 +1,23 @@
+Platform Alerts | X following list observation
+Evidence ID: 121828796_FOLLOW_vitalikbuterin_seanwbren_5882d6c4f5f7
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @vitalikbuterin (ID 295218901) https://x.com/vitalikbuterin
+Target: @seanwbren (ID 18881656) https://x.com/seanwbren
+X account fields (JSON extract): {"id":"18881656","name":"Sean Brennan","username":"seanwbren"}
+Observed at (UTC): 2026-12-15T12:18:28.796Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 551
+Legacy username list only. File modification time (UTC): 2026-12-14T19:08:15Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 8d39aa219d0661a2e54f431eb3db065cd3db3f3ea805e4f4b84fa2b83d03e7e0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 552
+GET https://api.twitter.com/2/users/295218901/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T12:18:28.309Z to 2026-12-15T12:18:28.796Z, HTTP 200, SHA-256 a3d5024f9ef6097a6b43224aeca5d481e615d397ccdf089d3a49c03e01489d04
+Private snapshot SHA-256 (uncompressed): aa2a7511c7ea5ee6d466d3208bcfdd39e7b660f192e241e3f606186bc237ad1b
