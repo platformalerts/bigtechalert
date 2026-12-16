@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 225725010_FOLLOW_jeiting_mijustin_41dc9921ee08.txt
+Original SHA-256: 02abd7fb42b60b8a9228e2fa9d9fd45c981bfcef331941292445bbc9975026ad
+Change: FOLLOW @jeiting (ID 2381521) -> @mijustin (ID 17046072)
+Original observation (UTC): 2026-12-16T22:57:25.010Z
+Verified at (UTC): 2026-12-16T23:27:36.186Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T22:57:27.342Z
+Profile response SHA-256: 6272587a86fa0218225de6661bd6c635ef9c6b66d85105e6218fbb274eef40fb
+Latest visible post (UTC): 2026-12-16T22:34:17Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5070
+GET https://api.twitter.com/2/users/2381521/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-16T23:27:33.853Z to 2026-12-16T23:27:34.256Z, HTTP 200, SHA-256 6edd8283f5d86a2cdede53a527c40c1abbd6e248d35d87ae0713e19d8bb2bfd8
+Page 2: 2026-12-16T23:27:34.259Z to 2026-12-16T23:27:34.663Z, HTTP 200, SHA-256 eb34d778d7aaee072c4a8a4857ea32ecd12636ed07fb125558cc751745c6b2f1
+Page 3: 2026-12-16T23:27:34.673Z to 2026-12-16T23:27:35.085Z, HTTP 200, SHA-256 3af4a7fe38ba48c48722bae2c28811c500974daef4f6c022e5e3332322b5099b
+Page 4: 2026-12-16T23:27:35.092Z to 2026-12-16T23:27:35.547Z, HTTP 200, SHA-256 f2e60df4b15385090b0409749335a0c6e5548169bc55da64f69fb0c242d440ba
+Page 5: 2026-12-16T23:27:35.553Z to 2026-12-16T23:27:35.943Z, HTTP 200, SHA-256 f64dd78d2229b6669536f1c70c06075833f1abb6fee89f8869d7890d8e38d734
+Page 6: 2026-12-16T23:27:35.946Z to 2026-12-16T23:27:36.186Z, HTTP 200, SHA-256 a2fc8374f6a5310d14b1872e70dfc8c1d92569c6b9d13a2e78dd5305d58282ca
+Private snapshot SHA-256 (uncompressed): 5b95938475c1476b61d918f50a9e46ffb8f9b35aba66a8df8c29d9f2c6eb2a86
