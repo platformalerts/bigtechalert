@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 193117428_FOLLOW_sparker_JordanPAnderson_b917f633a7b6
+Change: FOLLOW (inferred from account IDs)
+Source: @sparker (ID 378223565) https://x.com/sparker
+Target: @JordanPAnderson (ID 2413187170) https://x.com/JordanPAnderson
+X account fields (JSON extract): {"id":"2413187170","name":"Jordan P. Anderson","username":"JordanPAnderson"}
+Observed at (UTC): 2026-12-16T19:31:17.428Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 660
+GET https://api.twitter.com/2/users/378223565/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T16:45:18.526Z to 2026-12-16T16:45:18.888Z, HTTP 200, SHA-256 4e14f93255989aa88199b1703899cd83f342b2aa002b90ebf5e26e581870a984
+Private snapshot SHA-256 (uncompressed): 7d908c97648412f668f9a7df39543e4f8de3d4045de8b81f61bb18113b9d9fc3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 661
+GET https://api.twitter.com/2/users/378223565/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T19:31:17.005Z to 2026-12-16T19:31:17.428Z, HTTP 200, SHA-256 cc085e6b06ad2e84f6dbd0b771fbe22c30e28a096a20a75dfedc2de6adea4476
+Private snapshot SHA-256 (uncompressed): 6089af56a6c44e0da37fd88c30aaf96f6c82c3f1b42b0ad983687b8dde732c1e
