@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 065447408_FOLLOW_willdepue_ResObscura_9871f4cd0da7
+Change: FOLLOW (inferred from account IDs)
+Source: @willdepue (ID 998575387067142144) https://x.com/willdepue
+Target: @ResObscura (ID 239639973) https://x.com/ResObscura
+X account fields (JSON extract): {"id":"239639973","name":"Benjamin Breen","username":"ResObscura"}
+Observed at (UTC): 2026-12-16T06:54:47.408Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2865
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-15T17:38:05.036Z to 2026-12-15T17:38:05.531Z, HTTP 200, SHA-256 3ceabc40385385a5fe6c942e003efe890fd55818f3af072a91cff6c0f7cf5463
+Page 2: 2026-12-15T17:38:05.538Z to 2026-12-15T17:38:05.941Z, HTTP 200, SHA-256 18b14512305f998c1c554526916d5b025deaed4520abd734d4467c074b62c640
+Page 3: 2026-12-15T17:38:05.950Z to 2026-12-15T17:38:06.371Z, HTTP 200, SHA-256 b012a1a589aa08bfb9754597eabdc989915a8ff9294b82557e95aec4591fa207
+Private snapshot SHA-256 (uncompressed): e05927ae5160aa0503a1b009471942ff75a69256bdf2f18782705b420ed4592b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2869
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T06:54:46.316Z to 2026-12-16T06:54:46.646Z, HTTP 200, SHA-256 3b0b7ce1ebefd14221da7599f9d9776d3ffcd68c24551a46094885c9860f1ad3
+Page 2: 2026-12-16T06:54:46.653Z to 2026-12-16T06:54:47.069Z, HTTP 200, SHA-256 0175028a22db9c657522d4abe33b46265a8d9e97087fa601ab427d566e6b7d90
+Page 3: 2026-12-16T06:54:47.073Z to 2026-12-16T06:54:47.408Z, HTTP 200, SHA-256 0fcd0d156a58e5adfc4e797e9f7ef208bcfe7a7892a91b27c598953477645a09
+Private snapshot SHA-256 (uncompressed): 811f279f1378b8757f045912bc5c9e1152117ae4d8ed30e1efecd340c7eaa47f
