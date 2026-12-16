@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 232125394_FOLLOW_justinsuntron_DavidSunok47_ad42d3e4f9b0.txt
+Original SHA-256: 25f50b16c13442392d95f038690ef1538a93cbbadb0cea2fc514cf37409c599c
+Change: FOLLOW @justinsuntron (ID 902839045356744704) -> @DavidSunok47 (ID 2077040132079915008)
+Original observation (UTC): 2026-12-16T23:21:25.394Z
+Verified at (UTC): 2026-12-16T23:51:35.565Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T23:21:27.031Z
+Profile response SHA-256: c21a4072f673532dd861658ae15fca0787e7f8ae1267c880086e78f9b3fba6ea
+Latest visible post (UTC): 2026-12-13T15:26:41Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3995
+GET https://api.twitter.com/2/users/902839045356744704/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T23:51:33.850Z to 2026-12-16T23:51:34.277Z, HTTP 200, SHA-256 4fa3283659147220842ae0568e8f3ac5a692e254ec06380ebf586ba1e371dfa4
+Page 2: 2026-12-16T23:51:34.281Z to 2026-12-16T23:51:34.766Z, HTTP 200, SHA-256 2313f36b3300acaa4e427186b363bdcd120f5d24ba344879fd234300a4ba20f6
+Page 3: 2026-12-16T23:51:34.774Z to 2026-12-16T23:51:35.207Z, HTTP 200, SHA-256 715a161a0df058feda6dd3cef0507c29597d5c87c11518a03806b90565b9cfac
+Page 4: 2026-12-16T23:51:35.210Z to 2026-12-16T23:51:35.565Z, HTTP 200, SHA-256 7356de9ce31ee4810dd9ad2166d4b1a7d566730c77647b848a6fd5b13b17cfc8
+Private snapshot SHA-256 (uncompressed): ccefe4f7ca100bbd603f1088cd4fd4189bb385fb8baee7ee898c44453600705b
