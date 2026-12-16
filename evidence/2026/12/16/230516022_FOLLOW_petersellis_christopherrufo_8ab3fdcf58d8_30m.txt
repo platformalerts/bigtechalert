@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230516022_FOLLOW_petersellis_christopherrufo_8ab3fdcf58d8.txt
+Original SHA-256: 0ce60d4074df63de1b5483d416ecf6150961778fad9dad2e581f1efd61016cd6
+Change: FOLLOW @petersellis (ID 15093118) -> @christopherrufo (ID 3066800573)
+Original observation (UTC): 2026-12-16T23:05:16.022Z
+Verified at (UTC): 2026-12-16T23:35:26.614Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T23:05:22.364Z
+Profile response SHA-256: 994ae91cc49eec52f4bc6721a99061f0ed16e14fba64431586ade6f50b0a0465
+Latest visible post (UTC): 2026-12-16T22:03:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1247
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T23:35:25.849Z to 2026-12-16T23:35:26.363Z, HTTP 200, SHA-256 9e9fbc6dcd3f9d6300a276201093cca2670168ec79ed69bf7f8d0f4bf3b1a993
+Page 2: 2026-12-16T23:35:26.366Z to 2026-12-16T23:35:26.614Z, HTTP 200, SHA-256 d73ed6cdfeb67e050387ce1489fcfe928f30a596b674f7f27fe10ffc2306574e
+Private snapshot SHA-256 (uncompressed): 9a2553c380a5e8e1e20837ed661a766d2e1d49618a3b549b47edc58451ca3218
