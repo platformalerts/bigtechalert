@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 103404458_UNFOLLOW_djiglobal_McDonalds_823c87278f0b.txt
+Original SHA-256: 5389ec4bfc9131941b542d86769d3572e84f611463f4d26b1158935505d20ea3
+Change: UNFOLLOW @djiglobal (ID 1227920058) -> @McDonalds (ID 71026122)
+Original observation (UTC): 2026-12-16T10:34:04.458Z
+Verified at (UTC): 2026-12-16T11:04:05.165Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T10:34:08.029Z
+Profile response SHA-256: 4c9e419e3501280dbf80e742050ed9ad07a2209f379d47d1dcd9e3a12a21238d
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 833
+GET https://api.twitter.com/2/users/1227920058/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T11:04:04.857Z to 2026-12-16T11:04:05.165Z, HTTP 200, SHA-256 4eb0a716b65b003f4289262304001ecece125f97c91aa39af62d32894e6de36e
+Private snapshot SHA-256 (uncompressed): 21cd4ef37971ec1a2890af30fa81acf6cce70eb4c8121fcb99e879c23ca4b0a9
