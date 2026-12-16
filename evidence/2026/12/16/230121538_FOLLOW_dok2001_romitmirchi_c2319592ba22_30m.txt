@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230121538_FOLLOW_dok2001_romitmirchi_c2319592ba22.txt
+Original SHA-256: 473463b934839295c7b4f3e3fc71f49aece561df58816ec5b96cf4c7af9eb6ed
+Change: FOLLOW @dok2001 (ID 34799361) -> @romitmirchi (ID 2617615422)
+Original observation (UTC): 2026-12-16T23:01:21.538Z
+Verified at (UTC): 2026-12-16T23:31:25.194Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T23:01:27.081Z
+Profile response SHA-256: 1959cb94ff6c1bceab98c488ff0d46d246f6eb4c63b0188c6ad754e8668afb4f
+Latest visible post (UTC): 2026-12-16T22:25:25Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2282
+GET https://api.twitter.com/2/users/34799361/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T23:31:23.835Z to 2026-12-16T23:31:24.240Z, HTTP 200, SHA-256 5a5c3fb58c2ac6bc1bd79a884904c8fd955065f84a2829b9ad6416e3d28fe7b7
+Page 2: 2026-12-16T23:31:24.242Z to 2026-12-16T23:31:24.673Z, HTTP 200, SHA-256 2e4f7c9e568c9e10935d36c99492eb0b187173729b6992ab8e2947a0401bcabd
+Page 3: 2026-12-16T23:31:24.680Z to 2026-12-16T23:31:25.194Z, HTTP 200, SHA-256 8722adca06b0f06d0885e26ee76baf9c3ee1e55ce9886ee56c642ab39fa5e17c
+Private snapshot SHA-256 (uncompressed): 01d51512c7af39489afb5bf84051948e86b06d290decf74461093f5f1c50266c
