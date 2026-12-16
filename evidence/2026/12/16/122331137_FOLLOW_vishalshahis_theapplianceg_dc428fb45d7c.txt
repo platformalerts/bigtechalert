@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 122331137_FOLLOW_vishalshahis_theapplianceg_dc428fb45d7c
+Change: FOLLOW (inferred from account IDs)
+Source: @vishalshahis (ID 3245235668) https://x.com/vishalshahis
+Target: @theapplianceg (ID 2125942246205804544) https://x.com/theapplianceg
+X account fields (JSON extract): {"id":"2125942246205804544","name":"The Appliance Guy","username":"theapplianceg"}
+Observed at (UTC): 2026-12-16T12:23:31.137Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 270
+GET https://api.twitter.com/2/users/3245235668/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T18:04:44.946Z to 2026-12-15T18:04:45.266Z, HTTP 200, SHA-256 033f3ab17aa5192d7de22dc6b46ab9a492da874b381bb56d73b2b6818e793654
+Private snapshot SHA-256 (uncompressed): 0a63c2e29a4839da1f9d7235fedf0519e3b24fb8fa9b68bbe9df3f0198a6fd83
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 271
+GET https://api.twitter.com/2/users/3245235668/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T12:23:30.858Z to 2026-12-16T12:23:31.137Z, HTTP 200, SHA-256 2dcf30730c921430d5e014a090c820d17c00d1548486e36f28d5711c934e341b
+Private snapshot SHA-256 (uncompressed): 828e75c3b1d398e405ab22ae97b3c2b0d7a861db6e3d097faf414f4d82a730d4
