@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 035805101_FOLLOW_zizhpan_i2rt_robotics_a8f3dcbc6237
+Change: FOLLOW (inferred from account IDs)
+Source: @zizhpan (ID 1496348031494819842) https://x.com/zizhpan
+Target: @i2rt_robotics (ID 1883197613757104128) https://x.com/i2rt_robotics
+X account fields (JSON extract): {"id":"1883197613757104128","name":"i2RT","username":"i2rt_robotics"}
+Observed at (UTC): 2026-12-16T03:58:05.101Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1079
+GET https://api.twitter.com/2/users/1496348031494819842/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T17:52:05.376Z to 2026-12-15T17:52:05.875Z, HTTP 200, SHA-256 d0fa3b1c9dbb64c675fdaa6173eb12be7bb53aef48c1f1e25e8694892c27cecb
+Page 2: 2026-12-15T17:52:05.879Z to 2026-12-15T17:52:06.214Z, HTTP 200, SHA-256 7cd7f9a8123a8f10cae287ddc4bcf8b328da7f6f4762f3234f912e396720c9aa
+Private snapshot SHA-256 (uncompressed): c6a2e4d527ee2c4ca11b7ee26c02b449ec11fce2019aab8a35d9c3426186ac9c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1081
+GET https://api.twitter.com/2/users/1496348031494819842/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T03:58:04.458Z to 2026-12-16T03:58:04.868Z, HTTP 200, SHA-256 cf928f93a6a9522a574c945a09065914230414405f39c5fadbae5a81f8fbf5dc
+Page 2: 2026-12-16T03:58:04.875Z to 2026-12-16T03:58:05.101Z, HTTP 200, SHA-256 a975b92d60fec0dddbd4e0cd313652e78d54d65b9e8dcd72228bb3af77994bec
+Private snapshot SHA-256 (uncompressed): 4e055ee42df4f82e7941ce9ebac0b6bf54db2fd5e613e5954ec2291bcaa2a820
