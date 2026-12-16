@@ -1,0 +1,23 @@
+Platform Alerts | X following list observation
+Evidence ID: 184006385_FOLLOW_tobyphln_CityAM_08ebd3c9a0c3
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @tobyphln (ID 1023014000) https://x.com/tobyphln
+Target: @CityAM (ID 45840503) https://x.com/CityAM
+X account fields (JSON extract): {"id":"45840503","name":"City A.M.","username":"CityAM"}
+Observed at (UTC): 2026-12-16T18:40:06.385Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 640
+Legacy username list only. File modification time (UTC): 2026-12-15T09:34:21Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 5fe4169a5f03a69e3d59ef80782af2aa4943c4d404d5e8ab1bdcc529602d4e38
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 641
+GET https://api.twitter.com/2/users/1023014000/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T18:40:06.049Z to 2026-12-16T18:40:06.385Z, HTTP 200, SHA-256 e60f38aeead95a0d2ed7dff36522dbced7aa96a0c0220ac94473d85d44200ca1
+Private snapshot SHA-256 (uncompressed): b2d6bbd482d6febfc77891cbe2395fa5bb36952206e003aa72b80a810f353215
