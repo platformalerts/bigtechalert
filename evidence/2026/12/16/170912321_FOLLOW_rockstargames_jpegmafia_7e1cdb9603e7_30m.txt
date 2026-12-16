@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 170912321_FOLLOW_rockstargames_jpegmafia_7e1cdb9603e7.txt
+Original SHA-256: f7029919af48fc75c46f87e9e034d991875ce18178ccf2e23d19f9795cc209c8
+Change: FOLLOW @rockstargames (ID 29758446) -> @jpegmafia (ID 100650530)
+Original observation (UTC): 2026-12-16T17:09:12.321Z
+Verified at (UTC): 2026-12-16T17:39:19.525Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T17:09:22.273Z
+Profile response SHA-256: d382791d219e42663ccdcc2cc51ec1e005e4b198597e10745786a8856ad27d08
+Latest visible post (UTC): 2026-09-03T02:54:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1431
+GET https://api.twitter.com/2/users/29758446/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T17:39:18.847Z to 2026-12-16T17:39:19.203Z, HTTP 200, SHA-256 15e300b881d780723f89625e1e348e174597d07b7e35861a2c619025ae024267
+Page 2: 2026-12-16T17:39:19.206Z to 2026-12-16T17:39:19.525Z, HTTP 200, SHA-256 3ddb8084a21ab3a4f5cdf78bed5055e7adf25b39fa20c8b3164dd825ffed1f00
+Private snapshot SHA-256 (uncompressed): f04a1ad93043468c35f4af7f6b147f3fe94e57a806c10e8a3d236200ca67941f
