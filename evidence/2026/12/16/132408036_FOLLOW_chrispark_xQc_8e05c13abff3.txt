@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 132408036_FOLLOW_chrispark_xQc_8e05c13abff3
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @chrispark (ID 2533341854) https://x.com/chrispark
+Target: @xQc (ID 785651770697523200) https://x.com/xQc
+X account fields (JSON extract): {"id":"785651770697523200","name":"xQc","username":"xQc"}
+Observed at (UTC): 2026-12-16T13:24:08.036Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1997
+Legacy username list only. File modification time (UTC): 2026-12-14T02:38:50Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): f12d9ecd5ddd682dac8931a766177347dc4d7dbf7f5ed925db4568de43b77b96
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1998
+GET https://api.twitter.com/2/users/2533341854/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T13:24:07.241Z to 2026-12-16T13:24:07.646Z, HTTP 200, SHA-256 dd6dd95674d31de3205f3202b67c5dae7104dc465a96221c9f5d4d0821170237
+Page 2: 2026-12-16T13:24:07.650Z to 2026-12-16T13:24:08.036Z, HTTP 200, SHA-256 d7e12733e444baa99a26d925b9b9c622fe9d2539cdf2629af901d39587e3fb78
+Private snapshot SHA-256 (uncompressed): fa5d78aa91762f19b3e890341ce937c94497eed36e9f849d9b42d315878d4259
