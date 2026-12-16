@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 162215334_FOLLOW_tfadell_viticci_03f8a2f22b93
+Change: FOLLOW (inferred from account IDs)
+Source: @tfadell (ID 21576543) https://x.com/tfadell
+Target: @viticci (ID 20904050) https://x.com/viticci
+X account fields (JSON extract): {"id":"20904050","name":"Federico Viticci","username":"viticci"}
+Observed at (UTC): 2026-12-16T16:22:15.334Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 480
+GET https://api.twitter.com/2/users/21576543/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T07:24:08.410Z to 2026-12-16T07:24:08.685Z, HTTP 200, SHA-256 fe1826ccfa8292b49a76eae7588d7f20fdce8b181e07b30c6799f583add9176f
+Private snapshot SHA-256 (uncompressed): db4bc1f03515625e7dc61593ad8182fc98dd6926db238e770e36ef488758d7b3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 481
+GET https://api.twitter.com/2/users/21576543/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T16:22:15.001Z to 2026-12-16T16:22:15.334Z, HTTP 200, SHA-256 7d53e9cc89e91f98d5f785f252ab3cf35ea61cc57644ff4cf7d45c0e0c2fe8f8
+Private snapshot SHA-256 (uncompressed): a48164f69c567a47de9b97abdc83ab8cc02e30b7be8556080f11191d3cbfa6f8
