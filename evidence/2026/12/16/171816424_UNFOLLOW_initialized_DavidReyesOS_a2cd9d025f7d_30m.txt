@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 171816424_UNFOLLOW_initialized_DavidReyesOS_a2cd9d025f7d.txt
+Original SHA-256: 8d8c954d32c49b6129a57592cb37d9859d9ac9537cb7071a749bc0166249a437
+Change: UNFOLLOW @initialized (ID 738803172991373312) -> @DavidReyesOS (ID 1486101880006590469)
+Original observation (UTC): 2026-12-16T17:18:16.424Z
+Verified at (UTC): 2026-12-16T17:48:22.600Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T17:18:21.498Z
+Profile response SHA-256: 0d6cdca54e44a09198af1e94d4bf756563513239febcd049b8fb4fd012166711
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1210
+GET https://api.twitter.com/2/users/738803172991373312/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T17:48:21.858Z to 2026-12-16T17:48:22.252Z, HTTP 200, SHA-256 37752b3d688fefa7d22454b10f020c1ed95937073465ebdf316f8874074280a6
+Page 2: 2026-12-16T17:48:22.255Z to 2026-12-16T17:48:22.600Z, HTTP 200, SHA-256 af3242a1faad032e7d2aa40cec478d2e249c02b4a6db2465276e9d5ff0c2d9a9
+Private snapshot SHA-256 (uncompressed): 357918ee188892bc48012d8f230578eb5e4ada11ba58362a704222aa695dc4fd
