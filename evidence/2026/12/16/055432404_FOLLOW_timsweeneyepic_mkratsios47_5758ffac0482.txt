@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 055432404_FOLLOW_timsweeneyepic_mkratsios47_5758ffac0482
+Change: FOLLOW (inferred from account IDs)
+Source: @timsweeneyepic (ID 1686323288) https://x.com/timsweeneyepic
+Target: @mkratsios47 (ID 1904142400554995714) https://x.com/mkratsios47
+X account fields (JSON extract): {"id":"1904142400554995714","name":"Director Michael Kratsios","username":"mkratsios47"}
+Observed at (UTC): 2026-12-16T05:54:32.404Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1255
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T19:54:05.381Z to 2026-12-15T19:54:05.769Z, HTTP 200, SHA-256 6f0bd8bf7c6e10f822ec3a9309335fc0bed8eb00647c7e3c963e51466a6830f8
+Page 2: 2026-12-15T19:54:05.771Z to 2026-12-15T19:54:06.101Z, HTTP 200, SHA-256 c1ec06ad8ebc12069174e11aed7988b22a6969bb9e4baca906b538e4f094125c
+Private snapshot SHA-256 (uncompressed): f0c0aa945e4727fd9889f747fd7b4794f125ea3236fd36c9fd7c4b8e77b98760
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1256
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T05:54:31.673Z to 2026-12-16T05:54:32.139Z, HTTP 200, SHA-256 6874a94f30186de69ccf45d276358f2fc44732a37a52e6a1031284a54fdcfd8e
+Page 2: 2026-12-16T05:54:32.143Z to 2026-12-16T05:54:32.404Z, HTTP 200, SHA-256 2705a46900ec24af6f7f4ec32efaa73a5feb582311e7effbeb6cc12e530807fd
+Private snapshot SHA-256 (uncompressed): a14015edf2142200ae3be5a3bc19f03c400156ccd6848236e689777355bae23d
