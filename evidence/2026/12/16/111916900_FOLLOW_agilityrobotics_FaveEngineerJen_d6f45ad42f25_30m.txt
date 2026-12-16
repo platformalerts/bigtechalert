@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 111916900_FOLLOW_agilityrobotics_FaveEngineerJen_d6f45ad42f25.txt
+Original SHA-256: 1cddbf22bd2b49591671b5aaf0e96a397264d9668e7ad8edf9b29a175a4a78a7
+Change: FOLLOW @agilityrobotics (ID 3216567403) -> @FaveEngineerJen (ID 1241112951991517188)
+Original observation (UTC): 2026-12-16T11:19:16.900Z
+Verified at (UTC): 2026-12-16T11:49:26.620Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T11:19:21.111Z
+Profile response SHA-256: 0bb4f0804cad99c4828be69250a25571ce03a0cbf7345940c3372795160c2c89
+Latest visible post (UTC): 2026-12-15T22:45:42Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1773
+GET https://api.twitter.com/2/users/3216567403/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T11:49:25.850Z to 2026-12-16T11:49:26.252Z, HTTP 200, SHA-256 b128f90387fb19a552f9fcce75ce1901c9e8f1af7936c07aa0d0f81810ded73f
+Page 2: 2026-12-16T11:49:26.255Z to 2026-12-16T11:49:26.620Z, HTTP 200, SHA-256 1b52a7755c4cd12256d4b2d52f199aa255fa0d384ded3dbc370647dc078e4110
+Private snapshot SHA-256 (uncompressed): f8c6d423d72954175d13785df9a7b446d0b97c4cb81856ca7e16672cc6e0941e
