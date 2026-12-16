@@ -1,0 +1,23 @@
+Platform Alerts | X following list observation
+Evidence ID: 125315586_FOLLOW_saylor_jasondainter_636ce60e7b7d
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @saylor (ID 244647486) https://x.com/saylor
+Target: @jasondainter (ID 37214719) https://x.com/jasondainter
+X account fields (JSON extract): {"id":"37214719","name":"Jason Dainter","username":"jasondainter"}
+Observed at (UTC): 2026-12-16T12:53:15.586Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 810
+Legacy username list only. File modification time (UTC): 2026-12-14T17:08:06Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 1551ce0e04c00efe271e1b8360a1a4af2e69d06eb20d4775dff114ed43f296f0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 811
+GET https://api.twitter.com/2/users/244647486/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T12:53:15.198Z to 2026-12-16T12:53:15.586Z, HTTP 200, SHA-256 ed0fa7c442e34040c7483194a2ef182b64476f2d32d5f6ff343a8a8dbe6cac24
+Private snapshot SHA-256 (uncompressed): 9dbcc8760efb86c779eab215c02106063fbb9f27801a3d8738884dc0ee1d304a
