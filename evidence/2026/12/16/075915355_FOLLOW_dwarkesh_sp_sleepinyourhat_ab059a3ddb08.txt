@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 075915355_FOLLOW_dwarkesh_sp_sleepinyourhat_ab059a3ddb08
+Change: FOLLOW (inferred from account IDs)
+Source: @dwarkesh_sp (ID 1209960539390201864) https://x.com/dwarkesh_sp
+Target: @sleepinyourhat (ID 338526004) https://x.com/sleepinyourhat
+X account fields (JSON extract): {"id":"338526004","name":"Sam Bowman","username":"sleepinyourhat"}
+Observed at (UTC): 2026-12-16T07:59:15.355Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1121
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T04:29:34.844Z to 2026-12-16T04:29:35.244Z, HTTP 200, SHA-256 304272eaa36de618a8b446deb4b747d62d23d81f731bb676a25737a105c7b82e
+Page 2: 2026-12-16T04:29:35.249Z to 2026-12-16T04:29:35.496Z, HTTP 200, SHA-256 fc909c8b910ebc80c303ca4f34d2f639380ecdfc6b304237eb8e6c746e13ba8c
+Private snapshot SHA-256 (uncompressed): 627beb2cba3412249d2a642af0946a3bd44f464a1edca25a4d28a0e2e0fa913a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1122
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T07:59:14.699Z to 2026-12-16T07:59:15.104Z, HTTP 200, SHA-256 b7a4c8e29c4f4bdc93e35b10d075fe48fe977081ea3a0c3e3218271358fe0c30
+Page 2: 2026-12-16T07:59:15.109Z to 2026-12-16T07:59:15.355Z, HTTP 200, SHA-256 526fe3f61e4865388d2e062c6c074e18c99479190d06862e3b35e5f45306b50a
+Private snapshot SHA-256 (uncompressed): 79b43e36faf27284c3778b1b39432a0f6c37b90d7e86fbdce52256b5a1be611e
