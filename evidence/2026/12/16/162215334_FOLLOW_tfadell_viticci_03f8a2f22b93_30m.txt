@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 162215334_FOLLOW_tfadell_viticci_03f8a2f22b93.txt
+Original SHA-256: aee8bfbb67de6ad599dcfff40e3b626131ef8f48ea083c259ccbcb18b27d9353
+Change: FOLLOW @tfadell (ID 21576543) -> @viticci (ID 20904050)
+Original observation (UTC): 2026-12-16T16:22:15.334Z
+Verified at (UTC): 2026-12-16T16:52:23.175Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T16:22:25.371Z
+Profile response SHA-256: 2f81e88f30105763a17b21bbdda59436349358c229282066ed13738794de8091
+Latest visible post (UTC): 2026-12-16T14:04:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 481
+GET https://api.twitter.com/2/users/21576543/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T16:52:22.854Z to 2026-12-16T16:52:23.175Z, HTTP 200, SHA-256 7d53e9cc89e91f98d5f785f252ab3cf35ea61cc57644ff4cf7d45c0e0c2fe8f8
+Private snapshot SHA-256 (uncompressed): 0ad9644e86b09aaa96a42a34d55eb18353cf5d4eaf8b9b5162a28806a948b91c
