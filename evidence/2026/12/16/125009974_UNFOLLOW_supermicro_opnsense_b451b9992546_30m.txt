@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 125009974_UNFOLLOW_supermicro_opnsense_b451b9992546.txt
+Original SHA-256: 3cf7db79569fdd394b66cff5ab685698838b2eddf83760b5b5d6a5c41bf663aa
+Change: UNFOLLOW @supermicro (ID 374598930) -> @opnsense (ID 2883762567)
+Original observation (UTC): 2026-12-16T12:50:09.974Z
+Verified at (UTC): 2026-12-16T13:20:13.669Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T12:50:17.103Z
+Profile response SHA-256: 728064c40b70dcfb77d203c65e1f9ccc3937a91465b3e43f9e59b3c893faeae3
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1972
+GET https://api.twitter.com/2/users/374598930/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T13:20:12.849Z to 2026-12-16T13:20:13.270Z, HTTP 200, SHA-256 5a8378af0168af95dc1f29024330dc3d89578b7141b7d3ffd80c0fbe39828e31
+Page 2: 2026-12-16T13:20:13.273Z to 2026-12-16T13:20:13.669Z, HTTP 200, SHA-256 986cee8909944c469bfeef0295dc6d8d24975d4c056ef1c9c014c7f576fa4cf9
+Private snapshot SHA-256 (uncompressed): 62e94890a0c9643cda02fd73f6b922c68d0f0b2cbb84a08c60784b81c6dbc416
