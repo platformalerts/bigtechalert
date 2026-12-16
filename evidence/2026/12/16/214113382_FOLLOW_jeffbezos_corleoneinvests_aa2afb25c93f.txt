@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 214113382_FOLLOW_jeffbezos_corleoneinvests_aa2afb25c93f
+Change: FOLLOW (inferred from account IDs)
+Source: @jeffbezos (ID 15506669) https://x.com/jeffbezos
+Target: @corleoneinvests (ID 2061397285867503617) https://x.com/corleoneinvests
+X account fields (JSON extract): {"id":"2061397285867503617","name":"Corleone Invests","username":"corleoneinvests"}
+Observed at (UTC): 2026-12-16T21:41:13.382Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 647
+GET https://api.twitter.com/2/users/15506669/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T15:58:15.392Z to 2026-12-16T15:58:15.803Z, HTTP 200, SHA-256 2d654272a28cde9284a3217104a409f23dcf7da4162e9097be2dbae10bef3433
+Private snapshot SHA-256 (uncompressed): 446d5214f8ed4aa7e5411e04da88c4b5cb6753ed6ff39103d6cfdc6a7cdd24fd
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 648
+GET https://api.twitter.com/2/users/15506669/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T21:41:12.973Z to 2026-12-16T21:41:13.382Z, HTTP 200, SHA-256 b4834876c60cafe19371cd79fea89098c44395a80c3d7216c127c1e5604f2eb3
+Private snapshot SHA-256 (uncompressed): 5cdd3ac05aea30672be435e0aae1d8aa6cd988df00104ef110eb6fe6a0715b97
