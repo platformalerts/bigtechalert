@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 163026566_FOLLOW_travisk_AFergusonFTC_6cd6abeb5d9a
+Change: FOLLOW (inferred from account IDs)
+Source: @travisk (ID 9729502) https://x.com/travisk
+Target: @AFergusonFTC (ID 1807820819776917510) https://x.com/AFergusonFTC
+X account fields (JSON extract): {"id":"1807820819776917510","name":"Andrew Ferguson","username":"AFergusonFTC"}
+Observed at (UTC): 2026-12-16T16:30:26.566Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 906
+GET https://api.twitter.com/2/users/9729502/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T05:19:22.842Z to 2026-12-16T05:19:23.193Z, HTTP 200, SHA-256 4d846e3d11b17c75ffdcf11685ec1d8d6b22bb61e5e8553706a42296d2454436
+Private snapshot SHA-256 (uncompressed): 248339c4ea962390b92197897bcfc35e0d7b8301a872afc6144cc2ef781143ca
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 908
+GET https://api.twitter.com/2/users/9729502/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T16:30:26.207Z to 2026-12-16T16:30:26.566Z, HTTP 200, SHA-256 4862d7fab3db871126081d6a23600881c638a7e166a278c8c2fba41b14445684
+Private snapshot SHA-256 (uncompressed): 823201968c33f8e78a39c693d47b09f93b370ab5fda9b2022c8b508697b1d06f
