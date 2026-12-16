@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 132408036_FOLLOW_chrispark_xQc_8e05c13abff3.txt
+Original SHA-256: b29cc3052c02db93f781688d3f0c83f29d3c2ca291e3b3fd30ccdf6316194e0f
+Change: FOLLOW @chrispark (ID 2533341854) -> @xQc (ID 785651770697523200)
+Original observation (UTC): 2026-12-16T13:24:08.036Z
+Verified at (UTC): 2026-12-16T13:54:11.887Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T13:24:11.216Z
+Profile response SHA-256: a4ee82c5deb79edabf24dd0653aa6dd8a659f85012e849eefdcb5d5532fb16d5
+Latest visible post (UTC): 2026-12-12T12:53:22Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1998
+GET https://api.twitter.com/2/users/2533341854/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T13:54:10.861Z to 2026-12-16T13:54:11.428Z, HTTP 200, SHA-256 dd6dd95674d31de3205f3202b67c5dae7104dc465a96221c9f5d4d0821170237
+Page 2: 2026-12-16T13:54:11.431Z to 2026-12-16T13:54:11.887Z, HTTP 200, SHA-256 d7e12733e444baa99a26d925b9b9c622fe9d2539cdf2629af901d39587e3fb78
+Private snapshot SHA-256 (uncompressed): 72dd6596aab9c370bc742ea0bfd7b41d375caf01fe544f537af2d2dbd45279a9
