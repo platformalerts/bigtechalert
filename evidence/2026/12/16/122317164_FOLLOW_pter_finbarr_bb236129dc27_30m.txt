@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 122317164_FOLLOW_pter_finbarr_bb236129dc27.txt
+Original SHA-256: 1e002eaba2d9a66b5df55130351042f48e8395b1987c45e4924d10bb5f214d44
+Change: FOLLOW @pter (ID 14472428) -> @finbarr (ID 24986838)
+Original observation (UTC): 2026-12-16T12:23:17.164Z
+Verified at (UTC): 2026-12-16T12:53:21.293Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T12:23:24.036Z
+Profile response SHA-256: 8afb304afeae9b5126acf8d2693b666685bf208d40851ef74d6a7a98792d10fd
+Latest visible post (UTC): 2026-12-15T18:44:43Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 829
+GET https://api.twitter.com/2/users/14472428/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T12:53:20.861Z to 2026-12-16T12:53:21.293Z, HTTP 200, SHA-256 b94711f106c64044f4a9168f29aed175a9d39c9db58edc2a9a59ee18fedd4407
+Private snapshot SHA-256 (uncompressed): 91b1389a6226fee27d0b6fb86e5909eafc3c5a3002428c604c2b3b84354edac4
