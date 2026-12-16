@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 174219800_FOLLOW_eldsjal_o_lacombe_5a919e9ab407
+Change: FOLLOW (inferred from account IDs)
+Source: @eldsjal (ID 11094232) https://x.com/eldsjal
+Target: @o_lacombe (ID 900747629818236929) https://x.com/o_lacombe
+X account fields (JSON extract): {"id":"900747629818236929","name":"Olivier Lacombe","username":"o_lacombe"}
+Observed at (UTC): 2026-12-16T17:42:19.800Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 948
+GET https://api.twitter.com/2/users/11094232/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T13:20:19.630Z to 2026-12-15T13:20:20.060Z, HTTP 200, SHA-256 184ac0d577317ee463fd4f375acbe763d52390020de9eaf47c0a3678a6a7823d
+Private snapshot SHA-256 (uncompressed): d74bc5b8b22205418741065fe7b8983ab1d9bad8fc52eca61ae6bb84ea15d7ad
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 949
+GET https://api.twitter.com/2/users/11094232/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T17:42:19.459Z to 2026-12-16T17:42:19.800Z, HTTP 200, SHA-256 6706254d89e284bf6780189c29cd443fbde185f777015dc5d93e032bcf4cab43
+Private snapshot SHA-256 (uncompressed): a7c1c5a4fe8e9d7bebcd085127d4c454f0e4d8ce040e719b0976189f85abe268
