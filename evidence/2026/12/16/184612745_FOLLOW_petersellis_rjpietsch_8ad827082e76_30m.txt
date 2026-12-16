@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 184612745_FOLLOW_petersellis_rjpietsch_8ad827082e76.txt
+Original SHA-256: dc4c327162da6f797b3dfb2148ec9ccf5ed1b785e5bcac06b7bf3a1245c8794a
+Change: FOLLOW @petersellis (ID 15093118) -> @rjpietsch (ID 52109767)
+Original observation (UTC): 2026-12-16T18:46:12.745Z
+Verified at (UTC): 2026-12-16T19:16:16.510Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T18:46:15.099Z
+Profile response SHA-256: c5048fcbcb8d8b487c951f3531c6975871a0fd0b7093d1b3dabecbdd30ebaf2e
+Latest visible post (UTC): 2026-12-16T01:56:12Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1246
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T19:16:15.848Z to 2026-12-16T19:16:16.247Z, HTTP 200, SHA-256 386852ba4da316d32174ebb3f97032ffb5eaebb76edfd1421bf31c6da6652c60
+Page 2: 2026-12-16T19:16:16.251Z to 2026-12-16T19:16:16.510Z, HTTP 200, SHA-256 fd8453d7ac8a20a8ea768873d223294a2573123fd85ecc59e82bf890cd9f20f4
+Private snapshot SHA-256 (uncompressed): d4fcac1ad4968ea106929460ea32bdbb2bc3f3cfd9649282e792e014fb9ca9f1
