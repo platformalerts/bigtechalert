@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 091716303_FOLLOW_vitalikbuterin_nake13_44eb0f127d6c.txt
+Original SHA-256: 665ab92c315f5eadeef376bbaa19aaa9da22c3c95bdc41fddf04e0b1b284f899
+Change: FOLLOW @vitalikbuterin (ID 295218901) -> @nake13 (ID 7205472)
+Original observation (UTC): 2026-12-16T09:17:16.303Z
+Verified at (UTC): 2026-12-16T09:47:22.152Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T09:32:50.481Z
+Profile response SHA-256: d6f5ff1ba4683f642fb5125ad7dbed9819f0229f8dde99ea391f800d3568799a
+Latest visible post (UTC): 2026-12-16T09:08:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 553
+GET https://api.twitter.com/2/users/295218901/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T09:47:21.864Z to 2026-12-16T09:47:22.152Z, HTTP 200, SHA-256 fadb08f994373fb97924b8c484cd2db5d2871439704a697c8531e1338a2308b7
+Private snapshot SHA-256 (uncompressed): 845a360508c5812498defdef020e7f089153966e1b4332a02f4954883cfee60d
