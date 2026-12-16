@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 035415631_FOLLOW_stevechen_TheEconomist_ed19f068dc31
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @stevechen (ID 4458791) https://x.com/stevechen
+Target: @TheEconomist (ID 5988062) https://x.com/TheEconomist
+X account fields (JSON extract): {"id":"5988062","name":"The Economist","username":"TheEconomist"}
+Observed at (UTC): 2026-12-16T03:54:15.631Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1583
+Legacy username list only. File modification time (UTC): 2026-12-15T05:30:25Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 150524ee211d0e92685908c485b365ed04b65ca0cc1c700173eaa7d3a9aea677
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1588
+GET https://api.twitter.com/2/users/4458791/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T03:54:14.867Z to 2026-12-16T03:54:15.289Z, HTTP 200, SHA-256 b9c8d8fa8ee84bb51ce20cb77c00ab5914072b2319d69eccddf732d63ed91d6b
+Page 2: 2026-12-16T03:54:15.296Z to 2026-12-16T03:54:15.631Z, HTTP 200, SHA-256 277b0406ad20f5a13c09734d84af9210de5e03725d479d0ba251a6d5e73100c7
+Private snapshot SHA-256 (uncompressed): 3c9f9025d0d54f487e5b29d5c6b6b3c563a648df1e92b56335f1f697c4887be8
