@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 072122428_FOLLOW_cansar_GerritD_f8cd7484fca8
+Change: FOLLOW (inferred from account IDs)
+Source: @cansar (ID 15775613) https://x.com/cansar
+Target: @GerritD (ID 18699145) https://x.com/GerritD
+X account fields (JSON extract): {"id":"18699145","name":"Gerrit De Vynck 🦭","username":"GerritD"}
+Observed at (UTC): 2026-12-16T07:21:22.428Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 373
+GET https://api.twitter.com/2/users/15775613/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T05:21:29.912Z to 2026-12-16T05:21:30.213Z, HTTP 200, SHA-256 606032b6899e2f777fe4a685ea3df420136ef51e4aedf8e795ca2cb7cbcedc3f
+Private snapshot SHA-256 (uncompressed): 610b71c657c74e0992bfc881b3b8652f8e6d85883b0f6b5538f42d6db51f95cd
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 374
+GET https://api.twitter.com/2/users/15775613/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T07:21:22.162Z to 2026-12-16T07:21:22.428Z, HTTP 200, SHA-256 39b53f1439e42900ef5f3291989cb0db3db755fa1ed3492d18fabb1887c7a6ca
+Private snapshot SHA-256 (uncompressed): 0c427605b2ad048ca4917dc0ec9cfdedc19ce731d16e41cbded499f194321fb1
