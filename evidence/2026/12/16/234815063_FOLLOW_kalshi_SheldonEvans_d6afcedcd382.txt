@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 234815063_FOLLOW_kalshi_SheldonEvans_d6afcedcd382
+Change: FOLLOW (inferred from account IDs)
+Source: @kalshi (ID 1071484733543079936) https://x.com/kalshi
+Target: @SheldonEvans (ID 71279870) https://x.com/SheldonEvans
+X account fields (JSON extract): {"id":"71279870","name":"SHELDON EVANS","username":"SheldonEvans"}
+Observed at (UTC): 2026-12-16T23:48:15.063Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1971
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T07:09:39.430Z to 2026-12-16T07:09:39.811Z, HTTP 200, SHA-256 f01124494d254a28f4927fd77c5cc0ddc024441fcbab6563e284bedd668f7a17
+Page 2: 2026-12-16T07:09:39.814Z to 2026-12-16T07:09:40.219Z, HTTP 200, SHA-256 15310dec8d7e144d47c44a701ad0c08e85f5be88f3e912c73f259a19cf84b4d4
+Private snapshot SHA-256 (uncompressed): 01b418e25a672dd66da4675a228bae36258cea2049809ca2e5f8aa2208d3ce0b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1974
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T23:48:14.192Z to 2026-12-16T23:48:14.563Z, HTTP 200, SHA-256 bc69dababc02cd72c0834ecf1487122a7d39d2931fa28218959c6015b4cf4fa8
+Page 2: 2026-12-16T23:48:14.567Z to 2026-12-16T23:48:15.063Z, HTTP 200, SHA-256 44f23b52e38d902aa53b3ebdc03476804459d55884cba726e6641e8961c74d6e
+Private snapshot SHA-256 (uncompressed): 05ad8db06ae96bdb111870fe8b310cbc666ce7d893ea1d541951293fd0319aa1
