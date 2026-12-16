@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 185119852_FOLLOW_dwarkesh_sp_physical_int_19e4033e63d0
+Change: FOLLOW (inferred from account IDs)
+Source: @dwarkesh_sp (ID 1209960539390201864) https://x.com/dwarkesh_sp
+Target: @physical_int (ID 1767285662087348224) https://x.com/physical_int
+X account fields (JSON extract): {"id":"1767285662087348224","name":"Physical Intelligence","username":"physical_int"}
+Observed at (UTC): 2026-12-16T18:51:19.852Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1124
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T17:04:14.689Z to 2026-12-16T17:04:15.200Z, HTTP 200, SHA-256 a55b2ed9efcd9bf1501f90bebd1b3e492a419eae5ee9364eeba3457af26d2a37
+Page 2: 2026-12-16T17:04:15.206Z to 2026-12-16T17:04:15.472Z, HTTP 200, SHA-256 9bb95c20c4869504d2f2b14bae8ab409d5b8be92c8b47148a49a6f1abac165c1
+Private snapshot SHA-256 (uncompressed): f055ad2262a02f187b3526886478a72ab732ddfed6ce5eb869244b100e17b6ee
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1125
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T18:51:19.163Z to 2026-12-16T18:51:19.581Z, HTTP 200, SHA-256 44e2859eec48155f1ad9eaa1a87a4ce6fe230fdf40c8fe7848d854abf9bfd2bf
+Page 2: 2026-12-16T18:51:19.585Z to 2026-12-16T18:51:19.852Z, HTTP 200, SHA-256 d3b4a67d7ece45eabd42e6d7650f0e2b055a0955748125ca1e987a5741c5d404
+Private snapshot SHA-256 (uncompressed): 66609f85b72283522f5f1edf47e1551b5027be366baac73da84bc7a3cac01ceb
