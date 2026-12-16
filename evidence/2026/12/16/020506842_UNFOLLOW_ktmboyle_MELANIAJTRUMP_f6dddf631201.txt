@@ -1,0 +1,23 @@
+Platform Alerts | X following list observation
+Evidence ID: 020506842_UNFOLLOW_ktmboyle_MELANIAJTRUMP_f6dddf631201
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @ktmboyle (ID 78822934) https://x.com/ktmboyle
+Target: @MELANIAJTRUMP (ID unknown) https://x.com/MELANIAJTRUMP
+Observed at (UTC): 2026-12-16T02:05:06.842Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1069
+Legacy username list only. File modification time (UTC): 2026-12-14T23:33:31Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 8e85992b5c2461b83c61d53a09a11f025e6ec48c50b67e03910b1048a4257dd7
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1067
+GET https://api.twitter.com/2/users/78822934/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T02:05:06.080Z to 2026-12-16T02:05:06.587Z, HTTP 200, SHA-256 991c8a8b8ce95448f3d992c5b31baafd4d1ab2173fcd8eee65a5fae0921e0bc5
+Page 2: 2026-12-16T02:05:06.592Z to 2026-12-16T02:05:06.842Z, HTTP 200, SHA-256 922971634030676a773193d8af4e3a9b61cadb410e949ef0f793ff55fcca9b0e
+Private snapshot SHA-256 (uncompressed): 869c8f6bfaa2237e67e098a70345a7c7adcf1e00746aa0b4fee01c5036c4d991
