@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 215521734_FOLLOW_kate_rouch_kaia_mattioli_2638d23fa356
+Change: FOLLOW (inferred from account IDs)
+Source: @kate_rouch (ID 2462442644) https://x.com/kate_rouch
+Target: @kaia_mattioli (ID 24577796) https://x.com/kaia_mattioli
+X account fields (JSON extract): {"id":"24577796","name":"Dr. Kaia Mattioli","username":"kaia_mattioli"}
+Observed at (UTC): 2026-12-16T21:55:21.734Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2940
+GET https://api.twitter.com/2/users/2462442644/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T16:15:24.588Z to 2026-12-16T16:15:24.973Z, HTTP 200, SHA-256 af3ef39dc2b7cd482d68e3115be784cb314e5f6d4a55f0e4e402baf662660964
+Page 2: 2026-12-16T16:15:24.978Z to 2026-12-16T16:15:25.353Z, HTTP 200, SHA-256 4f9f887b5dc1e3c237f25c443de4e6eb137cd54294b93a87a9bb55718ad87a54
+Page 3: 2026-12-16T16:15:25.361Z to 2026-12-16T16:15:25.851Z, HTTP 200, SHA-256 df8056487f8835ca8e98c0417a780c3ce7d52ebe730d2bd42e7ced819010df7e
+Private snapshot SHA-256 (uncompressed): 068b0b56e078defd508de6bd65f8f1a08539ce9e048f445fdd80b3819dd35e00
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2943
+GET https://api.twitter.com/2/users/2462442644/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T21:55:20.363Z to 2026-12-16T21:55:20.825Z, HTTP 200, SHA-256 c541d0ee5e7af03178eafdcdc5983a7f21290c275b65f86557e3f35e6639fdde
+Page 2: 2026-12-16T21:55:20.829Z to 2026-12-16T21:55:21.349Z, HTTP 200, SHA-256 bdb2927a80fc64c89b0c75281f7d52e91a4697886d7cc1ad1785f289cc4d7703
+Page 3: 2026-12-16T21:55:21.354Z to 2026-12-16T21:55:21.734Z, HTTP 200, SHA-256 06547f9ebe47b21ac537a2001a56a19d66496c20dcda034e3b4801a83ee69c50
+Private snapshot SHA-256 (uncompressed): cdd035a56e6815a91d8cdae8b0f6536c6d80d0d8ebc149427bf07772695e3141
