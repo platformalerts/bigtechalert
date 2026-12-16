@@ -1,0 +1,23 @@
+Platform Alerts | X following list observation
+Evidence ID: 064709892_FOLLOW_as400495_marguer_ite_01147f4d8904
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @as400495 (ID 1455993364529262601) https://x.com/as400495
+Target: @marguer_ite (ID 715393620388421632) https://x.com/marguer_ite
+X account fields (JSON extract): {"id":"715393620388421632","name":"Maggie Gray","username":"marguer_ite"}
+Observed at (UTC): 2026-12-16T06:47:09.892Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 324
+Legacy username list only. File modification time (UTC): 2026-12-15T11:34:10Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 3a3e7b18310979df6839ac1f5e96f8e6f314c75565938c4e299a2091de04e87b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 325
+GET https://api.twitter.com/2/users/1455993364529262601/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T06:47:09.613Z to 2026-12-16T06:47:09.892Z, HTTP 200, SHA-256 c3f2a39b85cd7a4a0fc210a6638c4b5ff8540817d9cafd813f9b0bca8b70b174
+Private snapshot SHA-256 (uncompressed): 5be2a24dcdf2bef73f81c7c6244df8eef2b526ecaf5012f568bdb7578b2c7bae
