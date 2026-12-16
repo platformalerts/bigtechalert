@@ -1,0 +1,23 @@
+Platform Alerts | X following list observation
+Evidence ID: 181426382_FOLLOW_michaelnicollsx_johnternus_b95d055b99d5
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @michaelnicollsx (ID 1745904877283442688) https://x.com/michaelnicollsx
+Target: @johnternus (ID 2067675948074582016) https://x.com/johnternus
+X account fields (JSON extract): {"id":"2067675948074582016","name":"John Ternus","username":"johnternus"}
+Observed at (UTC): 2026-12-16T18:14:26.382Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 219
+Legacy username list only. File modification time (UTC): 2026-12-15T06:36:43Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 2a905c0325d5c46c83511d092cc1692527ea5a808b2ac4e8c20d99ca37d10c55
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 220
+GET https://api.twitter.com/2/users/1745904877283442688/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T18:14:26.091Z to 2026-12-16T18:14:26.382Z, HTTP 200, SHA-256 77c1530734e0997518d346825b5eafb0591a2e3b98590cee88e72798d379732a
+Private snapshot SHA-256 (uncompressed): 43c973ef98eae57ce909577ffaade3ed8dbccd5740dd7b2abb157e3d91130b78
