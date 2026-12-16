@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 144323853_FOLLOW_schingler_AndyLapsa_1273f045dbf7
+Change: FOLLOW (inferred from account IDs)
+Source: @schingler (ID 5387212) https://x.com/schingler
+Target: @AndyLapsa (ID 1545554400206135297) https://x.com/AndyLapsa
+X account fields (JSON extract): {"id":"1545554400206135297","name":"Andy Lapsa","username":"AndyLapsa"}
+Observed at (UTC): 2026-12-16T14:43:23.853Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 741
+GET https://api.twitter.com/2/users/5387212/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T21:01:23.121Z to 2026-12-15T21:01:23.514Z, HTTP 200, SHA-256 7c085888c2f7e5419355f96c77d5ce70c53f53b84a138f65cdabd4ad92e53eb3
+Private snapshot SHA-256 (uncompressed): f2629cb36387cee14dede910b22412d30c3a5be21fedce0551dca42cd56561ca
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 742
+GET https://api.twitter.com/2/users/5387212/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T14:43:23.464Z to 2026-12-16T14:43:23.853Z, HTTP 200, SHA-256 4c8ee4734ef70cbd447aa03a55170887620398fbf3f154d38b6a480213549e3f
+Private snapshot SHA-256 (uncompressed): b255bd8fd9d3d27bf46275b6b573f554a2a395646303451e07cd3c355e250837
