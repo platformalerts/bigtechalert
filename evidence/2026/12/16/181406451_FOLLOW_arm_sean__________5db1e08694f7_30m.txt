@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 181406451_FOLLOW_arm_sean__________5db1e08694f7.txt
+Original SHA-256: cd9488d6f52bf990f1267ef9162d52e993eb89e1bac668cad825c4fd05399b5d
+Change: FOLLOW @arm (ID 31263739) -> @sean_________ (ID 1123694735548395523)
+Original observation (UTC): 2026-12-16T18:14:06.451Z
+Verified at (UTC): 2026-12-16T18:44:07.780Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T18:14:09.194Z
+Profile response SHA-256: 7d16d64e4ee0259cd6f6c630784dcc226c030de535076bb794370d1d38c6428e
+Latest visible post (UTC): 2026-12-15T12:56:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1791
+GET https://api.twitter.com/2/users/31263739/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T18:44:06.858Z to 2026-12-16T18:44:07.431Z, HTTP 200, SHA-256 04e6c0f71b2a9ae0b8b5944668b0c08e32bfd0f9bf9d24cc17c9d0f95ac89e5a
+Page 2: 2026-12-16T18:44:07.434Z to 2026-12-16T18:44:07.780Z, HTTP 200, SHA-256 f513b1b6ea4051d4ac07488c67fb3191704fcb163c653c3cdefda165082a7ecc
+Private snapshot SHA-256 (uncompressed): 5945eda94c8215505144d50ae7563a6372d8cc6f88c8c6d057df8c2fd855388b
