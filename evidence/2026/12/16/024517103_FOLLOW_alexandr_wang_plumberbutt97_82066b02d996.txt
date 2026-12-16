@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 024517103_FOLLOW_alexandr_wang_plumberbutt97_82066b02d996
+Change: FOLLOW (inferred from account IDs)
+Source: @alexandr_wang (ID 615818451) https://x.com/alexandr_wang
+Target: @plumberbutt97 (ID 2011796236119240704) https://x.com/plumberbutt97
+X account fields (JSON extract): {"id":"2011796236119240704","name":"jag","username":"plumberbutt97"}
+Observed at (UTC): 2026-12-16T02:45:17.103Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 930
+GET https://api.twitter.com/2/users/615818451/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T23:52:17.038Z to 2026-12-15T23:52:17.404Z, HTTP 200, SHA-256 ba8f0a3393d753f84ffcd894488cc0bd24dac0e7927bc22363bdc1e8a3e5a57e
+Private snapshot SHA-256 (uncompressed): cbf2c96ce1dd76736e26e564fb34004f2070c487a9554b1164c8351ed902fdfa
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 931
+GET https://api.twitter.com/2/users/615818451/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T02:45:16.738Z to 2026-12-16T02:45:17.103Z, HTTP 200, SHA-256 e270458884081ddc10e114c8f0a046d8e6c2bdf7b403886691f0d684dec2aa5c
+Private snapshot SHA-256 (uncompressed): 525c4da10301847a513164ad46d0a25a3881e251b3ad46fd57bcfb10a6c79b2a
