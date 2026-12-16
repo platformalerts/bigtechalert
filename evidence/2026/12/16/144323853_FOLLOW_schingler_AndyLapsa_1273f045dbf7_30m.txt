@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 144323853_FOLLOW_schingler_AndyLapsa_1273f045dbf7.txt
+Original SHA-256: 4b39d0ab9f4625e4f9be4d605abdad396dcda75ff6349abf5f0f510a3c6dd395
+Change: FOLLOW @schingler (ID 5387212) -> @AndyLapsa (ID 1545554400206135297)
+Original observation (UTC): 2026-12-16T14:43:23.853Z
+Verified at (UTC): 2026-12-16T15:13:25.082Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T14:43:37.408Z
+Profile response SHA-256: 60012d90ef83f0365b9e89b7f49cded559671dbabc48af4f9d419c1992070abf
+Latest visible post (UTC): 2026-12-15T14:52:17Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 742
+GET https://api.twitter.com/2/users/5387212/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T15:13:24.731Z to 2026-12-16T15:13:25.082Z, HTTP 200, SHA-256 4c8ee4734ef70cbd447aa03a55170887620398fbf3f154d38b6a480213549e3f
+Private snapshot SHA-256 (uncompressed): 48197a2b79ba1f03664fc83ff091b7fe04b1467047ee30a0dffd11f3718b715c
