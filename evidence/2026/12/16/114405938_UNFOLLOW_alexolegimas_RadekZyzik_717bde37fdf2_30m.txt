@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 114405938_UNFOLLOW_alexolegimas_RadekZyzik_717bde37fdf2.txt
+Original SHA-256: b4a28c3def73025c67623cebc7a2e45c90746cca6f297ec5083762c122180d1b
+Change: UNFOLLOW @alexolegimas (ID 1761533439566639105) -> @RadekZyzik (ID 1938490717)
+Original observation (UTC): 2026-12-16T11:44:05.938Z
+Verified at (UTC): 2026-12-16T12:14:16.891Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T11:44:12.483Z
+Profile response SHA-256: 22f25b3c65a482bc084326966924c9c3e86a2feceaa5a87255bd583709dec0a7
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2183
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T12:14:15.857Z to 2026-12-16T12:14:16.254Z, HTTP 200, SHA-256 9dcc9509112067768a14bfe230add8620f1d1854c7cdd991c912d7c8c22a787c
+Page 2: 2026-12-16T12:14:16.260Z to 2026-12-16T12:14:16.649Z, HTTP 200, SHA-256 2020764cdbd1d37f346acd226082067293da8660fa0122b44688e7e468a3d58b
+Page 3: 2026-12-16T12:14:16.653Z to 2026-12-16T12:14:16.891Z, HTTP 200, SHA-256 d5e22b0c4868f2a270c5b3eebdd7f0c2fde1069321cebf7cec4f1688e11eb536
+Private snapshot SHA-256 (uncompressed): a5ce73dd061864e08d4a612c0877a9b60369ed09bf738c874991b1da7137c07f
