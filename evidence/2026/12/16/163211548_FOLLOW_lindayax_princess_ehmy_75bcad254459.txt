@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 163211548_FOLLOW_lindayax_princess_ehmy_75bcad254459
+Change: FOLLOW (inferred from account IDs)
+Source: @lindayax (ID 548263294) https://x.com/lindayax
+Target: @princess_ehmy (ID 1329651078) https://x.com/princess_ehmy
+X account fields (JSON extract): {"id":"1329651078","name":"Emmy🎀°","username":"princess_ehmy"}
+Observed at (UTC): 2026-12-16T16:32:11.548Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1669
+GET https://api.twitter.com/2/users/548263294/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T07:50:43.764Z to 2026-12-16T07:50:44.331Z, HTTP 200, SHA-256 7311bdf9fa8320b32798d2e84ab1958fd165d22f8a85cf8c82d69e31898b392f
+Page 2: 2026-12-16T07:50:44.335Z to 2026-12-16T07:50:44.734Z, HTTP 200, SHA-256 66683c759786022e3c51e1d9f0153f77c8cee34b1fecb6bea9fe9213099db831
+Private snapshot SHA-256 (uncompressed): 42ec8792c601791eeb61ea8efb35d65ac71785d62f735edc446bd598352097c9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1670
+GET https://api.twitter.com/2/users/548263294/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T16:32:10.773Z to 2026-12-16T16:32:11.229Z, HTTP 200, SHA-256 2dc9199a7021964816c3ea90b66d6e8f83a602e0bff18954fb96ce9241ef9c14
+Page 2: 2026-12-16T16:32:11.234Z to 2026-12-16T16:32:11.548Z, HTTP 200, SHA-256 7075f2b820582c80fdd98d45f0604154831f81c0d9e6f8e3f07bc138800ce7ba
+Private snapshot SHA-256 (uncompressed): 4e123bf388acfc339b73f2fedc43ac96cf42455edbab469dc93801163b88f864
