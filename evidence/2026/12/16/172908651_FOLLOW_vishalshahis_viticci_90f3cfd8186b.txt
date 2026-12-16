@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 172908651_FOLLOW_vishalshahis_viticci_90f3cfd8186b
+Change: FOLLOW (inferred from account IDs)
+Source: @vishalshahis (ID 3245235668) https://x.com/vishalshahis
+Target: @viticci (ID 20904050) https://x.com/viticci
+X account fields (JSON extract): {"id":"20904050","name":"Federico Viticci","username":"viticci"}
+Observed at (UTC): 2026-12-16T17:29:08.651Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 271
+GET https://api.twitter.com/2/users/3245235668/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T15:10:08.268Z to 2026-12-16T15:10:08.580Z, HTTP 200, SHA-256 2dcf30730c921430d5e014a090c820d17c00d1548486e36f28d5711c934e341b
+Private snapshot SHA-256 (uncompressed): 5875d4283c95e305be20cca0fcf29d1177c17b89bd16901cb8855478207e0832
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 272
+GET https://api.twitter.com/2/users/3245235668/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T17:29:08.338Z to 2026-12-16T17:29:08.651Z, HTTP 200, SHA-256 2d0b0b24d15f689ae3e5aa806618c1662ea8a92ce55efea76dbc87228eaa342f
+Private snapshot SHA-256 (uncompressed): e05aeff40eaffa3b0f063f50f477575973f63cbd3cdba57a070f1fcfe0ec9475
