@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 182618001_FOLLOW_rauchg_Guodzh_4df2eac793a3.txt
+Original SHA-256: 014a0125a6b87d020e14288648b3449b5375b468170a4534873080c97dc4ad9f
+Change: FOLLOW @rauchg (ID 15540222) -> @Guodzh (ID 734677275216470016)
+Original observation (UTC): 2026-12-16T18:26:18.001Z
+Verified at (UTC): 2026-12-16T18:56:25.261Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T18:26:29.054Z
+Profile response SHA-256: 081b42100c8a9fa902ed4be9bc34e4914fa9b65046de5d4c7944b44fb4f8b781
+Latest visible post (UTC): 2026-12-15T18:22:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 662
+GET https://api.twitter.com/2/users/15540222/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T18:56:24.843Z to 2026-12-16T18:56:25.261Z, HTTP 200, SHA-256 688ec5465a6fc9b9f3d37f58f13c7c3c9b43ab5cb1311b6c8fc4072ef9a40f42
+Private snapshot SHA-256 (uncompressed): 4ff9d38d1f423e0f28ccc62b2fada7266f55832058bebb861753fd8490e584f9
