@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 230121538_FOLLOW_dok2001_romitmirchi_c2319592ba22
+Change: FOLLOW (inferred from account IDs)
+Source: @dok2001 (ID 34799361) https://x.com/dok2001
+Target: @romitmirchi (ID 2617615422) https://x.com/romitmirchi
+X account fields (JSON extract): {"id":"2617615422","name":"romit | spacexsi","username":"romitmirchi"}
+Observed at (UTC): 2026-12-16T23:01:21.538Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2281
+GET https://api.twitter.com/2/users/34799361/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T17:21:08.592Z to 2026-12-16T17:21:09.073Z, HTTP 200, SHA-256 971074a8bc4b330f7c379cdd48734a1f630b27154fe85fc327a3d80bfdcffbc9
+Page 2: 2026-12-16T17:21:09.079Z to 2026-12-16T17:21:09.525Z, HTTP 200, SHA-256 bd264a6de5846f249fd687836897047be8698f2db7a461aaae6a578d619381f2
+Page 3: 2026-12-16T17:21:09.528Z to 2026-12-16T17:21:09.801Z, HTTP 200, SHA-256 638118591ce8fb5844e5f9c34ca5969ab2cbb6e2846e6484cee6fd6d2ef13769
+Private snapshot SHA-256 (uncompressed): 63eda6c59df532f820dfb4899109a17e8ddbbd5c7ed24044032ef0efbe17c751
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2282
+GET https://api.twitter.com/2/users/34799361/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T23:01:20.357Z to 2026-12-16T23:01:20.736Z, HTTP 200, SHA-256 5a5c3fb58c2ac6bc1bd79a884904c8fd955065f84a2829b9ad6416e3d28fe7b7
+Page 2: 2026-12-16T23:01:20.741Z to 2026-12-16T23:01:21.257Z, HTTP 200, SHA-256 2e4f7c9e568c9e10935d36c99492eb0b187173729b6992ab8e2947a0401bcabd
+Page 3: 2026-12-16T23:01:21.261Z to 2026-12-16T23:01:21.538Z, HTTP 200, SHA-256 8722adca06b0f06d0885e26ee76baf9c3ee1e55ce9886ee56c642ab39fa5e17c
+Private snapshot SHA-256 (uncompressed): 7f4b42f6f0c32e776c2a1c8fedd9cfa4558434f8c4896993d2f058b740068d6e
