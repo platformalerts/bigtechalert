@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 040104923_FOLLOW_drewhouston_LyalinDotCom_8b79c8ceb21e
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @drewhouston (ID 14225267) https://x.com/drewhouston
+Target: @LyalinDotCom (ID 14048094) https://x.com/LyalinDotCom
+X account fields (JSON extract): {"id":"14048094","name":"Dmitry Lyalin","username":"LyalinDotCom"}
+Observed at (UTC): 2026-12-16T04:01:04.923Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1461
+Legacy username list only. File modification time (UTC): 2026-12-15T06:52:21Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 411d5e1190ffd2eb95171f8f75e96330421e6c4e0094cb55c71ad7519aed3cf2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1463
+GET https://api.twitter.com/2/users/14225267/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T04:01:04.255Z to 2026-12-16T04:01:04.637Z, HTTP 200, SHA-256 647e27a9fa4ff6b9350e66f6a98e64e94c4ce9de5843bd94f07d2cb3749e6412
+Page 2: 2026-12-16T04:01:04.642Z to 2026-12-16T04:01:04.923Z, HTTP 200, SHA-256 968cca737a9d2f8f280267ee4bee947390edb8429146f58a9441ccc227829b12
+Private snapshot SHA-256 (uncompressed): ec987f51d263003fffa08de30db11279198be42e1a07b7ce5b655a832ad5c9db
