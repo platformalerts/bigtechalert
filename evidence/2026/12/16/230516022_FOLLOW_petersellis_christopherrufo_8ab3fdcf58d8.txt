@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 230516022_FOLLOW_petersellis_christopherrufo_8ab3fdcf58d8
+Change: FOLLOW (inferred from account IDs)
+Source: @petersellis (ID 15093118) https://x.com/petersellis
+Target: @christopherrufo (ID 3066800573) https://x.com/christopherrufo
+X account fields (JSON extract): {"id":"3066800573","name":"Christopher Rufo","username":"christopherrufo"}
+Observed at (UTC): 2026-12-16T23:05:16.022Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1246
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T18:46:12.025Z to 2026-12-16T18:46:12.477Z, HTTP 200, SHA-256 386852ba4da316d32174ebb3f97032ffb5eaebb76edfd1421bf31c6da6652c60
+Page 2: 2026-12-16T18:46:12.480Z to 2026-12-16T18:46:12.745Z, HTTP 200, SHA-256 fd8453d7ac8a20a8ea768873d223294a2573123fd85ecc59e82bf890cd9f20f4
+Private snapshot SHA-256 (uncompressed): 4cd2c521b6bbe19f8a9ea202ec81e4d40dd49b62d44af4a7dd30681fb15f62b8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1247
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T23:05:15.400Z to 2026-12-16T23:05:15.756Z, HTTP 200, SHA-256 9e9fbc6dcd3f9d6300a276201093cca2670168ec79ed69bf7f8d0f4bf3b1a993
+Page 2: 2026-12-16T23:05:15.759Z to 2026-12-16T23:05:16.022Z, HTTP 200, SHA-256 d73ed6cdfeb67e050387ce1489fcfe928f30a596b674f7f27fe10ffc2306574e
+Private snapshot SHA-256 (uncompressed): a881444d6104a326ad844cc060cc1f6142996d7342989a0519c3741d0255ad19
