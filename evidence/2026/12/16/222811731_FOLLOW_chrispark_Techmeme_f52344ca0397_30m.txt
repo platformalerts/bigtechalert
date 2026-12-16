@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 222811731_FOLLOW_chrispark_Techmeme_f52344ca0397.txt
+Original SHA-256: 84e02afeb3c040c92a194315cebf95ba772c831ffb3909601eb51d7567990d38
+Change: FOLLOW @chrispark (ID 2533341854) -> @Techmeme (ID 817386)
+Original observation (UTC): 2026-12-16T22:28:11.731Z
+Verified at (UTC): 2026-12-16T22:58:22.539Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T22:28:19.024Z
+Profile response SHA-256: 5a5e6c6b36e788b78a239b02213b29335507e00c4d387151aa39f32787e655e2
+Latest visible post (UTC): 2026-12-16T21:46:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1999
+GET https://api.twitter.com/2/users/2533341854/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T22:58:21.724Z to 2026-12-16T22:58:22.112Z, HTTP 200, SHA-256 aa32b9411f339d4c6ead356a6595b204ac2b937a190751b4c53781011c18051f
+Page 2: 2026-12-16T22:58:22.115Z to 2026-12-16T22:58:22.539Z, HTTP 200, SHA-256 48be0a7a9c4b800dd167ce151e9b6b4fb0bf3a7bb844ef3a0bbe856bb3b808ae
+Private snapshot SHA-256 (uncompressed): f3916d913192e758a6daeaf4433dea0a6f6599280b833b07f236510fc94ed259
