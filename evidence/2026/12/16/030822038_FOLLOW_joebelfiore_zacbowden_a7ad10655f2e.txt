@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 030822038_FOLLOW_joebelfiore_zacbowden_a7ad10655f2e
+Change: FOLLOW (inferred from account IDs)
+Source: @joebelfiore (ID 16930986) https://x.com/joebelfiore
+Target: @zacbowden (ID 50291866) https://x.com/zacbowden
+X account fields (JSON extract): {"id":"50291866","name":"Zac Bowden","username":"zacbowden"}
+Observed at (UTC): 2026-12-16T03:08:22.038Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 284
+GET https://api.twitter.com/2/users/16930986/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T13:14:04.206Z to 2026-12-15T13:14:04.532Z, HTTP 200, SHA-256 c4c1bfa48e84d07715b18a702f1929efaafde592e66d9ecce4ccd635f0f252d3
+Private snapshot SHA-256 (uncompressed): 81170996d4a19996b6d9c948b062f7b3b1e0bb4563199a71b63a6c681c346ea6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 285
+GET https://api.twitter.com/2/users/16930986/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T03:08:21.761Z to 2026-12-16T03:08:22.038Z, HTTP 200, SHA-256 5c5b5ae42c2dac06f7e4660fe0b5ffc06b032c6c9d17d75b92dc6e93787ce89c
+Private snapshot SHA-256 (uncompressed): 26f37518eef1dfe3c0654f78bf0abb1e6ffc5b135ae36310fbfd4fb3ebaec2ab
