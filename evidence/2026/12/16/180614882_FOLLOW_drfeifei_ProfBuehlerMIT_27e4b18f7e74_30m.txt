@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 180614882_FOLLOW_drfeifei_ProfBuehlerMIT_27e4b18f7e74.txt
+Original SHA-256: 61ad5d81a13cae1ddc8adf2b63edca1a537a308cb634cc5afd89d9d43c491868
+Change: FOLLOW @drfeifei (ID 130745589) -> @ProfBuehlerMIT (ID 2915980918)
+Original observation (UTC): 2026-12-16T18:06:14.882Z
+Verified at (UTC): 2026-12-16T18:36:22.493Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T18:06:25.188Z
+Profile response SHA-256: 339344e26109009f975dd3fe5e1bc46c9fef4192d9ae439f1bb87088abb3d8e1
+Latest visible post (UTC): 2026-12-16T14:41:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1214
+GET https://api.twitter.com/2/users/130745589/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T18:36:21.863Z to 2026-12-16T18:36:22.220Z, HTTP 200, SHA-256 754c23b75470b8687ac07511a4ef5d67b1bce8252a6aa2272ce697a5a7ae4780
+Page 2: 2026-12-16T18:36:22.223Z to 2026-12-16T18:36:22.493Z, HTTP 200, SHA-256 71c14173b1b776d02038a0734fb5ff3a7251164a9319c240519c2400963c13fa
+Private snapshot SHA-256 (uncompressed): ad0abb0eddec17f3831c5f7cea4da556ebd8e3ae1ef114af5ff1d594fb1245dc
