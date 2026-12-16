@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 042522599_FOLLOW_omead_rahulvohra_e8ebb62a7967
+Change: FOLLOW (inferred from account IDs)
+Source: @omead (ID 44481652) https://x.com/omead
+Target: @rahulvohra (ID 13946232) https://x.com/rahulvohra
+X account fields (JSON extract): {"id":"13946232","name":"rahulvohra","username":"rahulvohra"}
+Observed at (UTC): 2026-12-16T04:25:22.599Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 806
+GET https://api.twitter.com/2/users/44481652/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T22:20:07.677Z to 2026-12-15T22:20:08.256Z, HTTP 200, SHA-256 d60958894e287b05c7f13a05398b30405f7637ddc8cb97384fec83c7d3340c6a
+Private snapshot SHA-256 (uncompressed): fc1b642a1d36fbe29c54c4e30adc75bfdcf1b363b11594c2607521769e99dd39
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 807
+GET https://api.twitter.com/2/users/44481652/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T04:25:22.205Z to 2026-12-16T04:25:22.599Z, HTTP 200, SHA-256 ab9701220354cdcea15653a05e752c405d1338063b0af17fa4eba81301902318
+Private snapshot SHA-256 (uncompressed): bd869a567c6ccf65cc9e8e7ff334ffe329be0491c594be2ac42f0d59448d56ae
