@@ -1,0 +1,60 @@
+{
+    "schema_version": 1,
+    "capture_id": "2133338224638742597-20261216T231008Z-6ca5da35e2f2",
+    "tweet_id": "2133338224638742597",
+    "username": "sama",
+    "source_url": "https://x.com/sama/status/2133338224638742597",
+    "post_published_at_utc": "2026-12-16T23:07:22Z",
+    "capture_requested_at_utc": "2026-12-16T23:10:03Z",
+    "local_archive_completed_at_utc": "2026-12-16T23:10:08Z",
+    "record_prepared_at_utc": "2026-12-16T23:11:01Z",
+    "provider_rendered_at_utc": null,
+    "provider_cache_status": "unknown",
+    "provider": "shot-scraper",
+    "microlink_asset_url": null,
+    "local_asset_url": "https://barredo.work/alerts/tweet_screenshots/2133338224638742597.png",
+    "render_url": "https://platform.twitter.com/embed/Tweet.html?id=2133338224638742597&lang=en&theme=light",
+    "capture_method": "official_x_embed",
+    "request_parameters": {
+        "tool": "shot-scraper",
+        "version": "1.12",
+        "render_url": "https://platform.twitter.com/embed/Tweet.html?id=2133338224638742597&lang=en&theme=light",
+        "viewport": {
+            "width": 1000,
+            "height": 1200,
+            "device_scale_factor": 2
+        },
+        "layout": "adaptive_x_widget_v2",
+        "frame": {
+            "width": 1600,
+            "height": 900,
+            "padding": 24
+        },
+        "widget": {
+            "width": 1100,
+            "height": 680,
+            "sha256": "12220d66753cfd1a8e84fd8b871b47294da482568e53a08877401d1ff4e9d35a"
+        },
+        "content_validation": "post_permalink_and_collected_text_v2",
+        "rendered_post": {
+            "requested_id": "2133338224638742597",
+            "id": "2133338224638742597",
+            "url": "https://x.com/sama/status/2133338224638742597",
+            "relation": "direct"
+        },
+        "authenticated": false
+    },
+    "capture_configuration_source": "saved_request_parameters",
+    "image": {
+        "filename": "screenshot.png",
+        "media_type": "image/png",
+        "bytes": 307119,
+        "width": 1600,
+        "height": 900,
+        "sha256": "6ca5da35e2f203595159bc33813f70565b026bf9dd50c14b328875f2fbda4dfa"
+    },
+    "archive_repositories": [
+        "platformalerts/bigtechalert"
+    ],
+    "github_path": "captures/2026/12/16/sama-2133338224638742597/20261216T231008Z-6ca5da35e2f2"
+}
