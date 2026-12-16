@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 111916900_FOLLOW_agilityrobotics_FaveEngineerJen_d6f45ad42f25
+Change: FOLLOW (inferred from account IDs)
+Source: @agilityrobotics (ID 3216567403) https://x.com/agilityrobotics
+Target: @FaveEngineerJen (ID 1241112951991517188) https://x.com/FaveEngineerJen
+X account fields (JSON extract): {"id":"1241112951991517188","name":"Jen🫶🏾","username":"FaveEngineerJen"}
+Observed at (UTC): 2026-12-16T11:19:16.900Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1772
+GET https://api.twitter.com/2/users/3216567403/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T12:08:22.258Z to 2026-12-15T12:08:22.704Z, HTTP 200, SHA-256 b128f90387fb19a552f9fcce75ce1901c9e8f1af7936c07aa0d0f81810ded73f
+Page 2: 2026-12-15T12:08:22.710Z to 2026-12-15T12:08:23.060Z, HTTP 200, SHA-256 bc781184e141778a57d69c053b52284ae202815343e749fcd0edc2062a46673a
+Private snapshot SHA-256 (uncompressed): 4c49258406f0af2a241daa4eba79614060cb84a6539b33e1faac28f63b899dc9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1773
+GET https://api.twitter.com/2/users/3216567403/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T11:19:16.113Z to 2026-12-16T11:19:16.527Z, HTTP 200, SHA-256 b128f90387fb19a552f9fcce75ce1901c9e8f1af7936c07aa0d0f81810ded73f
+Page 2: 2026-12-16T11:19:16.531Z to 2026-12-16T11:19:16.900Z, HTTP 200, SHA-256 1b52a7755c4cd12256d4b2d52f199aa255fa0d384ded3dbc370647dc078e4110
+Private snapshot SHA-256 (uncompressed): e601e9e65b5b1e8102250ea3bbb34580f40a806ffc8f4f1ab6c6956693c690b5
