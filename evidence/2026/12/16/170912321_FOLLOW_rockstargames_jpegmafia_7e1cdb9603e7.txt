@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 170912321_FOLLOW_rockstargames_jpegmafia_7e1cdb9603e7
+Change: FOLLOW (inferred from account IDs)
+Source: @rockstargames (ID 29758446) https://x.com/rockstargames
+Target: @jpegmafia (ID 100650530) https://x.com/jpegmafia
+X account fields (JSON extract): {"id":"100650530","name":"JPEGMAFIA","username":"jpegmafia"}
+Observed at (UTC): 2026-12-16T17:09:12.321Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1430
+GET https://api.twitter.com/2/users/29758446/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T04:16:36.490Z to 2026-12-16T04:16:36.985Z, HTTP 200, SHA-256 8d73dae099e451bd9d5ad9f58722b400d6ca30940e5d4982ba78f27a808053b2
+Page 2: 2026-12-16T04:16:36.989Z to 2026-12-16T04:16:37.313Z, HTTP 200, SHA-256 898b7abb8d49996fe7171483eefa60ece31e144146badea632b25e95226a4794
+Private snapshot SHA-256 (uncompressed): 2ed795ce3e1315ac2d0034ca40785311354b25d48844142dfb8da3a8cf1dd207
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1431
+GET https://api.twitter.com/2/users/29758446/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T17:09:11.468Z to 2026-12-16T17:09:11.882Z, HTTP 200, SHA-256 15e300b881d780723f89625e1e348e174597d07b7e35861a2c619025ae024267
+Page 2: 2026-12-16T17:09:11.884Z to 2026-12-16T17:09:12.321Z, HTTP 200, SHA-256 3ddb8084a21ab3a4f5cdf78bed5055e7adf25b39fa20c8b3164dd825ffed1f00
+Private snapshot SHA-256 (uncompressed): 6525bf7298caf66f876ab4be3502f3be072f970df190f66468cb33c6f9c15b67
