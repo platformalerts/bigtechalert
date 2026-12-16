@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 185119852_FOLLOW_dwarkesh_sp_physical_int_19e4033e63d0.txt
+Original SHA-256: 8b4ace20d2f2337b8fa6a1a43a80db8f25a12527cc102c595716e5e585d7254f
+Change: FOLLOW @dwarkesh_sp (ID 1209960539390201864) -> @physical_int (ID 1767285662087348224)
+Original observation (UTC): 2026-12-16T18:51:19.852Z
+Verified at (UTC): 2026-12-16T19:21:29.475Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T18:51:22.167Z
+Profile response SHA-256: 1d41769020e57bf2cf389d27c812d8f8a5e57956bbfe667f5a02cfe892ebf45c
+Latest visible post (UTC): 2026-12-16T18:22:29Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1125
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T19:21:28.847Z to 2026-12-16T19:21:29.217Z, HTTP 200, SHA-256 44e2859eec48155f1ad9eaa1a87a4ce6fe230fdf40c8fe7848d854abf9bfd2bf
+Page 2: 2026-12-16T19:21:29.220Z to 2026-12-16T19:21:29.475Z, HTTP 200, SHA-256 d3b4a67d7ece45eabd42e6d7650f0e2b055a0955748125ca1e987a5741c5d404
+Private snapshot SHA-256 (uncompressed): 729f94928013db5aacf3f6d76a5d1b06bd80e21d5ff9a5179bfad5507eac2002
