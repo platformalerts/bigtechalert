@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 085805750_FOLLOW_aiatmeta_PeterOHearn12_c44b3e76b771
+Change: FOLLOW (inferred from account IDs)
+Source: @aiatmeta (ID 1034844617261248512) https://x.com/aiatmeta
+Target: @PeterOHearn12 (ID 1228395103930265605) https://x.com/PeterOHearn12
+X account fields (JSON extract): {"id":"1228395103930265605","name":"Peter O'Hearn","username":"PeterOHearn12"}
+Observed at (UTC): 2026-12-16T08:58:05.750Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 373
+GET https://api.twitter.com/2/users/1034844617261248512/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T13:43:22.970Z to 2026-12-15T13:43:23.253Z, HTTP 200, SHA-256 8f526e4102615bb0aacf6e1e4fc06c37b976a2eb89be861552f7311751c7ca7c
+Private snapshot SHA-256 (uncompressed): 7c5667ad9cb2fb9f1cc8b788905c5edf24f3ed2ff0fcf17fbb340d8778e3900b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 375
+GET https://api.twitter.com/2/users/1034844617261248512/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T08:58:05.479Z to 2026-12-16T08:58:05.750Z, HTTP 200, SHA-256 3ef478dfb4ef543e428e897a1c78805fc37357438554a80792592b41886e51a0
+Private snapshot SHA-256 (uncompressed): fdd9d033563e8c711e753d7580e5f3c957c8cf3c9cc13854837b29baacc2fcd3
