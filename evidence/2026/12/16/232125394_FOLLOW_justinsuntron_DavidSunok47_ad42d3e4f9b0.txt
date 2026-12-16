@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 232125394_FOLLOW_justinsuntron_DavidSunok47_ad42d3e4f9b0
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @justinsuntron (ID 902839045356744704) https://x.com/justinsuntron
+Target: @DavidSunok47 (ID 2077040132079915008) https://x.com/DavidSunok47
+X account fields (JSON extract): {"id":"2077040132079915008","name":"Junhan Sun","username":"DavidSunok47"}
+Observed at (UTC): 2026-12-16T23:21:25.394Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3994
+Legacy username list only. File modification time (UTC): 2026-12-14T16:15:11Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 1d394cdbd5dbe626afbb73fb357cd0ef11723a8aa58c9c5f70b2f88526a93a2f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3995
+GET https://api.twitter.com/2/users/902839045356744704/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T23:21:23.798Z to 2026-12-16T23:21:24.172Z, HTTP 200, SHA-256 4fa3283659147220842ae0568e8f3ac5a692e254ec06380ebf586ba1e371dfa4
+Page 2: 2026-12-16T23:21:24.175Z to 2026-12-16T23:21:24.592Z, HTTP 200, SHA-256 2313f36b3300acaa4e427186b363bdcd120f5d24ba344879fd234300a4ba20f6
+Page 3: 2026-12-16T23:21:24.603Z to 2026-12-16T23:21:24.999Z, HTTP 200, SHA-256 59a20e4f7f79acd7bd8b65a83d6d3cf3ce39d55f4d5e32507d887c5ff94e2626
+Page 4: 2026-12-16T23:21:25.008Z to 2026-12-16T23:21:25.394Z, HTTP 200, SHA-256 7356de9ce31ee4810dd9ad2166d4b1a7d566730c77647b848a6fd5b13b17cfc8
+Private snapshot SHA-256 (uncompressed): 416468912abdea09adcfae5b32f0ee9a06f33abcdcad79557fcb9f26841d23f8
