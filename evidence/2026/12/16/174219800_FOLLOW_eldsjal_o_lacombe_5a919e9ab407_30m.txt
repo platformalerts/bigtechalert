@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 174219800_FOLLOW_eldsjal_o_lacombe_5a919e9ab407.txt
+Original SHA-256: 6c4981aaacea04f141f7db80a1abb5e530ac9ac0b2f4d3287f38f0fbfe7da5fa
+Change: FOLLOW @eldsjal (ID 11094232) -> @o_lacombe (ID 900747629818236929)
+Original observation (UTC): 2026-12-16T17:42:19.800Z
+Verified at (UTC): 2026-12-16T18:12:20.991Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T17:42:23.170Z
+Profile response SHA-256: 71f797c5cd61668665c86328376a4909b44bd3f73c43828a769c0525bb4f7e5d
+Latest visible post (UTC): 2026-12-15T22:10:53Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 949
+GET https://api.twitter.com/2/users/11094232/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T18:12:20.612Z to 2026-12-16T18:12:20.991Z, HTTP 200, SHA-256 6706254d89e284bf6780189c29cd443fbde185f777015dc5d93e032bcf4cab43
+Private snapshot SHA-256 (uncompressed): c1247e2881722ac3fa2f90b465cf064ddc0265bd777b801c05e0f34adde79b3f
