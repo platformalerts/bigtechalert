@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 132318399_FOLLOW_wikileaks_CamillaKvartoft_4d9f73fa6b33.txt
+Original SHA-256: 57431bfea85c92a751120fc46e3824cdd422dc26ce463187ec6f17eee64a0e84
+Change: FOLLOW @wikileaks (ID 16589206) -> @CamillaKvartoft (ID 375837712)
+Original observation (UTC): 2026-12-16T13:23:18.399Z
+Verified at (UTC): 2026-12-16T13:53:27.524Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-16T13:23:26.800Z
+Profile response SHA-256: 9374aa27859abf7c8672890bc1a286c24fd2ce7ed64802ec69d1b59a3261e344
+Latest visible post (UTC): 2025-12-10T14:51:53Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6875
+GET https://api.twitter.com/2/users/16589206/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-16T13:53:24.249Z to 2026-12-16T13:53:24.682Z, HTTP 200, SHA-256 89f7d8d08549c559fa1271291c73c650db7b6b73df0b89d86b3df4f52e2856b2
+Page 2: 2026-12-16T13:53:24.685Z to 2026-12-16T13:53:25.118Z, HTTP 200, SHA-256 ab03c5b66ee4ae18c3ecb47fb62146e4d2d519532f852526fd9b78b8afb42a85
+Page 3: 2026-12-16T13:53:25.121Z to 2026-12-16T13:53:25.833Z, HTTP 200, SHA-256 e18fd1625a814a16a63890cb22e4d88e38ff8ddddae8585f0e91a24f17ae15eb
+Page 4: 2026-12-16T13:53:25.835Z to 2026-12-16T13:53:26.182Z, HTTP 200, SHA-256 054d3c400b41beec9269398d3cdfa6d666e628bc454d6dd6676ec3075aaa183a
+Page 5: 2026-12-16T13:53:26.186Z to 2026-12-16T13:53:26.622Z, HTTP 200, SHA-256 604fcd4aed1f69108474c7081d1d650857e532f47812a2e290911111193c72d3
+Page 6: 2026-12-16T13:53:26.626Z to 2026-12-16T13:53:27.112Z, HTTP 200, SHA-256 83766820e0118253f3cf6f993e65b1241b6f3e1cd9c5d902c00b6c5d11965874
+Page 7: 2026-12-16T13:53:27.117Z to 2026-12-16T13:53:27.524Z, HTTP 200, SHA-256 066a6162f9246fd7e93fefbad746ba89ab3b153c90879fb7042cdaa869c41182
+Private snapshot SHA-256 (uncompressed): 234b045e5eefc72eac3576170b96dbc35c1c850e7075221258d7aea14446b007
