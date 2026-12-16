@@ -1,0 +1,27 @@
+Platform Alerts | X following list observation
+Evidence ID: 044612740_FOLLOW_photomatt_songjun_efe09eb8321c
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @photomatt (ID 13479) https://x.com/photomatt
+Target: @songjun (ID 1831149867663798272) https://x.com/songjun
+X account fields (JSON extract): {"id":"1831149867663798272","name":"Jun Song","username":"songjun"}
+Observed at (UTC): 2026-12-16T04:46:12.740Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4760
+Legacy username list only. File modification time (UTC): 2026-12-15T06:46:08Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 495be250bd07f8626233a6da762fe201135d57ca860418c5d56ad4978f08a205
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4761
+GET https://api.twitter.com/2/users/13479/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-16T04:46:10.523Z to 2026-12-16T04:46:10.859Z, HTTP 200, SHA-256 cd4c4622051ce2cef0444af62b562c990539025bbaceef35ecf0c1e0e1fda9cc
+Page 2: 2026-12-16T04:46:10.861Z to 2026-12-16T04:46:11.180Z, HTTP 200, SHA-256 5ed04611401472cd70bae9bed8c9e4ac5939bb1fc1370c7af021d73f388349f2
+Page 3: 2026-12-16T04:46:11.188Z to 2026-12-16T04:46:11.614Z, HTTP 200, SHA-256 a7c9a321ef1725758f8374de9f8442a11f245d6d95464ac6d2cdb4e3530ea189
+Page 4: 2026-12-16T04:46:11.619Z to 2026-12-16T04:46:11.959Z, HTTP 200, SHA-256 6e4bb9a96bc94ed8be072ce3cdf1a4bdc965e1c7ed5a739f544d5b760d7f8f07
+Page 5: 2026-12-16T04:46:11.968Z to 2026-12-16T04:46:12.740Z, HTTP 200, SHA-256 d2c0ffee33edd26ad3f93311b1feda22a21a3e20998165ad1d741721742f51d6
+Private snapshot SHA-256 (uncompressed): a171b75c3c5c3596abe78b1efce20b15ebf54c6368176569ca4e31be955b5e21
