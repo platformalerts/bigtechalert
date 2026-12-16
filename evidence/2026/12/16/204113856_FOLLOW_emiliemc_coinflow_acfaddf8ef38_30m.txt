@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 204113856_FOLLOW_emiliemc_coinflow_acfaddf8ef38.txt
+Original SHA-256: 15e42e3cfacb3c3946573a2f242bd8431af15cc75338620c3a25d73e52083c6f
+Change: FOLLOW @emiliemc (ID 21978309) -> @coinflow (ID 1585282372857102337)
+Original observation (UTC): 2026-12-16T20:41:13.856Z
+Verified at (UTC): 2026-12-16T21:11:18.164Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T20:41:19.231Z
+Profile response SHA-256: 174ea0a771669b3f43a924bf22d6533cdc9c6aa4f1f4eec445f1012dcced1d2e
+Latest visible post (UTC): 2026-12-16T14:31:19Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 7253
+GET https://api.twitter.com/2/users/21978309/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-16T21:11:14.857Z to 2026-12-16T21:11:15.241Z, HTTP 200, SHA-256 6b9f1ed9c15928f332dbe468e01f274199ac3ed6de4af1807c77ef28b90e1e5c
+Page 2: 2026-12-16T21:11:15.244Z to 2026-12-16T21:11:15.602Z, HTTP 200, SHA-256 ba9cb9a73c71be1ec76e735871c3c9b018114d4aff82f0829a77993e6f5edb69
+Page 3: 2026-12-16T21:11:15.612Z to 2026-12-16T21:11:16.079Z, HTTP 200, SHA-256 8cd9b8f89f25d4d3aeb8d906fbb7b20859529f7d62149c919e5ba653bf7ff165
+Page 4: 2026-12-16T21:11:16.082Z to 2026-12-16T21:11:16.435Z, HTTP 200, SHA-256 a70b00c252acc78897cec49d922f60bba3cc8688741154fa65e4ff4b98bd5479
+Page 5: 2026-12-16T21:11:16.438Z to 2026-12-16T21:11:16.874Z, HTTP 200, SHA-256 fffbe41b81a44a4aa04c5640226af4b5dd9207e7b6cfd44720e11448da4d9b1e
+Page 6: 2026-12-16T21:11:16.878Z to 2026-12-16T21:11:17.417Z, HTTP 200, SHA-256 5eb1c400f2f6e7408160fcf5a44b3fc66bfb8f7844bbdda9e38c19f40bd7237f
+Page 7: 2026-12-16T21:11:17.420Z to 2026-12-16T21:11:17.882Z, HTTP 200, SHA-256 96f13a5b8b91a09843a45d06c935d96c94df524c4fd93dedba5d5d61b65a4160
+Page 8: 2026-12-16T21:11:17.885Z to 2026-12-16T21:11:18.164Z, HTTP 200, SHA-256 ab847bdb3cc24eb547ba2009d505021e7857afff97d82910b994d5a0f8485dc4
+Private snapshot SHA-256 (uncompressed): 0e7dc5c19c63103fa1555ae9f3e6758944022c620caa13606fce71cfd2ed35ce
