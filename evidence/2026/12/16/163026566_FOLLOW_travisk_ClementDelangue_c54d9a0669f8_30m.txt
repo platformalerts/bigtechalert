@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 163026566_FOLLOW_travisk_ClementDelangue_c54d9a0669f8.txt
+Original SHA-256: 1a9b324a08e4a901cd2e2f8cee02713ef7c2b106dc417133d79fdc3504f9f9aa
+Change: FOLLOW @travisk (ID 9729502) -> @ClementDelangue (ID 186420551)
+Original observation (UTC): 2026-12-16T16:30:26.566Z
+Verified at (UTC): 2026-12-16T17:00:29.215Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T16:30:34.549Z
+Profile response SHA-256: 9cde42d19ae6aee741ef02cf7ad061fe8cd95da11dc8864d2f3c7c81d4a3153f
+Latest visible post (UTC): 2026-12-16T15:45:12Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 908
+GET https://api.twitter.com/2/users/9729502/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T17:00:28.837Z to 2026-12-16T17:00:29.215Z, HTTP 200, SHA-256 4862d7fab3db871126081d6a23600881c638a7e166a278c8c2fba41b14445684
+Private snapshot SHA-256 (uncompressed): 8ae75bbbc394d16979f07679bca33b61a6bced528dc9421f883c377ca641dd8b
