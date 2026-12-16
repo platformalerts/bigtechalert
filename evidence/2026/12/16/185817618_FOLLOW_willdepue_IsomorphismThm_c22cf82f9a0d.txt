@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 185817618_FOLLOW_willdepue_IsomorphismThm_c22cf82f9a0d
+Change: FOLLOW (inferred from account IDs)
+Source: @willdepue (ID 998575387067142144) https://x.com/willdepue
+Target: @IsomorphismThm (ID 1676584010179387392) https://x.com/IsomorphismThm
+X account fields (JSON extract): {"id":"1676584010179387392","name":"Freeman Slaughter","username":"IsomorphismThm"}
+Observed at (UTC): 2026-12-16T18:58:17.618Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2869
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T13:18:08.163Z to 2026-12-16T13:18:08.509Z, HTTP 200, SHA-256 3b0b7ce1ebefd14221da7599f9d9776d3ffcd68c24551a46094885c9860f1ad3
+Page 2: 2026-12-16T13:18:08.513Z to 2026-12-16T13:18:08.950Z, HTTP 200, SHA-256 0175028a22db9c657522d4abe33b46265a8d9e97087fa601ab427d566e6b7d90
+Page 3: 2026-12-16T13:18:08.960Z to 2026-12-16T13:18:09.384Z, HTTP 200, SHA-256 0fcd0d156a58e5adfc4e797e9f7ef208bcfe7a7892a91b27c598953477645a09
+Private snapshot SHA-256 (uncompressed): 1e4b138cfb10762384a3e830efe21b47b783c9e092535e85860bbc641323f772
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2869
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T18:58:16.244Z to 2026-12-16T18:58:16.632Z, HTTP 200, SHA-256 b7027bd378575e26e0a5c1b4b525cf9e66e84ec3532e2a1a7552ee95418c0b77
+Page 2: 2026-12-16T18:58:16.635Z to 2026-12-16T18:58:17.281Z, HTTP 200, SHA-256 a4aae4bf1de6c334f3f511a1eba9c0097616a4ca0d2dca5c0e6b2c53fed93e01
+Page 3: 2026-12-16T18:58:17.285Z to 2026-12-16T18:58:17.618Z, HTTP 200, SHA-256 0fcd0d156a58e5adfc4e797e9f7ef208bcfe7a7892a91b27c598953477645a09
+Private snapshot SHA-256 (uncompressed): 67d942898751149816f03aef86b9d6b5bb2f78adb47610c8de64422359791e3c
