@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 222811731_FOLLOW_chrispark_Techmeme_f52344ca0397
+Change: FOLLOW (inferred from account IDs)
+Source: @chrispark (ID 2533341854) https://x.com/chrispark
+Target: @Techmeme (ID 817386) https://x.com/Techmeme
+X account fields (JSON extract): {"id":"817386","name":"Techmeme","username":"Techmeme"}
+Observed at (UTC): 2026-12-16T22:28:11.731Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1998
+GET https://api.twitter.com/2/users/2533341854/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T13:24:07.241Z to 2026-12-16T13:24:07.646Z, HTTP 200, SHA-256 dd6dd95674d31de3205f3202b67c5dae7104dc465a96221c9f5d4d0821170237
+Page 2: 2026-12-16T13:24:07.650Z to 2026-12-16T13:24:08.036Z, HTTP 200, SHA-256 d7e12733e444baa99a26d925b9b9c622fe9d2539cdf2629af901d39587e3fb78
+Private snapshot SHA-256 (uncompressed): fa5d78aa91762f19b3e890341ce937c94497eed36e9f849d9b42d315878d4259
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1999
+GET https://api.twitter.com/2/users/2533341854/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T22:28:10.881Z to 2026-12-16T22:28:11.300Z, HTTP 200, SHA-256 aa32b9411f339d4c6ead356a6595b204ac2b937a190751b4c53781011c18051f
+Page 2: 2026-12-16T22:28:11.306Z to 2026-12-16T22:28:11.731Z, HTTP 200, SHA-256 48be0a7a9c4b800dd167ce151e9b6b4fb0bf3a7bb844ef3a0bbe856bb3b808ae
+Private snapshot SHA-256 (uncompressed): 6082b97d109d3cd32cde5443d44da6e8f16bf8745c406bfab0b8b868818e8662
