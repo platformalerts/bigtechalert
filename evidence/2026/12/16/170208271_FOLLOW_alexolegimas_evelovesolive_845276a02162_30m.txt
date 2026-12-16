@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 170208271_FOLLOW_alexolegimas_evelovesolive_845276a02162.txt
+Original SHA-256: 67b5f7a639bc5f0e8ca5103c2b2b19660207a4a5d61569025754421560331be1
+Change: FOLLOW @alexolegimas (ID 1761533439566639105) -> @evelovesolive (ID 1949589818100649984)
+Original observation (UTC): 2026-12-16T17:02:08.271Z
+Verified at (UTC): 2026-12-16T17:32:15.121Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T17:02:18.370Z
+Profile response SHA-256: 527aa10bb21a43bdf37f31115f1cf3d6e31fcc49210f6c5e8cedf6824650f198
+Latest visible post (UTC): 2026-12-16T16:44:25Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2184
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T17:32:13.845Z to 2026-12-16T17:32:14.390Z, HTTP 200, SHA-256 3df6aa13407dc1c57a415a123bced1e9ffeec5f05ce1b78b66b5565371bb1c17
+Page 2: 2026-12-16T17:32:14.394Z to 2026-12-16T17:32:14.824Z, HTTP 200, SHA-256 80a9eda5a2b4ca1924144be09560979949475e2b0e9ec2834ae7514c41b624fc
+Page 3: 2026-12-16T17:32:14.830Z to 2026-12-16T17:32:15.121Z, HTTP 200, SHA-256 c1698aac144d25cea38855e8b93a7689d94cd92f1d97c6b2ffff16fbe8f592f5
+Private snapshot SHA-256 (uncompressed): 77e2fa8e8d7a7ab46660278c2199352298e8fef77e3f78c553464358a0f87076
