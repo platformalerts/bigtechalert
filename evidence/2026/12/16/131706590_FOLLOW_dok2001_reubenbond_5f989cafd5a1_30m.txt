@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 131706590_FOLLOW_dok2001_reubenbond_5f989cafd5a1.txt
+Original SHA-256: 2bb0cb3338f3af4f50ad5dab371f358c5b77e93de64d0140e0e73a26c21998eb
+Change: FOLLOW @dok2001 (ID 34799361) -> @reubenbond (ID 57183972)
+Original observation (UTC): 2026-12-16T13:17:06.590Z
+Verified at (UTC): 2026-12-16T13:47:17.938Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T13:17:11.339Z
+Profile response SHA-256: 8ca6e2b41502680502a3cf7dd1832986e64d34f10cf7450338e214981d9ec999
+Latest visible post (UTC): 2026-12-15T21:23:04Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2281
+GET https://api.twitter.com/2/users/34799361/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T13:47:16.858Z to 2026-12-16T13:47:17.243Z, HTTP 200, SHA-256 971074a8bc4b330f7c379cdd48734a1f630b27154fe85fc327a3d80bfdcffbc9
+Page 2: 2026-12-16T13:47:17.245Z to 2026-12-16T13:47:17.634Z, HTTP 200, SHA-256 bd264a6de5846f249fd687836897047be8698f2db7a461aaae6a578d619381f2
+Page 3: 2026-12-16T13:47:17.642Z to 2026-12-16T13:47:17.938Z, HTTP 200, SHA-256 638118591ce8fb5844e5f9c34ca5969ab2cbb6e2846e6484cee6fd6d2ef13769
+Private snapshot SHA-256 (uncompressed): 49af9acb72d61f81e8e38ca8428649d86d0ea0e27bdfcfcb702a30a396c2aacb
