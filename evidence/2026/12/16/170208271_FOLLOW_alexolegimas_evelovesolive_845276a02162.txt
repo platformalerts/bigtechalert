@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 170208271_FOLLOW_alexolegimas_evelovesolive_845276a02162
+Change: FOLLOW (inferred from account IDs)
+Source: @alexolegimas (ID 1761533439566639105) https://x.com/alexolegimas
+Target: @evelovesolive (ID 1949589818100649984) https://x.com/evelovesolive
+X account fields (JSON extract): {"id":"1949589818100649984","name":"Eve Bodnia","username":"evelovesolive"}
+Observed at (UTC): 2026-12-16T17:02:08.271Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2183
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T11:44:04.574Z to 2026-12-16T11:44:05.009Z, HTTP 200, SHA-256 9dcc9509112067768a14bfe230add8620f1d1854c7cdd991c912d7c8c22a787c
+Page 2: 2026-12-16T11:44:05.014Z to 2026-12-16T11:44:05.649Z, HTTP 200, SHA-256 2020764cdbd1d37f346acd226082067293da8660fa0122b44688e7e468a3d58b
+Page 3: 2026-12-16T11:44:05.652Z to 2026-12-16T11:44:05.938Z, HTTP 200, SHA-256 d5e22b0c4868f2a270c5b3eebdd7f0c2fde1069321cebf7cec4f1688e11eb536
+Private snapshot SHA-256 (uncompressed): c9eefd3abb83f09587347eca3a6c958b9898b82168a7b6cc3c556400cc8883d0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2184
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T17:02:07.045Z to 2026-12-16T17:02:07.416Z, HTTP 200, SHA-256 3df6aa13407dc1c57a415a123bced1e9ffeec5f05ce1b78b66b5565371bb1c17
+Page 2: 2026-12-16T17:02:07.421Z to 2026-12-16T17:02:08.016Z, HTTP 200, SHA-256 80a9eda5a2b4ca1924144be09560979949475e2b0e9ec2834ae7514c41b624fc
+Page 3: 2026-12-16T17:02:08.020Z to 2026-12-16T17:02:08.271Z, HTTP 200, SHA-256 c1698aac144d25cea38855e8b93a7689d94cd92f1d97c6b2ffff16fbe8f592f5
+Private snapshot SHA-256 (uncompressed): 996370aed45ae6dfcb55ac14c98471cecc9b94facd3d4d0a0acf8bfc84deb45f
