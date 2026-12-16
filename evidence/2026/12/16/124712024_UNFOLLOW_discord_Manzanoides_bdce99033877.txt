@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 124712024_UNFOLLOW_discord_Manzanoides_bdce99033877
+Change: UNFOLLOW (inferred from account IDs)
+Source: @discord (ID 3065618342) https://x.com/discord
+Target: @Manzanoides (ID 1101876134) https://x.com/Manzanoides
+X account fields (JSON extract): {"id":"1101876134","name":"Manzano","username":"Manzanoides"}
+Observed at (UTC): 2026-12-16T12:47:12.024Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1000
+GET https://api.twitter.com/2/users/3065618342/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T12:02:04.922Z to 2026-12-15T12:02:05.470Z, HTTP 200, SHA-256 5e17a5a1b885b3d9da0280371b9fe627408c8c02191941f8e2d0cfeb7fd6d5e9
+Private snapshot SHA-256 (uncompressed): 296fdf30a0744fbe3eb38846993a0ca816bed4355353cc2021e8926365acaefc
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 999
+GET https://api.twitter.com/2/users/3065618342/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T12:47:11.507Z to 2026-12-16T12:47:12.024Z, HTTP 200, SHA-256 8f44e765e4d68c83ba1ccfa3607a6f44b61aaa473967811390ebf729fc3ff813
+Private snapshot SHA-256 (uncompressed): 89c431d48345a58245e0e98e2116e3c2828c41a39c3f0207e6498feac57461a0
