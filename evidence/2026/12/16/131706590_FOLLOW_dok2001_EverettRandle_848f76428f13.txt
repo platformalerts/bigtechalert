@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 131706590_FOLLOW_dok2001_EverettRandle_848f76428f13
+Change: FOLLOW (inferred from account IDs)
+Source: @dok2001 (ID 34799361) https://x.com/dok2001
+Target: @EverettRandle (ID 84777348) https://x.com/EverettRandle
+X account fields (JSON extract): {"id":"84777348","name":"Everett Randle","username":"EverettRandle"}
+Observed at (UTC): 2026-12-16T13:17:06.590Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2279
+GET https://api.twitter.com/2/users/34799361/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T04:19:15.350Z to 2026-12-16T04:19:15.722Z, HTTP 200, SHA-256 7d5c0cd0ce45d98c8dc4cc0dc877e0d682d501bf9f9574563c8495b61c84b92d
+Page 2: 2026-12-16T04:19:15.726Z to 2026-12-16T04:19:16.264Z, HTTP 200, SHA-256 1010ad32d0111a29f9bf06f16b5bc15aa257b0dc1eaabfe363d786c9b68a3d7d
+Page 3: 2026-12-16T04:19:16.269Z to 2026-12-16T04:19:16.529Z, HTTP 200, SHA-256 764bbcc2ba6b5a5e895aecbb31ff146d02f54da7673cc2b3a802579ec18aa15e
+Private snapshot SHA-256 (uncompressed): 87a0af7d28c50ae678dd6bb55a077c0a743e3748b435943c390594de8ba89d3a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2281
+GET https://api.twitter.com/2/users/34799361/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T13:17:05.311Z to 2026-12-16T13:17:05.850Z, HTTP 200, SHA-256 971074a8bc4b330f7c379cdd48734a1f630b27154fe85fc327a3d80bfdcffbc9
+Page 2: 2026-12-16T13:17:05.856Z to 2026-12-16T13:17:06.207Z, HTTP 200, SHA-256 bd264a6de5846f249fd687836897047be8698f2db7a461aaae6a578d619381f2
+Page 3: 2026-12-16T13:17:06.213Z to 2026-12-16T13:17:06.590Z, HTTP 200, SHA-256 638118591ce8fb5844e5f9c34ca5969ab2cbb6e2846e6484cee6fd6d2ef13769
+Private snapshot SHA-256 (uncompressed): 2224de2b25b8a6abe9dfdd4b973058aa0ac4f19fbb156c7d5b5628b6a2e0293c
