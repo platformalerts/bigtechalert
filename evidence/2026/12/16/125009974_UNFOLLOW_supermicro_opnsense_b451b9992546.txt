@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 125009974_UNFOLLOW_supermicro_opnsense_b451b9992546
+Change: UNFOLLOW (inferred from account IDs)
+Source: @supermicro (ID 374598930) https://x.com/supermicro
+Target: @opnsense (ID 2883762567) https://x.com/opnsense
+X account fields (JSON extract): {"id":"2883762567","name":"OPNsense","username":"opnsense"}
+Observed at (UTC): 2026-12-16T12:50:09.974Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1973
+GET https://api.twitter.com/2/users/374598930/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T10:02:13.819Z to 2026-12-16T10:02:14.300Z, HTTP 200, SHA-256 a04e663051cc892c658ff7dc054a32e0ca3c6bbe66b54a769f691467418307a6
+Page 2: 2026-12-16T10:02:14.304Z to 2026-12-16T10:02:14.678Z, HTTP 200, SHA-256 c35b2f5efc078a8439385a618de04af3312feef82f9c663992ef894daea167d5
+Private snapshot SHA-256 (uncompressed): 2071afcd402be2d986d6c56952adfb5cb5102e190ba556fa465e50ba24dd51e4
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1972
+GET https://api.twitter.com/2/users/374598930/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T12:50:09.120Z to 2026-12-16T12:50:09.544Z, HTTP 200, SHA-256 5a8378af0168af95dc1f29024330dc3d89578b7141b7d3ffd80c0fbe39828e31
+Page 2: 2026-12-16T12:50:09.548Z to 2026-12-16T12:50:09.974Z, HTTP 200, SHA-256 986cee8909944c469bfeef0295dc6d8d24975d4c056ef1c9c014c7f576fa4cf9
+Private snapshot SHA-256 (uncompressed): 5bd3703a2af409ad4d60f75b8703c948d498f7dc1fddbaa0de5f27ed88ddb850
