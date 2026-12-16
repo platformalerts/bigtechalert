@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 215521734_FOLLOW_kate_rouch_dougulman_8cd732e0346e.txt
+Original SHA-256: d82987b4c685f399ba8ff9d4de1165ca05b2abed39ef5e8107223986a50d606f
+Change: FOLLOW @kate_rouch (ID 2462442644) -> @dougulman (ID 16203586)
+Original observation (UTC): 2026-12-16T21:55:21.734Z
+Verified at (UTC): 2026-12-16T22:25:26.097Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T21:55:27.058Z
+Profile response SHA-256: d97a7dcb916898947a234e162d7adf14dce2b432dfd203fb04e8e14ba8a93737
+Latest visible post (UTC): 2026-12-16T16:36:57Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2943
+GET https://api.twitter.com/2/users/2462442644/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T22:25:24.838Z to 2026-12-16T22:25:25.250Z, HTTP 200, SHA-256 c541d0ee5e7af03178eafdcdc5983a7f21290c275b65f86557e3f35e6639fdde
+Page 2: 2026-12-16T22:25:25.252Z to 2026-12-16T22:25:25.662Z, HTTP 200, SHA-256 31606ff4b9010a75af3bb5aec72f39d0c8094a6cb3e0498e6d642b5d14360e5a
+Page 3: 2026-12-16T22:25:25.669Z to 2026-12-16T22:25:26.097Z, HTTP 200, SHA-256 06547f9ebe47b21ac537a2001a56a19d66496c20dcda034e3b4801a83ee69c50
+Private snapshot SHA-256 (uncompressed): 267463f76692cac2c15e94cc02df12e36767c07d828e764a85cc9b36ac1a9283
