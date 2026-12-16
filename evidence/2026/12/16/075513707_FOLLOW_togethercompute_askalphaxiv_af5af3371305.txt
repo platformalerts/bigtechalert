@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 075513707_FOLLOW_togethercompute_askalphaxiv_af5af3371305
+Change: FOLLOW (inferred from account IDs)
+Source: @togethercompute (ID 1592266692528197632) https://x.com/togethercompute
+Target: @askalphaxiv (ID 1722422481942884352) https://x.com/askalphaxiv
+X account fields (JSON extract): {"id":"1722422481942884352","name":"alphaXiv","username":"askalphaxiv"}
+Observed at (UTC): 2026-12-16T07:55:13.707Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 282
+GET https://api.twitter.com/2/users/1592266692528197632/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T01:47:19.104Z to 2026-12-16T01:47:19.394Z, HTTP 200, SHA-256 9a0314163f1f36b4715899d666b4787f16d9d7f46e70346ccba2c462822f7bf9
+Private snapshot SHA-256 (uncompressed): bf0e22e083bd16ce0efc97c8115a15de21c5e9eca4d7ef6feeb3b6fd5fd9470e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 283
+GET https://api.twitter.com/2/users/1592266692528197632/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T07:55:13.418Z to 2026-12-16T07:55:13.707Z, HTTP 200, SHA-256 b06110014629dd872756591969234f8da13e4b849d022c0784c8de5a5c992331
+Private snapshot SHA-256 (uncompressed): 506e449c536daa6ae396a618965a415657c4e311ed925fbf1c00eb324f25322f
