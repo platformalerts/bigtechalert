@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 181406451_FOLLOW_arm_sean__________5db1e08694f7
+Change: FOLLOW (inferred from account IDs)
+Source: @arm (ID 31263739) https://x.com/arm
+Target: @sean_________ (ID 1123694735548395523) https://x.com/sean_________
+X account fields (JSON extract): {"id":"1123694735548395523","name":"Sean","username":"sean_________"}
+Observed at (UTC): 2026-12-16T18:14:06.451Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1790
+GET https://api.twitter.com/2/users/31263739/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T12:31:16.157Z to 2026-12-16T12:31:16.533Z, HTTP 200, SHA-256 f869a96141df02c84132b81235cda0c16ac15e47e2efd6499153acd1b98caafa
+Page 2: 2026-12-16T12:31:16.536Z to 2026-12-16T12:31:16.865Z, HTTP 200, SHA-256 bbbdd86f8c125ae0b1e9cfec30e91ad544bfd029de84c0b80ac90ffcb7d9a743
+Private snapshot SHA-256 (uncompressed): 2420e84b63775bdaa528e2bbe1d46e10038d175baf27d15474bc725ce0e1d7e1
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1791
+GET https://api.twitter.com/2/users/31263739/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T18:14:05.675Z to 2026-12-16T18:14:06.131Z, HTTP 200, SHA-256 04e6c0f71b2a9ae0b8b5944668b0c08e32bfd0f9bf9d24cc17c9d0f95ac89e5a
+Page 2: 2026-12-16T18:14:06.136Z to 2026-12-16T18:14:06.451Z, HTTP 200, SHA-256 f513b1b6ea4051d4ac07488c67fb3191704fcb163c653c3cdefda165082a7ecc
+Private snapshot SHA-256 (uncompressed): 128fe532b1df7aa4ccca9d15021883eb825c2447e80bdddfe355fd7b05a80034
