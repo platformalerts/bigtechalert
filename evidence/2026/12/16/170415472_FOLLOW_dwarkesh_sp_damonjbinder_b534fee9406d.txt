@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 170415472_FOLLOW_dwarkesh_sp_damonjbinder_b534fee9406d
+Change: FOLLOW (inferred from account IDs)
+Source: @dwarkesh_sp (ID 1209960539390201864) https://x.com/dwarkesh_sp
+Target: @damonjbinder (ID 1502221790273318914) https://x.com/damonjbinder
+X account fields (JSON extract): {"id":"1502221790273318914","name":"Damon Binder","username":"damonjbinder"}
+Observed at (UTC): 2026-12-16T17:04:15.472Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1122
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T07:59:14.699Z to 2026-12-16T07:59:15.104Z, HTTP 200, SHA-256 b7a4c8e29c4f4bdc93e35b10d075fe48fe977081ea3a0c3e3218271358fe0c30
+Page 2: 2026-12-16T07:59:15.109Z to 2026-12-16T07:59:15.355Z, HTTP 200, SHA-256 526fe3f61e4865388d2e062c6c074e18c99479190d06862e3b35e5f45306b50a
+Private snapshot SHA-256 (uncompressed): 79b43e36faf27284c3778b1b39432a0f6c37b90d7e86fbdce52256b5a1be611e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1124
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T17:04:14.689Z to 2026-12-16T17:04:15.200Z, HTTP 200, SHA-256 a55b2ed9efcd9bf1501f90bebd1b3e492a419eae5ee9364eeba3457af26d2a37
+Page 2: 2026-12-16T17:04:15.206Z to 2026-12-16T17:04:15.472Z, HTTP 200, SHA-256 9bb95c20c4869504d2f2b14bae8ab409d5b8be92c8b47148a49a6f1abac165c1
+Private snapshot SHA-256 (uncompressed): f055ad2262a02f187b3526886478a72ab732ddfed6ce5eb869244b100e17b6ee
