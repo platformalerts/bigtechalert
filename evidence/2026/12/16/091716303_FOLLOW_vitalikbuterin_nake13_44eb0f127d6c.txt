@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 091716303_FOLLOW_vitalikbuterin_nake13_44eb0f127d6c
+Change: FOLLOW (inferred from account IDs)
+Source: @vitalikbuterin (ID 295218901) https://x.com/vitalikbuterin
+Target: @nake13 (ID 7205472) https://x.com/nake13
+X account fields (JSON extract): {"id":"7205472","name":"Zhixiong Pan","username":"nake13"}
+Observed at (UTC): 2026-12-16T09:17:16.303Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 552
+GET https://api.twitter.com/2/users/295218901/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T23:52:27.436Z to 2026-12-15T23:52:27.759Z, HTTP 200, SHA-256 a3d5024f9ef6097a6b43224aeca5d481e615d397ccdf089d3a49c03e01489d04
+Private snapshot SHA-256 (uncompressed): 7384a10ab233f8b180354a42c92cc5bee252eb1a3a694d91f81afc11ae4dfdd0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 553
+GET https://api.twitter.com/2/users/295218901/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T09:17:15.952Z to 2026-12-16T09:17:16.303Z, HTTP 200, SHA-256 fadb08f994373fb97924b8c484cd2db5d2871439704a697c8531e1338a2308b7
+Private snapshot SHA-256 (uncompressed): 9ba032002dcaa355626d6ee9e3454fb6dd6de0f500a69ab13b3da990b644d0cc
