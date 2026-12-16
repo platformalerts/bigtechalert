@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 193117428_FOLLOW_sparker_JordanPAnderson_b917f633a7b6.txt
+Original SHA-256: 8c9426680417bfcd5d3d5a5950bb79860e994da1c3e577d1ca65830c8a8b69e1
+Change: FOLLOW @sparker (ID 378223565) -> @JordanPAnderson (ID 2413187170)
+Original observation (UTC): 2026-12-16T19:31:17.428Z
+Verified at (UTC): 2026-12-16T20:01:22.153Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T19:31:22.084Z
+Profile response SHA-256: ebb3bde0329555f19cfcb4e3a21e7ac11c0edf58d627c17429497c48499c74e1
+Latest visible post (UTC): 2026-12-16T16:08:26Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 661
+GET https://api.twitter.com/2/users/378223565/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T20:01:21.844Z to 2026-12-16T20:01:22.153Z, HTTP 200, SHA-256 cc085e6b06ad2e84f6dbd0b771fbe22c30e28a096a20a75dfedc2de6adea4476
+Private snapshot SHA-256 (uncompressed): 3e053113aed69fd2c041ac59d88ccdac170e6045d9896d20726050a58ce9b468
