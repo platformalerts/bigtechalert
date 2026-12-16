@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 161820934_FOLLOW_jeiting_AidanZarski_f3aca410b2a6.txt
+Original SHA-256: c0fb2ecbdb19433d02e86e157caaa85daf49b33f1386f92a50ef0f1e6fc209a4
+Change: FOLLOW @jeiting (ID 2381521) -> @AidanZarski (ID 1775158879157903360)
+Original observation (UTC): 2026-12-16T16:18:20.934Z
+Verified at (UTC): 2026-12-16T16:48:26.298Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T16:18:28.059Z
+Profile response SHA-256: aede1f181a9ce5ec88eb4c62dc9cb58619e4106ceb3e35a8347032f47fd28566
+Latest visible post (UTC): 2026-12-16T01:16:43Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5065
+GET https://api.twitter.com/2/users/2381521/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-16T16:48:23.901Z to 2026-12-16T16:48:24.312Z, HTTP 200, SHA-256 0d669bde64989f47a04d9b25e3891285a29c918868d927ab85de76f274ab242c
+Page 2: 2026-12-16T16:48:24.316Z to 2026-12-16T16:48:24.759Z, HTTP 200, SHA-256 a7014439711f6b62ac7df44a53fc0f82cc173439a898e0eb1e1e7548f13c03fe
+Page 3: 2026-12-16T16:48:24.768Z to 2026-12-16T16:48:25.222Z, HTTP 200, SHA-256 d59472ae45ecc79a560bbdc01dfe50221376dd1dd9043e5ac735b52155389e89
+Page 4: 2026-12-16T16:48:25.228Z to 2026-12-16T16:48:25.608Z, HTTP 200, SHA-256 4bdcf39e833ced6226b150ae9a89563fae5b64c15d49cfec12b556f86d9514b8
+Page 5: 2026-12-16T16:48:25.612Z to 2026-12-16T16:48:26.030Z, HTTP 200, SHA-256 847d07dae15aeb5a2bb1754a632b58e4d2137486328205b4687bdaf58488192b
+Page 6: 2026-12-16T16:48:26.032Z to 2026-12-16T16:48:26.298Z, HTTP 200, SHA-256 0de1a882122e4723fc60abd87e18e065afbb4567d6a8afd497c81c3079c3d6da
+Private snapshot SHA-256 (uncompressed): 2fe2dc74ea371c3a968098c27de3378dbd1e32a7e12c5c540900e76549b601d5
