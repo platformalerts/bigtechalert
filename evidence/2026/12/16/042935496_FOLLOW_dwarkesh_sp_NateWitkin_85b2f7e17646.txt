@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 042935496_FOLLOW_dwarkesh_sp_NateWitkin_85b2f7e17646
+Change: FOLLOW (inferred from account IDs)
+Source: @dwarkesh_sp (ID 1209960539390201864) https://x.com/dwarkesh_sp
+Target: @NateWitkin (ID 2902392706) https://x.com/NateWitkin
+X account fields (JSON extract): {"id":"2902392706","name":"Nathan Witkin","username":"NateWitkin"}
+Observed at (UTC): 2026-12-16T04:29:35.496Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1120
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T21:20:14.657Z to 2026-12-15T21:20:15.034Z, HTTP 200, SHA-256 d08aa573bb99cdd231addb8d00f5f099ad0f86b7975a9cee792496eab85b1301
+Page 2: 2026-12-15T21:20:15.039Z to 2026-12-15T21:20:15.311Z, HTTP 200, SHA-256 b23d57411fd5da93703bc585b9c5727ccb42e556cc8eedea4d5cb46440077955
+Private snapshot SHA-256 (uncompressed): 04cf3b360fff22d1ccb93fecb3b5113e60133e0a7caa5e205123c340c2947716
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1121
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T04:29:34.844Z to 2026-12-16T04:29:35.244Z, HTTP 200, SHA-256 304272eaa36de618a8b446deb4b747d62d23d81f731bb676a25737a105c7b82e
+Page 2: 2026-12-16T04:29:35.249Z to 2026-12-16T04:29:35.496Z, HTTP 200, SHA-256 fc909c8b910ebc80c303ca4f34d2f639380ecdfc6b304237eb8e6c746e13ba8c
+Private snapshot SHA-256 (uncompressed): 627beb2cba3412249d2a642af0946a3bd44f464a1edca25a4d28a0e2e0fa913a
