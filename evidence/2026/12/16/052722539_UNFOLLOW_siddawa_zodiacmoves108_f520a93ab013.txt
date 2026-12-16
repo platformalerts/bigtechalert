@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 052722539_UNFOLLOW_siddawa_zodiacmoves108_f520a93ab013
+Change: UNFOLLOW (inferred from account IDs)
+Source: @siddawa (ID 122439711) https://x.com/siddawa
+Target: @zodiacmoves108 (ID 2787535621) https://x.com/zodiacmoves108
+X account fields (JSON extract): {"id":"2787535621","name":"Zodiacmoves","username":"zodiacmoves108"}
+Observed at (UTC): 2026-12-16T05:27:22.539Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 769
+GET https://api.twitter.com/2/users/122439711/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T20:45:05.319Z to 2026-12-15T20:45:05.716Z, HTTP 200, SHA-256 c9ea40d774d3100e5b9b13b6d634e0f7d221843b1bee309a6812220f42e4459d
+Private snapshot SHA-256 (uncompressed): 23ef3c868a01f789529ac5645b9f95369ac0d36bbb8c7d6f3d5c8bc8f3bc7028
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 768
+GET https://api.twitter.com/2/users/122439711/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T05:27:22.227Z to 2026-12-16T05:27:22.539Z, HTTP 200, SHA-256 02a450c088644c2a7fd49223915ab76c7ab9fdc7b35ea9e724e4b5f6ad988b15
+Private snapshot SHA-256 (uncompressed): 998e57aa3b5852372b2cb4aa445dbec4800db33b90412e5a7d580ee1159b6555
