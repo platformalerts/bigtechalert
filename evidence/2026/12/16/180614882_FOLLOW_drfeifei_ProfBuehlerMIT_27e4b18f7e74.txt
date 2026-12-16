@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 180614882_FOLLOW_drfeifei_ProfBuehlerMIT_27e4b18f7e74
+Change: FOLLOW (inferred from account IDs)
+Source: @drfeifei (ID 130745589) https://x.com/drfeifei
+Target: @ProfBuehlerMIT (ID 2915980918) https://x.com/ProfBuehlerMIT
+X account fields (JSON extract): {"id":"2915980918","name":"Markus J. Buehler","username":"ProfBuehlerMIT"}
+Observed at (UTC): 2026-12-16T18:06:14.882Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1213
+GET https://api.twitter.com/2/users/130745589/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T05:34:10.985Z to 2026-12-16T05:34:11.375Z, HTTP 200, SHA-256 9362a995859338c66e046f3fd99d07beaf6a689a5d2d30716829624d7e7dc2a1
+Page 2: 2026-12-16T05:34:11.378Z to 2026-12-16T05:34:11.638Z, HTTP 200, SHA-256 07f3bbaa59091c63786163d7ec0a633ff23ab8ff95c942c656f45f59a410bb9d
+Private snapshot SHA-256 (uncompressed): ae7bcbeb4fd150c30810b5ef6b3b26283bac2cdf946149f97446c69b74db0c4b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1214
+GET https://api.twitter.com/2/users/130745589/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T18:06:13.995Z to 2026-12-16T18:06:14.617Z, HTTP 200, SHA-256 754c23b75470b8687ac07511a4ef5d67b1bce8252a6aa2272ce697a5a7ae4780
+Page 2: 2026-12-16T18:06:14.619Z to 2026-12-16T18:06:14.882Z, HTTP 200, SHA-256 71c14173b1b776d02038a0734fb5ff3a7251164a9319c240519c2400963c13fa
+Private snapshot SHA-256 (uncompressed): fd37d8ea4f3ad1bf0d89fc698ca7c26216bfdfcbd156567ac0dc8f7d42fbf15b
