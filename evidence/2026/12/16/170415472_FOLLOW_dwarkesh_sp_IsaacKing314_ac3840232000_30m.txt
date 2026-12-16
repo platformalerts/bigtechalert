@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 170415472_FOLLOW_dwarkesh_sp_IsaacKing314_ac3840232000.txt
+Original SHA-256: 0174e5c628cc23b2d5fc3625e9466cbbb7cfd46f0e9e454cb905762f732ff006
+Change: FOLLOW @dwarkesh_sp (ID 1209960539390201864) -> @IsaacKing314 (ID 3067217223)
+Original observation (UTC): 2026-12-16T17:04:15.472Z
+Verified at (UTC): 2026-12-16T17:34:26.290Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T17:04:17.037Z
+Profile response SHA-256: 88128ec550b5433ac9e22801aa664d7a1a5cb5460680373dedc91dc1b845dc3c
+Latest visible post (UTC): 2026-12-16T14:38:49Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1124
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T17:34:25.580Z to 2026-12-16T17:34:26.006Z, HTTP 200, SHA-256 a55b2ed9efcd9bf1501f90bebd1b3e492a419eae5ee9364eeba3457af26d2a37
+Page 2: 2026-12-16T17:34:26.009Z to 2026-12-16T17:34:26.290Z, HTTP 200, SHA-256 9bb95c20c4869504d2f2b14bae8ab409d5b8be92c8b47148a49a6f1abac165c1
+Private snapshot SHA-256 (uncompressed): 9dc36151291bb3d5cf28d46424317dcd05851a25ab1443b8804df78d66e32d02
