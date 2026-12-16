@@ -1,0 +1,23 @@
+Platform Alerts | X following list observation
+Evidence ID: 053655737_UNFOLLOW_kalshi_jun_song_4defaaca6b7e
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @kalshi (ID 1071484733543079936) https://x.com/kalshi
+Target: @jun_song (ID unknown) https://x.com/jun_song
+Observed at (UTC): 2026-12-16T05:36:55.737Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1971
+Legacy username list only. File modification time (UTC): 2026-12-15T07:48:19Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 2de35cccc1d2f933f1c385f70de766123d0d461d1685548e43704177f1df841d
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1971
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T05:36:54.980Z to 2026-12-16T05:36:55.334Z, HTTP 200, SHA-256 f01124494d254a28f4927fd77c5cc0ddc024441fcbab6563e284bedd668f7a17
+Page 2: 2026-12-16T05:36:55.342Z to 2026-12-16T05:36:55.737Z, HTTP 200, SHA-256 15310dec8d7e144d47c44a701ad0c08e85f5be88f3e912c73f259a19cf84b4d4
+Private snapshot SHA-256 (uncompressed): 5f663382aaddeea1cd2dc77475177f758c93c0b7c7f1b8d1b6026d2473ebac87
