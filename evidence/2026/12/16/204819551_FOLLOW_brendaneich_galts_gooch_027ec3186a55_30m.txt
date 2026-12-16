@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 204819551_FOLLOW_brendaneich_galts_gooch_027ec3186a55.txt
+Original SHA-256: 190d552ae6748d769ed2e744d61ab1c339318afcc7240e84413d0c24a315791e
+Change: FOLLOW @brendaneich (ID 9533042) -> @galts_gooch (ID 1349078342838976520)
+Original observation (UTC): 2026-12-16T20:48:19.551Z
+Verified at (UTC): 2026-12-16T21:18:20.661Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T20:48:23.584Z
+Profile response SHA-256: e5a736f2b07c9b3567a897c089edcfd11c72db66aa8626a3b6987d389d9cb7ba
+Latest visible post (UTC): 2026-10-13T01:41:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1862
+GET https://api.twitter.com/2/users/9533042/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T21:18:19.846Z to 2026-12-16T21:18:20.267Z, HTTP 200, SHA-256 1391f0d3fff1878e9bc60fb20e0052c4f314e3df41e2fbcd68811c712fb684f3
+Page 2: 2026-12-16T21:18:20.270Z to 2026-12-16T21:18:20.661Z, HTTP 200, SHA-256 b82595f88add9367342b649639d40790aebbead49d1e68c88a8c94f832fb7837
+Private snapshot SHA-256 (uncompressed): 643745adbd42bd83c24510a9c8f8334b7fcc682a63f5f91860b5c949bf577fff
