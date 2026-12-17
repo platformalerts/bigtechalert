@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202123862_FOLLOW_yacinemtb_jfbrly_def7cd35ebff.txt
+Original SHA-256: caed748acbb5ec95c619f2d144ffb4b3501ff506b9d32d05338d7ec08598e368
+Change: FOLLOW @yacinemtb (ID 1173552893003255808) -> @jfbrly (ID 1108883316910886912)
+Original observation (UTC): 2026-12-17T20:21:23.862Z
+Verified at (UTC): 2026-12-17T20:51:30.866Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T20:21:34.294Z
+Profile response SHA-256: d746c7bb135e94127e81e40c02037c0204967825b933f9e9917881a9dbbda023
+Latest visible post (UTC): 2026-12-15T04:05:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6603
+GET https://api.twitter.com/2/users/1173552893003255808/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-17T20:51:27.859Z to 2026-12-17T20:51:28.267Z, HTTP 200, SHA-256 6cdc007fe5ce23b9b3981c892246d2f8bc6d253d5b6ee7ee20de62e9ca16808d
+Page 2: 2026-12-17T20:51:28.270Z to 2026-12-17T20:51:28.613Z, HTTP 200, SHA-256 3280ba217abd60dd6fb3f22cb873926f70d54973e484f7ef2388d3c8ab433d25
+Page 3: 2026-12-17T20:51:28.624Z to 2026-12-17T20:51:29.020Z, HTTP 200, SHA-256 5878892036a0024c6c4e35162f07e255adc2aad9395bc0389df36de30c3c28bf
+Page 4: 2026-12-17T20:51:29.031Z to 2026-12-17T20:51:29.402Z, HTTP 200, SHA-256 df8aad7416f507973275332a8bba15fedc2f7712ae338a7430270b19ca971306
+Page 5: 2026-12-17T20:51:29.417Z to 2026-12-17T20:51:29.795Z, HTTP 200, SHA-256 326d809d6cd7f54c0a636c0946d59be89ff46069538e6d740caf84724f51f172
+Page 6: 2026-12-17T20:51:29.804Z to 2026-12-17T20:51:30.521Z, HTTP 200, SHA-256 9b82ca5f33c7a48307d3bdb2cad47937a507a81f1376fb0805dc52cac9061f68
+Page 7: 2026-12-17T20:51:30.531Z to 2026-12-17T20:51:30.866Z, HTTP 200, SHA-256 fb85fb336f4362703f9217fe88e0ee42fa0d183aae3b85bcb9701d8c4a9f7f7a
+Private snapshot SHA-256 (uncompressed): 1295ac04f649fd2b8c5d012d5be82684abe29127f75957691cc31bc02f2ea3bc
