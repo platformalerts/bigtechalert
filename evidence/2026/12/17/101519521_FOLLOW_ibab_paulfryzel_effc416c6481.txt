@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 101519521_FOLLOW_ibab_paulfryzel_effc416c6481
+Change: FOLLOW (inferred from account IDs)
+Source: @ibab (ID 1233216503626924033) https://x.com/ibab
+Target: @paulfryzel (ID 18595921) https://x.com/paulfryzel
+X account fields (JSON extract): {"id":"18595921","name":"Paul Fryzel","username":"paulfryzel"}
+Observed at (UTC): 2026-12-17T10:15:19.521Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 908
+GET https://api.twitter.com/2/users/1233216503626924033/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T18:40:20.676Z to 2026-12-16T18:40:21.126Z, HTTP 200, SHA-256 51ea46106bbf4cf6898d988d39af9665a90c89b8a7ebe1127d598a4f00538fa8
+Private snapshot SHA-256 (uncompressed): 7ada6888bac52ce2b22f3c445fd189a032d377c71447dd3e268885ba5b8c71d3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 909
+GET https://api.twitter.com/2/users/1233216503626924033/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T10:15:18.951Z to 2026-12-17T10:15:19.521Z, HTTP 200, SHA-256 0adb342f457015e7df14a262b59b24e6ec8f85359b3d4dcc853c6b5b2870df67
+Private snapshot SHA-256 (uncompressed): b4384d18f31b7d004bebefc2fe5c4fdd3f4fe288f89fe22197bbae3dac9e1fb1
