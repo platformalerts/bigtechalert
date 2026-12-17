@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 203225519_FOLLOW_dok2001_physical_int_1989b1ee1bc4.txt
+Original SHA-256: d85fa4ea7476d1bb073d729161b34196e93c74b2fae5e8a8181d82202edc4a60
+Change: FOLLOW @dok2001 (ID 34799361) -> @physical_int (ID 1767285662087348224)
+Original observation (UTC): 2026-12-17T20:32:25.519Z
+Verified at (UTC): 2026-12-17T21:02:35.980Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T20:32:32.958Z
+Profile response SHA-256: 31797d3a5bf5da6f046fd7f49d9219d971ac5ab2a877ecb987269aa017ef818f
+Latest visible post (UTC): 2026-12-16T20:14:11Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2283
+GET https://api.twitter.com/2/users/34799361/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T21:02:34.860Z to 2026-12-17T21:02:35.256Z, HTTP 200, SHA-256 90d48b68bab1005def7fc6b6354279017e156dc0f4306aed4ad1f7004466c9fe
+Page 2: 2026-12-17T21:02:35.259Z to 2026-12-17T21:02:35.678Z, HTTP 200, SHA-256 939af33dc9bcd090682823f5ec4bfa805f089f916ca113973c55720d35a4155b
+Page 3: 2026-12-17T21:02:35.682Z to 2026-12-17T21:02:35.980Z, HTTP 200, SHA-256 443288baa5e6ca5436d28531ec6b83e17cf376c26b3ff8c59b660c113e9fa48e
+Private snapshot SHA-256 (uncompressed): ae2dd5e1020faabb2c5a9cca7514e318c41e342f164a15301dd459da867b4055
