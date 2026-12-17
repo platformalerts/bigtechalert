@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 124322840_FOLLOW_yacinemtb_burkelibbey_b79c466397a1.txt
+Original SHA-256: f7ff08d4fa3eabea29648c2339bf5d65806a8d97f218d809e7b563575784fa5e
+Change: FOLLOW @yacinemtb (ID 1173552893003255808) -> @burkelibbey (ID 16598344)
+Original observation (UTC): 2026-12-17T12:43:22.840Z
+Verified at (UTC): 2026-12-17T13:13:27.127Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T12:43:28.304Z
+Profile response SHA-256: c70d4cb10ba43093049167b96a88c1a3fcb377ef5eb016f441a139fa22b98f80
+Latest visible post (UTC): 2026-12-17T01:26:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6601
+GET https://api.twitter.com/2/users/1173552893003255808/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-17T13:13:24.089Z to 2026-12-17T13:13:24.707Z, HTTP 200, SHA-256 13629c8de606d19d6715f86c7b78aab3f49fa48ec9de369c6849989f6e683a6c
+Page 2: 2026-12-17T13:13:24.713Z to 2026-12-17T13:13:25.120Z, HTTP 200, SHA-256 cf8e4d9dbee332c1e4458e9beb61162516551b8044053a1d32a5217ab02ba8ec
+Page 3: 2026-12-17T13:13:25.124Z to 2026-12-17T13:13:25.605Z, HTTP 200, SHA-256 3f7bf6f0ee49a5f0514810888dd32aa453f44d9119cddf2adab74ce1979fd49c
+Page 4: 2026-12-17T13:13:25.610Z to 2026-12-17T13:13:25.950Z, HTTP 200, SHA-256 d4ec40313d748ca0f5b40e213088397bd5c90380cd195919b5044dccc4a8dbb9
+Page 5: 2026-12-17T13:13:25.968Z to 2026-12-17T13:13:26.465Z, HTTP 200, SHA-256 9efbabae9d9c0396cd1a01960af0784809a35e00fb99c745378de5f9f21008b4
+Page 6: 2026-12-17T13:13:26.473Z to 2026-12-17T13:13:26.827Z, HTTP 200, SHA-256 5e7adc54f6ce5b5c58e2df9327716af39d0235f993c4cbb6e897d6ea7be76b8f
+Page 7: 2026-12-17T13:13:26.831Z to 2026-12-17T13:13:27.127Z, HTTP 200, SHA-256 db22714d7279ee834778fde01536558351cdc6941a6bc61444d6fd2979969edc
+Private snapshot SHA-256 (uncompressed): 400cd0bad9d304edca94bbdb7be5da9122ed25ca403176c201115c9e8a7201cf
