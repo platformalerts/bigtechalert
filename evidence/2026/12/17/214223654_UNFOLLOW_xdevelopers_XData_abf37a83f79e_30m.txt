@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 214223654_UNFOLLOW_xdevelopers_XData_abf37a83f79e.txt
+Original SHA-256: c1632a35012fb669ef0e7670bbc5c8d8dc0638e754268ccfbef217539d10acca
+Change: UNFOLLOW @xdevelopers (ID 2244994945) -> @XData (ID 1526228120)
+Original observation (UTC): 2026-12-17T21:42:23.654Z
+Verified at (UTC): 2026-12-17T22:12:31.295Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T21:42:31.119Z
+Profile response SHA-256: a1ac98e2849242d865a441bb29037e24c27966ee682b92c05b95025fdf3d802a
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 766
+GET https://api.twitter.com/2/users/2244994945/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T22:12:30.906Z to 2026-12-17T22:12:31.295Z, HTTP 200, SHA-256 b52da532af2ab8f591a43fdc7844e609e435e7631d18999d291b6803a9d009e0
+Private snapshot SHA-256 (uncompressed): 39c20d9c213d41e3e016774a8b99f78df7c0122a48a21fd68f22321aba99cbb7
