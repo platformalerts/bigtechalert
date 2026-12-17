@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 190321621_FOLLOW_databricks_RonGabrisko3_3710b834b5bd
+Change: FOLLOW (inferred from account IDs)
+Source: @databricks (ID 1562518867) https://x.com/databricks
+Target: @RonGabrisko3 (ID 2103211159591833600) https://x.com/RonGabrisko3
+X account fields (JSON extract): {"id":"2103211159591833600","name":"Ron Gabrisko","username":"RonGabrisko3"}
+Observed at (UTC): 2026-12-17T19:03:21.621Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1119
+GET https://api.twitter.com/2/users/1562518867/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T05:46:17.570Z to 2026-12-17T05:46:17.930Z, HTTP 200, SHA-256 b90ac4328b43daa30acff161344426596c492f864ed26a1f5a19feb554b97a75
+Page 2: 2026-12-17T05:46:17.934Z to 2026-12-17T05:46:18.174Z, HTTP 200, SHA-256 41211339ca8a31ca1de2291b6553917e80028095bd8c7a1baa419f37d25236af
+Private snapshot SHA-256 (uncompressed): ef9b5e52ba47d4efc350c74c8a39528d425c412722ae011687ebd1ce96048855
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1120
+GET https://api.twitter.com/2/users/1562518867/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T19:03:20.924Z to 2026-12-17T19:03:21.337Z, HTTP 200, SHA-256 4cc13a8a88bc8c36f1ac07361cd84ced01decbcb27913f3d648beefca5e5ae29
+Page 2: 2026-12-17T19:03:21.341Z to 2026-12-17T19:03:21.621Z, HTTP 200, SHA-256 a0eca7f1449ade5f0e4a6342aa023137912f88b3fcce556ad9183a3faaea3f4a
+Private snapshot SHA-256 (uncompressed): 5c49f28f7fc0f93e32c2f20b9196aec7248178756fd0087405bf66bc4c34e03b
