@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 134512603_FOLLOW_google_ralucaadapopa_0afd4e39445e
+Change: FOLLOW (inferred from account IDs)
+Source: @google (ID 20536157) https://x.com/google
+Target: @ralucaadapopa (ID 3466862294) https://x.com/ralucaadapopa
+X account fields (JSON extract): {"id":"3466862294","name":"Raluca Ada Popa","username":"ralucaadapopa"}
+Observed at (UTC): 2026-12-17T13:45:12.603Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 301
+GET https://api.twitter.com/2/users/20536157/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T16:19:25.841Z to 2026-12-16T16:19:26.132Z, HTTP 200, SHA-256 d2dde9f3eab191d9ac4d80289bb825710de3d86c3def9a7910135f955a3583fa
+Private snapshot SHA-256 (uncompressed): 817e4246753bd7813763ee6ba8df62a4ea2ed98552a3c2b35bee692024fe2f3b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 304
+GET https://api.twitter.com/2/users/20536157/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T13:45:12.313Z to 2026-12-17T13:45:12.603Z, HTTP 200, SHA-256 5cf6092689572913083bbb819e8fd5c5a48700122fff1db58eb3fb2d8129846a
+Private snapshot SHA-256 (uncompressed): 7f3f108af6515dad7a65d0bcc2d686dcd9c8f10f23112f5dd0d647124a080c7c
