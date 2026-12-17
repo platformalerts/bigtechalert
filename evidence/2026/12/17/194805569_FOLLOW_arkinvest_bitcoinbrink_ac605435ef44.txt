@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 194805569_FOLLOW_arkinvest_bitcoinbrink_ac605435ef44
+Change: FOLLOW (inferred from account IDs)
+Source: @arkinvest (ID 2398137084) https://x.com/arkinvest
+Target: @bitcoinbrink (ID 1329453958608416768) https://x.com/bitcoinbrink
+X account fields (JSON extract): {"id":"1329453958608416768","name":"Brink","username":"bitcoinbrink"}
+Observed at (UTC): 2026-12-17T19:48:05.569Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 957
+GET https://api.twitter.com/2/users/2398137084/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T14:22:10.773Z to 2026-12-17T14:22:11.332Z, HTTP 200, SHA-256 7dc4047ebe5ab6b5b17e7176baae2a55df8b123bb8c270272fd1a7737ce2c1f8
+Private snapshot SHA-256 (uncompressed): ba7dea7c026d4f5492680d8b6cc415c8791560960beca355cc23820f1f084301
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 960
+GET https://api.twitter.com/2/users/2398137084/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T19:48:05.197Z to 2026-12-17T19:48:05.569Z, HTTP 200, SHA-256 3db542a3013b60804779d80568ae8977451db03e692ea622bfb150cde6d0e1b9
+Private snapshot SHA-256 (uncompressed): dca4251099d149c00ba9aadd590bcbf533f9db186321ecc74c37b9ae125df3ab
