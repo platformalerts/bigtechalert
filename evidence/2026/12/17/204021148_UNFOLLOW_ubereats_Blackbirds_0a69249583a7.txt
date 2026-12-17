@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 204021148_UNFOLLOW_ubereats_Blackbirds_0a69249583a7
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ubereats (ID 3100005042) https://x.com/ubereats
+Target: @Blackbirds (ID 2548985366) https://x.com/Blackbirds
+X account fields (JSON extract): {"id":"2548985366","name":"Twitter Blackbirds","username":"Blackbirds"}
+Observed at (UTC): 2026-12-17T20:40:21.148Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 86
+GET https://api.twitter.com/2/users/3100005042/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T18:00:15.497Z to 2026-12-17T18:00:15.752Z, HTTP 200, SHA-256 ee46a4e0aa12d01e7dc7f69b03965ae5e6756049f79abeb4718456ddee34867d
+Private snapshot SHA-256 (uncompressed): 14889c5b149b182d1e2b33b41a96c80f3a6d7d0aa48d0318d20bb50746b8c5fb
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 85
+GET https://api.twitter.com/2/users/3100005042/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T20:40:20.893Z to 2026-12-17T20:40:21.148Z, HTTP 200, SHA-256 6689dd216c56e8054c42268f418fcaced7008753e2ce849f591956cc89104b28
+Private snapshot SHA-256 (uncompressed): c32b0a48ef260aa13a9d12fa1ab8adeb0189c76184eb5146ddc8e00ff68ec44d
