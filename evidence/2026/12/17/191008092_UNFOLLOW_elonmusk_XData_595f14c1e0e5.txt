@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 191008092_UNFOLLOW_elonmusk_XData_595f14c1e0e5
+Change: UNFOLLOW (inferred from account IDs)
+Source: @elonmusk (ID 44196397) https://x.com/elonmusk
+Target: @XData (ID 1526228120) https://x.com/XData
+X account fields (JSON extract): {"id":"1526228120","name":"Data","username":"XData"}
+Observed at (UTC): 2026-12-17T19:10:08.092Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1432
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T19:05:09.766Z to 2026-12-17T19:05:10.124Z, HTTP 200, SHA-256 059076ecfa1f8a2742625be1ac29955b76dad6c551d79280f1f54c043f5c20cc
+Page 2: 2026-12-17T19:05:10.130Z to 2026-12-17T19:05:10.453Z, HTTP 200, SHA-256 271a3dcc8adfe806be6c1384ffe8a659cacfb0b820a9485ffda905ad2c16cf41
+Private snapshot SHA-256 (uncompressed): f751e2413d676f7d954dc38022668bca94339959bcbd5b16d0081254cec76800
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1429
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T19:10:07.347Z to 2026-12-17T19:10:07.755Z, HTTP 200, SHA-256 6ca500f6db627f1a701d81d9f9260d5ecd5557b8835c0e1e164239c99f5364db
+Page 2: 2026-12-17T19:10:07.761Z to 2026-12-17T19:10:08.092Z, HTTP 200, SHA-256 7d60a1561c4bf37afcb4ab39a01b87a88111d063878abd769d3b50efc29a01ec
+Private snapshot SHA-256 (uncompressed): 6860825e10b43589a23efd315af4ad7eb3207b8a1cbbd9dc5986217ffda0ddea
