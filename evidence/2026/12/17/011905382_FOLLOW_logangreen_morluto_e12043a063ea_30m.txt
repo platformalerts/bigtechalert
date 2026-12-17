@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 011905382_FOLLOW_logangreen_morluto_e12043a063ea.txt
+Original SHA-256: 8f6be3649fdde54ec3dee85c7335e816d8aa0f1947aa160555b572d0052f94fd
+Change: FOLLOW @logangreen (ID 14267244) -> @morluto (ID 2032890976533098498)
+Original observation (UTC): 2026-12-17T01:19:05.382Z
+Verified at (UTC): 2026-12-17T01:49:15.131Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T01:19:14.478Z
+Profile response SHA-256: 1646cc0489906b3a48a16fae04c8d8260c0612cf8ebbc976662cc5378a0604c6
+Latest visible post (UTC): 2026-12-16T23:30:44Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 325
+GET https://api.twitter.com/2/users/14267244/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T01:49:14.863Z to 2026-12-17T01:49:15.131Z, HTTP 200, SHA-256 e011101a70f10ee111fe17d7563173802975f52c32ad76504fe11a5196b77c76
+Private snapshot SHA-256 (uncompressed): 71d1086757837c4d2d096519eea7a3f9a151ab32d341a7eaec938a882dc31414
