@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 200332371_UNFOLLOW_audiofficial_TwitterMoments_3db3862f94db
+Change: UNFOLLOW (inferred from account IDs)
+Source: @audiofficial (ID 29679737) https://x.com/audiofficial
+Target: @TwitterMoments (ID 3260518932) https://x.com/TwitterMoments
+X account fields (JSON extract): {"id":"3260518932","name":"Twitter Moments","username":"TwitterMoments"}
+Observed at (UTC): 2026-12-17T20:03:32.371Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1494
+GET https://api.twitter.com/2/users/29679737/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T17:05:19.789Z to 2026-12-17T17:05:20.258Z, HTTP 200, SHA-256 3f7fb31a5ca4a87fe3c4acc8d285fcdf9308e84ecac2ea333967964742b8c669
+Page 2: 2026-12-17T17:05:20.262Z to 2026-12-17T17:05:20.569Z, HTTP 200, SHA-256 fefb9c95fcbe57a81523c0de932b1050be09d248ef85a6e2f288fbacf98a81a9
+Private snapshot SHA-256 (uncompressed): 82bb26bc9288f8c843a5236ab5b34da31d68db76923d1cfb0027e6aeb23e5367
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1493
+GET https://api.twitter.com/2/users/29679737/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T20:03:31.493Z to 2026-12-17T20:03:31.936Z, HTTP 200, SHA-256 5d7fc20daba7db74707d574fcfdde4efbb4a267bd2d9f7eb94514c6f1de4456b
+Page 2: 2026-12-17T20:03:31.940Z to 2026-12-17T20:03:32.371Z, HTTP 200, SHA-256 dbad7e2dabad71b63f58650465ce44f8ec2e5807dc1d1579dfc9da19be8a9312
+Private snapshot SHA-256 (uncompressed): 506ed60ce1e671ddcf74aca0e52367790e0d4d4127120fd866617e1cedaffbba
