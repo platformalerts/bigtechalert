@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 022544768_UNFOLLOW_jmusk_oliviaccowan_3966d6b4cc48
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jmusk (ID 1845238708779483138) https://x.com/jmusk
+Target: @oliviaccowan (ID 978178969043382272) https://x.com/oliviaccowan
+X account fields (JSON extract): {"id":"978178969043382272","name":"Olivia Cowan","username":"oliviaccowan"}
+Observed at (UTC): 2026-12-17T02:25:44.768Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 511
+GET https://api.twitter.com/2/users/1845238708779483138/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T13:58:06.314Z to 2026-12-16T13:58:06.673Z, HTTP 200, SHA-256 42413cd43d24049a5ef397cc261502a09dd8d380043b6de7996997336d4bb8b5
+Private snapshot SHA-256 (uncompressed): c5253f163701595e4634d12e241d99388ede49098518ba7b065f5e48af0b9f81
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 510
+GET https://api.twitter.com/2/users/1845238708779483138/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T02:25:44.277Z to 2026-12-17T02:25:44.768Z, HTTP 200, SHA-256 85268a17ed84d7ebbce3f74a1d9504fde6b540417594e0a6b38d415c5e250fd4
+Private snapshot SHA-256 (uncompressed): 4db4ed839cfa4d32cb046c581c1101ded531efe81521969859c91445104423bb
