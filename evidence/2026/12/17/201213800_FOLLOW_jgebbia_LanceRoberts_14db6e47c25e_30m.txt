@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 201213800_FOLLOW_jgebbia_LanceRoberts_14db6e47c25e.txt
+Original SHA-256: 7a13f9b0a1f8e72d005060ee49f9c08aeb06a9842aaac0e56c67f984de6dc72b
+Change: FOLLOW @jgebbia (ID 11417802) -> @LanceRoberts (ID 49958733)
+Original observation (UTC): 2026-12-17T20:12:13.800Z
+Verified at (UTC): 2026-12-17T20:42:22.602Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T20:12:23.802Z
+Profile response SHA-256: fdf6ec6ae59a536b07f3145bb201a9ef685f4ccbcd5d94c31571ed69cafcd390
+Latest visible post (UTC): 2026-12-17T16:26:28Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1492
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T20:42:21.858Z to 2026-12-17T20:42:22.248Z, HTTP 200, SHA-256 e6956d4a9e809a719113c705d6c2feb316370e17411b65f78d694322759a10fc
+Page 2: 2026-12-17T20:42:22.251Z to 2026-12-17T20:42:22.602Z, HTTP 200, SHA-256 0a861fe25e06f98816f8f218888fdb95640d67dd24e38e06d21d91584ed1a24d
+Private snapshot SHA-256 (uncompressed): fe55f9b4a8cc65b96b38d2c2a1bc9a412acc6163c9827982a6458fe27838ecbf
