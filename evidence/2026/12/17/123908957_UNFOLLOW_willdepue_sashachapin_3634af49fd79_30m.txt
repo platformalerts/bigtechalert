@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 123908957_UNFOLLOW_willdepue_sashachapin_3634af49fd79.txt
+Original SHA-256: cd26617c20163e02064b322c1b2d42de66d393176380d73c665ecaa42bb9c069
+Change: UNFOLLOW @willdepue (ID 998575387067142144) -> @sashachapin (ID 2568851817)
+Original observation (UTC): 2026-12-17T12:39:08.957Z
+Verified at (UTC): 2026-12-17T13:09:13.210Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T12:39:19.130Z
+Profile response SHA-256: 58085b8e948cd0c226476193818c1b48ec63d132d53bc04cfb4c0caba98c01f2
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2869
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T13:09:11.858Z to 2026-12-17T13:09:12.379Z, HTTP 200, SHA-256 ca7a6e4afaa7dbd58297dda7de9f02848b290d908b0c64e9d273362b64ae1a64
+Page 2: 2026-12-17T13:09:12.381Z to 2026-12-17T13:09:12.818Z, HTTP 200, SHA-256 9de34eeb215d3d8c4fa958001d74048d1b35050d3fa8356b4d91d87dcc21de94
+Page 3: 2026-12-17T13:09:12.831Z to 2026-12-17T13:09:13.210Z, HTTP 200, SHA-256 63a029c09f024763a27f94f19c052eea2e8dcef325436ba1a5046b952c836d47
+Private snapshot SHA-256 (uncompressed): 41a18547d626d78d4486c871d65e474c5e7be56ccb8d9ee4c0bd17ef7173394f
