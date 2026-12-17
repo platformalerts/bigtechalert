@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234815063_FOLLOW_kalshi_Coins_Kid_fdbc8a928b71.txt
+Original SHA-256: 04d5f715684746274496062424a669c94b8f8dd0cdbdff3e0de5fdba2c95d01b
+Change: FOLLOW @kalshi (ID 1071484733543079936) -> @Coins_Kid (ID 24671050)
+Original observation (UTC): 2026-12-16T23:48:15.063Z
+Verified at (UTC): 2026-12-17T00:18:19.949Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T23:48:17.882Z
+Profile response SHA-256: ff94c8a05ca84593a98a6f59324a0f61493eaf3e63b0f8a8313dad4a57f93b93
+Latest visible post (UTC): 2026-12-16T14:32:28Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1974
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T00:18:19.125Z to 2026-12-17T00:18:19.551Z, HTTP 200, SHA-256 bc69dababc02cd72c0834ecf1487122a7d39d2931fa28218959c6015b4cf4fa8
+Page 2: 2026-12-17T00:18:19.558Z to 2026-12-17T00:18:19.949Z, HTTP 200, SHA-256 44f23b52e38d902aa53b3ebdc03476804459d55884cba726e6641e8961c74d6e
+Private snapshot SHA-256 (uncompressed): 75be8c66aa9b447fd4aece6cf4d85968d15d30b9f5075b40429f39ebbaae7b8c
