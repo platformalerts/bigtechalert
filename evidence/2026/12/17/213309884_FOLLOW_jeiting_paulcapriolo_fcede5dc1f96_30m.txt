@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 213309884_FOLLOW_jeiting_paulcapriolo_fcede5dc1f96.txt
+Original SHA-256: 6c5a429ad301fb53f95c096a19c06cd17446f0ddd4069aaaf66871835133cf30
+Change: FOLLOW @jeiting (ID 2381521) -> @paulcapriolo (ID 1011451225)
+Original observation (UTC): 2026-12-17T21:33:09.884Z
+Verified at (UTC): 2026-12-17T22:03:20.283Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T21:33:17.524Z
+Profile response SHA-256: a3de952ce09bb2583d04a690396ed3a6838b53abd9a80e12c28cbcd34dad3a69
+Latest visible post (UTC): 2026-12-17T21:03:15Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5069
+GET https://api.twitter.com/2/users/2381521/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-17T22:03:17.843Z to 2026-12-17T22:03:18.235Z, HTTP 200, SHA-256 dbde76279082246e7faa9cebcc9b3438b09cf54d5be417bc4cf3d93c8bbe04d3
+Page 2: 2026-12-17T22:03:18.237Z to 2026-12-17T22:03:18.682Z, HTTP 200, SHA-256 bd00c5b15913c6b8d51a1c478ffb7f24602e79f929d32c4b59d38800fe0febf3
+Page 3: 2026-12-17T22:03:18.691Z to 2026-12-17T22:03:19.134Z, HTTP 200, SHA-256 b799c11a9c67110c18badc48e0a0921b60f47df6bf8c5a49e490b12fbe7c0608
+Page 4: 2026-12-17T22:03:19.140Z to 2026-12-17T22:03:19.525Z, HTTP 200, SHA-256 34652821f1c4b986d39c4bcf42735bea28f22b73ab67062701419011bc8b3071
+Page 5: 2026-12-17T22:03:19.527Z to 2026-12-17T22:03:20.045Z, HTTP 200, SHA-256 02d7dd6e26f3ca5b275c28d537128414dad6d3ebb0378c16e952a2491d1a1c61
+Page 6: 2026-12-17T22:03:20.048Z to 2026-12-17T22:03:20.283Z, HTTP 200, SHA-256 56679bccd0485138744b73a652db24de738d21757b09fe9de972d316cc14bdab
+Private snapshot SHA-256 (uncompressed): dc3637eaa99c1b9d3186fa37a71d159cc2ad0153783ebdbdd82b6b1476e98c9f
