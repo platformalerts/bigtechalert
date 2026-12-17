@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190321621_FOLLOW_databricks_RonGabrisko3_3710b834b5bd.txt
+Original SHA-256: 509eb912d9f0f24b9959d66f520d8722e82706f2d09136fb0a11f670a936e90c
+Change: FOLLOW @databricks (ID 1562518867) -> @RonGabrisko3 (ID 2103211159591833600)
+Original observation (UTC): 2026-12-17T19:03:21.621Z
+Verified at (UTC): 2026-12-17T19:33:28.544Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T19:03:32.056Z
+Profile response SHA-256: 2879a4f44474a6c9d973c88243aaa41228d8f4ff7f65cb66ebf4bc1c3a74ca85
+Latest visible post (UTC): 2026-12-17T17:09:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1120
+GET https://api.twitter.com/2/users/1562518867/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T19:33:27.851Z to 2026-12-17T19:33:28.274Z, HTTP 200, SHA-256 4cc13a8a88bc8c36f1ac07361cd84ced01decbcb27913f3d648beefca5e5ae29
+Page 2: 2026-12-17T19:33:28.276Z to 2026-12-17T19:33:28.544Z, HTTP 200, SHA-256 a0eca7f1449ade5f0e4a6342aa023137912f88b3fcce556ad9183a3faaea3f4a
+Private snapshot SHA-256 (uncompressed): 93f5bd40a6f0542fc00ecdf049c300a6b8d91e0b2538b2dff9f35a52c58afe95
