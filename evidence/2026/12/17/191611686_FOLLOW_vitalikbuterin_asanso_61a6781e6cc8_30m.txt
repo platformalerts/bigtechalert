@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 191611686_FOLLOW_vitalikbuterin_asanso_61a6781e6cc8.txt
+Original SHA-256: 739f5e2c03c1aa50ff009f97a3da320542c1d9460f2b131367b9de78513a0341
+Change: FOLLOW @vitalikbuterin (ID 295218901) -> @asanso (ID 23515941)
+Original observation (UTC): 2026-12-17T19:16:11.686Z
+Verified at (UTC): 2026-12-17T19:46:17.578Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T19:16:15.034Z
+Profile response SHA-256: 6c8c13374ee726f8103869659f22b988983c916adfc4eb694f323acb0b5448d1
+Latest visible post (UTC): 2026-12-17T18:48:08Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 554
+GET https://api.twitter.com/2/users/295218901/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T19:46:17.183Z to 2026-12-17T19:46:17.578Z, HTTP 200, SHA-256 f5837e53ec4fd2ad232bddca4b7b69566990186c8fd4d0610be4fe0a68338566
+Private snapshot SHA-256 (uncompressed): 972beadb972bd76d37a8c30f2aa0e31f81236f6e4c6f5a9896aaecf63ffddbcc
