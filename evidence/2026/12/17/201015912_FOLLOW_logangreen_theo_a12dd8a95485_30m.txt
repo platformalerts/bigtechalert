@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 201015912_FOLLOW_logangreen_theo_a12dd8a95485.txt
+Original SHA-256: 743a5b60de4b9255f2b97b175d1e8fcda47570cd6df4bdc7b4b28a402af0d904
+Change: FOLLOW @logangreen (ID 14267244) -> @theo (ID 786375418685165568)
+Original observation (UTC): 2026-12-17T20:10:15.912Z
+Verified at (UTC): 2026-12-17T20:40:23.885Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T20:10:24.768Z
+Profile response SHA-256: 657fb625fdc3aa1bcd8b604d5031baa26dc45f61c5f85d3e575bbff9f1ba3330
+Latest visible post (UTC): 2026-12-17T13:46:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 327
+GET https://api.twitter.com/2/users/14267244/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T20:40:23.600Z to 2026-12-17T20:40:23.885Z, HTTP 200, SHA-256 6fb7597d3fbc7ec6bb72e32262ced7126f34ac461a0fd102197537232c5cc351
+Private snapshot SHA-256 (uncompressed): 2aa2fe6d1c8c2b8766c7143e178544cc6228f02bc264db0d8e2ed2b67c251e9d
