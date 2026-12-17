@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 133111308_FOLLOW_mcuban_This_AnthonyG_68e1bd01db39.txt
+Original SHA-256: ce63b71cc1dc91f188b317f033e5e2d80b00275dbf8b795464cb9f155efafd05
+Change: FOLLOW @mcuban (ID 16228398) -> @This_AnthonyG (ID 45849828)
+Original observation (UTC): 2026-12-17T13:31:11.308Z
+Verified at (UTC): 2026-12-17T14:01:19.753Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T13:31:12.137Z
+Profile response SHA-256: 7e8f0cadd473fa462df8c3fe5f41b551d4423706d89c494d7fa1a0f92be72808
+Latest visible post (UTC): 2026-12-17T02:28:35Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1808
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T14:01:18.847Z to 2026-12-17T14:01:19.357Z, HTTP 200, SHA-256 e5579da9810acfe4e487472f00c33f89ccdddb3eb6230512070c5f4bc3977350
+Page 2: 2026-12-17T14:01:19.359Z to 2026-12-17T14:01:19.753Z, HTTP 200, SHA-256 e6c5dd43461a1c4382ee66e0570b0c9426a35709a2b6edc75c36e189a8653952
+Private snapshot SHA-256 (uncompressed): 4da9d53783f1d61ce9e30e345e6cf86292335452ae9f734247832a49272f05e3
