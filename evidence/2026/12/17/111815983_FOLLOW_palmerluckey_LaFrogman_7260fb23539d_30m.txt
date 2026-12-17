@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 111815983_FOLLOW_palmerluckey_LaFrogman_7260fb23539d.txt
+Original SHA-256: 89cebc06ed38e436b92ddfed8440bcd57ff363aececd023eeb26fda85bcd90d9
+Change: FOLLOW @palmerluckey (ID 294306372) -> @LaFrogman (ID 1432705945906393099)
+Original observation (UTC): 2026-12-17T11:18:15.983Z
+Verified at (UTC): 2026-12-17T11:48:25.945Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T11:18:27.050Z
+Profile response SHA-256: 3a366e3a50975d2238d3ad409901bd1194ae58733d90b5506e3dca4f502cb703
+Latest visible post (UTC): 2026-12-17T04:57:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2329
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T11:48:24.850Z to 2026-12-17T11:48:25.249Z, HTTP 200, SHA-256 8d4d8a67249e518693b76db49e007aed909f0421cc99c7721b73156d7d6b1908
+Page 2: 2026-12-17T11:48:25.253Z to 2026-12-17T11:48:25.611Z, HTTP 200, SHA-256 fb4d1ffae6bfe2f70b748858e94c2ac0172ab6530a242fd82b8c954c19ef09ae
+Page 3: 2026-12-17T11:48:25.618Z to 2026-12-17T11:48:25.945Z, HTTP 200, SHA-256 cedc7d9a5e4813fb86c7362ed30bb1405db17d08f12f269a485e6ca2eda6d3e9
+Private snapshot SHA-256 (uncompressed): 6595de8110d96650cedf92e7c76abc69265ba8bcf66f61f642cc2e8e3659c62f
