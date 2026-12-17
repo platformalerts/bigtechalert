@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 061427299_UNFOLLOW_timsweeneyepic_fishkaonx_e44fb447bc22.txt
+Original SHA-256: 58a03f4ee5755335a0f62f4cd74984c5a44b52c97736a5efc627813aa5a1b37d
+Change: UNFOLLOW @timsweeneyepic (ID 1686323288) -> @fishkaonx (ID 1991701632753758208)
+Original observation (UTC): 2026-12-17T06:14:27.299Z
+Verified at (UTC): 2026-12-17T06:44:34.500Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T06:14:32.868Z
+Profile response SHA-256: 7d92b0a35b4f008127461b3b6e4590411bb837c4c3e90ba543ce9a366d555d2f
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1256
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T06:44:33.874Z to 2026-12-17T06:44:34.238Z, HTTP 200, SHA-256 d170a5f4df145a7d6baf63cc284e6a1870a1507e87804a5b5fdd6d1ce2ccd9f4
+Page 2: 2026-12-17T06:44:34.241Z to 2026-12-17T06:44:34.500Z, HTTP 200, SHA-256 2705a46900ec24af6f7f4ec32efaa73a5feb582311e7effbeb6cc12e530807fd
+Private snapshot SHA-256 (uncompressed): 588204a13236990808a79e57845ac84f26627d9fb7e88c2b258107de02f8a4de
