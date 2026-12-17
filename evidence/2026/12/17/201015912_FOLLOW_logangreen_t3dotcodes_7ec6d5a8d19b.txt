@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 201015912_FOLLOW_logangreen_t3dotcodes_7ec6d5a8d19b
+Change: FOLLOW (inferred from account IDs)
+Source: @logangreen (ID 14267244) https://x.com/logangreen
+Target: @t3dotcodes (ID 2030099775761342464) https://x.com/t3dotcodes
+X account fields (JSON extract): {"id":"2030099775761342464","name":"T3 Code","username":"t3dotcodes"}
+Observed at (UTC): 2026-12-17T20:10:15.912Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 325
+GET https://api.twitter.com/2/users/14267244/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T01:19:05.100Z to 2026-12-17T01:19:05.382Z, HTTP 200, SHA-256 e011101a70f10ee111fe17d7563173802975f52c32ad76504fe11a5196b77c76
+Private snapshot SHA-256 (uncompressed): 69d7994d1868e208bf3345d631255e008381ee192463befef4e477f47150ef12
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 327
+GET https://api.twitter.com/2/users/14267244/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T20:10:15.594Z to 2026-12-17T20:10:15.912Z, HTTP 200, SHA-256 6fb7597d3fbc7ec6bb72e32262ced7126f34ac461a0fd102197537232c5cc351
+Private snapshot SHA-256 (uncompressed): fb9e4642911f44770d3bbc0e68123a54b2f040f096fcd7747a74b859a5b19212
