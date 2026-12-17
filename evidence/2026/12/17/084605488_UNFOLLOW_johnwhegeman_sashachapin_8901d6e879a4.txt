@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 084605488_UNFOLLOW_johnwhegeman_sashachapin_8901d6e879a4
+Change: UNFOLLOW (inferred from account IDs)
+Source: @johnwhegeman (ID 1463618917) https://x.com/johnwhegeman
+Target: @sashachapin (ID 2568851817) https://x.com/sashachapin
+X account fields (JSON extract): {"id":"2568851817","name":"Sasha Chapin","username":"sashachapin"}
+Observed at (UTC): 2026-12-17T08:46:05.488Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 410
+GET https://api.twitter.com/2/users/1463618917/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T22:22:06.382Z to 2026-12-16T22:22:06.734Z, HTTP 200, SHA-256 aae31e03229767298a53c52a209709921c729fec64f03c8a66955bdd972859a7
+Private snapshot SHA-256 (uncompressed): 2df53cc5e35aca0d379eafc2523917d9677bc8b103cd5c9a1723e18678a1e226
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 409
+GET https://api.twitter.com/2/users/1463618917/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T08:46:05.128Z to 2026-12-17T08:46:05.488Z, HTTP 200, SHA-256 41f3feff1c02adc7215e1f0579634e32f863c0a4d1ab62dfa85538f59eeb0c4e
+Private snapshot SHA-256 (uncompressed): 1409a4e021a396f96fcaaa0249cbad94158ab8703576ca8e02a9920e4434b9a8
