@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 093118508_FOLLOW_zizhpan_YueminMao_ea7637d3e0b2.txt
+Original SHA-256: 31be664ba3715dd2cda24e955a94eef9fb73662713154bc98a7c323347721b15
+Change: FOLLOW @zizhpan (ID 1496348031494819842) -> @YueminMao (ID 1731833978364047360)
+Original observation (UTC): 2026-12-17T09:31:18.508Z
+Verified at (UTC): 2026-12-17T10:01:19.489Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T09:31:25.415Z
+Profile response SHA-256: 8713b0c146e2f640d4afb857e4352d2040e9e01b298e40cc408002cbb29a75c7
+Latest visible post (UTC): 2026-12-17T01:39:43Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1083
+GET https://api.twitter.com/2/users/1496348031494819842/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T10:01:18.857Z to 2026-12-17T10:01:19.237Z, HTTP 200, SHA-256 af4c1dc9cd81091306f6d24df85e71672ff5165dd343289712d31f9724fde0e6
+Page 2: 2026-12-17T10:01:19.241Z to 2026-12-17T10:01:19.489Z, HTTP 200, SHA-256 161b7d85e9ea9928e363cb0635956707971149b3125abd6d9d3fa00a3a714c83
+Private snapshot SHA-256 (uncompressed): 64209b223a611049c553474d22ddb06aa6959d9911c07a5700287329c9b800d0
