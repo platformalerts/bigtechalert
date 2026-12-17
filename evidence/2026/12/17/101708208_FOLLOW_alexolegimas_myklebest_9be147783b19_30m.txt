@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 101708208_FOLLOW_alexolegimas_myklebest_9be147783b19.txt
+Original SHA-256: 0c4996e5e9472b02083ec7cac18037c70fa94f1acced1dd9ff8b75b9ad767a4d
+Change: FOLLOW @alexolegimas (ID 1761533439566639105) -> @myklebest (ID 232600187)
+Original observation (UTC): 2026-12-17T10:17:08.208Z
+Verified at (UTC): 2026-12-17T10:47:17.428Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T10:17:12.516Z
+Profile response SHA-256: ea1e1b5a68f09be483c7b3066bcb9de76b983744f8de3d536cc05de8ffc52d1c
+Latest visible post (UTC): 2026-12-12T01:23:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2185
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T10:47:16.103Z to 2026-12-17T10:47:16.619Z, HTTP 200, SHA-256 d73140a90631f35cb07ad4549c83833d262fae2f0efaba303c6bbf7313628f0b
+Page 2: 2026-12-17T10:47:16.623Z to 2026-12-17T10:47:17.178Z, HTTP 200, SHA-256 e80c99e20c03877453be0f0c482cae64560ee19b85c74032f6d7ae63427cab7d
+Page 3: 2026-12-17T10:47:17.184Z to 2026-12-17T10:47:17.428Z, HTTP 200, SHA-256 7c6a7220779fb6cf0a200791cf926b99413a1cf3692d610e84b1b7dce24e0a14
+Private snapshot SHA-256 (uncompressed): 7e28d327d238b673d7022bf262d6e0c542d666788b74879f5328386030efd0f0
