@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 195222070_UNFOLLOW_api_TwitterDevJP_a91db871b1b4
+Change: UNFOLLOW (inferred from account IDs)
+Source: @api (ID 6253282) https://x.com/api
+Target: @TwitterDevJP (ID 70915829) https://x.com/TwitterDevJP
+X account fields (JSON extract): {"id":"70915829","name":"Twitter Dev Japan","username":"TwitterDevJP"}
+Observed at (UTC): 2026-12-17T19:52:22.070Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 12
+GET https://api.twitter.com/2/users/6253282/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T19:18:22.092Z to 2026-12-16T19:18:22.307Z, HTTP 200, SHA-256 115a646789bd63de8cddaaeede1ff9259f1037c3f4e5633dba1fccb4e95ea1a5
+Private snapshot SHA-256 (uncompressed): 9bb67ffd03895c90a3648e3f22038178d2a6a1862a6c09efcd124d8235dc7b5e
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 10
+GET https://api.twitter.com/2/users/6253282/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T19:52:21.853Z to 2026-12-17T19:52:22.070Z, HTTP 200, SHA-256 5f2de3e132f0dc02a8c4ea6ec19c9c3af4675e7ff5fb208f4083f5d9afef75a4
+Private snapshot SHA-256 (uncompressed): afd4b792c5660acf9e08c617cedf703efdeec8c5d99f6993739a701738eda837
