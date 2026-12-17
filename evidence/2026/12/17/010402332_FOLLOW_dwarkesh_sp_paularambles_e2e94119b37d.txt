@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 010402332_FOLLOW_dwarkesh_sp_paularambles_e2e94119b37d
+Change: FOLLOW (inferred from account IDs)
+Source: @dwarkesh_sp (ID 1209960539390201864) https://x.com/dwarkesh_sp
+Target: @paularambles (ID 1137601775224012801) https://x.com/paularambles
+X account fields (JSON extract): {"id":"1137601775224012801","name":"“paula”","username":"paularambles"}
+Observed at (UTC): 2026-12-17T01:04:02.332Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1125
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T18:52:21.738Z to 2026-12-16T18:52:22.123Z, HTTP 200, SHA-256 44e2859eec48155f1ad9eaa1a87a4ce6fe230fdf40c8fe7848d854abf9bfd2bf
+Page 2: 2026-12-16T18:52:22.128Z to 2026-12-16T18:52:22.371Z, HTTP 200, SHA-256 d3b4a67d7ece45eabd42e6d7650f0e2b055a0955748125ca1e987a5741c5d404
+Private snapshot SHA-256 (uncompressed): acf91636bd52a1749ec632321f3d52684e892665ace2723185ace5102fa84b37
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1126
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T01:04:01.655Z to 2026-12-17T01:04:02.070Z, HTTP 200, SHA-256 06eafbb3c47d242f61ac513b8962913899c5b4a3f717de7068e738674bab7292
+Page 2: 2026-12-17T01:04:02.072Z to 2026-12-17T01:04:02.332Z, HTTP 200, SHA-256 d331eb9102a1c5c1b7b5714a609a8255275affbbaa7cc50c9796c61f7441567b
+Private snapshot SHA-256 (uncompressed): 021068d230cbdaf6f3e95a6d171311e47e234237e9aca535a48fcd195effcc78
