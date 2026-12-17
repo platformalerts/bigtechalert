@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200811486_UNFOLLOW_magnific_TwitterWomen_0c60843716c7.txt
+Original SHA-256: 934f3da5b58bac6c5b3a2cf61e8c2217e0a9144e8da31d03db0d4a1f863eafa0
+Change: UNFOLLOW @magnific (ID 586453534) -> @TwitterWomen (ID 2328002822)
+Original observation (UTC): 2026-12-17T20:08:11.486Z
+Verified at (UTC): 2026-12-17T20:38:14.728Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T20:08:12.054Z
+Profile response SHA-256: cea7e9e20b9c20f298039331ccdf11cd61726d609d79d83115a36c5b3f596d2b
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1209
+GET https://api.twitter.com/2/users/586453534/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T20:38:13.856Z to 2026-12-17T20:38:14.424Z, HTTP 200, SHA-256 8f83bb0eea66a2363357333756205a2e92fa66c21a907068f46a30eb394d24fa
+Page 2: 2026-12-17T20:38:14.426Z to 2026-12-17T20:38:14.728Z, HTTP 200, SHA-256 edd1d33cc343f84a9b580d646ac15c80cf1736a2cfd51dda4cd95005331bd543
+Private snapshot SHA-256 (uncompressed): 079a9a07810e270d85116fdb8d8d8ba8c829e4e5692d442bb2518146e43c6424
