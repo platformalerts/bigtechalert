@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 201413270_FOLLOW_alive__ComfyUI_81bf9fcefbe6.txt
+Original SHA-256: 8acb285368afe0db0d7b44db157b0bae1f64dd6494811810d871bd32f48edad2
+Change: FOLLOW @alive_ (ID 14470738) -> @ComfyUI (ID 1672990618526846976)
+Original observation (UTC): 2026-12-17T20:14:13.270Z
+Verified at (UTC): 2026-12-17T20:44:23.813Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T20:14:22.327Z
+Profile response SHA-256: 8339d49184821ff4586021da8c0872c9ebe3384882f70f3dae84e42551d7373d
+Latest visible post (UTC): 2026-12-17T19:40:55Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4528
+GET https://api.twitter.com/2/users/14470738/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T20:44:21.874Z to 2026-12-17T20:44:22.300Z, HTTP 200, SHA-256 227a9ea0fdc3e5913b811277ebe0a0e3fd3ba13ae2ef58cab0bf436df46237bd
+Page 2: 2026-12-17T20:44:22.303Z to 2026-12-17T20:44:22.758Z, HTTP 200, SHA-256 fe856692e182af607250d47a94cbe164249502171bb9ef147f7d17317eafa712
+Page 3: 2026-12-17T20:44:22.762Z to 2026-12-17T20:44:23.160Z, HTTP 200, SHA-256 272bc3a9f419326aa5f3cb27e0e851a75a6929460039ff0050a051bc295faf1e
+Page 4: 2026-12-17T20:44:23.163Z to 2026-12-17T20:44:23.520Z, HTTP 200, SHA-256 5b359bd471e5219d7841f57b09434cead36a1ea9f09c89a67ecee306df98ee2b
+Page 5: 2026-12-17T20:44:23.524Z to 2026-12-17T20:44:23.813Z, HTTP 200, SHA-256 b345de4f72116228c1b54d56a0b5c1a9c9dfc1d7127f99ae1cf99c7b871d4ece
+Private snapshot SHA-256 (uncompressed): 9a694c4d2b666cf41537e5317499291b212931b084e255436015654af7ac755b
