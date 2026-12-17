@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 141513809_FOLLOW_wordpress_mikemakes_stuff_19c7f9f87c03.txt
+Original SHA-256: 29be83618ea9286f1e026f4af2c62cef02793c2b379d1d0791a73b251ad2e7b9
+Change: FOLLOW @wordpress (ID 685513) -> @mikemakes_stuff (ID 3346610889)
+Original observation (UTC): 2026-12-17T14:15:13.809Z
+Verified at (UTC): 2026-12-17T14:45:21.178Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T14:15:21.467Z
+Profile response SHA-256: 5b48710bad818449c92158ab763362d26b403240e811799f01f19961ab450ed3
+Latest visible post (UTC): 2026-12-14T23:31:49Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 250
+GET https://api.twitter.com/2/users/685513/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T14:45:20.852Z to 2026-12-17T14:45:21.178Z, HTTP 200, SHA-256 ac381a9a7db3ab0d9d12f9a419bbab9d4f748af35296676dc68b5c710866d7a2
+Private snapshot SHA-256 (uncompressed): 979e9482616732f6fc0ad88e48361ffd6f4e15f1c3a5ff49f116f633f856577d
