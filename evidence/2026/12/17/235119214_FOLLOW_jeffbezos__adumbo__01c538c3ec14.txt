@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 235119214_FOLLOW_jeffbezos__adumbo__01c538c3ec14
+Change: FOLLOW (inferred from account IDs)
+Source: @jeffbezos (ID 15506669) https://x.com/jeffbezos
+Target: @_adumbo_ (ID 847209850765500416) https://x.com/_adumbo_
+X account fields (JSON extract): {"id":"847209850765500416","name":"Adam","username":"_adumbo_"}
+Observed at (UTC): 2026-12-17T23:51:19.214Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 647
+GET https://api.twitter.com/2/users/15506669/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T12:12:27.184Z to 2026-12-17T12:12:27.586Z, HTTP 200, SHA-256 2525e9db9303ce82582a669443d704e1b86edb349ba154b38a280e49546de305
+Private snapshot SHA-256 (uncompressed): a0d60c78ca89c7118e3e38299e72511aaa6552f6833a524a6a808f09deca1405
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 648
+GET https://api.twitter.com/2/users/15506669/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T23:51:18.894Z to 2026-12-17T23:51:19.214Z, HTTP 200, SHA-256 b4834876c60cafe19371cd79fea89098c44395a80c3d7216c127c1e5604f2eb3
+Private snapshot SHA-256 (uncompressed): 6662fead6f9ec535a7d99503fee170f56cf7b7a372a7eb14affb5bf2758ef03b
