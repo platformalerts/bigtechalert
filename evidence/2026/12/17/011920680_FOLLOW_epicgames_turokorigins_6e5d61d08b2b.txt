@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 011920680_FOLLOW_epicgames_turokorigins_6e5d61d08b2b
+Change: FOLLOW (inferred from account IDs)
+Source: @epicgames (ID 121258930) https://x.com/epicgames
+Target: @turokorigins (ID 1849154745409449984) https://x.com/turokorigins
+X account fields (JSON extract): {"id":"1849154745409449984","name":"Turok: Origins","username":"turokorigins"}
+Observed at (UTC): 2026-12-17T01:19:20.680Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 537
+GET https://api.twitter.com/2/users/121258930/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T19:40:22.728Z to 2026-12-16T19:40:23.081Z, HTTP 200, SHA-256 a1707270583331cd487e0dc8a7877d104e98e8668b2b99a0db156249a3e0fcaf
+Private snapshot SHA-256 (uncompressed): a211811039d3cfd6f0f1e14d4f5b2c2db3ca8846b6de05ec630bd853af5180e1
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 538
+GET https://api.twitter.com/2/users/121258930/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T01:19:20.385Z to 2026-12-17T01:19:20.680Z, HTTP 200, SHA-256 e929cb753f3eb4c7711b04958aac8e5c2f774a8120592643cfdc1d75571b5d1f
+Private snapshot SHA-256 (uncompressed): 2b903a607fd9a2fcad176571e3440000e243784d1856dc8f6dc3adcb4f70ea08
