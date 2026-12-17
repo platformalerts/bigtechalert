@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 101708208_FOLLOW_alexolegimas_myklebest_9be147783b19
+Change: FOLLOW (inferred from account IDs)
+Source: @alexolegimas (ID 1761533439566639105) https://x.com/alexolegimas
+Target: @myklebest (ID 232600187) https://x.com/myklebest
+X account fields (JSON extract): {"id":"232600187","name":"Michael Best","username":"myklebest"}
+Observed at (UTC): 2026-12-17T10:17:08.208Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2184
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T21:58:11.249Z to 2026-12-16T21:58:11.676Z, HTTP 200, SHA-256 3df6aa13407dc1c57a415a123bced1e9ffeec5f05ce1b78b66b5565371bb1c17
+Page 2: 2026-12-16T21:58:11.682Z to 2026-12-16T21:58:12.067Z, HTTP 200, SHA-256 80a9eda5a2b4ca1924144be09560979949475e2b0e9ec2834ae7514c41b624fc
+Page 3: 2026-12-16T21:58:12.074Z to 2026-12-16T21:58:12.325Z, HTTP 200, SHA-256 c1698aac144d25cea38855e8b93a7689d94cd92f1d97c6b2ffff16fbe8f592f5
+Private snapshot SHA-256 (uncompressed): df369f5ee73a9c7101cebca9db9deb168369a19dae4df6372c999cdcd1ea40a9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2185
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T10:17:07.126Z to 2026-12-17T10:17:07.534Z, HTTP 200, SHA-256 d73140a90631f35cb07ad4549c83833d262fae2f0efaba303c6bbf7313628f0b
+Page 2: 2026-12-17T10:17:07.538Z to 2026-12-17T10:17:07.944Z, HTTP 200, SHA-256 e80c99e20c03877453be0f0c482cae64560ee19b85c74032f6d7ae63427cab7d
+Page 3: 2026-12-17T10:17:07.948Z to 2026-12-17T10:17:08.208Z, HTTP 200, SHA-256 7c6a7220779fb6cf0a200791cf926b99413a1cf3692d610e84b1b7dce24e0a14
+Private snapshot SHA-256 (uncompressed): 65954c0344629d82f7f626c98ae6f34d33a7f00f08e7bb66afa49275c31c9dc6
