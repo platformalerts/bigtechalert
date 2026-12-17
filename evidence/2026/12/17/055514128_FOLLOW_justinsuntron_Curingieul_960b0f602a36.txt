@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 055514128_FOLLOW_justinsuntron_Curingieul_960b0f602a36
+Change: FOLLOW (inferred from account IDs)
+Source: @justinsuntron (ID 902839045356744704) https://x.com/justinsuntron
+Target: @Curingieul (ID 2086344132163989504) https://x.com/Curingieul
+X account fields (JSON extract): {"id":"2086344132163989504","name":"Curing","username":"Curingieul"}
+Observed at (UTC): 2026-12-17T05:55:14.128Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3995
+GET https://api.twitter.com/2/users/902839045356744704/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T04:14:38.008Z to 2026-12-17T04:14:38.443Z, HTTP 200, SHA-256 4fa3283659147220842ae0568e8f3ac5a692e254ec06380ebf586ba1e371dfa4
+Page 2: 2026-12-17T04:14:38.449Z to 2026-12-17T04:14:38.902Z, HTTP 200, SHA-256 2313f36b3300acaa4e427186b363bdcd120f5d24ba344879fd234300a4ba20f6
+Page 3: 2026-12-17T04:14:38.914Z to 2026-12-17T04:14:39.316Z, HTTP 200, SHA-256 715a161a0df058feda6dd3cef0507c29597d5c87c11518a03806b90565b9cfac
+Page 4: 2026-12-17T04:14:39.326Z to 2026-12-17T04:14:39.744Z, HTTP 200, SHA-256 ee5fce54a976d1903340d38dc72d625a8af5ab9d427354e1dd642c4d25d80a1f
+Private snapshot SHA-256 (uncompressed): 69ac256a5598260d94c2493e79dd31d63f09344cb24c2cb78be8d4be0f44e2f5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3996
+GET https://api.twitter.com/2/users/902839045356744704/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T05:55:12.419Z to 2026-12-17T05:55:12.843Z, HTTP 200, SHA-256 5bacd878572c4359a002ca4bc311c179092e555ab0f75e68ed23a7a1cd819e59
+Page 2: 2026-12-17T05:55:12.850Z to 2026-12-17T05:55:13.211Z, HTTP 200, SHA-256 216f7ae53464b9a9bc294437ecc82f96aaf2817e856c039718c0a6d263bd21ec
+Page 3: 2026-12-17T05:55:13.217Z to 2026-12-17T05:55:13.606Z, HTTP 200, SHA-256 ceffa67c49eea7db5f42a17ed3b46d4aea044a3c514b046ae9fd09f86fd6049f
+Page 4: 2026-12-17T05:55:13.610Z to 2026-12-17T05:55:14.128Z, HTTP 200, SHA-256 94f69467a59547550475855ffb375a1fe4ad2af74aaa3fa4cb7f55d2c1c35fb9
+Private snapshot SHA-256 (uncompressed): 223e6f9ae1e33f20f4e6a9f181c7dd66f0dac78492cf2d671972f3e416639da0
