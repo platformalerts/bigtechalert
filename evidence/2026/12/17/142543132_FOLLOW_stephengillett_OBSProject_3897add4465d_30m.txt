@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 142543132_FOLLOW_stephengillett_OBSProject_3897add4465d.txt
+Original SHA-256: 665cd6a1bd90746bad10a76601ed9ecb52aaeffe946c3760895f1f9545340262
+Change: FOLLOW @stephengillett (ID 16847211) -> @OBSProject (ID 794683735)
+Original observation (UTC): 2026-12-17T14:25:43.132Z
+Verified at (UTC): 2026-12-17T14:55:44.346Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T14:25:47.355Z
+Profile response SHA-256: ffadae83fa87de32baf3b0eabc33804fa5d759758980749c57812f28e6984844
+Latest visible post (UTC): 2026-12-16T19:30:33Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 946
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T14:55:43.847Z to 2026-12-17T14:55:44.346Z, HTTP 200, SHA-256 d63d5981f38812b6e8339a37977e9f0ae8345ac79a49983b3fcab9fd42146d8d
+Private snapshot SHA-256 (uncompressed): 017034f1f55c08dfd524844d3befa2744af7ca2cb415ac487dda976bd0c4628e
