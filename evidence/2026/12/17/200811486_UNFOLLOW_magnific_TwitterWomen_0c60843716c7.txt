@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 200811486_UNFOLLOW_magnific_TwitterWomen_0c60843716c7
+Change: UNFOLLOW (inferred from account IDs)
+Source: @magnific (ID 586453534) https://x.com/magnific
+Target: @TwitterWomen (ID 2328002822) https://x.com/TwitterWomen
+X account fields (JSON extract): {"id":"2328002822","name":"Twitter Women","username":"TwitterWomen"}
+Observed at (UTC): 2026-12-17T20:08:11.486Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1210
+GET https://api.twitter.com/2/users/586453534/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T03:44:22.042Z to 2026-12-17T03:44:22.510Z, HTTP 200, SHA-256 73cf2e51a656116ce3d95c0dc14e40881d3e8f940f391598715f006dbaa4473b
+Page 2: 2026-12-17T03:44:22.516Z to 2026-12-17T03:44:22.791Z, HTTP 200, SHA-256 784560a4584000b77ecf82dc42a39a0a62dcbfacee8a8d2f46b5511d2c071014
+Private snapshot SHA-256 (uncompressed): 939cd857e8337869db2675e10e506bb1c748a44d4045935b8abf9ae2ee9ed587
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1209
+GET https://api.twitter.com/2/users/586453534/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T20:08:10.666Z to 2026-12-17T20:08:11.096Z, HTTP 200, SHA-256 8f83bb0eea66a2363357333756205a2e92fa66c21a907068f46a30eb394d24fa
+Page 2: 2026-12-17T20:08:11.099Z to 2026-12-17T20:08:11.486Z, HTTP 200, SHA-256 edd1d33cc343f84a9b580d646ac15c80cf1736a2cfd51dda4cd95005331bd543
+Private snapshot SHA-256 (uncompressed): ce922f9eeaab41b5b5243a75fb117539ca099591731a59560abb812ecab41af1
