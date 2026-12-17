@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 053442802_UNFOLLOW_mer__edith_catcontentonly_600436a9d288.txt
+Original SHA-256: 01a543a115feb429ab8d08dc838d4a2c566fa1d5e3d824ee58cf7a00052e1544
+Change: UNFOLLOW @mer__edith (ID 2492917412) -> @catcontentonly (ID 2711820163)
+Original observation (UTC): 2026-12-17T05:34:42.802Z
+Verified at (UTC): 2026-12-17T06:04:51.177Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-17T05:34:48.235Z
+Profile response SHA-256: df21b9c5cf8c10c3b17d572609e1a9f971452ccc5d146cf3e8fe0a546a3a1ab5
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4322
+GET https://api.twitter.com/2/users/2492917412/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T06:04:48.837Z to 2026-12-17T06:04:49.501Z, HTTP 200, SHA-256 7ed2a17157ee2d5ec501b1bf229c284ecd3d9efefda10ff89857e01232fbee1f
+Page 2: 2026-12-17T06:04:49.504Z to 2026-12-17T06:04:50.048Z, HTTP 200, SHA-256 dbc17014c34ea8745bdf8a789a0f12d97f59b52aabbfbc6e4941805d339146d1
+Page 3: 2026-12-17T06:04:50.053Z to 2026-12-17T06:04:50.484Z, HTTP 200, SHA-256 3ca29890426a0cae17d3ce824526f980ccd71fae87f7eaa35cd5048975e8910b
+Page 4: 2026-12-17T06:04:50.489Z to 2026-12-17T06:04:50.880Z, HTTP 200, SHA-256 84cd50f5c67d6aff36d40b093312cb00a778b6627be1d18750267dfe6d4acffa
+Page 5: 2026-12-17T06:04:50.884Z to 2026-12-17T06:04:51.177Z, HTTP 200, SHA-256 1e5f7f0ef69697f3ca39582237c58379549bb4e4cafe958cd237eee577245fc6
+Private snapshot SHA-256 (uncompressed): e2db53d2fd1932ee5d3ab4986f777a71a20c14710917fd17d2be48e8941055e0
