@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 191611686_FOLLOW_vitalikbuterin_asanso_61a6781e6cc8
+Change: FOLLOW (inferred from account IDs)
+Source: @vitalikbuterin (ID 295218901) https://x.com/vitalikbuterin
+Target: @asanso (ID 23515941) https://x.com/asanso
+X account fields (JSON extract): {"id":"23515941","name":"asanso","username":"asanso"}
+Observed at (UTC): 2026-12-17T19:16:11.686Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 553
+GET https://api.twitter.com/2/users/295218901/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T13:51:16.578Z to 2026-12-17T13:51:17.044Z, HTTP 200, SHA-256 fadb08f994373fb97924b8c484cd2db5d2871439704a697c8531e1338a2308b7
+Private snapshot SHA-256 (uncompressed): 99d83f29590e707413ac290e41d692b3fa37fc34cf727792cd78bb8113417676
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 554
+GET https://api.twitter.com/2/users/295218901/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T19:16:11.325Z to 2026-12-17T19:16:11.686Z, HTTP 200, SHA-256 f5837e53ec4fd2ad232bddca4b7b69566990186c8fd4d0610be4fe0a68338566
+Private snapshot SHA-256 (uncompressed): 04cb0795728b24333718f34b1344acd390bc3381b22fa0141cf83e029abf13ee
