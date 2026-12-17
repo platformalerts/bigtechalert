@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 125326807_UNFOLLOW_zoom_kbui25_e3909202e887
+Change: UNFOLLOW (inferred from account IDs)
+Source: @zoom (ID 522701657) https://x.com/zoom
+Target: @kbui25 (ID 1848379944) https://x.com/kbui25
+X account fields (JSON extract): {"id":"1848379944","name":"Kathy Bui","username":"kbui25"}
+Observed at (UTC): 2026-12-17T12:53:26.807Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1786
+GET https://api.twitter.com/2/users/522701657/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T03:56:16.200Z to 2026-12-16T03:56:16.629Z, HTTP 200, SHA-256 d95319a13c6a07c36a519dbde08baeda414bddec7413a1336c5a4d5cd2b4bacc
+Page 2: 2026-12-16T03:56:16.631Z to 2026-12-16T03:56:16.989Z, HTTP 200, SHA-256 ee2469221662faa80049f4980a64feafd47ed2422f9fd18ba36479b17c8a4658
+Private snapshot SHA-256 (uncompressed): 8e81801df899412cc3d255c6daaad47014bbeb17e7dfbea7d9f4faafa4efa933
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1785
+GET https://api.twitter.com/2/users/522701657/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T12:53:25.812Z to 2026-12-17T12:53:26.306Z, HTTP 200, SHA-256 0ef0a869c39e0aec7da776ccea230ba3280fceed665773baa9b12771bab3c529
+Page 2: 2026-12-17T12:53:26.308Z to 2026-12-17T12:53:26.807Z, HTTP 200, SHA-256 c3f1622bfc450ac3b75cf28a36e2fac6f3279fae059c95f1d146c2266558c2c5
+Private snapshot SHA-256 (uncompressed): efda0d690349f19890eb6448cd639f7ee71d2361347b55364f3857327eeab88b
