@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 140730288_FOLLOW_mer__edith_halcyene_61490b77c01b.txt
+Original SHA-256: 17e7c512b34f539ba7c9ea33ff34ca9e563e506fd627b846d3446eb7444a9ea2
+Change: FOLLOW @mer__edith (ID 2492917412) -> @halcyene (ID 1088382559107665920)
+Original observation (UTC): 2026-12-17T14:07:30.288Z
+Verified at (UTC): 2026-12-17T14:37:35.149Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-17T14:07:39.060Z
+Profile response SHA-256: 2ab1add2be9da5e70719ff0eba98b38d2d8cee484cfddb3a058eef6bffedf260
+Latest visible post (UTC): 2025-01-13T18:53:03Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4323
+GET https://api.twitter.com/2/users/2492917412/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T14:37:32.846Z to 2026-12-17T14:37:33.292Z, HTTP 200, SHA-256 680a59e6e2bad02aaf758f9b277948db9a9278764eb58f7de18807ef6eb45452
+Page 2: 2026-12-17T14:37:33.296Z to 2026-12-17T14:37:33.916Z, HTTP 200, SHA-256 885ad0c5cbfbeb311d28bb224a7937018956ad7babc1f19015bc9644e1f2f467
+Page 3: 2026-12-17T14:37:33.918Z to 2026-12-17T14:37:34.377Z, HTTP 200, SHA-256 81ffcbadf4c5108178a3ca5847c41950cb3a4c91e219c040c503f92fc1194452
+Page 4: 2026-12-17T14:37:34.380Z to 2026-12-17T14:37:34.818Z, HTTP 200, SHA-256 d5581b122c9292c2bf8e9c6aebfbe77e96209a7bb56b2afb17e5bb008313a730
+Page 5: 2026-12-17T14:37:34.823Z to 2026-12-17T14:37:35.149Z, HTTP 200, SHA-256 f32e5392a6f159db5f6508e20f40c1cee1c1c3a99c4736239d6bd454814ac4c3
+Private snapshot SHA-256 (uncompressed): a2e337f083c1ae0417e329ba664f980a1f18f2df49a61965d81234a3b2813d98
