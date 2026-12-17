@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 192209593_UNFOLLOW_lindayax_TwitterFood_45b1a9fa0f49.txt
+Original SHA-256: 806e0202ec95c48029339ef548b6b246fc83501931c61378a2d7d9eff40fb203
+Change: UNFOLLOW @lindayax (ID 548263294) -> @TwitterFood (ID 3015271772)
+Original observation (UTC): 2026-12-17T19:22:09.593Z
+Verified at (UTC): 2026-12-17T19:52:15.640Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T19:22:20.880Z
+Profile response SHA-256: 28131ca55afb0ed74082a403d4d5df3853b058c3431c64ab99a779d992072e1f
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1667
+GET https://api.twitter.com/2/users/548263294/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T19:52:14.862Z to 2026-12-17T19:52:15.266Z, HTTP 200, SHA-256 b904809846bc58d8c9b34087bb97d96755e6876ebd573dc133c17e0d7e58147b
+Page 2: 2026-12-17T19:52:15.269Z to 2026-12-17T19:52:15.640Z, HTTP 200, SHA-256 c7e144f4690500a04f7ee25c4cb648212eef48d73adea29359d13a3a464f6b0e
+Private snapshot SHA-256 (uncompressed): 07bc3536713c9967678091754f6632b0daab6255f9f16dc21f6fa5747effb6cd
