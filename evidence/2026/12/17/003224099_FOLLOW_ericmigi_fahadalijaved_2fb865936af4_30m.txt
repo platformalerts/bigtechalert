@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 003224099_FOLLOW_ericmigi_fahadalijaved_2fb865936af4.txt
+Original SHA-256: efa235d20cda901fe40dc142bd434bb75d496092dfcf907d330a3ffca9992900
+Change: FOLLOW @ericmigi (ID 12286362) -> @fahadalijaved (ID 907983738986000384)
+Original observation (UTC): 2026-12-17T00:32:24.099Z
+Verified at (UTC): 2026-12-17T01:02:31.844Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T00:32:32.276Z
+Profile response SHA-256: 953140a6d2e04c001a69463c0aa24fbf66f9422b6d8777ea727f022e54b8a555
+Latest visible post (UTC): 2026-12-16T14:13:16Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1629
+GET https://api.twitter.com/2/users/12286362/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T01:02:30.862Z to 2026-12-17T01:02:31.497Z, HTTP 200, SHA-256 feccbe9f96da3f4e71c92a7795e06ea69409a760d15a07d027fbde77d92a0403
+Page 2: 2026-12-17T01:02:31.500Z to 2026-12-17T01:02:31.844Z, HTTP 200, SHA-256 14a861954898db7b7a547c9da417fa7bc215f8efc3374abe3d4ad52c2b131ee8
+Private snapshot SHA-256 (uncompressed): d819212d78d7973aa48c37f4014754a51b6760e6c4c4df0c641afc774d771178
