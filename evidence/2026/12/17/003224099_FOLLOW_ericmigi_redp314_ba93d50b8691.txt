@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 003224099_FOLLOW_ericmigi_redp314_ba93d50b8691
+Change: FOLLOW (inferred from account IDs)
+Source: @ericmigi (ID 12286362) https://x.com/ericmigi
+Target: @redp314 (ID 3291016846) https://x.com/redp314
+X account fields (JSON extract): {"id":"3291016846","name":"Paolo Rosson","username":"redp314"}
+Observed at (UTC): 2026-12-17T00:32:24.099Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1627
+GET https://api.twitter.com/2/users/12286362/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T10:40:12.247Z to 2026-12-16T10:40:12.638Z, HTTP 200, SHA-256 13d611c58e2a457b688dfb8e203c2634c23f1e21c317267572d1720cfa26d254
+Page 2: 2026-12-16T10:40:12.644Z to 2026-12-16T10:40:13.013Z, HTTP 200, SHA-256 310817280bbbfff38574efd85b6b4933a706d204601f687326233174caecd50f
+Private snapshot SHA-256 (uncompressed): 0398c85bf450a1382c077828ea813bb882ef9da90cd13e8a2b8da1d895fb993f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1629
+GET https://api.twitter.com/2/users/12286362/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T00:32:23.403Z to 2026-12-17T00:32:23.798Z, HTTP 200, SHA-256 feccbe9f96da3f4e71c92a7795e06ea69409a760d15a07d027fbde77d92a0403
+Page 2: 2026-12-17T00:32:23.800Z to 2026-12-17T00:32:24.099Z, HTTP 200, SHA-256 14a861954898db7b7a547c9da417fa7bc215f8efc3374abe3d4ad52c2b131ee8
+Private snapshot SHA-256 (uncompressed): 7991b863493b5e8f1835802031a7adf349c60e502b0790b689a422f620ff34c9
