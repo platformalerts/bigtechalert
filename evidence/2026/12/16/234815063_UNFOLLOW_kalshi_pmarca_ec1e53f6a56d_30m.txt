@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234815063_UNFOLLOW_kalshi_pmarca_ec1e53f6a56d.txt
+Original SHA-256: 150ff9e3f267bc36cdb91c528a1358651cc053f94f7abe7d30d5ab586a3850d6
+Change: UNFOLLOW @kalshi (ID 1071484733543079936) -> @pmarca (ID 5943622)
+Original observation (UTC): 2026-12-16T23:48:15.063Z
+Verified at (UTC): 2026-12-17T00:18:19.949Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T23:48:18.734Z
+Profile response SHA-256: a7aa3b755a28a223827d0e232953432204467fae2344ebc75e81eb9d8fd2405b
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1974
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T00:18:19.125Z to 2026-12-17T00:18:19.551Z, HTTP 200, SHA-256 bc69dababc02cd72c0834ecf1487122a7d39d2931fa28218959c6015b4cf4fa8
+Page 2: 2026-12-17T00:18:19.558Z to 2026-12-17T00:18:19.949Z, HTTP 200, SHA-256 44f23b52e38d902aa53b3ebdc03476804459d55884cba726e6641e8961c74d6e
+Private snapshot SHA-256 (uncompressed): 75be8c66aa9b447fd4aece6cf4d85968d15d30b9f5075b40429f39ebbaae7b8c
