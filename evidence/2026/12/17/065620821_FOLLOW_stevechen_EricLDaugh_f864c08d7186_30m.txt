@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 065620821_FOLLOW_stevechen_EricLDaugh_f864c08d7186.txt
+Original SHA-256: cacd819551f37ce86cf054f8e9e42636988f50ac638b6c944556a92a59fa6c37
+Change: FOLLOW @stevechen (ID 4458791) -> @EricLDaugh (ID 763094579491008512)
+Original observation (UTC): 2026-12-17T06:56:20.821Z
+Verified at (UTC): 2026-12-17T07:26:27.491Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T06:56:26.063Z
+Profile response SHA-256: 2ad26483266db2ad06640eff31827f912a3a3d279debdffa5f9350c2a54d7dec
+Latest visible post (UTC): 2026-12-17T01:19:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1589
+GET https://api.twitter.com/2/users/4458791/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T07:26:26.857Z to 2026-12-17T07:26:27.214Z, HTTP 200, SHA-256 e66b6a7137afa4cccedaadf97a90a0b495e9bfd83153cf7c228ab28bc2d5698e
+Page 2: 2026-12-17T07:26:27.218Z to 2026-12-17T07:26:27.491Z, HTTP 200, SHA-256 114362ca734533f99a7612c2ba8c884a33f1d7ca46fbcc9162899bc03cdadc8b
+Private snapshot SHA-256 (uncompressed): 56059e6247b42a44562a897d192138cddc560080ee70d002983330f4994b302d
