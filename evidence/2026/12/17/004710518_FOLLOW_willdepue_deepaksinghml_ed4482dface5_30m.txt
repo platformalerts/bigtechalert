@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004710518_FOLLOW_willdepue_deepaksinghml_ed4482dface5.txt
+Original SHA-256: 7543341697eeee18473f7f25b9f7e5cf47c5c7fd60602f6e7edf8717674a1d9f
+Change: FOLLOW @willdepue (ID 998575387067142144) -> @deepaksinghml (ID 2114244219045036032)
+Original observation (UTC): 2026-12-17T00:47:10.518Z
+Verified at (UTC): 2026-12-17T01:17:15.289Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T00:47:11.979Z
+Profile response SHA-256: 27651a68f3fc75e8c73d0f860be736dd9c9d36995c5179630b283d3fa2ca7242
+Latest visible post (UTC): 2026-12-16T18:05:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2870
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T01:17:13.857Z to 2026-12-17T01:17:14.394Z, HTTP 200, SHA-256 421cb1f4066e3d81cde90ac61138446b767b0b474de1ea1fe277466091a00ed9
+Page 2: 2026-12-17T01:17:14.397Z to 2026-12-17T01:17:14.768Z, HTTP 200, SHA-256 db45c20224eade9cd499455ea1451a5a661ca088600c5bde70d142a45d948328
+Page 3: 2026-12-17T01:17:14.777Z to 2026-12-17T01:17:15.289Z, HTTP 200, SHA-256 68d4b2b1d89aca41813fa8a3d6ce611129ad2d9fdd4704524527dfe0261e7130
+Private snapshot SHA-256 (uncompressed): 6643098a4bb17114eddb97850c0da04d890834aa6835d3828d4c619183e858d4
