@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 021711197_UNFOLLOW_wordpress_mikestottwp_7977de288bdd
+Change: UNFOLLOW (inferred from account IDs)
+Source: @wordpress (ID 685513) https://x.com/wordpress
+Target: @mikestottwp (ID 3346610889) https://x.com/mikestottwp
+X account fields (JSON extract): {"id":"3346610889","name":"Mike Stott","username":"mikestottwp"}
+Observed at (UTC): 2026-12-17T02:17:11.197Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 250
+GET https://api.twitter.com/2/users/685513/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T11:31:07.363Z to 2026-12-16T11:31:07.635Z, HTTP 200, SHA-256 094742ed3e3a57f91dd221007e8bc696961ac580bc676367d9956401156399fb
+Private snapshot SHA-256 (uncompressed): 2d9bb03e09db592f35e2d4c73a531d01a33a8dc735fc28e105262667ceb638b6
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 249
+GET https://api.twitter.com/2/users/685513/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T02:17:10.928Z to 2026-12-17T02:17:11.197Z, HTTP 200, SHA-256 3ba53e52ca116dedca9e7f0f59b881b859a9908dc1cc46342ce9938a0c7d34ae
+Private snapshot SHA-256 (uncompressed): 2f19068a53c2a429085854725db2b929a642d66b1de4c5ef962610f4c07ff40e
