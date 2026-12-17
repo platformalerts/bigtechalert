@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 140730288_FOLLOW_mer__edith_halcyene_61490b77c01b
+Change: FOLLOW (inferred from account IDs)
+Source: @mer__edith (ID 2492917412) https://x.com/mer__edith
+Target: @halcyene (ID 1088382559107665920) https://x.com/halcyene
+X account fields (JSON extract): {"id":"1088382559107665920","name":"Matt Davies","username":"halcyene"}
+Observed at (UTC): 2026-12-17T14:07:30.288Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4322
+GET https://api.twitter.com/2/users/2492917412/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T10:27:07.083Z to 2026-12-17T10:27:07.473Z, HTTP 200, SHA-256 7ed2a17157ee2d5ec501b1bf229c284ecd3d9efefda10ff89857e01232fbee1f
+Page 2: 2026-12-17T10:27:07.477Z to 2026-12-17T10:27:07.829Z, HTTP 200, SHA-256 dbc17014c34ea8745bdf8a789a0f12d97f59b52aabbfbc6e4941805d339146d1
+Page 3: 2026-12-17T10:27:07.832Z to 2026-12-17T10:27:08.232Z, HTTP 200, SHA-256 3ca29890426a0cae17d3ce824526f980ccd71fae87f7eaa35cd5048975e8910b
+Page 4: 2026-12-17T10:27:08.239Z to 2026-12-17T10:27:08.626Z, HTTP 200, SHA-256 84cd50f5c67d6aff36d40b093312cb00a778b6627be1d18750267dfe6d4acffa
+Page 5: 2026-12-17T10:27:08.629Z to 2026-12-17T10:27:08.957Z, HTTP 200, SHA-256 1e5f7f0ef69697f3ca39582237c58379549bb4e4cafe958cd237eee577245fc6
+Private snapshot SHA-256 (uncompressed): e0edafed9b349754950696d87cc12524295569f4ef2a89678e736df2287bb329
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4323
+GET https://api.twitter.com/2/users/2492917412/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T14:07:28.050Z to 2026-12-17T14:07:28.439Z, HTTP 200, SHA-256 680a59e6e2bad02aaf758f9b277948db9a9278764eb58f7de18807ef6eb45452
+Page 2: 2026-12-17T14:07:28.447Z to 2026-12-17T14:07:28.889Z, HTTP 200, SHA-256 885ad0c5cbfbeb311d28bb224a7937018956ad7babc1f19015bc9644e1f2f467
+Page 3: 2026-12-17T14:07:28.891Z to 2026-12-17T14:07:29.450Z, HTTP 200, SHA-256 81ffcbadf4c5108178a3ca5847c41950cb3a4c91e219c040c503f92fc1194452
+Page 4: 2026-12-17T14:07:29.455Z to 2026-12-17T14:07:30.003Z, HTTP 200, SHA-256 d5581b122c9292c2bf8e9c6aebfbe77e96209a7bb56b2afb17e5bb008313a730
+Page 5: 2026-12-17T14:07:30.006Z to 2026-12-17T14:07:30.288Z, HTTP 200, SHA-256 f32e5392a6f159db5f6508e20f40c1cee1c1c3a99c4736239d6bd454814ac4c3
+Private snapshot SHA-256 (uncompressed): 433fdf7c8f4e3462c179f18757d928d997f5ea48caa1605665981cfa95b37bf6
