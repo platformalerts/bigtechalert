@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 133111308_FOLLOW_mcuban_This_AnthonyG_68e1bd01db39
+Change: FOLLOW (inferred from account IDs)
+Source: @mcuban (ID 16228398) https://x.com/mcuban
+Target: @This_AnthonyG (ID 45849828) https://x.com/This_AnthonyG
+X account fields (JSON extract): {"id":"45849828","name":"Anthony Goonetilleke","username":"This_AnthonyG"}
+Observed at (UTC): 2026-12-17T13:31:11.308Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1807
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T19:34:28.985Z to 2026-12-16T19:34:29.383Z, HTTP 200, SHA-256 ebc799eff09fd98dda4636bdff28ab93394b80f30341793c02c43b5ff5468c21
+Page 2: 2026-12-16T19:34:29.387Z to 2026-12-16T19:34:29.842Z, HTTP 200, SHA-256 0d0214bbf7062c9769f9a63c0ba901294b6f539a3e540784caccee6c7d3b967e
+Private snapshot SHA-256 (uncompressed): 952c3c6fd77fc1c0ee31d2f4eabe541e601e45adea68cb2b64cc15ac2d3145be
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1808
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T13:31:10.528Z to 2026-12-17T13:31:10.970Z, HTTP 200, SHA-256 e5579da9810acfe4e487472f00c33f89ccdddb3eb6230512070c5f4bc3977350
+Page 2: 2026-12-17T13:31:10.975Z to 2026-12-17T13:31:11.308Z, HTTP 200, SHA-256 e6c5dd43461a1c4382ee66e0570b0c9426a35709a2b6edc75c36e189a8653952
+Private snapshot SHA-256 (uncompressed): 5c09c44a0bb3164047fd524ed79d1ba3478a92a66cdb281d829950865f7d7266
