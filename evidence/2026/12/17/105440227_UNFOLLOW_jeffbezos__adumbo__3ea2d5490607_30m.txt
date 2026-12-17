@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 105440227_UNFOLLOW_jeffbezos__adumbo__3ea2d5490607.txt
+Original SHA-256: b2a6c28794b953b1743b9a7b82ab7814db809090e96090678ff59515db9aeb92
+Change: UNFOLLOW @jeffbezos (ID 15506669) -> @_adumbo_ (ID 847209850765500416)
+Original observation (UTC): 2026-12-17T10:54:40.227Z
+Verified at (UTC): 2026-12-17T11:24:44.211Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T10:54:43.168Z
+Profile response SHA-256: c8ccd777b3ac415dd082255f0bdf2bfa53d0477e800761aad0ff0642926f7afd
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 647
+GET https://api.twitter.com/2/users/15506669/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T11:24:43.853Z to 2026-12-17T11:24:44.211Z, HTTP 200, SHA-256 2525e9db9303ce82582a669443d704e1b86edb349ba154b38a280e49546de305
+Private snapshot SHA-256 (uncompressed): a9a7b62380f1186c7f08c4569d06ec7f88871196db4b383998f1571af1141595
