@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 180321118_FOLLOW_emiliemc_homeownerguy_d50f8fc34838.txt
+Original SHA-256: 44e3054729d41694b251ed31bd277d9da674918ad4c93a5dbf1950ff0bb5ae96
+Change: FOLLOW @emiliemc (ID 21978309) -> @homeownerguy (ID 2133220467213230080)
+Original observation (UTC): 2026-12-17T18:03:21.118Z
+Verified at (UTC): 2026-12-17T18:33:25.088Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T18:03:27.570Z
+Profile response SHA-256: a8c022ff72db5a766723e70abb4fcae3850cd0f82526bd938cff135ba3826661
+Latest visible post (UTC): 2026-12-17T18:01:11Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 7258
+GET https://api.twitter.com/2/users/21978309/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-17T18:33:21.845Z to 2026-12-17T18:33:22.287Z, HTTP 200, SHA-256 a62cc15366824fc2d99f88b6507489b684b36801f216018820e5130430a3fda4
+Page 2: 2026-12-17T18:33:22.290Z to 2026-12-17T18:33:22.660Z, HTTP 200, SHA-256 3b15d3db0f5a98b0d5c1c0bb6e4ea7f2ec75e2d9bfedaf17749b960c4ac4d92b
+Page 3: 2026-12-17T18:33:22.668Z to 2026-12-17T18:33:23.043Z, HTTP 200, SHA-256 db390d9e061f8c6b19926d90c11d16a7f7ec94755c31b371d34762bb85f98f46
+Page 4: 2026-12-17T18:33:23.052Z to 2026-12-17T18:33:23.470Z, HTTP 200, SHA-256 ca4eacbac5383600b7d11952c6b382cd4ae2fe9e5d2c3c1fe642bc6f58a371c2
+Page 5: 2026-12-17T18:33:23.478Z to 2026-12-17T18:33:23.939Z, HTTP 200, SHA-256 327c3c56b97dab0cac907c1d24e2407e9244c6a6e374f125d34acf7d30270c81
+Page 6: 2026-12-17T18:33:23.945Z to 2026-12-17T18:33:24.339Z, HTTP 200, SHA-256 e107c89e110d6b72ba39a75852d1a12db415f237ee8349721d2f7ac5010154b1
+Page 7: 2026-12-17T18:33:24.343Z to 2026-12-17T18:33:24.796Z, HTTP 200, SHA-256 b7f02349a4d89cf0d4401464729a47f35f04a49873460f63412aca3eed99b9b4
+Page 8: 2026-12-17T18:33:24.797Z to 2026-12-17T18:33:25.088Z, HTTP 200, SHA-256 d52f00485c941ba854b53d35832f2b8b9f443e52c991419697804c27be18fd8b
+Private snapshot SHA-256 (uncompressed): d796d16a773b9d9e0071adff06e71aaa1f5eda512d2f2688511eaccba71c699d
