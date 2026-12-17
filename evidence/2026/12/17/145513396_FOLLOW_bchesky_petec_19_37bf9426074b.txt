@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 145513396_FOLLOW_bchesky_petec_19_37bf9426074b
+Change: FOLLOW (inferred from account IDs)
+Source: @bchesky (ID 12901712) https://x.com/bchesky
+Target: @petec_19 (ID 975321140305498112) https://x.com/petec_19
+X account fields (JSON extract): {"id":"975321140305498112","name":"Pete Carter","username":"petec_19"}
+Observed at (UTC): 2026-12-17T14:55:13.396Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 156
+GET https://api.twitter.com/2/users/12901712/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T02:04:07.216Z to 2026-12-16T02:04:07.454Z, HTTP 200, SHA-256 a290bf445aaf3a1dd8d565f95174f6d28eb9d6015ae4f8d3ddaace184810b06f
+Private snapshot SHA-256 (uncompressed): 9aecd895eda435084965ca59671940364503dd84ebef1f510d1815b810286185
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 157
+GET https://api.twitter.com/2/users/12901712/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T14:55:13.121Z to 2026-12-17T14:55:13.396Z, HTTP 200, SHA-256 c1b842604a04750f0f780fc6e752192f66278a4380349c141cd367ebe8233e3f
+Private snapshot SHA-256 (uncompressed): a9eda9f25e05ec3c79cfbf91822a2eaa9d19a4bc5e4bec2c3d3f4a888aec5b8f
