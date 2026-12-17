@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004710518_FOLLOW_willdepue_RobDonnelly47_db3f12914ff1.txt
+Original SHA-256: d04b78c6fc964e644baeea4dd0490f39f8c63c175acbc21268da249776787636
+Change: FOLLOW @willdepue (ID 998575387067142144) -> @RobDonnelly47 (ID 2161271600)
+Original observation (UTC): 2026-12-17T00:47:10.518Z
+Verified at (UTC): 2026-12-17T01:17:15.289Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T00:47:11.211Z
+Profile response SHA-256: bb088969f68eb4ca1778c2d67fe1feda4e830965b01b7b290e61c895805234b4
+Latest visible post (UTC): 2026-12-16T19:03:48Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2870
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T01:17:13.857Z to 2026-12-17T01:17:14.394Z, HTTP 200, SHA-256 421cb1f4066e3d81cde90ac61138446b767b0b474de1ea1fe277466091a00ed9
+Page 2: 2026-12-17T01:17:14.397Z to 2026-12-17T01:17:14.768Z, HTTP 200, SHA-256 db45c20224eade9cd499455ea1451a5a661ca088600c5bde70d142a45d948328
+Page 3: 2026-12-17T01:17:14.777Z to 2026-12-17T01:17:15.289Z, HTTP 200, SHA-256 68d4b2b1d89aca41813fa8a3d6ce611129ad2d9fdd4704524527dfe0261e7130
+Private snapshot SHA-256 (uncompressed): 6643098a4bb17114eddb97850c0da04d890834aa6835d3828d4c619183e858d4
