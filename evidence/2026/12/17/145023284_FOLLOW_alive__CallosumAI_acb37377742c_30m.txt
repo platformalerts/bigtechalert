@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 145023284_FOLLOW_alive__CallosumAI_acb37377742c.txt
+Original SHA-256: d579045ea6858a830dc929c96b8e8cb37d7b380f19e03583793bf2e7d29d90b8
+Change: FOLLOW @alive_ (ID 14470738) -> @CallosumAI (ID 2022202876970356736)
+Original observation (UTC): 2026-12-17T14:50:23.284Z
+Verified at (UTC): 2026-12-17T15:20:32.059Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T14:50:31.322Z
+Profile response SHA-256: 8355f52c436bc49d6d8b32de49bfd57d92ba48bc1cdb6e08f1e9b42633dfe119
+Latest visible post (UTC): 2026-12-16T15:15:40Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4525
+GET https://api.twitter.com/2/users/14470738/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T15:20:29.850Z to 2026-12-17T15:20:30.279Z, HTTP 200, SHA-256 13bab751946d1fae8962f5208674092eb74d28bd87f9a50987cc88c21cddcc26
+Page 2: 2026-12-17T15:20:30.281Z to 2026-12-17T15:20:30.757Z, HTTP 200, SHA-256 2aef7f1889d01762ee22755d5c6781e8c40a292c1f13ff215866bc3062644406
+Page 3: 2026-12-17T15:20:30.767Z to 2026-12-17T15:20:31.145Z, HTTP 200, SHA-256 b37b100314b8b08ccce356e1076a14783182946cccfbe35f0266f24e8040ce01
+Page 4: 2026-12-17T15:20:31.153Z to 2026-12-17T15:20:31.733Z, HTTP 200, SHA-256 68816be4159e8b39de9b51474ca5762c3777f02ecb931c22e2013aed27046e76
+Page 5: 2026-12-17T15:20:31.742Z to 2026-12-17T15:20:32.059Z, HTTP 200, SHA-256 72011020f1c622c170389691bd47283710bc0210f8542ffb311697021bd1580c
+Private snapshot SHA-256 (uncompressed): 215c275f89f9bb953d2a2698a2b91bf23adf50ec4688435a9d86bba7a803875d
