@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200927297_UNFOLLOW_reddit_TwitterMoments_005ca17dfaaa.txt
+Original SHA-256: e3e31c12418d1cf2fd1560d9040ac0755de5f6235dcdb8ec2519a9df68575af7
+Change: UNFOLLOW @reddit (ID 811377) -> @TwitterMoments (ID 3260518932)
+Original observation (UTC): 2026-12-17T20:09:27.297Z
+Verified at (UTC): 2026-12-17T20:39:30.309Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T20:09:38.325Z
+Profile response SHA-256: f539a1180b21caa376d8a48f3baa8dc5ee6c682c0f1420d41245df47856e46f9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 559
+GET https://api.twitter.com/2/users/811377/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T20:39:29.958Z to 2026-12-17T20:39:30.309Z, HTTP 200, SHA-256 2d36f5d3dfa3e6e311dc63e1485504016538629c3ba094ea72b8640f308f0270
+Private snapshot SHA-256 (uncompressed): 37af635d8097ab84b3fbb0a9961946b2d9ce59f5596fa9b89c12648e650d9c5c
