@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 201213800_FOLLOW_jgebbia_LanceRoberts_14db6e47c25e
+Change: FOLLOW (inferred from account IDs)
+Source: @jgebbia (ID 11417802) https://x.com/jgebbia
+Target: @LanceRoberts (ID 49958733) https://x.com/LanceRoberts
+X account fields (JSON extract): {"id":"49958733","name":"Lance Roberts","username":"LanceRoberts"}
+Observed at (UTC): 2026-12-17T20:12:13.800Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1491
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T02:48:31.907Z to 2026-12-17T02:48:32.293Z, HTTP 200, SHA-256 5481380e97eb30fdc6f7afadcb7d731b8031621ef07698cd4cbb0dde73da212b
+Page 2: 2026-12-17T02:48:32.295Z to 2026-12-17T02:48:32.558Z, HTTP 200, SHA-256 3b3da4191ee1cc73cbe9efa50eab6deab2d1de9c75d0ba19ca5cb8285150081d
+Private snapshot SHA-256 (uncompressed): b4cabe47e8fb472d0f814e8c958a31e7f9535ba7b854f8a92f27d5fd1d0267f7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1492
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T20:12:13.048Z to 2026-12-17T20:12:13.488Z, HTTP 200, SHA-256 e6956d4a9e809a719113c705d6c2feb316370e17411b65f78d694322759a10fc
+Page 2: 2026-12-17T20:12:13.491Z to 2026-12-17T20:12:13.800Z, HTTP 200, SHA-256 0a861fe25e06f98816f8f218888fdb95640d67dd24e38e06d21d91584ed1a24d
+Private snapshot SHA-256 (uncompressed): fb3241180c44724d5dc57e3dbb074bf2c219977d93764083ebcce3fa0bbc6a81
