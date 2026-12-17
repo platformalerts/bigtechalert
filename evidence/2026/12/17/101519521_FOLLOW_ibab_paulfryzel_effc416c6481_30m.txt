@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 101519521_FOLLOW_ibab_paulfryzel_effc416c6481.txt
+Original SHA-256: a00fb0ba733ad701727c1ad14cd36fb0534ae7c5b4ef83dcd2bfa8ff9644ddad
+Change: FOLLOW @ibab (ID 1233216503626924033) -> @paulfryzel (ID 18595921)
+Original observation (UTC): 2026-12-17T10:15:19.521Z
+Verified at (UTC): 2026-12-17T10:45:26.636Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T10:15:22.051Z
+Profile response SHA-256: e1162d8ba64a9364958bb0926e48bc23629eddbe7cb5be51588afae017d55d3b
+Latest visible post (UTC): 2026-12-17T05:52:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 909
+GET https://api.twitter.com/2/users/1233216503626924033/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T10:45:26.185Z to 2026-12-17T10:45:26.636Z, HTTP 200, SHA-256 0adb342f457015e7df14a262b59b24e6ec8f85359b3d4dcc853c6b5b2870df67
+Private snapshot SHA-256 (uncompressed): f4d2816411ae29b32439a2a0cd95582101168ec9850ba894e1372dcb2941dfe6
