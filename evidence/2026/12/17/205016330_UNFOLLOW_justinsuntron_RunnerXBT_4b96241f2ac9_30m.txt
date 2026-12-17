@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 205016330_UNFOLLOW_justinsuntron_RunnerXBT_4b96241f2ac9.txt
+Original SHA-256: ca8671c03a22f3bc5602cb3c5aa0f2e0cf9625ff43d948bb144fd1597021bfe0
+Change: UNFOLLOW @justinsuntron (ID 902839045356744704) -> @RunnerXBT (ID 5705402)
+Original observation (UTC): 2026-12-17T20:50:16.330Z
+Verified at (UTC): 2026-12-17T21:20:18.176Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-17T20:50:23.599Z
+Profile response SHA-256: 2bcc2a56436a54554581e9e1c30d881a7329f1424240fca084d345fbfd926ecb
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3995
+GET https://api.twitter.com/2/users/902839045356744704/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T21:20:16.612Z to 2026-12-17T21:20:16.963Z, HTTP 200, SHA-256 453f79ec3111902857fca0b604fa73ff66dee829f8ade294b1bce7b01a741524
+Page 2: 2026-12-17T21:20:16.967Z to 2026-12-17T21:20:17.368Z, HTTP 200, SHA-256 0e494b4c08a323a57693b11409440d7b49d365d1060e777b1b1c93346de10b98
+Page 3: 2026-12-17T21:20:17.376Z to 2026-12-17T21:20:17.823Z, HTTP 200, SHA-256 715a161a0df058feda6dd3cef0507c29597d5c87c11518a03806b90565b9cfac
+Page 4: 2026-12-17T21:20:17.832Z to 2026-12-17T21:20:18.176Z, HTTP 200, SHA-256 ee5fce54a976d1903340d38dc72d625a8af5ab9d427354e1dd642c4d25d80a1f
+Private snapshot SHA-256 (uncompressed): 91ddcf8a0e44e398de7edb0e385c28870507f8d1ced3246e8470a15022fdab87
