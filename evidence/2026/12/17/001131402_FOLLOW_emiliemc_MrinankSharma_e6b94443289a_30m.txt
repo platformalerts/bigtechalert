@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 001131402_FOLLOW_emiliemc_MrinankSharma_e6b94443289a.txt
+Original SHA-256: b7e70e1ea317f96cc0da530d1c82e7786e1c209b1f00874610a765a540571b8b
+Change: FOLLOW @emiliemc (ID 21978309) -> @MrinankSharma (ID 1147066404824322049)
+Original observation (UTC): 2026-12-17T00:11:31.402Z
+Verified at (UTC): 2026-12-17T00:41:36.960Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T00:11:34.034Z
+Profile response SHA-256: 8b82d02a51f6ec68319b0a0c8fb27273a84ca58b86127bce5eb92470260df523
+Latest visible post (UTC): 2026-12-16T17:02:27Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 7255
+GET https://api.twitter.com/2/users/21978309/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-17T00:41:33.850Z to 2026-12-17T00:41:34.218Z, HTTP 200, SHA-256 aea17f1043db4e34e8bd7a0845f0ef15d8ae4550ea8974bfd3cce81106ee2ce1
+Page 2: 2026-12-17T00:41:34.223Z to 2026-12-17T00:41:34.632Z, HTTP 200, SHA-256 55cb3ba9565cfaca4280496ec681836626719dc9c673b9af6bb6fbbe51d3c5a3
+Page 3: 2026-12-17T00:41:34.636Z to 2026-12-17T00:41:35.003Z, HTTP 200, SHA-256 dd5cea46eda3a063e3f0aaafb77ad17b4b63b417f6fd92aa66b780f2fefd6528
+Page 4: 2026-12-17T00:41:35.010Z to 2026-12-17T00:41:35.484Z, HTTP 200, SHA-256 770a37e1be2432db2d65630ef1d84e03195f59ad30b0a83cc92b9e41ca5a2e9a
+Page 5: 2026-12-17T00:41:35.489Z to 2026-12-17T00:41:35.910Z, HTTP 200, SHA-256 66b6da3115ba6304ed6a2bd96f6394ef549443725a4816e3fe2513a8ff40d7e1
+Page 6: 2026-12-17T00:41:35.916Z to 2026-12-17T00:41:36.320Z, HTTP 200, SHA-256 ed9eb5d135899344d1aa790828ee62d52b5d856b73b178ee788614d41d6a2c64
+Page 7: 2026-12-17T00:41:36.325Z to 2026-12-17T00:41:36.684Z, HTTP 200, SHA-256 715b5ee547aa20b4e714631b7b80f6af5e00f2266aeec276c492fdfd798a8fa0
+Page 8: 2026-12-17T00:41:36.688Z to 2026-12-17T00:41:36.960Z, HTTP 200, SHA-256 0fe57b700b58b00478762a093ddda0a948334cb012ce89f0d8b38edf52c579ae
+Private snapshot SHA-256 (uncompressed): 57a8312bf03b522357e4ec791028a133cc674321f7ea9024d52ec539283631f4
