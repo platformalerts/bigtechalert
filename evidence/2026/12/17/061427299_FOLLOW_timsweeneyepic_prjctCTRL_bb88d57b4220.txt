@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 061427299_FOLLOW_timsweeneyepic_prjctCTRL_bb88d57b4220
+Change: FOLLOW (inferred from account IDs)
+Source: @timsweeneyepic (ID 1686323288) https://x.com/timsweeneyepic
+Target: @prjctCTRL (ID 2118017465405911040) https://x.com/prjctCTRL
+X account fields (JSON extract): {"id":"2118017465405911040","name":"Project Ctrl","username":"prjctCTRL"}
+Observed at (UTC): 2026-12-17T06:14:27.299Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1256
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T05:54:31.673Z to 2026-12-16T05:54:32.139Z, HTTP 200, SHA-256 6874a94f30186de69ccf45d276358f2fc44732a37a52e6a1031284a54fdcfd8e
+Page 2: 2026-12-16T05:54:32.143Z to 2026-12-16T05:54:32.404Z, HTTP 200, SHA-256 2705a46900ec24af6f7f4ec32efaa73a5feb582311e7effbeb6cc12e530807fd
+Private snapshot SHA-256 (uncompressed): a14015edf2142200ae3be5a3bc19f03c400156ccd6848236e689777355bae23d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1256
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T06:14:26.577Z to 2026-12-17T06:14:26.982Z, HTTP 200, SHA-256 d170a5f4df145a7d6baf63cc284e6a1870a1507e87804a5b5fdd6d1ce2ccd9f4
+Page 2: 2026-12-17T06:14:26.986Z to 2026-12-17T06:14:27.299Z, HTTP 200, SHA-256 2705a46900ec24af6f7f4ec32efaa73a5feb582311e7effbeb6cc12e530807fd
+Private snapshot SHA-256 (uncompressed): 92e0e35a17feef47e2a5b3ff2dc4584ac8365466e33a028b5003c3cd048a283d
