@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 013046543_FOLLOW_kcoleman_johnternus_cfdf499d68e0.txt
+Original SHA-256: b388f2d97f35bf4786fbb109b64227bbf853871dbdc4560b9147eb85e610360e
+Change: FOLLOW @kcoleman (ID 1076061) -> @johnternus (ID 2067675948074582016)
+Original observation (UTC): 2026-12-17T01:30:46.543Z
+Verified at (UTC): 2026-12-17T02:00:50.317Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T01:30:51.349Z
+Profile response SHA-256: b8cec8bac1f78e087a564aead0bd2b06143bc231c3bfd1e2c832b1113ed598cb
+Latest visible post (UTC): 2026-12-15T12:05:43Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 941
+GET https://api.twitter.com/2/users/1076061/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T02:00:49.849Z to 2026-12-17T02:00:50.317Z, HTTP 200, SHA-256 8b0a64e6758d4286180d87918a4df99e9914300e1aa60c25f17af060897a129b
+Private snapshot SHA-256 (uncompressed): bb2568370e3ba7ecf683fdd455f0e17b44d56714021ac1f9ed753a6d20ea4515
