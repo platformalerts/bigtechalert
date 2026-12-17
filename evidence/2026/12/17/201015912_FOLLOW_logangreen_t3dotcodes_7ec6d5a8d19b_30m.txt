@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 201015912_FOLLOW_logangreen_t3dotcodes_7ec6d5a8d19b.txt
+Original SHA-256: fab983d9ce7028ce939ff6b89c4ced47e14a84279de252869868a7d968225680
+Change: FOLLOW @logangreen (ID 14267244) -> @t3dotcodes (ID 2030099775761342464)
+Original observation (UTC): 2026-12-17T20:10:15.912Z
+Verified at (UTC): 2026-12-17T20:40:23.885Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T20:10:24.567Z
+Profile response SHA-256: 3177a0820b8c995ad11181a272e31a5217838cb52569620702985947f487400d
+Latest visible post (UTC): 2026-12-17T09:48:19Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 327
+GET https://api.twitter.com/2/users/14267244/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T20:40:23.600Z to 2026-12-17T20:40:23.885Z, HTTP 200, SHA-256 6fb7597d3fbc7ec6bb72e32262ced7126f34ac461a0fd102197537232c5cc351
+Private snapshot SHA-256 (uncompressed): 2aa2fe6d1c8c2b8766c7143e178544cc6228f02bc264db0d8e2ed2b67c251e9d
