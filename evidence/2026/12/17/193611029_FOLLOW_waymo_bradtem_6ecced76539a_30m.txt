@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 193611029_FOLLOW_waymo_bradtem_6ecced76539a.txt
+Original SHA-256: bab94dacb1edbe304b2527602b5f50610e9b162e60c595a2d2ff1211b1e2bf78
+Change: FOLLOW @waymo (ID 796092645193846784) -> @bradtem (ID 14096514)
+Original observation (UTC): 2026-12-17T19:36:11.029Z
+Verified at (UTC): 2026-12-17T20:06:22.131Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T19:36:13.045Z
+Profile response SHA-256: 76f023034eb7fd689f6d38a297e3b6417979995869bd5bd20287627426b6ae24
+Latest visible post (UTC): 2026-12-10T21:59:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 187
+GET https://api.twitter.com/2/users/796092645193846784/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T20:06:21.849Z to 2026-12-17T20:06:22.131Z, HTTP 200, SHA-256 498c80887a1ee1f6a83b39b18d28f0020969fe856080b221f296eaad89c2b6d4
+Private snapshot SHA-256 (uncompressed): 6e4230de240ac4fca8554e6627621ee5b41f4c116fc401602152fceccf735a8b
