@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200225426_FOLLOW_stephengillett_zachbussey_ab9c10914eb6.txt
+Original SHA-256: 33159c2b8aea42d2cce9b1fdec32294728561573266980a868a77e425a4ce595
+Change: FOLLOW @stephengillett (ID 16847211) -> @zachbussey (ID 98202977)
+Original observation (UTC): 2026-12-17T20:02:25.426Z
+Verified at (UTC): 2026-12-17T20:32:32.298Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T20:02:35.699Z
+Profile response SHA-256: 803715382804748a26b68de11158c1299b17d1012782bca268980bc4322c039a
+Latest visible post (UTC): 2026-12-17T19:11:48Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 949
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T20:32:31.907Z to 2026-12-17T20:32:32.298Z, HTTP 200, SHA-256 829aaa21bdfb57188a071797dfe5e3d257424667c81f91b178cd329b9ade1bd2
+Private snapshot SHA-256 (uncompressed): d897773665f73b7ece2a63eb3a4e23d1bb778e9e39c20c2117b85ab7926b98e5
