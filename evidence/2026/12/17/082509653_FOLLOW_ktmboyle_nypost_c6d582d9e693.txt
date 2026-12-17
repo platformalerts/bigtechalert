@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 082509653_FOLLOW_ktmboyle_nypost_c6d582d9e693
+Change: FOLLOW (inferred from account IDs)
+Source: @ktmboyle (ID 78822934) https://x.com/ktmboyle
+Target: @nypost (ID 17469289) https://x.com/nypost
+X account fields (JSON extract): {"id":"17469289","name":"New York Post","username":"nypost"}
+Observed at (UTC): 2026-12-17T08:25:09.653Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1067
+GET https://api.twitter.com/2/users/78822934/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T19:01:21.404Z to 2026-12-16T19:01:21.771Z, HTTP 200, SHA-256 991c8a8b8ce95448f3d992c5b31baafd4d1ab2173fcd8eee65a5fae0921e0bc5
+Page 2: 2026-12-16T19:01:21.775Z to 2026-12-16T19:01:22.037Z, HTTP 200, SHA-256 922971634030676a773193d8af4e3a9b61cadb410e949ef0f793ff55fcca9b0e
+Private snapshot SHA-256 (uncompressed): a0ffeeef3291fa7440fc710605345a3db354ab2171225848986e06344fe254b0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1068
+GET https://api.twitter.com/2/users/78822934/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T08:25:08.976Z to 2026-12-17T08:25:09.392Z, HTTP 200, SHA-256 cd36a407efc27bcf2f0d8dca8d3bea2a0bd63092e5bb6d83bcad9be33b39abfa
+Page 2: 2026-12-17T08:25:09.397Z to 2026-12-17T08:25:09.653Z, HTTP 200, SHA-256 632e451fcc501a8af6f21e4305fa817c60731c75c0f5d87f3fdf1e39eb758427
+Private snapshot SHA-256 (uncompressed): 66174c050f1240ed82f9f226c25a73e10e8274a57537c66bd0c2528460b247d2
