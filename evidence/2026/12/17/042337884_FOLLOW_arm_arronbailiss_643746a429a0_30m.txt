@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 042337884_FOLLOW_arm_arronbailiss_643746a429a0.txt
+Original SHA-256: 54c723ded420253b5ed7d905083834540b71491b1ae610c059b27e64a438b061
+Change: FOLLOW @arm (ID 31263739) -> @arronbailiss (ID 118540635)
+Original observation (UTC): 2026-12-17T04:23:37.884Z
+Verified at (UTC): 2026-12-17T04:53:39.529Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T04:23:40.400Z
+Profile response SHA-256: c25f433c1c6eec0ea6af3c13c2bd30dbe1d5216da1b73b7bc3810f8a3a243e06
+Latest visible post (UTC): 2026-12-16T20:23:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1792
+GET https://api.twitter.com/2/users/31263739/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T04:53:38.847Z to 2026-12-17T04:53:39.216Z, HTTP 200, SHA-256 acdd31a53cf45130793a4728eab7a8fb1e6eb733a3cafd29e203d0f9c1b2765c
+Page 2: 2026-12-17T04:53:39.219Z to 2026-12-17T04:53:39.529Z, HTTP 200, SHA-256 c59d6e61a0b8288487cf32433619a0bff923da27814c24578941382d08832c47
+Private snapshot SHA-256 (uncompressed): d7b0226f813106ed973916390c06fdd5e04b0e9e699f25a599569a594f6fbd38
