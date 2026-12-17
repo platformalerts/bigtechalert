@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 141513809_FOLLOW_wordpress_mikemakes_stuff_19c7f9f87c03
+Change: FOLLOW (inferred from account IDs)
+Source: @wordpress (ID 685513) https://x.com/wordpress
+Target: @mikemakes_stuff (ID 3346610889) https://x.com/mikemakes_stuff
+X account fields (JSON extract): {"id":"3346610889","name":"Mike","username":"mikemakes_stuff"}
+Observed at (UTC): 2026-12-17T14:15:13.809Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 249
+GET https://api.twitter.com/2/users/685513/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T02:17:10.928Z to 2026-12-17T02:17:11.197Z, HTTP 200, SHA-256 3ba53e52ca116dedca9e7f0f59b881b859a9908dc1cc46342ce9938a0c7d34ae
+Private snapshot SHA-256 (uncompressed): 2f19068a53c2a429085854725db2b929a642d66b1de4c5ef962610f4c07ff40e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 250
+GET https://api.twitter.com/2/users/685513/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T14:15:13.505Z to 2026-12-17T14:15:13.809Z, HTTP 200, SHA-256 ac381a9a7db3ab0d9d12f9a419bbab9d4f748af35296676dc68b5c710866d7a2
+Private snapshot SHA-256 (uncompressed): 4e1b220bdb46faba9d966390eff3a898c6a57e794e630308f5d577a847fd818c
