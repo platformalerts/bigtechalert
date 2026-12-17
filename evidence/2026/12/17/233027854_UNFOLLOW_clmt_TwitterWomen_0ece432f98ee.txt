@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 233027854_UNFOLLOW_clmt_TwitterWomen_0ece432f98ee
+Change: UNFOLLOW (inferred from account IDs)
+Source: @clmt (ID 98073161) https://x.com/clmt
+Target: @TwitterWomen (ID 2328002822) https://x.com/TwitterWomen
+X account fields (JSON extract): {"id":"2328002822","name":"Twitter Women","username":"TwitterWomen"}
+Observed at (UTC): 2026-12-17T23:30:27.854Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2409
+GET https://api.twitter.com/2/users/98073161/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T18:06:58.390Z to 2026-12-17T18:06:58.852Z, HTTP 200, SHA-256 a5e391db4b7b99161f7aa7d694b8df938d874d640022fd705976abb929fd8958
+Page 2: 2026-12-17T18:06:58.856Z to 2026-12-17T18:06:59.301Z, HTTP 200, SHA-256 42a74ed99346a461f6d3a47d8e154de59cc50e97e90cc060410c02d6bac24488
+Page 3: 2026-12-17T18:06:59.306Z to 2026-12-17T18:06:59.635Z, HTTP 200, SHA-256 f926aec0db1e68ff776bc36169828d3aa515c1e2d68b104d38b4b660593392f6
+Private snapshot SHA-256 (uncompressed): 05837e059a8680d64d5e51ba80988f13d24e544d8b6469d8fc485efa5d5535cd
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2408
+GET https://api.twitter.com/2/users/98073161/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T23:30:26.587Z to 2026-12-17T23:30:27.154Z, HTTP 200, SHA-256 a5e391db4b7b99161f7aa7d694b8df938d874d640022fd705976abb929fd8958
+Page 2: 2026-12-17T23:30:27.158Z to 2026-12-17T23:30:27.531Z, HTTP 200, SHA-256 e5b588aea1d9663a58b85e61ea4e95083daf71d32589038e04dcfe9cdcf94b2e
+Page 3: 2026-12-17T23:30:27.536Z to 2026-12-17T23:30:27.854Z, HTTP 200, SHA-256 5734232ab67fcc01e8ccd25e3030bb78c2488863032acda47a265ed5d3e60624
+Private snapshot SHA-256 (uncompressed): bc6e0056dc90cf9f9d90711f49fdc9f1fb5bd0135b06eb270462097a2c50c0bb
