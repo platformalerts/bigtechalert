@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234815063_FOLLOW_kalshi_SheldonEvans_d6afcedcd382.txt
+Original SHA-256: d4b56aced414b83a2d9a778bc968eb26f935528d70f26e49ec542092915f48a3
+Change: FOLLOW @kalshi (ID 1071484733543079936) -> @SheldonEvans (ID 71279870)
+Original observation (UTC): 2026-12-16T23:48:15.063Z
+Verified at (UTC): 2026-12-17T00:18:19.949Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T23:48:18.263Z
+Profile response SHA-256: 24b60c763fc7d3a29feec32d30f6528ca8577e89cf47d0cb4fc918448b2ffb1f
+Latest visible post (UTC): 2026-12-16T21:28:16Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1974
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T00:18:19.125Z to 2026-12-17T00:18:19.551Z, HTTP 200, SHA-256 bc69dababc02cd72c0834ecf1487122a7d39d2931fa28218959c6015b4cf4fa8
+Page 2: 2026-12-17T00:18:19.558Z to 2026-12-17T00:18:19.949Z, HTTP 200, SHA-256 44f23b52e38d902aa53b3ebdc03476804459d55884cba726e6641e8961c74d6e
+Private snapshot SHA-256 (uncompressed): 75be8c66aa9b447fd4aece6cf4d85968d15d30b9f5075b40429f39ebbaae7b8c
