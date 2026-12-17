@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 215219613_UNFOLLOW_collision_righthalf_f3929a7668ae.txt
+Original SHA-256: fe5b80a117fc41eecb203676b5f0d9ded280f12cca73e83865e5280b6d7e2fc8
+Change: UNFOLLOW @collision (ID 5418912) -> @righthalf (ID 41541638)
+Original observation (UTC): 2026-12-17T21:52:19.613Z
+Verified at (UTC): 2026-12-17T22:22:26.683Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T21:52:20.053Z
+Profile response SHA-256: 4252e9bed8570c72f6e2dbac10e59d29c86a368b19648bcdbf973cf729a23105
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1441
+GET https://api.twitter.com/2/users/5418912/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T22:22:25.839Z to 2026-12-17T22:22:26.371Z, HTTP 200, SHA-256 d5c52a71d063faaef9d66e7db3559ef2bea4a25b42c2c4e2aefc21573f34be63
+Page 2: 2026-12-17T22:22:26.373Z to 2026-12-17T22:22:26.683Z, HTTP 200, SHA-256 8c85a7d7ab0394d88ad76f54e1cf3ccf4321448bd0a89beb88f5d4d41ebca3e7
+Private snapshot SHA-256 (uncompressed): a2c28acfe38702b2a1d36dcff7eb48aa72cadfa8b4e18ffe04a9afcebeaf7adf
