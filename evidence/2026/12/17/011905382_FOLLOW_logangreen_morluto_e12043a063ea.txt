@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 011905382_FOLLOW_logangreen_morluto_e12043a063ea
+Change: FOLLOW (inferred from account IDs)
+Source: @logangreen (ID 14267244) https://x.com/logangreen
+Target: @morluto (ID 2032890976533098498) https://x.com/morluto
+X account fields (JSON extract): {"id":"2032890976533098498","name":"morluto","username":"morluto"}
+Observed at (UTC): 2026-12-17T01:19:05.382Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 323
+GET https://api.twitter.com/2/users/14267244/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T13:43:18.051Z to 2026-12-16T13:43:18.419Z, HTTP 200, SHA-256 2083549835fc68b08ec67db8234e57a609de4324b71b2f0c54a26b4b81986375
+Private snapshot SHA-256 (uncompressed): 61d5cb9fa4a5bfee7745876f2aba103168b249265d34e937d0050af1f5d205b0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 325
+GET https://api.twitter.com/2/users/14267244/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T01:19:05.100Z to 2026-12-17T01:19:05.382Z, HTTP 200, SHA-256 e011101a70f10ee111fe17d7563173802975f52c32ad76504fe11a5196b77c76
+Private snapshot SHA-256 (uncompressed): 69d7994d1868e208bf3345d631255e008381ee192463befef4e477f47150ef12
