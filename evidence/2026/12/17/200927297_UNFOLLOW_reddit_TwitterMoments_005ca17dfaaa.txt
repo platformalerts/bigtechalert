@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 200927297_UNFOLLOW_reddit_TwitterMoments_005ca17dfaaa
+Change: UNFOLLOW (inferred from account IDs)
+Source: @reddit (ID 811377) https://x.com/reddit
+Target: @TwitterMoments (ID 3260518932) https://x.com/TwitterMoments
+X account fields (JSON extract): {"id":"3260518932","name":"Twitter Moments","username":"TwitterMoments"}
+Observed at (UTC): 2026-12-17T20:09:27.297Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 560
+GET https://api.twitter.com/2/users/811377/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T17:55:15.969Z to 2026-12-17T17:55:16.297Z, HTTP 200, SHA-256 ea1418009df32bd260dde709c8ff71c127d8f58067e0732cf13df0c2b8f2ad67
+Private snapshot SHA-256 (uncompressed): 702b2fd13e7bbbfa6733e2fbeba7790494bfd2de2481b6cd381fc8c39531b292
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 559
+GET https://api.twitter.com/2/users/811377/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T20:09:26.957Z to 2026-12-17T20:09:27.297Z, HTTP 200, SHA-256 2d36f5d3dfa3e6e311dc63e1485504016538629c3ba094ea72b8640f308f0270
+Private snapshot SHA-256 (uncompressed): 267aebb98c215500ee5a4816d79613fdbecdc227c65e64f36b04cad6e5c9a7b5
