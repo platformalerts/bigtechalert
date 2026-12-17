@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 071313491_FOLLOW_petersellis_EnvelopSound_50f8f7e4db5f
+Change: FOLLOW (inferred from account IDs)
+Source: @petersellis (ID 15093118) https://x.com/petersellis
+Target: @EnvelopSound (ID 2890062601) https://x.com/EnvelopSound
+X account fields (JSON extract): {"id":"2890062601","name":"Envelop","username":"EnvelopSound"}
+Observed at (UTC): 2026-12-17T07:13:13.491Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1247
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T01:50:41.642Z to 2026-12-17T01:50:41.982Z, HTTP 200, SHA-256 9e9fbc6dcd3f9d6300a276201093cca2670168ec79ed69bf7f8d0f4bf3b1a993
+Page 2: 2026-12-17T01:50:41.988Z to 2026-12-17T01:50:42.266Z, HTTP 200, SHA-256 d73ed6cdfeb67e050387ce1489fcfe928f30a596b674f7f27fe10ffc2306574e
+Private snapshot SHA-256 (uncompressed): e9e26fb9c8434d6876cbadee189b98d4bca3582a1a83a54c925c9a4ada8e8034
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1248
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T07:13:12.830Z to 2026-12-17T07:13:13.225Z, HTTP 200, SHA-256 1955fb7f3d3c4c644006dbbce1c550fb10ee0a6915c21890a27708c47616eb45
+Page 2: 2026-12-17T07:13:13.230Z to 2026-12-17T07:13:13.491Z, HTTP 200, SHA-256 68334eef43b159cbafd047794d4f5263be6325792cf22587c72afb97be84160d
+Private snapshot SHA-256 (uncompressed): 83561f195b7ce433420418a765f6793e3863be87d1113a19d154d215ba42fbcd
