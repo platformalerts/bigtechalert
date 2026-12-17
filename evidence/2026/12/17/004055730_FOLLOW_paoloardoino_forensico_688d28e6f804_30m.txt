@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004055730_FOLLOW_paoloardoino_forensico_688d28e6f804.txt
+Original SHA-256: 5e6cdacbe9af2f0557f579ef806c4080e6338665ea17c0a3049971e6109e0f82
+Change: FOLLOW @paoloardoino (ID 109404961) -> @forensico (ID 841494008)
+Original observation (UTC): 2026-12-17T00:40:55.730Z
+Verified at (UTC): 2026-12-17T01:10:59.455Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T00:40:59.727Z
+Profile response SHA-256: 490486336a978b96f4e2189f23410f4bd051ffa0a549addcdf2171a8879c8f69
+Latest visible post (UTC): 2026-12-16T16:28:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 908
+GET https://api.twitter.com/2/users/109404961/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T01:10:59.100Z to 2026-12-17T01:10:59.455Z, HTTP 200, SHA-256 abaffa288674eeea7671db031cf97888bf2db68a43b2870169031fab1cbdd5e6
+Private snapshot SHA-256 (uncompressed): 95b0d56391c10bf4ed8cf0828dadab38b453663f39c1b5660e7e28d1925b9fd3
