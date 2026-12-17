@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 082509653_FOLLOW_ktmboyle_nypost_c6d582d9e693.txt
+Original SHA-256: 9187b2aa238a55e48f59b2f54c2db4dc41180ec940e5735fa5f8733cf036491c
+Change: FOLLOW @ktmboyle (ID 78822934) -> @nypost (ID 17469289)
+Original observation (UTC): 2026-12-17T08:25:09.653Z
+Verified at (UTC): 2026-12-17T08:55:20.611Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T08:25:14.317Z
+Profile response SHA-256: 532cd7c804c98ad23b9d65f3394e2a5e7442b0b9eea0d70243854b7490e3988f
+Latest visible post (UTC): 2026-12-17T08:01:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1068
+GET https://api.twitter.com/2/users/78822934/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T08:55:19.849Z to 2026-12-17T08:55:20.379Z, HTTP 200, SHA-256 cd36a407efc27bcf2f0d8dca8d3bea2a0bd63092e5bb6d83bcad9be33b39abfa
+Page 2: 2026-12-17T08:55:20.382Z to 2026-12-17T08:55:20.611Z, HTTP 200, SHA-256 632e451fcc501a8af6f21e4305fa817c60731c75c0f5d87f3fdf1e39eb758427
+Private snapshot SHA-256 (uncompressed): 49b9ce7044b47908adef3dc6a9ed42fdd72c4685ade1eb904db4a3c4a9ae1e91
