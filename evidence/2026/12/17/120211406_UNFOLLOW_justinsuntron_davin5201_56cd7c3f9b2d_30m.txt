@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 120211406_UNFOLLOW_justinsuntron_davin5201_56cd7c3f9b2d.txt
+Original SHA-256: a393a422004571690f61d352b3d83e7d40d5cccb7e63b3e3d54bbee1d5ca42c8
+Change: UNFOLLOW @justinsuntron (ID 902839045356744704) -> @davin5201 (ID 231375503)
+Original observation (UTC): 2026-12-17T12:02:11.406Z
+Verified at (UTC): 2026-12-17T12:32:17.442Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-17T12:02:22.118Z
+Profile response SHA-256: bfdcdf6ce9d0d035a5f8070e3cdfd89b7872f8f13e265d687662b6dbaecc2bf9
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3995
+GET https://api.twitter.com/2/users/902839045356744704/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T12:32:15.861Z to 2026-12-17T12:32:16.242Z, HTTP 200, SHA-256 6f9c41ea1a40f3fc785a4db0564783dcd0988770f3327933b3abeda8398de86a
+Page 2: 2026-12-17T12:32:16.245Z to 2026-12-17T12:32:16.637Z, HTTP 200, SHA-256 2313f36b3300acaa4e427186b363bdcd120f5d24ba344879fd234300a4ba20f6
+Page 3: 2026-12-17T12:32:16.643Z to 2026-12-17T12:32:17.004Z, HTTP 200, SHA-256 715a161a0df058feda6dd3cef0507c29597d5c87c11518a03806b90565b9cfac
+Page 4: 2026-12-17T12:32:17.013Z to 2026-12-17T12:32:17.442Z, HTTP 200, SHA-256 ee5fce54a976d1903340d38dc72d625a8af5ab9d427354e1dd642c4d25d80a1f
+Private snapshot SHA-256 (uncompressed): 200dd1130240e6da03c5ac1bbae66d101354d86f69180519dee4df0a0049b9a3
