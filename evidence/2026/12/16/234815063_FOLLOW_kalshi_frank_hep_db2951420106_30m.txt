@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234815063_FOLLOW_kalshi_frank_hep_db2951420106.txt
+Original SHA-256: fd52b287daaabfef73dc39441ce3179ff7c816e3fa3af1e15029e959d905a44b
+Change: FOLLOW @kalshi (ID 1071484733543079936) -> @frank_hep (ID 381777304)
+Original observation (UTC): 2026-12-16T23:48:15.063Z
+Verified at (UTC): 2026-12-17T00:18:19.949Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T23:48:18.502Z
+Profile response SHA-256: f2411b17cfa3bc460977bf5d03643f0ca858c5d6f0bd4984f8f41935dc44e9fa
+Latest visible post (UTC): 2026-12-15T16:30:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1974
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T00:18:19.125Z to 2026-12-17T00:18:19.551Z, HTTP 200, SHA-256 bc69dababc02cd72c0834ecf1487122a7d39d2931fa28218959c6015b4cf4fa8
+Page 2: 2026-12-17T00:18:19.558Z to 2026-12-17T00:18:19.949Z, HTTP 200, SHA-256 44f23b52e38d902aa53b3ebdc03476804459d55884cba726e6641e8961c74d6e
+Private snapshot SHA-256 (uncompressed): 75be8c66aa9b447fd4aece6cf4d85968d15d30b9f5075b40429f39ebbaae7b8c
