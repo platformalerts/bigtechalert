@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 155308236_FOLLOW_stevechen_a16zfrontier_a5716a2af78c.txt
+Original SHA-256: 0ae5f6c4362eba838fc38b1ebbcf806026944c37177c58a3b666bb113b37a54b
+Change: FOLLOW @stevechen (ID 4458791) -> @a16zfrontier (ID 1539681011696603137)
+Original observation (UTC): 2026-12-17T15:53:08.236Z
+Verified at (UTC): 2026-12-17T16:23:11.657Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T15:53:18.056Z
+Profile response SHA-256: 66ea18616642f0b90be722ed853bb18a7c10e09ee905bf43406e880f744d476e
+Latest visible post (UTC): 2026-12-17T15:32:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1590
+GET https://api.twitter.com/2/users/4458791/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T16:23:10.865Z to 2026-12-17T16:23:11.317Z, HTTP 200, SHA-256 dd4cc065f50eb18a441cbb35eef2fedcc41f77f84ddd745116e83cd806434508
+Page 2: 2026-12-17T16:23:11.321Z to 2026-12-17T16:23:11.657Z, HTTP 200, SHA-256 e8fe6f646a90fb7c3a4ceff978a87aab7def8ce193b729cc0d267c89da9a3e2b
+Private snapshot SHA-256 (uncompressed): 31bbf88406030b5ee7e63d4f1628fec6b25a63a93fef8c85c7566e4547824c4c
