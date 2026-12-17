@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 194207007_FOLLOW_allen_ai_PeterSushko_3efe3a26c74a.txt
+Original SHA-256: 66230f7ca305ce8b95c1d190af3cb16947be75a61962e9cee1ea7cda959cf2d5
+Change: FOLLOW @allen_ai (ID 3442793834) -> @PeterSushko (ID 1803273014131474432)
+Original observation (UTC): 2026-12-17T19:42:07.007Z
+Verified at (UTC): 2026-12-17T20:12:13.169Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T19:42:09.097Z
+Profile response SHA-256: 154a5d943a08f81292a5593d8dcbe5362c20f7ab5d39ddfc8850f218027cb1de
+Latest visible post (UTC): 2026-12-16T23:00:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 457
+GET https://api.twitter.com/2/users/3442793834/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T20:12:12.849Z to 2026-12-17T20:12:13.169Z, HTTP 200, SHA-256 966e18c7a26b82f1430b7170c90185b827fa8f5f6f0e56fa25363b878c00f895
+Private snapshot SHA-256 (uncompressed): 49c4917ed01dc355b8bee28d9dd722023b6f53ea9f2aa7e787e70eeeae90b193
