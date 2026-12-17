@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230218128_FOLLOW_karpathy_jareddk_d1b87a84da93.txt
+Original SHA-256: 8579731a24cce3c10e58297daa6eace11df2df9f982e26e6f072b6300da02197
+Change: FOLLOW @karpathy (ID 33836629) -> @jareddk (ID 18786500)
+Original observation (UTC): 2026-12-17T23:02:18.128Z
+Verified at (UTC): 2026-12-17T23:32:21.691Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T23:02:22.293Z
+Profile response SHA-256: 9042a9afc0dea1fa602a8dc2a735bb3ae6f5456381a1bc4883b571323add5cc5
+Latest visible post (UTC): 2026-12-17T17:36:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1152
+GET https://api.twitter.com/2/users/33836629/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T23:32:21.023Z to 2026-12-17T23:32:21.377Z, HTTP 200, SHA-256 74312615b8d4be5b2ae907cbdd6f7305a09b9c9bf443eaaaa54e55c78c80304c
+Page 2: 2026-12-17T23:32:21.382Z to 2026-12-17T23:32:21.691Z, HTTP 200, SHA-256 9092686827143471eae96617cc64292f56d4071d237ba69c50448f1ff7549331
+Private snapshot SHA-256 (uncompressed): 45ac6046d3a2a186f330bf59fbed3a6ce0843f35e75c153537b67b0de223f1ce
