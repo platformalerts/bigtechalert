@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200332371_UNFOLLOW_audiofficial_TwitterMoments_3db3862f94db.txt
+Original SHA-256: f8d55d0c1e485739c09dfcf827b50b1dfd71f361d46f133870953be7cc8e6b33
+Change: UNFOLLOW @audiofficial (ID 29679737) -> @TwitterMoments (ID 3260518932)
+Original observation (UTC): 2026-12-17T20:03:32.371Z
+Verified at (UTC): 2026-12-17T20:33:38.582Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T20:03:39.051Z
+Profile response SHA-256: f539a1180b21caa376d8a48f3baa8dc5ee6c682c0f1420d41245df47856e46f9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1493
+GET https://api.twitter.com/2/users/29679737/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T20:33:37.873Z to 2026-12-17T20:33:38.287Z, HTTP 200, SHA-256 5d7fc20daba7db74707d574fcfdde4efbb4a267bd2d9f7eb94514c6f1de4456b
+Page 2: 2026-12-17T20:33:38.290Z to 2026-12-17T20:33:38.582Z, HTTP 200, SHA-256 dbad7e2dabad71b63f58650465ce44f8ec2e5807dc1d1579dfc9da19be8a9312
+Private snapshot SHA-256 (uncompressed): 5b8de151a3df1c3c6d0cd2ac78f5b6bfdfb1ea533d336405de7066becf4f4006
