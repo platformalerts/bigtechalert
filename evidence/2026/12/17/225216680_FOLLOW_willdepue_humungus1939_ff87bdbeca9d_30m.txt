@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 225216680_FOLLOW_willdepue_humungus1939_ff87bdbeca9d.txt
+Original SHA-256: 30b05352b778283c4febd4b77b9a49cc8aa1dda6f6ea1c35d6942999fe2f4bf9
+Change: FOLLOW @willdepue (ID 998575387067142144) -> @humungus1939 (ID 870293653524230145)
+Original observation (UTC): 2026-12-17T22:52:16.680Z
+Verified at (UTC): 2026-12-17T23:22:18.977Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T22:52:20.669Z
+Profile response SHA-256: 612403c3f476f35f6556233e3c64512844503532c7ad2da5e1ca3c17e8d71454
+Latest visible post (UTC): 2026-12-17T22:43:57Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2874
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T23:22:17.850Z to 2026-12-17T23:22:18.199Z, HTTP 200, SHA-256 04b0edd17615b3e84e9bdbd7bd4c9a60529fef8b9d7d9acf2976d2ca7009a73d
+Page 2: 2026-12-17T23:22:18.203Z to 2026-12-17T23:22:18.584Z, HTTP 200, SHA-256 32ab2d2e5ac622ce5ba336536c1568611972e65c2a7cc0539122f05a7db5c824
+Page 3: 2026-12-17T23:22:18.594Z to 2026-12-17T23:22:18.977Z, HTTP 200, SHA-256 3c4d77e48cc116bab9f6de73dbe77c986134f95c528abc1d365db5f2faa31cb5
+Private snapshot SHA-256 (uncompressed): 18db25569e077da62b72e165b4d1f991e4c9e441a6a147b03e9509202de571fa
