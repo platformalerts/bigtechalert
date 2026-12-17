@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 212910582_FOLLOW___alpoge___jareddk_2f20399124e4.txt
+Original SHA-256: 2ce3f3632a9677cde0747851e772f5b10fc2ce3919b896ae29616bd9602cfa3b
+Change: FOLLOW @__alpoge__ (ID 1824947668763992064) -> @jareddk (ID 18786500)
+Original observation (UTC): 2026-12-17T21:29:10.582Z
+Verified at (UTC): 2026-12-17T21:59:15.109Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T21:29:18.055Z
+Profile response SHA-256: 9042a9afc0dea1fa602a8dc2a735bb3ae6f5456381a1bc4883b571323add5cc5
+Latest visible post (UTC): 2026-12-17T17:36:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 260
+GET https://api.twitter.com/2/users/1824947668763992064/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T21:59:14.856Z to 2026-12-17T21:59:15.109Z, HTTP 200, SHA-256 02d9219c28ade6a4552168b1436f2db7733168790ac6ec4679002005612a6baa
+Private snapshot SHA-256 (uncompressed): 0d32dfdca29ccc2642a1748ccd5fa409ab2030e80637e8326e4a2d044a793b2d
