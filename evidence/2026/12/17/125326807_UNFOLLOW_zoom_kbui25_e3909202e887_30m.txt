@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 125326807_UNFOLLOW_zoom_kbui25_e3909202e887.txt
+Original SHA-256: 08fd4df97284e0553ba99ebf7ea67fc15aa359223ecc5ef21f5e6d2a53788106
+Change: UNFOLLOW @zoom (ID 522701657) -> @kbui25 (ID 1848379944)
+Original observation (UTC): 2026-12-17T12:53:26.807Z
+Verified at (UTC): 2026-12-17T13:23:30.675Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T12:53:31.061Z
+Profile response SHA-256: 5d0781eb66de72c9fb41c2f76fff48fb1d27ceba3c2f5e814bfd32bc75928370
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1785
+GET https://api.twitter.com/2/users/522701657/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T13:23:29.848Z to 2026-12-17T13:23:30.320Z, HTTP 200, SHA-256 0ef0a869c39e0aec7da776ccea230ba3280fceed665773baa9b12771bab3c529
+Page 2: 2026-12-17T13:23:30.322Z to 2026-12-17T13:23:30.675Z, HTTP 200, SHA-256 c3f1622bfc450ac3b75cf28a36e2fac6f3279fae059c95f1d146c2266558c2c5
+Private snapshot SHA-256 (uncompressed): 84920f2ffc68ec70ddc3c45ecaac6515e99c012c16a4a9738c50136c106ef670
