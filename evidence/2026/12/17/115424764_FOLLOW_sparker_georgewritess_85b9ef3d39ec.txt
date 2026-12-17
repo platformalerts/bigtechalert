@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 115424764_FOLLOW_sparker_georgewritess_85b9ef3d39ec
+Change: FOLLOW (inferred from account IDs)
+Source: @sparker (ID 378223565) https://x.com/sparker
+Target: @georgewritess (ID 2060334743997009926) https://x.com/georgewritess
+X account fields (JSON extract): {"id":"2060334743997009926","name":"George Writes","username":"georgewritess"}
+Observed at (UTC): 2026-12-17T11:54:24.764Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 661
+GET https://api.twitter.com/2/users/378223565/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T19:31:17.005Z to 2026-12-16T19:31:17.428Z, HTTP 200, SHA-256 cc085e6b06ad2e84f6dbd0b771fbe22c30e28a096a20a75dfedc2de6adea4476
+Private snapshot SHA-256 (uncompressed): 6089af56a6c44e0da37fd88c30aaf96f6c82c3f1b42b0ad983687b8dde732c1e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 662
+GET https://api.twitter.com/2/users/378223565/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T11:54:24.427Z to 2026-12-17T11:54:24.764Z, HTTP 200, SHA-256 9aa210a2f9ff0731b4410d14f7d3d1af51a62f3b744a2d72a4ff6cd1e0ebcc4c
+Private snapshot SHA-256 (uncompressed): 27722401983badb6ce5e8c243e9629726b1f219fadf81c6697448142897679c1
