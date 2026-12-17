@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 024832558_FOLLOW_jgebbia_usafirstlab_93d47a4211d9
+Change: FOLLOW (inferred from account IDs)
+Source: @jgebbia (ID 11417802) https://x.com/jgebbia
+Target: @usafirstlab (ID 1360322121138909187) https://x.com/usafirstlab
+X account fields (JSON extract): {"id":"1360322121138909187","name":"USA First Lab","username":"usafirstlab"}
+Observed at (UTC): 2026-12-17T02:48:32.558Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1490
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T21:35:11.212Z to 2026-12-16T21:35:11.595Z, HTTP 200, SHA-256 4aa9554bdbeb9e926bce04fb0e434c57f1e6885633c81f8e818cce4fb5dfc34d
+Page 2: 2026-12-16T21:35:11.599Z to 2026-12-16T21:35:11.936Z, HTTP 200, SHA-256 f969f455cbc71ca42f5607cac18e1bc695cdfa69df7bd619ef4c0d4d811f60ad
+Private snapshot SHA-256 (uncompressed): e79722fe9b5873a39b4c97ce9218200088e637b390bc4bb7c107323bd68cd171
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1491
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T02:48:31.907Z to 2026-12-17T02:48:32.293Z, HTTP 200, SHA-256 5481380e97eb30fdc6f7afadcb7d731b8031621ef07698cd4cbb0dde73da212b
+Page 2: 2026-12-17T02:48:32.295Z to 2026-12-17T02:48:32.558Z, HTTP 200, SHA-256 3b3da4191ee1cc73cbe9efa50eab6deab2d1de9c75d0ba19ca5cb8285150081d
+Private snapshot SHA-256 (uncompressed): b4cabe47e8fb472d0f814e8c958a31e7f9535ba7b854f8a92f27d5fd1d0267f7
