@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 024827694_UNFOLLOW_willdepue_humungus1939_eee7f5b16df5
+Change: UNFOLLOW (inferred from account IDs)
+Source: @willdepue (ID 998575387067142144) https://x.com/willdepue
+Target: @humungus1939 (ID 870293653524230145) https://x.com/humungus1939
+X account fields (JSON extract): {"id":"870293653524230145","name":"Andrew","username":"humungus1939"}
+Observed at (UTC): 2026-12-17T02:48:27.694Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2870
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T00:47:09.402Z to 2026-12-17T00:47:09.780Z, HTTP 200, SHA-256 421cb1f4066e3d81cde90ac61138446b767b0b474de1ea1fe277466091a00ed9
+Page 2: 2026-12-17T00:47:09.784Z to 2026-12-17T00:47:10.161Z, HTTP 200, SHA-256 db45c20224eade9cd499455ea1451a5a661ca088600c5bde70d142a45d948328
+Page 3: 2026-12-17T00:47:10.165Z to 2026-12-17T00:47:10.518Z, HTTP 200, SHA-256 68d4b2b1d89aca41813fa8a3d6ce611129ad2d9fdd4704524527dfe0261e7130
+Private snapshot SHA-256 (uncompressed): c4d0aa38875834131f4b51a607291b0e1d482b37e48db9602021435476a5fbd5
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2869
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T02:48:26.434Z to 2026-12-17T02:48:26.820Z, HTTP 200, SHA-256 421cb1f4066e3d81cde90ac61138446b767b0b474de1ea1fe277466091a00ed9
+Page 2: 2026-12-17T02:48:26.826Z to 2026-12-17T02:48:27.354Z, HTTP 200, SHA-256 db45c20224eade9cd499455ea1451a5a661ca088600c5bde70d142a45d948328
+Page 3: 2026-12-17T02:48:27.359Z to 2026-12-17T02:48:27.694Z, HTTP 200, SHA-256 63a029c09f024763a27f94f19c052eea2e8dcef325436ba1a5046b952c836d47
+Private snapshot SHA-256 (uncompressed): 203d217c4483071cfea5513f4ce7c37009ead7a54c4e135735c198ccab47c3a6
