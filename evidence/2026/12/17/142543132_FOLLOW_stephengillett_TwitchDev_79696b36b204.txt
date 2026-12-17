@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 142543132_FOLLOW_stephengillett_TwitchDev_79696b36b204
+Change: FOLLOW (inferred from account IDs)
+Source: @stephengillett (ID 16847211) https://x.com/stephengillett
+Target: @TwitchDev (ID 4436380092) https://x.com/TwitchDev
+X account fields (JSON extract): {"id":"4436380092","name":"TwitchDev","username":"TwitchDev"}
+Observed at (UTC): 2026-12-17T14:25:43.132Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 943
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T18:23:26.058Z to 2026-12-16T18:23:26.470Z, HTTP 200, SHA-256 37538522157765af358d5a3e77dd2292aa73a87babc3547c400d3903925ada7d
+Private snapshot SHA-256 (uncompressed): c004a61560afd3345b2b4a1eeb6960f108150b8b664667e664e65e02a36aba78
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 946
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T14:25:42.205Z to 2026-12-17T14:25:43.132Z, HTTP 200, SHA-256 d63d5981f38812b6e8339a37977e9f0ae8345ac79a49983b3fcab9fd42146d8d
+Private snapshot SHA-256 (uncompressed): d2cf96c9e39a883a0b90556afcea4073a40f21611ac571c79cab2e3cfe6cd7e6
