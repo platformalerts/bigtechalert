@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 211020471_UNFOLLOW_kate_rouch_RunnerXBT_e9f06c22a127
+Change: UNFOLLOW (inferred from account IDs)
+Source: @kate_rouch (ID 2462442644) https://x.com/kate_rouch
+Target: @RunnerXBT (ID 5705402) https://x.com/RunnerXBT
+X account fields (JSON extract): {"id":"5705402","name":"RunnerXBT (Holiday Mode)","username":"RunnerXBT"}
+Observed at (UTC): 2026-12-17T21:10:20.471Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2943
+GET https://api.twitter.com/2/users/2462442644/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T13:22:16.707Z to 2026-12-17T13:22:17.075Z, HTTP 200, SHA-256 c541d0ee5e7af03178eafdcdc5983a7f21290c275b65f86557e3f35e6639fdde
+Page 2: 2026-12-17T13:22:17.078Z to 2026-12-17T13:22:17.419Z, HTTP 200, SHA-256 f45deb4d7c52ffa8308ec696d5eb073bcb0e4a3fc3a36a424b22068b4a56f3ee
+Page 3: 2026-12-17T13:22:17.423Z to 2026-12-17T13:22:17.819Z, HTTP 200, SHA-256 06547f9ebe47b21ac537a2001a56a19d66496c20dcda034e3b4801a83ee69c50
+Private snapshot SHA-256 (uncompressed): 9ba6db461627a666a54ef183e67e4e41fddc45c7fedc21147a11b8282a1047ee
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2943
+GET https://api.twitter.com/2/users/2462442644/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T21:10:19.333Z to 2026-12-17T21:10:19.723Z, HTTP 200, SHA-256 ec06e0652bd4821e5609c74a0b7a4f6a034dfc6c57c909c78c551a360fde2b9b
+Page 2: 2026-12-17T21:10:19.728Z to 2026-12-17T21:10:20.148Z, HTTP 200, SHA-256 edd4d3a18b2df3d3b03f09d07e4d095bc96444cde0f3b430ffaf5c13efa64969
+Page 3: 2026-12-17T21:10:20.152Z to 2026-12-17T21:10:20.471Z, HTTP 200, SHA-256 06547f9ebe47b21ac537a2001a56a19d66496c20dcda034e3b4801a83ee69c50
+Private snapshot SHA-256 (uncompressed): 133ae590185f81b462e234ab2b80666042230ab1ae01f337563d5ec8ad065673
