@@ -1,0 +1,23 @@
+Platform Alerts | X following list observation
+Evidence ID: 004055730_FOLLOW_paoloardoino_forensico_688d28e6f804
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @paoloardoino (ID 109404961) https://x.com/paoloardoino
+Target: @forensico (ID 841494008) https://x.com/forensico
+X account fields (JSON extract): {"id":"841494008","name":"Paolo Dal Checco","username":"forensico"}
+Observed at (UTC): 2026-12-17T00:40:55.730Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 907
+Legacy username list only. File modification time (UTC): 2026-12-15T00:52:07Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 2e9ff8fee12230a38984a5bf2f3b3a01248c821ddb5a44edb1a5b8842fcd4ab7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 908
+GET https://api.twitter.com/2/users/109404961/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T00:40:55.371Z to 2026-12-17T00:40:55.730Z, HTTP 200, SHA-256 abaffa288674eeea7671db031cf97888bf2db68a43b2870169031fab1cbdd5e6
+Private snapshot SHA-256 (uncompressed): 1b88c03240c478f611ec4b1203431024113a61237d1bd8d76884a83bd60af87f
