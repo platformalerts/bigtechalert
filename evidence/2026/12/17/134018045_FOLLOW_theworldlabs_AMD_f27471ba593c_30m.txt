@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 134018045_FOLLOW_theworldlabs_AMD_f27471ba593c.txt
+Original SHA-256: 41e2edf1651d6eaaf644fa5a49792101888ad858c23e43fec9f6c7989309b7c5
+Change: FOLLOW @theworldlabs (ID 1741642915871600640) -> @AMD (ID 14861876)
+Original observation (UTC): 2026-12-17T13:40:18.045Z
+Verified at (UTC): 2026-12-17T14:10:22.173Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T13:40:20.064Z
+Profile response SHA-256: 2dd11e8ca5d373c75cf18c95849f869846913c17ad3aff23951712074419ddd0
+Latest visible post (UTC): 2026-12-17T00:15:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 57
+GET https://api.twitter.com/2/users/1741642915871600640/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T14:10:21.842Z to 2026-12-17T14:10:22.173Z, HTTP 200, SHA-256 aeeda298902b2e9cecba2ad888fcba10f4cfb402c8f65dee0e6f9ab90f48e002
+Private snapshot SHA-256 (uncompressed): 0060c782feb66c3bc8a7747aa88318606576f7e22bc61723ec8a3e808afd3d5a
