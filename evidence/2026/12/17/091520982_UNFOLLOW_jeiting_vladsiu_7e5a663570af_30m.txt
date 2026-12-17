@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 091520982_UNFOLLOW_jeiting_vladsiu_7e5a663570af.txt
+Original SHA-256: 56be5894f071b4c48277ced2c6e579aa2ae6ac8f9dfa0916985bd6862b4b8736
+Change: UNFOLLOW @jeiting (ID 2381521) -> @vladsiu (ID 1518852466225385473)
+Original observation (UTC): 2026-12-17T09:15:20.982Z
+Verified at (UTC): 2026-12-17T09:45:23.888Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-17T09:15:30.178Z
+Profile response SHA-256: 59a4e8e69b3ba19aeec36b94d164565d070b63e61fd68dd1c27d01b8dc766878
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5069
+GET https://api.twitter.com/2/users/2381521/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-17T09:45:21.525Z to 2026-12-17T09:45:21.929Z, HTTP 200, SHA-256 f0841b5e0d25f42715861d2b371be75cfbda6c32c4910ddbb7e71a26d455488e
+Page 2: 2026-12-17T09:45:21.932Z to 2026-12-17T09:45:22.403Z, HTTP 200, SHA-256 8ce5b33aa058f1d47fd49c937836812c2ec77d0d480004e4934d763326bbcebe
+Page 3: 2026-12-17T09:45:22.407Z to 2026-12-17T09:45:22.852Z, HTTP 200, SHA-256 b799c11a9c67110c18badc48e0a0921b60f47df6bf8c5a49e490b12fbe7c0608
+Page 4: 2026-12-17T09:45:22.858Z to 2026-12-17T09:45:23.235Z, HTTP 200, SHA-256 34652821f1c4b986d39c4bcf42735bea28f22b73ab67062701419011bc8b3071
+Page 5: 2026-12-17T09:45:23.242Z to 2026-12-17T09:45:23.658Z, HTTP 200, SHA-256 1c2154ae6d3c2e5f976571feabc8a7296aa76d118a97de09bd03d81070795d62
+Page 6: 2026-12-17T09:45:23.659Z to 2026-12-17T09:45:23.888Z, HTTP 200, SHA-256 56679bccd0485138744b73a652db24de738d21757b09fe9de972d316cc14bdab
+Private snapshot SHA-256 (uncompressed): 5dba0d9b76b46be263e9d6fbbf5ba95f903c2efa270239b7d30b4653f1e10270
