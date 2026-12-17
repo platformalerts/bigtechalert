@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 134018045_FOLLOW_theworldlabs_AMD_f27471ba593c
+Change: FOLLOW (inferred from account IDs)
+Source: @theworldlabs (ID 1741642915871600640) https://x.com/theworldlabs
+Target: @AMD (ID 14861876) https://x.com/AMD
+X account fields (JSON extract): {"id":"14861876","name":"AMD","username":"AMD"}
+Observed at (UTC): 2026-12-17T13:40:18.045Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 56
+GET https://api.twitter.com/2/users/1741642915871600640/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T22:20:42.496Z to 2026-12-16T22:20:42.728Z, HTTP 200, SHA-256 6ce4e3e4075c78999c2a0c873114c12e9da4c431a0093a71180fae9d51290848
+Private snapshot SHA-256 (uncompressed): 19bb42ba3ebd98d4ed48dcc3de5f0ecc0b8e9effda694f6a5808020d50559baa
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 57
+GET https://api.twitter.com/2/users/1741642915871600640/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T13:40:17.764Z to 2026-12-17T13:40:18.045Z, HTTP 200, SHA-256 aeeda298902b2e9cecba2ad888fcba10f4cfb402c8f65dee0e6f9ab90f48e002
+Private snapshot SHA-256 (uncompressed): be01c4484abd032fdd53629f201ca14b6f27982e73ee66c8c41e512fdef7a025
