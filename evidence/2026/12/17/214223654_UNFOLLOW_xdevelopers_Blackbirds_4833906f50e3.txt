@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 214223654_UNFOLLOW_xdevelopers_Blackbirds_4833906f50e3
+Change: UNFOLLOW (inferred from account IDs)
+Source: @xdevelopers (ID 2244994945) https://x.com/xdevelopers
+Target: @Blackbirds (ID 2548985366) https://x.com/Blackbirds
+X account fields (JSON extract): {"id":"2548985366","name":"Twitter Blackbirds","username":"Blackbirds"}
+Observed at (UTC): 2026-12-17T21:42:23.654Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 770
+GET https://api.twitter.com/2/users/2244994945/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T20:57:13.983Z to 2026-12-16T20:57:14.354Z, HTTP 200, SHA-256 34ec903b051b6bc3c693f7a126ecb89778c18339827300a91359045ed174b033
+Private snapshot SHA-256 (uncompressed): 302eb3188bbfaf024f8d35264e90b0ed0ff511982f4cd4388cb631d47487b063
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 766
+GET https://api.twitter.com/2/users/2244994945/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T21:42:23.270Z to 2026-12-17T21:42:23.654Z, HTTP 200, SHA-256 b52da532af2ab8f591a43fdc7844e609e435e7631d18999d291b6803a9d009e0
+Private snapshot SHA-256 (uncompressed): 62baffeb73bedbd7dfc459af8fbaa10d02294634e2f0d92ebf9c8afc4abfc533
