@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 013046543_FOLLOW_kcoleman_johnternus_cfdf499d68e0
+Change: FOLLOW (inferred from account IDs)
+Source: @kcoleman (ID 1076061) https://x.com/kcoleman
+Target: @johnternus (ID 2067675948074582016) https://x.com/johnternus
+X account fields (JSON extract): {"id":"2067675948074582016","name":"John Ternus","username":"johnternus"}
+Observed at (UTC): 2026-12-17T01:30:46.543Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 940
+GET https://api.twitter.com/2/users/1076061/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T06:37:58.160Z to 2026-12-16T06:37:58.565Z, HTTP 200, SHA-256 1e4625b99381a077daf2115e05e78111d61ff8f6795445a4fd74d4d62bfefe6a
+Private snapshot SHA-256 (uncompressed): 30ef248ebf6fd8f9033016dfc7e3dbae6c3c4c41eb20ece8e5a3270c18787caa
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 941
+GET https://api.twitter.com/2/users/1076061/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T01:30:46.168Z to 2026-12-17T01:30:46.543Z, HTTP 200, SHA-256 8b0a64e6758d4286180d87918a4df99e9914300e1aa60c25f17af060897a129b
+Private snapshot SHA-256 (uncompressed): b6a68e295b40f086c5952a37953038abfd1e661dd9381ffffdf322f759a9dc58
