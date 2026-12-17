@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 042337884_FOLLOW_arm_arronbailiss_643746a429a0
+Change: FOLLOW (inferred from account IDs)
+Source: @arm (ID 31263739) https://x.com/arm
+Target: @arronbailiss (ID 118540635) https://x.com/arronbailiss
+X account fields (JSON extract): {"id":"118540635","name":"Arron Bailiss","username":"arronbailiss"}
+Observed at (UTC): 2026-12-17T04:23:37.884Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1791
+GET https://api.twitter.com/2/users/31263739/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T18:14:05.675Z to 2026-12-16T18:14:06.131Z, HTTP 200, SHA-256 04e6c0f71b2a9ae0b8b5944668b0c08e32bfd0f9bf9d24cc17c9d0f95ac89e5a
+Page 2: 2026-12-16T18:14:06.136Z to 2026-12-16T18:14:06.451Z, HTTP 200, SHA-256 f513b1b6ea4051d4ac07488c67fb3191704fcb163c653c3cdefda165082a7ecc
+Private snapshot SHA-256 (uncompressed): 128fe532b1df7aa4ccca9d15021883eb825c2447e80bdddfe355fd7b05a80034
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1792
+GET https://api.twitter.com/2/users/31263739/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T04:23:37.070Z to 2026-12-17T04:23:37.444Z, HTTP 200, SHA-256 acdd31a53cf45130793a4728eab7a8fb1e6eb733a3cafd29e203d0f9c1b2765c
+Page 2: 2026-12-17T04:23:37.450Z to 2026-12-17T04:23:37.884Z, HTTP 200, SHA-256 c59d6e61a0b8288487cf32433619a0bff923da27814c24578941382d08832c47
+Private snapshot SHA-256 (uncompressed): b3c0b6c163baa7b21ca4f5e26df4cf911a2d278c39fdc6aad6790fbfde6b7b3a
