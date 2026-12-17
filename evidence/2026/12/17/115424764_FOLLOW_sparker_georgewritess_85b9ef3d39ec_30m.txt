@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 115424764_FOLLOW_sparker_georgewritess_85b9ef3d39ec.txt
+Original SHA-256: c26eccdf22e09abee3f0e630a6f350d9159e3148ad53686a5dde852c1d88a076
+Change: FOLLOW @sparker (ID 378223565) -> @georgewritess (ID 2060334743997009926)
+Original observation (UTC): 2026-12-17T11:54:24.764Z
+Verified at (UTC): 2026-12-17T12:24:30.191Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T11:54:30.464Z
+Profile response SHA-256: 83e31182e6b69a0625ab33acce1db7be042c1bc3c56c3b5be1c58f52e5a4e615
+Latest visible post (UTC): 2026-12-17T11:44:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 662
+GET https://api.twitter.com/2/users/378223565/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T12:24:29.849Z to 2026-12-17T12:24:30.191Z, HTTP 200, SHA-256 9aa210a2f9ff0731b4410d14f7d3d1af51a62f3b744a2d72a4ff6cd1e0ebcc4c
+Private snapshot SHA-256 (uncompressed): 3d4bd3da2e38fd285d4d498c4d8560cbbc7413b5bf34924c57b35afbdd0163e3
