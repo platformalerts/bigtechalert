@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 224614320_FOLLOW_bydcompany_nuerburgring_f56578fe2470
+Change: FOLLOW (inferred from account IDs)
+Source: @bydcompany (ID 284845901) https://x.com/bydcompany
+Target: @nuerburgring (ID 44575494) https://x.com/nuerburgring
+X account fields (JSON extract): {"id":"44575494","name":"Nürburgring","username":"nuerburgring"}
+Observed at (UTC): 2026-12-17T22:46:14.320Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 759
+GET https://api.twitter.com/2/users/284845901/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T01:17:47.753Z to 2026-12-17T01:17:48.118Z, HTTP 200, SHA-256 d31c12bf5b5b0584777050c404f819b127452f0a041ffd770bbafc95d755cd69
+Private snapshot SHA-256 (uncompressed): 5808f9e8d219042cf94a197460163614d262374d6fe990611dd6d3911b4a11c6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 760
+GET https://api.twitter.com/2/users/284845901/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T22:46:13.941Z to 2026-12-17T22:46:14.320Z, HTTP 200, SHA-256 ec38f46f95ab83bbc7a55bc3e6fc716a11ad5d6302c7c2c169df0f489ddec279
+Private snapshot SHA-256 (uncompressed): 47252e0964897ffbb74a54692a7409f2ec320c10dba22750fdb64ba837002599
