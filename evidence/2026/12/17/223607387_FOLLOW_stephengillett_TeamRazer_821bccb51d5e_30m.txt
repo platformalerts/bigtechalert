@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 223607387_FOLLOW_stephengillett_TeamRazer_821bccb51d5e.txt
+Original SHA-256: b5bbebae4ebec3628173ab38f29a42bcde1ef173655afc1542232ec81144b942
+Change: FOLLOW @stephengillett (ID 16847211) -> @TeamRazer (ID 407440512)
+Original observation (UTC): 2026-12-17T22:36:07.387Z
+Verified at (UTC): 2026-12-17T23:06:09.454Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T22:36:12.441Z
+Profile response SHA-256: 7059f2b0fa5388c571b2ec606c65ba0fa8c314cbfad6407833748813422c9d38
+Latest visible post (UTC): 2026-12-17T17:05:04Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 952
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T23:06:08.950Z to 2026-12-17T23:06:09.454Z, HTTP 200, SHA-256 d981e92051447b17f3744482f38aea7e24868f5e94c05dd3b62d001d685c1cd6
+Private snapshot SHA-256 (uncompressed): 9f70bd87cd8c55c9e2b3dd10eaba7572811cba2405af169c7223878952bdc989
