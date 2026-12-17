@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 215219613_UNFOLLOW_collision_righthalf_f3929a7668ae
+Change: UNFOLLOW (inferred from account IDs)
+Source: @collision (ID 5418912) https://x.com/collision
+Target: @righthalf (ID 41541638) https://x.com/righthalf
+X account fields (JSON extract): {"id":"41541638","name":"Kashyap Deorah","username":"righthalf"}
+Observed at (UTC): 2026-12-17T21:52:19.613Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1442
+GET https://api.twitter.com/2/users/5418912/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T19:38:33.288Z to 2026-12-16T19:38:33.779Z, HTTP 200, SHA-256 ccdb4e358852572aea45107b247ebf95c46aa4f85be4ef18e2ee68c615845e19
+Page 2: 2026-12-16T19:38:33.783Z to 2026-12-16T19:38:34.073Z, HTTP 200, SHA-256 0a14385567ed1133e04609d65a83892d3c6f955ffc4473d80ffdef7ef72b0990
+Private snapshot SHA-256 (uncompressed): e93a2b98da2da96405aba3d91b704ab2300821be4c80be3515780592fbc71063
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1441
+GET https://api.twitter.com/2/users/5418912/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T21:52:18.671Z to 2026-12-17T21:52:19.275Z, HTTP 200, SHA-256 d5c52a71d063faaef9d66e7db3559ef2bea4a25b42c2c4e2aefc21573f34be63
+Page 2: 2026-12-17T21:52:19.279Z to 2026-12-17T21:52:19.613Z, HTTP 200, SHA-256 8c85a7d7ab0394d88ad76f54e1cf3ccf4321448bd0a89beb88f5d4d41ebca3e7
+Private snapshot SHA-256 (uncompressed): e741f725e0c6f20b53730bbafc401bd1c60c22d083a2a9d8697c4b880bffe140
