@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 210815876_UNFOLLOW_dtrinh_Bangers_8f3908d216e5.txt
+Original SHA-256: a2b1a7493c66b6add654c97ed5b18219b9951fce8fd3b7b0cb9046f4c83c8c66
+Change: UNFOLLOW @dtrinh (ID 2146141) -> @Bangers (ID 1982879428268232704)
+Original observation (UTC): 2026-12-17T21:08:15.876Z
+Verified at (UTC): 2026-12-17T21:38:20.218Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T21:08:26.817Z
+Profile response SHA-256: a799b160019459c642559d1c3206ab99802e908318e437f8659999896adf5135
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3298
+GET https://api.twitter.com/2/users/2146141/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T21:38:18.682Z to 2026-12-17T21:38:19.097Z, HTTP 200, SHA-256 9298fe2a8d5e40440b2f87fac052fbd524a1f2b016ce1b5c073712a67a6710af
+Page 2: 2026-12-17T21:38:19.102Z to 2026-12-17T21:38:19.521Z, HTTP 200, SHA-256 046cc2eae44a66ca9aedb4ec4b28e89dc4f270c4f24ccf6eb23cc5fda03bcebf
+Page 3: 2026-12-17T21:38:19.528Z to 2026-12-17T21:38:19.930Z, HTTP 200, SHA-256 6b58d0e1c12c61ca721a5e8181c1d7d6e848a7d73197e5305681498ae22e5d71
+Page 4: 2026-12-17T21:38:19.935Z to 2026-12-17T21:38:20.218Z, HTTP 200, SHA-256 cbcc28d4068168dc887718bc68b47f45fd2d97093d41d489f8ff1fc87fc4068b
+Private snapshot SHA-256 (uncompressed): 70f90cbe57df36554c8826709587a97191132a3816bc6e2d594473d39842e215
