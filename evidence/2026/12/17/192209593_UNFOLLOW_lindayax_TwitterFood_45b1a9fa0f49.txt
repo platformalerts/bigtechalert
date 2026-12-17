@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 192209593_UNFOLLOW_lindayax_TwitterFood_45b1a9fa0f49
+Change: UNFOLLOW (inferred from account IDs)
+Source: @lindayax (ID 548263294) https://x.com/lindayax
+Target: @TwitterFood (ID 3015271772) https://x.com/TwitterFood
+X account fields (JSON extract): {"id":"3015271772","name":"Twitter Food","username":"TwitterFood"}
+Observed at (UTC): 2026-12-17T19:22:09.593Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1670
+GET https://api.twitter.com/2/users/548263294/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T13:41:16.811Z to 2026-12-17T13:41:17.343Z, HTTP 200, SHA-256 2dc9199a7021964816c3ea90b66d6e8f83a602e0bff18954fb96ce9241ef9c14
+Page 2: 2026-12-17T13:41:17.345Z to 2026-12-17T13:41:17.825Z, HTTP 200, SHA-256 7075f2b820582c80fdd98d45f0604154831f81c0d9e6f8e3f07bc138800ce7ba
+Private snapshot SHA-256 (uncompressed): b67782defeb50c2472163a14859e50d07587005e6420f78cf4054d2526027bd5
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1667
+GET https://api.twitter.com/2/users/548263294/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T19:22:08.616Z to 2026-12-17T19:22:08.970Z, HTTP 200, SHA-256 b904809846bc58d8c9b34087bb97d96755e6876ebd573dc133c17e0d7e58147b
+Page 2: 2026-12-17T19:22:08.975Z to 2026-12-17T19:22:09.593Z, HTTP 200, SHA-256 c7e144f4690500a04f7ee25c4cb648212eef48d73adea29359d13a3a464f6b0e
+Private snapshot SHA-256 (uncompressed): 4d6f676ded4c7db83982326e3d95c98a050f137386cba0f61c37b0dc77b152f9
