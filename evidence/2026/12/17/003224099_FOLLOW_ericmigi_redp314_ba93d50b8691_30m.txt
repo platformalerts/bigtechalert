@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 003224099_FOLLOW_ericmigi_redp314_ba93d50b8691.txt
+Original SHA-256: 61aab2adbb54853de36ee9114f3762a1128517b78cba016272b6a9fa03657895
+Change: FOLLOW @ericmigi (ID 12286362) -> @redp314 (ID 3291016846)
+Original observation (UTC): 2026-12-17T00:32:24.099Z
+Verified at (UTC): 2026-12-17T01:02:31.844Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T00:32:32.457Z
+Profile response SHA-256: b2ef324fe93d1ce9ac94c2947b601f07ebad17f10a5e36239749a9cc0c82ac14
+Latest visible post (UTC): 2026-12-16T22:39:22Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1629
+GET https://api.twitter.com/2/users/12286362/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T01:02:30.862Z to 2026-12-17T01:02:31.497Z, HTTP 200, SHA-256 feccbe9f96da3f4e71c92a7795e06ea69409a760d15a07d027fbde77d92a0403
+Page 2: 2026-12-17T01:02:31.500Z to 2026-12-17T01:02:31.844Z, HTTP 200, SHA-256 14a861954898db7b7a547c9da417fa7bc215f8efc3374abe3d4ad52c2b131ee8
+Private snapshot SHA-256 (uncompressed): d819212d78d7973aa48c37f4014754a51b6760e6c4c4df0c641afc774d771178
