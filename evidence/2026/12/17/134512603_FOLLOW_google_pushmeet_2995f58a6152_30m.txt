@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 134512603_FOLLOW_google_pushmeet_2995f58a6152.txt
+Original SHA-256: 127c89aa073abdd94b09be07fb8a0df9c13ada5c4660692b1aa5d824a2ce0965
+Change: FOLLOW @google (ID 20536157) -> @pushmeet (ID 40661455)
+Original observation (UTC): 2026-12-17T13:45:12.603Z
+Verified at (UTC): 2026-12-17T14:15:21.145Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T13:45:15.234Z
+Profile response SHA-256: df04a0b23af6c475905263f9575ecdca5bb36eb6de68f0c8cd3d0ce6120ca202
+Latest visible post (UTC): 2026-12-16T16:13:43Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 304
+GET https://api.twitter.com/2/users/20536157/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T14:15:20.868Z to 2026-12-17T14:15:21.145Z, HTTP 200, SHA-256 5cf6092689572913083bbb819e8fd5c5a48700122fff1db58eb3fb2d8129846a
+Private snapshot SHA-256 (uncompressed): 74e9bca1908e7d6e0baa92b6164d7469b325c2358560f8d14dfadd5864aaf04e
