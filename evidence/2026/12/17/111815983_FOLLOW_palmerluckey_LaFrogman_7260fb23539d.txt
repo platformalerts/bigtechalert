@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 111815983_FOLLOW_palmerluckey_LaFrogman_7260fb23539d
+Change: FOLLOW (inferred from account IDs)
+Source: @palmerluckey (ID 294306372) https://x.com/palmerluckey
+Target: @LaFrogman (ID 1432705945906393099) https://x.com/LaFrogman
+X account fields (JSON extract): {"id":"1432705945906393099","name":"Michael LaFramboise 🇺🇸","username":"LaFrogman"}
+Observed at (UTC): 2026-12-17T11:18:15.983Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2328
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T06:00:29.145Z to 2026-12-17T06:00:29.558Z, HTTP 200, SHA-256 20e14083dac6465cfd3c2d3b08351fbecf7f4ed1ab8d8ac8aa071a4cd3b95046
+Page 2: 2026-12-17T06:00:29.563Z to 2026-12-17T06:00:30.039Z, HTTP 200, SHA-256 3410266d4818a5254f6f08741d7c8555e9afef057a21a4b23b6a5760e407e9f2
+Page 3: 2026-12-17T06:00:30.046Z to 2026-12-17T06:00:30.318Z, HTTP 200, SHA-256 a9cd82a6ccc66b131b99f3443714f65751a68ea8f0d4b65de308ae9121517104
+Private snapshot SHA-256 (uncompressed): 60c1871dd2a5d42d6b4c38c3533aec2f2023e17151f5942535f304eb921ee888
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2329
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T11:18:14.810Z to 2026-12-17T11:18:15.241Z, HTTP 200, SHA-256 8d4d8a67249e518693b76db49e007aed909f0421cc99c7721b73156d7d6b1908
+Page 2: 2026-12-17T11:18:15.246Z to 2026-12-17T11:18:15.637Z, HTTP 200, SHA-256 fb4d1ffae6bfe2f70b748858e94c2ac0172ab6530a242fd82b8c954c19ef09ae
+Page 3: 2026-12-17T11:18:15.648Z to 2026-12-17T11:18:15.983Z, HTTP 200, SHA-256 cedc7d9a5e4813fb86c7362ed30bb1405db17d08f12f269a485e6ca2eda6d3e9
+Private snapshot SHA-256 (uncompressed): 2214044079a1945ac40ec890d82a65fe55aa3e473da89f198d4feabadc9864a2
