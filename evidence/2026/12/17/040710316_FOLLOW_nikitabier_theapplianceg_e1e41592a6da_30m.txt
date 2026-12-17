@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 040710316_FOLLOW_nikitabier_theapplianceg_e1e41592a6da.txt
+Original SHA-256: abff4cb3f9ba78d34935bd6ca08e067c92fcf1ac3fe44bc8b83fb8661b63926b
+Change: FOLLOW @nikitabier (ID 636513296) -> @theapplianceg (ID 2125942246205804544)
+Original observation (UTC): 2026-12-17T04:07:10.316Z
+Verified at (UTC): 2026-12-17T04:37:14.005Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T04:07:20.633Z
+Profile response SHA-256: d6d99ee3bd1f63bf38829bc700e8dfb3efed5f85196edf65036d3dbe3a0c0b95
+Latest visible post (UTC): 2026-12-17T03:43:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2070
+GET https://api.twitter.com/2/users/636513296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T04:37:12.849Z to 2026-12-17T04:37:13.243Z, HTTP 200, SHA-256 d311776358afb635880e671fad2ae9f4db2da0f0e56b8510e1cf46ec28179f22
+Page 2: 2026-12-17T04:37:13.245Z to 2026-12-17T04:37:13.745Z, HTTP 200, SHA-256 f29f254642a2a5ebd9d1a8df4940e89f94c84fe6303bc184816080020bb9ea62
+Page 3: 2026-12-17T04:37:13.754Z to 2026-12-17T04:37:14.005Z, HTTP 200, SHA-256 7a33cb32f392ecbc9ddef820ec6409e610fcc89dc898d097b72ace009523c5a2
+Private snapshot SHA-256 (uncompressed): 249e2301f69802a5623e0852ac4252a9ac2d46c8df82498f1c1814a56fa55a4b
