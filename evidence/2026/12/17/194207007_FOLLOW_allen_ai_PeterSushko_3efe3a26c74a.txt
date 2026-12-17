@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 194207007_FOLLOW_allen_ai_PeterSushko_3efe3a26c74a
+Change: FOLLOW (inferred from account IDs)
+Source: @allen_ai (ID 3442793834) https://x.com/allen_ai
+Target: @PeterSushko (ID 1803273014131474432) https://x.com/PeterSushko
+X account fields (JSON extract): {"id":"1803273014131474432","name":"Peter Sushko","username":"PeterSushko"}
+Observed at (UTC): 2026-12-17T19:42:07.007Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 456
+GET https://api.twitter.com/2/users/3442793834/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T07:08:05.074Z to 2026-12-17T07:08:05.417Z, HTTP 200, SHA-256 8be8bae3b03d62c053b2bcffcec3f060a9bdf1cf42787f3457e3e70514623172
+Private snapshot SHA-256 (uncompressed): e8e4ca04e7091968bfc463062c3ddeac6d263158d01d540f7a176044284661e2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 457
+GET https://api.twitter.com/2/users/3442793834/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T19:42:06.638Z to 2026-12-17T19:42:07.007Z, HTTP 200, SHA-256 966e18c7a26b82f1430b7170c90185b827fa8f5f6f0e56fa25363b878c00f895
+Private snapshot SHA-256 (uncompressed): 06eb4850bcde8de72ecd6138697617f54bd8be4be95880cf460b94e97561f17f
