@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 120211406_UNFOLLOW_justinsuntron_davin5201_56cd7c3f9b2d
+Change: UNFOLLOW (inferred from account IDs)
+Source: @justinsuntron (ID 902839045356744704) https://x.com/justinsuntron
+Target: @davin5201 (ID 231375503) https://x.com/davin5201
+X account fields (JSON extract): {"id":"231375503","name":"Davin.eth ✨Gate理财年化10%","username":"davin5201"}
+Observed at (UTC): 2026-12-17T12:02:11.406Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3996
+GET https://api.twitter.com/2/users/902839045356744704/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T07:21:13.009Z to 2026-12-17T07:21:13.350Z, HTTP 200, SHA-256 5bacd878572c4359a002ca4bc311c179092e555ab0f75e68ed23a7a1cd819e59
+Page 2: 2026-12-17T07:21:13.356Z to 2026-12-17T07:21:13.787Z, HTTP 200, SHA-256 216f7ae53464b9a9bc294437ecc82f96aaf2817e856c039718c0a6d263bd21ec
+Page 3: 2026-12-17T07:21:13.799Z to 2026-12-17T07:21:14.133Z, HTTP 200, SHA-256 ceffa67c49eea7db5f42a17ed3b46d4aea044a3c514b046ae9fd09f86fd6049f
+Page 4: 2026-12-17T07:21:14.141Z to 2026-12-17T07:21:14.550Z, HTTP 200, SHA-256 94f69467a59547550475855ffb375a1fe4ad2af74aaa3fa4cb7f55d2c1c35fb9
+Private snapshot SHA-256 (uncompressed): d7b08356f00c91ebd8ea21276611b6623e4076aa313bebe5c058dcb63476e083
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3995
+GET https://api.twitter.com/2/users/902839045356744704/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T12:02:09.662Z to 2026-12-17T12:02:10.198Z, HTTP 200, SHA-256 6f9c41ea1a40f3fc785a4db0564783dcd0988770f3327933b3abeda8398de86a
+Page 2: 2026-12-17T12:02:10.201Z to 2026-12-17T12:02:10.541Z, HTTP 200, SHA-256 2313f36b3300acaa4e427186b363bdcd120f5d24ba344879fd234300a4ba20f6
+Page 3: 2026-12-17T12:02:10.549Z to 2026-12-17T12:02:11.006Z, HTTP 200, SHA-256 715a161a0df058feda6dd3cef0507c29597d5c87c11518a03806b90565b9cfac
+Page 4: 2026-12-17T12:02:11.015Z to 2026-12-17T12:02:11.406Z, HTTP 200, SHA-256 ee5fce54a976d1903340d38dc72d625a8af5ab9d427354e1dd642c4d25d80a1f
+Private snapshot SHA-256 (uncompressed): d576b987372a0a8ed316a7236cd3631d9c2582f495f4751f96366c8a15b32000
