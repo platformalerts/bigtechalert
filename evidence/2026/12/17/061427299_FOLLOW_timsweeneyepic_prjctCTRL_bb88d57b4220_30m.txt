@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 061427299_FOLLOW_timsweeneyepic_prjctCTRL_bb88d57b4220.txt
+Original SHA-256: 9f8915c5e165f3117d6a065f496c3c55343d2a39f8818cd13de7c35e4ba94cd0
+Change: FOLLOW @timsweeneyepic (ID 1686323288) -> @prjctCTRL (ID 2118017465405911040)
+Original observation (UTC): 2026-12-17T06:14:27.299Z
+Verified at (UTC): 2026-12-17T06:44:34.500Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T06:14:32.168Z
+Profile response SHA-256: 01bb2caa2e85b06f366a63871c303bfb4b36e1fa72d7df316d01213d52e6edab
+Latest visible post (UTC): 2026-12-17T04:24:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1256
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T06:44:33.874Z to 2026-12-17T06:44:34.238Z, HTTP 200, SHA-256 d170a5f4df145a7d6baf63cc284e6a1870a1507e87804a5b5fdd6d1ce2ccd9f4
+Page 2: 2026-12-17T06:44:34.241Z to 2026-12-17T06:44:34.500Z, HTTP 200, SHA-256 2705a46900ec24af6f7f4ec32efaa73a5feb582311e7effbeb6cc12e530807fd
+Private snapshot SHA-256 (uncompressed): 588204a13236990808a79e57845ac84f26627d9fb7e88c2b258107de02f8a4de
