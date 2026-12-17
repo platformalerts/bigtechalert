@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 053442802_UNFOLLOW_mer__edith_catcontentonly_600436a9d288
+Change: UNFOLLOW (inferred from account IDs)
+Source: @mer__edith (ID 2492917412) https://x.com/mer__edith
+Target: @catcontentonly (ID 2711820163) https://x.com/catcontentonly
+X account fields (JSON extract): {"id":"2711820163","name":"Radio Free Amanda 余美娜","username":"catcontentonly"}
+Observed at (UTC): 2026-12-17T05:34:42.802Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4325
+GET https://api.twitter.com/2/users/2492917412/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-16T17:08:09.326Z to 2026-12-16T17:08:09.702Z, HTTP 200, SHA-256 03d03129f19dac81cd6c3c4a6d36e22d89ae0167a06a563cd1e8cff9a6e7ad10
+Page 2: 2026-12-16T17:08:09.707Z to 2026-12-16T17:08:10.088Z, HTTP 200, SHA-256 3850fcd2e2699a58e3a9278e5ad03a6c1cdf8c24b37fe7dde832ebeaf55f6f0e
+Page 3: 2026-12-16T17:08:10.093Z to 2026-12-16T17:08:10.525Z, HTTP 200, SHA-256 f22cd612c81d505c18e8beece7caba3f91970d45ee57621b9f5cc0e7dac9e201
+Page 4: 2026-12-16T17:08:10.530Z to 2026-12-16T17:08:10.923Z, HTTP 200, SHA-256 5ae75738948dae36e826a17cdd2e68846d6e858b57c77aa3ce066771780505e7
+Page 5: 2026-12-16T17:08:10.927Z to 2026-12-16T17:08:11.202Z, HTTP 200, SHA-256 bc1c6b152ccbcdd999859d3f04860a45603b9fe2106ff7d32f70fbadf8dbd477
+Private snapshot SHA-256 (uncompressed): 034c812aa914833028c78740b02cfed1ce9e85c671cc42bd0f982cc03d7080a2
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4322
+GET https://api.twitter.com/2/users/2492917412/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T05:34:40.847Z to 2026-12-17T05:34:41.361Z, HTTP 200, SHA-256 7ed2a17157ee2d5ec501b1bf229c284ecd3d9efefda10ff89857e01232fbee1f
+Page 2: 2026-12-17T05:34:41.366Z to 2026-12-17T05:34:41.792Z, HTTP 200, SHA-256 dbc17014c34ea8745bdf8a789a0f12d97f59b52aabbfbc6e4941805d339146d1
+Page 3: 2026-12-17T05:34:41.799Z to 2026-12-17T05:34:42.140Z, HTTP 200, SHA-256 3ca29890426a0cae17d3ce824526f980ccd71fae87f7eaa35cd5048975e8910b
+Page 4: 2026-12-17T05:34:42.147Z to 2026-12-17T05:34:42.525Z, HTTP 200, SHA-256 84cd50f5c67d6aff36d40b093312cb00a778b6627be1d18750267dfe6d4acffa
+Page 5: 2026-12-17T05:34:42.530Z to 2026-12-17T05:34:42.802Z, HTTP 200, SHA-256 1e5f7f0ef69697f3ca39582237c58379549bb4e4cafe958cd237eee577245fc6
+Private snapshot SHA-256 (uncompressed): e194612cf1defbd89523cc46258ec6b63d47af6fd3c57014752d4cb848fb9296
