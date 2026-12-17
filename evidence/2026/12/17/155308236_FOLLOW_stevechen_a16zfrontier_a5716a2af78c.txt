@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 155308236_FOLLOW_stevechen_a16zfrontier_a5716a2af78c
+Change: FOLLOW (inferred from account IDs)
+Source: @stevechen (ID 4458791) https://x.com/stevechen
+Target: @a16zfrontier (ID 1539681011696603137) https://x.com/a16zfrontier
+X account fields (JSON extract): {"id":"1539681011696603137","name":"a16z Frontier","username":"a16zfrontier"}
+Observed at (UTC): 2026-12-17T15:53:08.236Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1589
+GET https://api.twitter.com/2/users/4458791/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T07:42:09.680Z to 2026-12-17T07:42:10.110Z, HTTP 200, SHA-256 e66b6a7137afa4cccedaadf97a90a0b495e9bfd83153cf7c228ab28bc2d5698e
+Page 2: 2026-12-17T07:42:10.115Z to 2026-12-17T07:42:10.487Z, HTTP 200, SHA-256 114362ca734533f99a7612c2ba8c884a33f1d7ca46fbcc9162899bc03cdadc8b
+Private snapshot SHA-256 (uncompressed): 348662138ef07dc99bea74100b9f2cb3dd38c716936969b7e570656c180e4478
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1590
+GET https://api.twitter.com/2/users/4458791/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T15:53:07.371Z to 2026-12-17T15:53:07.918Z, HTTP 200, SHA-256 dd4cc065f50eb18a441cbb35eef2fedcc41f77f84ddd745116e83cd806434508
+Page 2: 2026-12-17T15:53:07.923Z to 2026-12-17T15:53:08.236Z, HTTP 200, SHA-256 e8fe6f646a90fb7c3a4ceff978a87aab7def8ce193b729cc0d267c89da9a3e2b
+Private snapshot SHA-256 (uncompressed): d58fab4d72fc07bca67762c5cd4e53e77c8f316e9a0e09776a068c2ab8e30818
