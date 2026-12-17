@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 123908957_FOLLOW_willdepue_simonlast_f3ac0d0972db
+Change: FOLLOW (inferred from account IDs)
+Source: @willdepue (ID 998575387067142144) https://x.com/willdepue
+Target: @simonlast (ID 29512984) https://x.com/simonlast
+X account fields (JSON extract): {"id":"29512984","name":"Simon Last","username":"simonlast"}
+Observed at (UTC): 2026-12-17T12:39:08.957Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2869
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T03:14:24.973Z to 2026-12-17T03:14:25.387Z, HTTP 200, SHA-256 421cb1f4066e3d81cde90ac61138446b767b0b474de1ea1fe277466091a00ed9
+Page 2: 2026-12-17T03:14:25.396Z to 2026-12-17T03:14:25.795Z, HTTP 200, SHA-256 db45c20224eade9cd499455ea1451a5a661ca088600c5bde70d142a45d948328
+Page 3: 2026-12-17T03:14:25.803Z to 2026-12-17T03:14:26.346Z, HTTP 200, SHA-256 63a029c09f024763a27f94f19c052eea2e8dcef325436ba1a5046b952c836d47
+Private snapshot SHA-256 (uncompressed): 5c97b58b9560070f889ec35d170d9a842a67148a01ef25ed3cd36de6135de0f7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2869
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T12:39:07.750Z to 2026-12-17T12:39:08.213Z, HTTP 200, SHA-256 ca7a6e4afaa7dbd58297dda7de9f02848b290d908b0c64e9d273362b64ae1a64
+Page 2: 2026-12-17T12:39:08.215Z to 2026-12-17T12:39:08.574Z, HTTP 200, SHA-256 9de34eeb215d3d8c4fa958001d74048d1b35050d3fa8356b4d91d87dcc21de94
+Page 3: 2026-12-17T12:39:08.582Z to 2026-12-17T12:39:08.957Z, HTTP 200, SHA-256 63a029c09f024763a27f94f19c052eea2e8dcef325436ba1a5046b952c836d47
+Private snapshot SHA-256 (uncompressed): d7779e0c871eb4d2653c91bc0c0afc8e62cf0ad038d1ec19fb1925d1a6401b48
