@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 055514128_FOLLOW_justinsuntron_Curingieul_960b0f602a36.txt
+Original SHA-256: 611d67a5b8047ac77ec8b95a83995f5e2adacff78b4a28819c05922c37df3467
+Change: FOLLOW @justinsuntron (ID 902839045356744704) -> @Curingieul (ID 2086344132163989504)
+Original observation (UTC): 2026-12-17T05:55:14.128Z
+Verified at (UTC): 2026-12-17T06:25:16.619Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T05:55:17.289Z
+Profile response SHA-256: 7e8ebd63a32f6da93121f0b3821e1aae440f83250e422ffb53e3fb2711144207
+Latest visible post (UTC): 2026-12-17T05:55:04Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3996
+GET https://api.twitter.com/2/users/902839045356744704/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T06:25:14.852Z to 2026-12-17T06:25:15.351Z, HTTP 200, SHA-256 5bacd878572c4359a002ca4bc311c179092e555ab0f75e68ed23a7a1cd819e59
+Page 2: 2026-12-17T06:25:15.355Z to 2026-12-17T06:25:15.770Z, HTTP 200, SHA-256 216f7ae53464b9a9bc294437ecc82f96aaf2817e856c039718c0a6d263bd21ec
+Page 3: 2026-12-17T06:25:15.781Z to 2026-12-17T06:25:16.175Z, HTTP 200, SHA-256 ceffa67c49eea7db5f42a17ed3b46d4aea044a3c514b046ae9fd09f86fd6049f
+Page 4: 2026-12-17T06:25:16.178Z to 2026-12-17T06:25:16.619Z, HTTP 200, SHA-256 94f69467a59547550475855ffb375a1fe4ad2af74aaa3fa4cb7f55d2c1c35fb9
+Private snapshot SHA-256 (uncompressed): c9e76b35360389728a40bce0ddc85a469f17e379a044ad172ba5da035c04655d
