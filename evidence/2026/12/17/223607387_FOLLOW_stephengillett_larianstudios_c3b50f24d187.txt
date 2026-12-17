@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 223607387_FOLLOW_stephengillett_larianstudios_c3b50f24d187
+Change: FOLLOW (inferred from account IDs)
+Source: @stephengillett (ID 16847211) https://x.com/stephengillett
+Target: @larianstudios (ID 125938349) https://x.com/larianstudios
+X account fields (JSON extract): {"id":"125938349","name":"Larian Studios","username":"larianstudios"}
+Observed at (UTC): 2026-12-17T22:36:07.387Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 948
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T20:02:24.927Z to 2026-12-17T20:02:25.426Z, HTTP 200, SHA-256 f00737b2060b6d7b8a8c3b54a04a641e5b1e50608e70b89d1d0d747a04d0c38e
+Private snapshot SHA-256 (uncompressed): bc42efc4decf3a5d83a59b8fea8c4a3d54c94b1e7bd1c6d46ede9f39e1c3706d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 952
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T22:36:06.901Z to 2026-12-17T22:36:07.387Z, HTTP 200, SHA-256 d981e92051447b17f3744482f38aea7e24868f5e94c05dd3b62d001d685c1cd6
+Private snapshot SHA-256 (uncompressed): fc772d4732a599ff39b52d9c07364bfa95d61902f2e11a078f000e10028df52a
