@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 010402332_FOLLOW_dwarkesh_sp_paularambles_e2e94119b37d.txt
+Original SHA-256: e7835932fc74cd8b4896136336cc097a1e4c2327eb1acfc88e68f1d3f6de5a30
+Change: FOLLOW @dwarkesh_sp (ID 1209960539390201864) -> @paularambles (ID 1137601775224012801)
+Original observation (UTC): 2026-12-17T01:04:02.332Z
+Verified at (UTC): 2026-12-17T01:34:06.492Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T01:04:08.126Z
+Profile response SHA-256: b529cb92181e05650899499ce03c3c74ea8944703a868b0703506bc6942c4b67
+Latest visible post (UTC): 2026-12-17T00:22:17Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1126
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T01:34:05.854Z to 2026-12-17T01:34:06.253Z, HTTP 200, SHA-256 06eafbb3c47d242f61ac513b8962913899c5b4a3f717de7068e738674bab7292
+Page 2: 2026-12-17T01:34:06.258Z to 2026-12-17T01:34:06.492Z, HTTP 200, SHA-256 d331eb9102a1c5c1b7b5714a609a8255275affbbaa7cc50c9796c61f7441567b
+Private snapshot SHA-256 (uncompressed): 1f81dea97338a831ecd73c134563834d55865cd44f985e3f4c5f9bc5396ec2b2
