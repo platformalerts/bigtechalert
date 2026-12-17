@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 093118508_FOLLOW_zizhpan_YueminMao_ea7637d3e0b2
+Change: FOLLOW (inferred from account IDs)
+Source: @zizhpan (ID 1496348031494819842) https://x.com/zizhpan
+Target: @YueminMao (ID 1731833978364047360) https://x.com/YueminMao
+X account fields (JSON extract): {"id":"1731833978364047360","name":"Yuemin Mao","username":"YueminMao"}
+Observed at (UTC): 2026-12-17T09:31:18.508Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1081
+GET https://api.twitter.com/2/users/1496348031494819842/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T07:03:23.289Z to 2026-12-16T07:03:23.675Z, HTTP 200, SHA-256 cf928f93a6a9522a574c945a09065914230414405f39c5fadbae5a81f8fbf5dc
+Page 2: 2026-12-16T07:03:23.679Z to 2026-12-16T07:03:23.907Z, HTTP 200, SHA-256 a975b92d60fec0dddbd4e0cd313652e78d54d65b9e8dcd72228bb3af77994bec
+Private snapshot SHA-256 (uncompressed): eaf99d6ee8266d10b17ac18de34d25594cb0fa5628583df22d4bee6c12145159
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1083
+GET https://api.twitter.com/2/users/1496348031494819842/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T09:31:17.586Z to 2026-12-17T09:31:18.252Z, HTTP 200, SHA-256 af4c1dc9cd81091306f6d24df85e71672ff5165dd343289712d31f9724fde0e6
+Page 2: 2026-12-17T09:31:18.255Z to 2026-12-17T09:31:18.508Z, HTTP 200, SHA-256 161b7d85e9ea9928e363cb0635956707971149b3125abd6d9d3fa00a3a714c83
+Private snapshot SHA-256 (uncompressed): 307129b5f7b3bfcdc7598776f8e765a42fd0f1772c45f999c0e5c6e5ae9f7364
