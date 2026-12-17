@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 212910582_FOLLOW___alpoge___jareddk_2f20399124e4
+Change: FOLLOW (inferred from account IDs)
+Source: @__alpoge__ (ID 1824947668763992064) https://x.com/__alpoge__
+Target: @jareddk (ID 18786500) https://x.com/jareddk
+X account fields (JSON extract): {"id":"18786500","name":"Jared Kaplan","username":"jareddk"}
+Observed at (UTC): 2026-12-17T21:29:10.582Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 259
+GET https://api.twitter.com/2/users/1824947668763992064/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T14:13:05.348Z to 2026-12-17T14:13:05.622Z, HTTP 200, SHA-256 3c7636a4807484f7a838cb7d83d0d31996ddea158367c6fcde1879f6834e6bdc
+Private snapshot SHA-256 (uncompressed): c400378be4ebd58a0dccb4874e76392994a5dd406660466d4a4ba3dc7bf04438
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 260
+GET https://api.twitter.com/2/users/1824947668763992064/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T21:29:10.294Z to 2026-12-17T21:29:10.582Z, HTTP 200, SHA-256 02d9219c28ade6a4552168b1436f2db7733168790ac6ec4679002005612a6baa
+Private snapshot SHA-256 (uncompressed): 8e9ed9ae3663d0136af513b22abbe04c12a826143ed2c0930e9a6830032ee1b8
