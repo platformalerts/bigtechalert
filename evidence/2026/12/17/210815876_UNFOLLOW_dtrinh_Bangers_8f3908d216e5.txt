@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 210815876_UNFOLLOW_dtrinh_Bangers_8f3908d216e5
+Change: UNFOLLOW (inferred from account IDs)
+Source: @dtrinh (ID 2146141) https://x.com/dtrinh
+Target: @Bangers (ID 1982879428268232704) https://x.com/Bangers
+X account fields (JSON extract): {"id":"1982879428268232704","name":"Bangers","username":"Bangers"}
+Observed at (UTC): 2026-12-17T21:08:15.876Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3299
+GET https://api.twitter.com/2/users/2146141/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T18:25:18.506Z to 2026-12-17T18:25:18.960Z, HTTP 200, SHA-256 f8df8336ccf5f29a0e63a64d86c155f5beba476fc13a31a93f469aad31c18637
+Page 2: 2026-12-17T18:25:18.965Z to 2026-12-17T18:25:19.502Z, HTTP 200, SHA-256 3c5f35a3b05649a905817f82836b6a06a32ca578df6833bf8374ac829154ecd9
+Page 3: 2026-12-17T18:25:19.508Z to 2026-12-17T18:25:19.911Z, HTTP 200, SHA-256 5575c79e5b87bfc2a15e5ee405dc57aaa04ddef067dada36e05972b3e3f9c158
+Page 4: 2026-12-17T18:25:19.916Z to 2026-12-17T18:25:20.200Z, HTTP 200, SHA-256 bffb89c9d5f3e562e03f2a625720865356c77819f9599e1d15ebcc28e79f9a60
+Private snapshot SHA-256 (uncompressed): f2f84b3a83d91ee28c91e244d6c1688bb2bef926cbb0cf65c2f446681498d39d
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3298
+GET https://api.twitter.com/2/users/2146141/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T21:08:14.256Z to 2026-12-17T21:08:14.704Z, HTTP 200, SHA-256 9298fe2a8d5e40440b2f87fac052fbd524a1f2b016ce1b5c073712a67a6710af
+Page 2: 2026-12-17T21:08:14.710Z to 2026-12-17T21:08:15.086Z, HTTP 200, SHA-256 046cc2eae44a66ca9aedb4ec4b28e89dc4f270c4f24ccf6eb23cc5fda03bcebf
+Page 3: 2026-12-17T21:08:15.092Z to 2026-12-17T21:08:15.588Z, HTTP 200, SHA-256 6b58d0e1c12c61ca721a5e8181c1d7d6e848a7d73197e5305681498ae22e5d71
+Page 4: 2026-12-17T21:08:15.592Z to 2026-12-17T21:08:15.876Z, HTTP 200, SHA-256 cbcc28d4068168dc887718bc68b47f45fd2d97093d41d489f8ff1fc87fc4068b
+Private snapshot SHA-256 (uncompressed): 5425748ebebdb767abc448a4a8457351f1bbf5d17faa60be1b5b57b3f545e91e
