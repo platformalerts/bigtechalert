@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 071313491_FOLLOW_petersellis_EnvelopSound_50f8f7e4db5f.txt
+Original SHA-256: 97bb824b5be343411ae59a201b747a0d4642d9a308c35c042fe148017b7b2035
+Change: FOLLOW @petersellis (ID 15093118) -> @EnvelopSound (ID 2890062601)
+Original observation (UTC): 2026-12-17T07:13:13.491Z
+Verified at (UTC): 2026-12-17T07:43:17.533Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T07:13:24.036Z
+Profile response SHA-256: 8697e075fe04fbe6d17da6d4889d4aefc0a40fc0a9ec76643f4ea29518bb81f7
+Latest visible post (UTC): 2026-12-15T18:43:16Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1248
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T07:43:16.855Z to 2026-12-17T07:43:17.269Z, HTTP 200, SHA-256 29ba1150325e3c1aeca6ef9f0cdbb1dc45c258c78408a20f6a4d6ae9f43bdd85
+Page 2: 2026-12-17T07:43:17.271Z to 2026-12-17T07:43:17.533Z, HTTP 200, SHA-256 68334eef43b159cbafd047794d4f5263be6325792cf22587c72afb97be84160d
+Private snapshot SHA-256 (uncompressed): fd9443ad84ef09926bfec72dccb4d77074aaf35b12a211f28284c6f799ca0475
