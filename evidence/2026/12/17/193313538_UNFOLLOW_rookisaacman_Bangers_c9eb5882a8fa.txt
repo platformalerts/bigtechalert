@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 193313538_UNFOLLOW_rookisaacman_Bangers_c9eb5882a8fa
+Change: UNFOLLOW (inferred from account IDs)
+Source: @rookisaacman (ID 1279551125264445448) https://x.com/rookisaacman
+Target: @Bangers (ID 1982879428268232704) https://x.com/Bangers
+X account fields (JSON extract): {"id":"1982879428268232704","name":"Bangers","username":"Bangers"}
+Observed at (UTC): 2026-12-17T19:33:13.538Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 458
+GET https://api.twitter.com/2/users/1279551125264445448/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T18:46:21.530Z to 2026-12-17T18:46:21.841Z, HTTP 200, SHA-256 8e5b3d7494e038059965397cb228ccf86c55358e4ab002680ec78c7ab1e747c1
+Private snapshot SHA-256 (uncompressed): d6bb85508d8cf64b496ae41a516ee1b9ca540b7b79bef95a8018c1c3b9602bc6
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 457
+GET https://api.twitter.com/2/users/1279551125264445448/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T19:33:13.261Z to 2026-12-17T19:33:13.538Z, HTTP 200, SHA-256 1e27802d2e5d4a6b2320f63caf5bebbd6f3de2a01478b85e93082b7ac4875ce6
+Private snapshot SHA-256 (uncompressed): 095ff355b3a2788d76c7329121eb274c308266d069d4b11cb6bdb5ad18ca71a2
