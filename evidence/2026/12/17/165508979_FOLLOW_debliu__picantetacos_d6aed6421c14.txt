@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 165508979_FOLLOW_debliu__picantetacos_d6aed6421c14
+Change: FOLLOW (inferred from account IDs)
+Source: @debliu_ (ID 1486435330676989960) https://x.com/debliu_
+Target: @picantetacos (ID 345470086) https://x.com/picantetacos
+X account fields (JSON extract): {"id":"345470086","name":"jungyeon christine kim","username":"picantetacos"}
+Observed at (UTC): 2026-12-17T16:55:08.979Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 302
+GET https://api.twitter.com/2/users/1486435330676989960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T22:54:30.466Z to 2026-12-16T22:54:30.740Z, HTTP 200, SHA-256 9be28d17018c5ea784ac954abe7e5d8d61a28bb1f2294496f3b2e5d50182026b
+Private snapshot SHA-256 (uncompressed): 828bc81bbd15c94a86a8d13fa911fda618ab40a88fd345f252e4281f402e6057
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 304
+GET https://api.twitter.com/2/users/1486435330676989960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T16:55:08.677Z to 2026-12-17T16:55:08.979Z, HTTP 200, SHA-256 6945256154dd36d199f43e95aad2f764c66ffcf5a03594e3e74867cb7f92828d
+Private snapshot SHA-256 (uncompressed): 357938ba9447627e1da645ee3e1f919b0ee44e82a47a24b5f2da79ec11bca480
