@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 195222070_UNFOLLOW_api_TwitterDevJP_a91db871b1b4.txt
+Original SHA-256: 02b248ad047220d4616f6276ef79ef164bd8331ddc7c267bc9456b55f8744bd6
+Change: UNFOLLOW @api (ID 6253282) -> @TwitterDevJP (ID 70915829)
+Original observation (UTC): 2026-12-17T19:52:22.070Z
+Verified at (UTC): 2026-12-17T20:22:28.076Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T19:52:27.167Z
+Profile response SHA-256: 55410015889957c774b27bedf40a9b72f9eab280f55cb7472abb41d435115055
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 10
+GET https://api.twitter.com/2/users/6253282/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T20:22:27.854Z to 2026-12-17T20:22:28.076Z, HTTP 200, SHA-256 5f2de3e132f0dc02a8c4ea6ec19c9c3af4675e7ff5fb208f4083f5d9afef75a4
+Private snapshot SHA-256 (uncompressed): 93579952596ea08086b3b795a5d337eaa415e20074e6394259719f6499b9f759
