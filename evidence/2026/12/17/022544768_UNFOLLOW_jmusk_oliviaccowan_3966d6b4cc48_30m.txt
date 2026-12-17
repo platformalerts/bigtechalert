@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022544768_UNFOLLOW_jmusk_oliviaccowan_3966d6b4cc48.txt
+Original SHA-256: 092c381e78e145fa99810a8e0e29ce2edd4c28ca078c2d389c01b9ac59fedd4f
+Change: UNFOLLOW @jmusk (ID 1845238708779483138) -> @oliviaccowan (ID 978178969043382272)
+Original observation (UTC): 2026-12-17T02:25:44.768Z
+Verified at (UTC): 2026-12-17T02:55:48.228Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-17T02:25:48.204Z
+Profile response SHA-256: 99f22ec2d938996487206047c8c74e298e08d037385b219ee32c6bc4aa306ff1
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 510
+GET https://api.twitter.com/2/users/1845238708779483138/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T02:55:47.866Z to 2026-12-17T02:55:48.228Z, HTTP 200, SHA-256 85268a17ed84d7ebbce3f74a1d9504fde6b540417594e0a6b38d415c5e250fd4
+Private snapshot SHA-256 (uncompressed): 9c0b9f720451bad0a9e02f236bfb27322dc85c98be1622ce8285e5b66c376805
