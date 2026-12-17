@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 233805918_FOLLOW_arthurmensch_NicolaiTang1_6fdb229f8b24.txt
+Original SHA-256: 71003a2ec2aba5fa23e3f84d7f8d55cd3918fb10f5856f23d73118d4a52a5e8c
+Change: FOLLOW @arthurmensch (ID 51091819) -> @NicolaiTang1 (ID 1775104090969649152)
+Original observation (UTC): 2026-12-16T23:38:05.918Z
+Verified at (UTC): 2026-12-17T00:08:10.174Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T23:38:08.034Z
+Profile response SHA-256: a5fa0e303557531084dcabf780dc35e2454c2f6c6560155aecb09b593c782e7b
+Latest visible post (UTC): 2026-12-16T07:04:22Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 853
+GET https://api.twitter.com/2/users/51091819/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T00:08:09.851Z to 2026-12-17T00:08:10.174Z, HTTP 200, SHA-256 c70dc707b5aedd2dfaf5d96b968ce550800c4df6234964fda37b538cc79bcdc6
+Private snapshot SHA-256 (uncompressed): 6754b8a244b22968d3e0db83e6d09e8203c95a20d9ae1204ccf82e978da8dfb6
