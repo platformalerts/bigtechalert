@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 193611029_FOLLOW_waymo_bradtem_6ecced76539a
+Change: FOLLOW (inferred from account IDs)
+Source: @waymo (ID 796092645193846784) https://x.com/waymo
+Target: @bradtem (ID 14096514) https://x.com/bradtem
+X account fields (JSON extract): {"id":"14096514","name":"Brad Templeton","username":"bradtem"}
+Observed at (UTC): 2026-12-17T19:36:11.029Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 186
+GET https://api.twitter.com/2/users/796092645193846784/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T07:14:39.951Z to 2026-12-17T07:14:40.193Z, HTTP 200, SHA-256 a3966b6e3f49596ff388e62945afa69277f7eba4473472fc89008bd05caa9b2f
+Private snapshot SHA-256 (uncompressed): be836ea28b2516ac59e4f469e03dcd909e255d8342d060e2e9385eed13cf67dc
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 187
+GET https://api.twitter.com/2/users/796092645193846784/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T19:36:10.743Z to 2026-12-17T19:36:11.029Z, HTTP 200, SHA-256 498c80887a1ee1f6a83b39b18d28f0020969fe856080b221f296eaad89c2b6d4
+Private snapshot SHA-256 (uncompressed): da8ee2d4d6fb321e05624d990e0cb1a9d7729ced41f9b3879957c03da0932588
