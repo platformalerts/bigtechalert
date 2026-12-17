@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 203225519_FOLLOW_dok2001_physical_int_1989b1ee1bc4
+Change: FOLLOW (inferred from account IDs)
+Source: @dok2001 (ID 34799361) https://x.com/dok2001
+Target: @physical_int (ID 1767285662087348224) https://x.com/physical_int
+X account fields (JSON extract): {"id":"1767285662087348224","name":"Physical Intelligence","username":"physical_int"}
+Observed at (UTC): 2026-12-17T20:32:25.519Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2282
+GET https://api.twitter.com/2/users/34799361/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T23:01:20.357Z to 2026-12-16T23:01:20.736Z, HTTP 200, SHA-256 5a5c3fb58c2ac6bc1bd79a884904c8fd955065f84a2829b9ad6416e3d28fe7b7
+Page 2: 2026-12-16T23:01:20.741Z to 2026-12-16T23:01:21.257Z, HTTP 200, SHA-256 2e4f7c9e568c9e10935d36c99492eb0b187173729b6992ab8e2947a0401bcabd
+Page 3: 2026-12-16T23:01:21.261Z to 2026-12-16T23:01:21.538Z, HTTP 200, SHA-256 8722adca06b0f06d0885e26ee76baf9c3ee1e55ce9886ee56c642ab39fa5e17c
+Private snapshot SHA-256 (uncompressed): 7f4b42f6f0c32e776c2a1c8fedd9cfa4558434f8c4896993d2f058b740068d6e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2283
+GET https://api.twitter.com/2/users/34799361/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T20:32:24.333Z to 2026-12-17T20:32:24.771Z, HTTP 200, SHA-256 90d48b68bab1005def7fc6b6354279017e156dc0f4306aed4ad1f7004466c9fe
+Page 2: 2026-12-17T20:32:24.776Z to 2026-12-17T20:32:25.236Z, HTTP 200, SHA-256 939af33dc9bcd090682823f5ec4bfa805f089f916ca113973c55720d35a4155b
+Page 3: 2026-12-17T20:32:25.240Z to 2026-12-17T20:32:25.519Z, HTTP 200, SHA-256 443288baa5e6ca5436d28531ec6b83e17cf376c26b3ff8c59b660c113e9fa48e
+Private snapshot SHA-256 (uncompressed): 1d89b83d08bc422b527d33456fc5b8148bbc522fd5da589ee9edf974d84cdb97
