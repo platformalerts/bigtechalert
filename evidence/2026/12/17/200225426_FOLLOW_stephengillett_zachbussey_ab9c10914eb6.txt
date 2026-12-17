@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 200225426_FOLLOW_stephengillett_zachbussey_ab9c10914eb6
+Change: FOLLOW (inferred from account IDs)
+Source: @stephengillett (ID 16847211) https://x.com/stephengillett
+Target: @zachbussey (ID 98202977) https://x.com/zachbussey
+X account fields (JSON extract): {"id":"98202977","name":"Zach Bussey 🇨🇦","username":"zachbussey"}
+Observed at (UTC): 2026-12-17T20:02:25.426Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 946
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T14:25:42.205Z to 2026-12-17T14:25:43.132Z, HTTP 200, SHA-256 d63d5981f38812b6e8339a37977e9f0ae8345ac79a49983b3fcab9fd42146d8d
+Private snapshot SHA-256 (uncompressed): d2cf96c9e39a883a0b90556afcea4073a40f21611ac571c79cab2e3cfe6cd7e6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 948
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T20:02:24.927Z to 2026-12-17T20:02:25.426Z, HTTP 200, SHA-256 f00737b2060b6d7b8a8c3b54a04a641e5b1e50608e70b89d1d0d747a04d0c38e
+Private snapshot SHA-256 (uncompressed): bc42efc4decf3a5d83a59b8fea8c4a3d54c94b1e7bd1c6d46ede9f39e1c3706d
