@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 094540765_FOLLOW_wikileaks_tummler10_69541b30744e.txt
+Original SHA-256: 94949f5942b3f5fce38d2c98a06525c3b212e1bb281ae14eb08d2f4be7dd8047
+Change: FOLLOW @wikileaks (ID 16589206) -> @tummler10 (ID 6021962)
+Original observation (UTC): 2026-12-17T09:45:40.765Z
+Verified at (UTC): 2026-12-17T10:15:46.233Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T09:45:45.052Z
+Profile response SHA-256: 620b46bcba5b0491451b9db91556fca07e97265a85b7ee40581ad2b00f7cc111
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6874
+GET https://api.twitter.com/2/users/16589206/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-17T10:15:42.850Z to 2026-12-17T10:15:43.309Z, HTTP 200, SHA-256 94a5f8d127e00c4d430ad3246b766869f8732cb8085f6cabe24dbc70006e269c
+Page 2: 2026-12-17T10:15:43.311Z to 2026-12-17T10:15:43.891Z, HTTP 200, SHA-256 8a8eda4815d32308ed55cefbf6372153cd145a8bf8b8bfa6574ef6009d48de5f
+Page 3: 2026-12-17T10:15:43.896Z to 2026-12-17T10:15:44.470Z, HTTP 200, SHA-256 4163e037772dc0e1b1ea29854b50df277f57a78829cd24d99906712eb6ed0017
+Page 4: 2026-12-17T10:15:44.474Z to 2026-12-17T10:15:44.889Z, HTTP 200, SHA-256 fdff953f888465cd44dc41de02af1528551f702f8ca58c5f9caac9d16610d9c3
+Page 5: 2026-12-17T10:15:44.893Z to 2026-12-17T10:15:45.301Z, HTTP 200, SHA-256 59fc2ddeae34978921369f3ca8bd7eec960fb37fe1d7f235e4d2afb10b336b8c
+Page 6: 2026-12-17T10:15:45.303Z to 2026-12-17T10:15:45.853Z, HTTP 200, SHA-256 120bc5f6670c6adbf7ec632da93b0ebdacafffe7337a5c5084d159b9e07150c4
+Page 7: 2026-12-17T10:15:45.857Z to 2026-12-17T10:15:46.233Z, HTTP 200, SHA-256 fd6096ee37c589bbfd70073a5c6fdbcb231e7aa44ee52fc73f05afbd386f32d5
+Private snapshot SHA-256 (uncompressed): 03fa0efeda97d46a8eaa90bdb9f89485c45592039e36182958229c9286727b73
