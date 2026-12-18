@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 024402292_FOLLOW_mntruell_austin_rief_b6c972585e45
+Change: FOLLOW (inferred from account IDs)
+Source: @mntruell (ID 2755860644) https://x.com/mntruell
+Target: @austin_rief (ID 158610400) https://x.com/austin_rief
+X account fields (JSON extract): {"id":"158610400","name":"Austin Rief ☕️","username":"austin_rief"}
+Observed at (UTC): 2026-12-18T02:44:02.292Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 967
+GET https://api.twitter.com/2/users/2755860644/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T08:34:12.042Z to 2026-12-16T08:34:12.490Z, HTTP 200, SHA-256 62e5db40609ba7996610d56bae072eb15d1dba76d917cc29cf5c91fe30460167
+Private snapshot SHA-256 (uncompressed): 1ae4744dc1347f0fc838836dc17b7fc0c81bbe73f006ec399379aa3c865aad45
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 967
+GET https://api.twitter.com/2/users/2755860644/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T02:44:01.885Z to 2026-12-18T02:44:02.292Z, HTTP 200, SHA-256 6aef5d0ea97979dcb72fc9b44030293957b542318cae880a00b4753a6a179a44
+Private snapshot SHA-256 (uncompressed): 4e0e16e5aba9bc3d84c0e50a47abf2d073929c36f1139465eac5aa02fa00e457
