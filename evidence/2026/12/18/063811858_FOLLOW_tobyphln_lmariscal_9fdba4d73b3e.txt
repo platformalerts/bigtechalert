@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 063811858_FOLLOW_tobyphln_lmariscal_9fdba4d73b3e
+Change: FOLLOW (inferred from account IDs)
+Source: @tobyphln (ID 1023014000) https://x.com/tobyphln
+Target: @lmariscal (ID 3192742874) https://x.com/lmariscal
+X account fields (JSON extract): {"id":"3192742874","name":"Leonardo Mariscal","username":"lmariscal"}
+Observed at (UTC): 2026-12-18T06:38:11.858Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 641
+GET https://api.twitter.com/2/users/1023014000/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T09:24:16.170Z to 2026-12-17T09:24:16.554Z, HTTP 200, SHA-256 e60f38aeead95a0d2ed7dff36522dbced7aa96a0c0220ac94473d85d44200ca1
+Private snapshot SHA-256 (uncompressed): 9235c8dff6feae43156420181db2695fe5ae873f6b51e4653d550eed8d24566b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 642
+GET https://api.twitter.com/2/users/1023014000/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T06:38:11.440Z to 2026-12-18T06:38:11.858Z, HTTP 200, SHA-256 aa1035a66395208475d6e5512a659f25f5653a3575a957503f78aaace93483fe
+Private snapshot SHA-256 (uncompressed): 1645a4f50f00cad70ca06f790bd1bd03d694687f396c8435bdb20272c333659a
