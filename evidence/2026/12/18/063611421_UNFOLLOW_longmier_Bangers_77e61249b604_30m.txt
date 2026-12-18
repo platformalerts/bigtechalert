@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 063611421_UNFOLLOW_longmier_Bangers_77e61249b604.txt
+Original SHA-256: d41c578722b58d99498fe72aff2f5e8f614beaf636805c28f45db1f667db3aeb
+Change: UNFOLLOW @longmier (ID 3082161613) -> @Bangers (ID 1982879428268232704)
+Original observation (UTC): 2026-12-18T06:36:11.421Z
+Verified at (UTC): 2026-12-18T07:06:22.126Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T06:36:14.046Z
+Profile response SHA-256: a799b160019459c642559d1c3206ab99802e908318e437f8659999896adf5135
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 391
+GET https://api.twitter.com/2/users/3082161613/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T07:06:21.851Z to 2026-12-18T07:06:22.126Z, HTTP 200, SHA-256 ac09d4215bff4fe4e0e70a3e1dc046ee48ddb5e9732cdf3906047f7a658b84a2
+Private snapshot SHA-256 (uncompressed): acb2f3ab89556e7ec3f662fe37106c17b44acb1590bc1a6989d5c1bcedfb9879
