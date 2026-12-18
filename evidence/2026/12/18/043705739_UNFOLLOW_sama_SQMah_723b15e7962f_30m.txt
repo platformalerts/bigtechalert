@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 043705739_UNFOLLOW_sama_SQMah_723b15e7962f.txt
+Original SHA-256: 7c5d15238bbb9280de728e488332daa8811e64151fceaee393d33033a8b0b16e
+Change: UNFOLLOW @sama (ID 1605) -> @SQMah (ID 602772437)
+Original observation (UTC): 2026-12-18T04:37:05.739Z
+Verified at (UTC): 2026-12-18T05:07:09.446Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T04:37:13.247Z
+Profile response SHA-256: a49dc4c015232401737ee67c885445736bb9d9dc6979002e7f67cf9ad29b5822
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1034
+GET https://api.twitter.com/2/users/1605/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T05:07:08.849Z to 2026-12-18T05:07:09.210Z, HTTP 200, SHA-256 a91c2b17d724c58c075dae6b32e306acc86bc1a649cd02f45514a345fdec0891
+Page 2: 2026-12-18T05:07:09.213Z to 2026-12-18T05:07:09.446Z, HTTP 200, SHA-256 ba807a988a4e4e75ac201a3aacee0c177c9ddbbf3c58b6c987f4b75b07d37c09
+Private snapshot SHA-256 (uncompressed): 629d15127c958927d9d97214b18c0568d6b240cacbb4ff028d6919253db94949
