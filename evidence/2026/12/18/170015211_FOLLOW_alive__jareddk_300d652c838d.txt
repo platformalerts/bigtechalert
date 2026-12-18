@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 170015211_FOLLOW_alive__jareddk_300d652c838d
+Change: FOLLOW (inferred from account IDs)
+Source: @alive_ (ID 14470738) https://x.com/alive_
+Target: @jareddk (ID 18786500) https://x.com/jareddk
+X account fields (JSON extract): {"id":"18786500","name":"Jared Kaplan","username":"jareddk"}
+Observed at (UTC): 2026-12-18T17:00:15.211Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4528
+GET https://api.twitter.com/2/users/14470738/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T14:16:14.259Z to 2026-12-18T14:16:14.698Z, HTTP 200, SHA-256 47ce21632e42de4391edb6b9709e1f91b9601eb03a7d7ccfdd7db3449fe03176
+Page 2: 2026-12-18T14:16:14.701Z to 2026-12-18T14:16:15.160Z, HTTP 200, SHA-256 fe856692e182af607250d47a94cbe164249502171bb9ef147f7d17317eafa712
+Page 3: 2026-12-18T14:16:15.171Z to 2026-12-18T14:16:15.591Z, HTTP 200, SHA-256 272bc3a9f419326aa5f3cb27e0e851a75a6929460039ff0050a051bc295faf1e
+Page 4: 2026-12-18T14:16:15.599Z to 2026-12-18T14:16:16.218Z, HTTP 200, SHA-256 bbc4d7bb54e7df2a6fae85a147e728a514cb8b7faad5ba041ebcae69adcdca09
+Page 5: 2026-12-18T14:16:16.223Z to 2026-12-18T14:16:16.557Z, HTTP 200, SHA-256 b345de4f72116228c1b54d56a0b5c1a9c9dfc1d7127f99ae1cf99c7b871d4ece
+Private snapshot SHA-256 (uncompressed): 8794cdb138e41d4d700cd4456c23854c195484260a895a5931ab4dcf5d1ea9d5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4530
+GET https://api.twitter.com/2/users/14470738/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T17:00:13.237Z to 2026-12-18T17:00:13.634Z, HTTP 200, SHA-256 f24b2e1799146d3ee7c629ddda8ffbd95cb5d66baac2b29452796d3fbadf304b
+Page 2: 2026-12-18T17:00:13.639Z to 2026-12-18T17:00:14.071Z, HTTP 200, SHA-256 d2a0b9de1c806d6a206837d9dfbde9ad73df40c75a4ea473d3c1dcf8294d0bab
+Page 3: 2026-12-18T17:00:14.082Z to 2026-12-18T17:00:14.485Z, HTTP 200, SHA-256 d727b900795c2d190c314b90ebe6d1b20a64b15296ea4d3bfa31975c74001a77
+Page 4: 2026-12-18T17:00:14.492Z to 2026-12-18T17:00:14.894Z, HTTP 200, SHA-256 093741aa402fc876ffd63da750ac7c48ed38876e36dac877a775fd4e51b0b16e
+Page 5: 2026-12-18T17:00:14.905Z to 2026-12-18T17:00:15.211Z, HTTP 200, SHA-256 e4a5075509f2fba6c382b7597f90e44c275bedecf68b99daf31fc40dec453c0e
+Private snapshot SHA-256 (uncompressed): de98503899fb7839a469cc37f8d39fcc6556b9e9d2ed7480365eccd64a3702a6
