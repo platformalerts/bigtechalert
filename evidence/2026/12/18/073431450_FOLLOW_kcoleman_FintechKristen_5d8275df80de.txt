@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 073431450_FOLLOW_kcoleman_FintechKristen_5d8275df80de
+Change: FOLLOW (inferred from account IDs)
+Source: @kcoleman (ID 1076061) https://x.com/kcoleman
+Target: @FintechKristen (ID 2202027271) https://x.com/FintechKristen
+X account fields (JSON extract): {"id":"2202027271","name":"Kristen Anderson","username":"FintechKristen"}
+Observed at (UTC): 2026-12-18T07:34:31.450Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 941
+GET https://api.twitter.com/2/users/1076061/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T16:23:25.109Z to 2026-12-17T16:23:25.472Z, HTTP 200, SHA-256 8b0a64e6758d4286180d87918a4df99e9914300e1aa60c25f17af060897a129b
+Private snapshot SHA-256 (uncompressed): bcc2934dbd99480d554cac8f3ce7f87a669c93c24e5cb5a5979bac89fd94ae53
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 940
+GET https://api.twitter.com/2/users/1076061/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T07:34:31.104Z to 2026-12-18T07:34:31.450Z, HTTP 200, SHA-256 f222f6b95d93ee44d88fe34fbfb299781e4e75222f042452dec91082bb04cc26
+Private snapshot SHA-256 (uncompressed): ab7d5d4a8b405c1643158d92fde1173568c0a24d51402a19751198739c7dcbc6
