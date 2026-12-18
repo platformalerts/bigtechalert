@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 043613048_FOLLOW_jgebbia_ObviousRises_af86ae3c0edc
+Change: FOLLOW (inferred from account IDs)
+Source: @jgebbia (ID 11417802) https://x.com/jgebbia
+Target: @ObviousRises (ID 1535427768703275008) https://x.com/ObviousRises
+X account fields (JSON extract): {"id":"1535427768703275008","name":"MR. OBVIOUS","username":"ObviousRises"}
+Observed at (UTC): 2026-12-18T04:36:13.048Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1492
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T22:42:09.804Z to 2026-12-17T22:42:10.201Z, HTTP 200, SHA-256 e6956d4a9e809a719113c705d6c2feb316370e17411b65f78d694322759a10fc
+Page 2: 2026-12-17T22:42:10.206Z to 2026-12-17T22:42:10.569Z, HTTP 200, SHA-256 0a861fe25e06f98816f8f218888fdb95640d67dd24e38e06d21d91584ed1a24d
+Private snapshot SHA-256 (uncompressed): 95ce7d9662fb37f98efcbe94e19fb5049298461ab2f791f0d0c92f5e67a421bd
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1493
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T04:36:12.308Z to 2026-12-18T04:36:12.733Z, HTTP 200, SHA-256 588c800d1f82922cab562a0a1d26e69b97500ba90cfec6eb8f31293faa99ab1e
+Page 2: 2026-12-18T04:36:12.738Z to 2026-12-18T04:36:13.048Z, HTTP 200, SHA-256 ff59a009ba6aac938e54e7ea8b4000a57fc3c7c731dc742112e49963208906f0
+Private snapshot SHA-256 (uncompressed): bcaf6315b4f0665f4fb9ef67b486fae543d9fdd535687d69ce6eb46e5e042e91
