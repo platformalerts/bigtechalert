@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 064520614_FOLLOW_karpathy_saprmarks_323523da7eec
+Change: FOLLOW (inferred from account IDs)
+Source: @karpathy (ID 33836629) https://x.com/karpathy
+Target: @saprmarks (ID 1712234210109587456) https://x.com/saprmarks
+X account fields (JSON extract): {"id":"1712234210109587456","name":"Samuel Marks","username":"saprmarks"}
+Observed at (UTC): 2026-12-18T06:45:20.614Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1152
+GET https://api.twitter.com/2/users/33836629/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T02:47:36.367Z to 2026-12-18T02:47:36.705Z, HTTP 200, SHA-256 74312615b8d4be5b2ae907cbdd6f7305a09b9c9bf443eaaaa54e55c78c80304c
+Page 2: 2026-12-18T02:47:36.707Z to 2026-12-18T02:47:36.966Z, HTTP 200, SHA-256 9092686827143471eae96617cc64292f56d4071d237ba69c50448f1ff7549331
+Private snapshot SHA-256 (uncompressed): b7087ecba8b01537db181c205ae7111ac2ac5a3260421cba7eef21a93c97e8d0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1153
+GET https://api.twitter.com/2/users/33836629/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T06:45:19.940Z to 2026-12-18T06:45:20.274Z, HTTP 200, SHA-256 43a07e910603bb2b19ac4f50dd222af084bfb9ae19a8c18657bc52e5cd3c9a4a
+Page 2: 2026-12-18T06:45:20.279Z to 2026-12-18T06:45:20.614Z, HTTP 200, SHA-256 ae1894b433bdc0d96dd2763c03e337d3cad9200a56a4eac24706065925e34458
+Private snapshot SHA-256 (uncompressed): 8b83300dec6a5223ae7547ba782f63175e0718cf956b929ee2bb9e547c6c0645
