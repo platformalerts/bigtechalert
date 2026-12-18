@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064520614_FOLLOW_karpathy_saprmarks_323523da7eec.txt
+Original SHA-256: cfc50d06dc1202f1f0e507264fd756a4a4f0b36162059a33665b63760e9cf94c
+Change: FOLLOW @karpathy (ID 33836629) -> @saprmarks (ID 1712234210109587456)
+Original observation (UTC): 2026-12-18T06:45:20.614Z
+Verified at (UTC): 2026-12-18T07:15:30.578Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T06:45:21.058Z
+Profile response SHA-256: 822c29733a6874e4443bbc26115a499ef859161261665211fdac7c2dad44a575
+Latest visible post (UTC): 2026-12-17T23:22:41Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1153
+GET https://api.twitter.com/2/users/33836629/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T07:15:29.979Z to 2026-12-18T07:15:30.322Z, HTTP 200, SHA-256 43a07e910603bb2b19ac4f50dd222af084bfb9ae19a8c18657bc52e5cd3c9a4a
+Page 2: 2026-12-18T07:15:30.325Z to 2026-12-18T07:15:30.578Z, HTTP 200, SHA-256 ae1894b433bdc0d96dd2763c03e337d3cad9200a56a4eac24706065925e34458
+Private snapshot SHA-256 (uncompressed): 21b3eac360cdadb05c3fa21774416ec940efecf044882e9c81142a74adf50c1c
