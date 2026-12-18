@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 074510846_FOLLOW_rockstargames_collectsideshow_806e2dbac204
+Change: FOLLOW (inferred from account IDs)
+Source: @rockstargames (ID 29758446) https://x.com/rockstargames
+Target: @collectsideshow (ID 15430647) https://x.com/collectsideshow
+X account fields (JSON extract): {"id":"15430647","name":"Sideshow Collectibles","username":"collectsideshow"}
+Observed at (UTC): 2026-12-18T07:45:10.846Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1431
+GET https://api.twitter.com/2/users/29758446/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T19:44:05.103Z to 2026-12-17T19:44:05.550Z, HTTP 200, SHA-256 15e300b881d780723f89625e1e348e174597d07b7e35861a2c619025ae024267
+Page 2: 2026-12-17T19:44:05.555Z to 2026-12-17T19:44:05.886Z, HTTP 200, SHA-256 3ddb8084a21ab3a4f5cdf78bed5055e7adf25b39fa20c8b3164dd825ffed1f00
+Private snapshot SHA-256 (uncompressed): f6427b3a38761089c4343d6295d5901ce8aad3193a7b67d7322381a9c4297bb4
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1432
+GET https://api.twitter.com/2/users/29758446/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T07:45:10.223Z to 2026-12-18T07:45:10.562Z, HTTP 200, SHA-256 0bba99ae92c53ed9ba14f5dab57a3846390b99ee1276bc57909400e7e7d09767
+Page 2: 2026-12-18T07:45:10.567Z to 2026-12-18T07:45:10.846Z, HTTP 200, SHA-256 b237e956d59b17bdb6ee08b033449815e4f854b6d53eb793b21b1dc3bd9a061b
+Private snapshot SHA-256 (uncompressed): 2657287398c69376fb51973d8e5f2d98ab8d937c43c908e341615153929d136d
