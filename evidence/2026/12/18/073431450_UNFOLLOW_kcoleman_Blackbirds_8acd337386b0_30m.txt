@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 073431450_UNFOLLOW_kcoleman_Blackbirds_8acd337386b0.txt
+Original SHA-256: a3b135b659bac8d211a26759506a7390950963e3542ef720df85f02941f6c7e2
+Change: UNFOLLOW @kcoleman (ID 1076061) -> @Blackbirds (ID 2548985366)
+Original observation (UTC): 2026-12-18T07:34:31.450Z
+Verified at (UTC): 2026-12-18T08:04:38.332Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T07:34:38.636Z
+Profile response SHA-256: 8f5af216028b68741ed8e5905885cb7e997dcb1569f2b68d4765564859188406
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 940
+GET https://api.twitter.com/2/users/1076061/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T08:04:37.849Z to 2026-12-18T08:04:38.332Z, HTTP 200, SHA-256 f222f6b95d93ee44d88fe34fbfb299781e4e75222f042452dec91082bb04cc26
+Private snapshot SHA-256 (uncompressed): 1ff306882fb3b90467380e6bd7a3bcd71834483c171ec00d1e78898bea8831c6
