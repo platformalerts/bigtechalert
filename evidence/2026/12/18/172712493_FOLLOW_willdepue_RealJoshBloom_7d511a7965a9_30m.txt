@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 172712493_FOLLOW_willdepue_RealJoshBloom_7d511a7965a9.txt
+Original SHA-256: 4cebb6cb9b0e6d1346d825622e320a0d56f67dc51cb2eee0aa0d10b1faeff467
+Change: FOLLOW @willdepue (ID 998575387067142144) -> @RealJoshBloom (ID 2103522702741159936)
+Original observation (UTC): 2026-12-18T17:27:12.493Z
+Verified at (UTC): 2026-12-18T17:57:22.011Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T17:27:15.096Z
+Profile response SHA-256: b1f8c11f7dd1cfe6d57a574f0e1c0d35c3bc80aa8f041b89180b6e4b161b5d6e
+Latest visible post (UTC): 2026-12-18T16:06:12Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2876
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T17:57:20.854Z to 2026-12-18T17:57:21.235Z, HTTP 200, SHA-256 ae306c21c162b68ad4a3e6a732aa3ab8dd4be5b389e5ef7c7fd4e65650c240b9
+Page 2: 2026-12-18T17:57:21.240Z to 2026-12-18T17:57:21.609Z, HTTP 200, SHA-256 4fa6a033259543fe5acf139bf043ce5531559e8f0308e4c1ddce3919ebb7aecd
+Page 3: 2026-12-18T17:57:21.616Z to 2026-12-18T17:57:22.011Z, HTTP 200, SHA-256 ff9555367b963c57f5c92f6c3403b523654eb7f1c6ec745e891ee05b2dff9efd
+Private snapshot SHA-256 (uncompressed): 08afc4fc540d08d00bf51fd5ff78309b5a8304f6e9a367fba63b346fa388a711
