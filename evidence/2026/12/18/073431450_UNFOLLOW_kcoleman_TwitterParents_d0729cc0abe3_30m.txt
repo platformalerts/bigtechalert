@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 073431450_UNFOLLOW_kcoleman_TwitterParents_d0729cc0abe3.txt
+Original SHA-256: 2939d8dc273256ee8cc45d9b932805315b17f075fec3e42425ac57e1e54349e9
+Change: UNFOLLOW @kcoleman (ID 1076061) -> @TwitterParents (ID 738117623737552896)
+Original observation (UTC): 2026-12-18T07:34:31.450Z
+Verified at (UTC): 2026-12-18T08:04:38.332Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T07:34:38.856Z
+Profile response SHA-256: 0d8e00d52147613acf14d2ae2ad085ee5067dd25353f0951832840a99b5828fa
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 940
+GET https://api.twitter.com/2/users/1076061/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T08:04:37.849Z to 2026-12-18T08:04:38.332Z, HTTP 200, SHA-256 f222f6b95d93ee44d88fe34fbfb299781e4e75222f042452dec91082bb04cc26
+Private snapshot SHA-256 (uncompressed): 1ff306882fb3b90467380e6bd7a3bcd71834483c171ec00d1e78898bea8831c6
