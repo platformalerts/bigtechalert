@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 204211761_FOLLOW_palmerluckey_Reddy_XX_8c13ebd248cf
+Change: FOLLOW (inferred from account IDs)
+Source: @palmerluckey (ID 294306372) https://x.com/palmerluckey
+Target: @Reddy_XX (ID 1539951368) https://x.com/Reddy_XX
+X account fields (JSON extract): {"id":"1539951368","name":"Rajshekar Reddy","username":"Reddy_XX"}
+Observed at (UTC): 2026-12-18T20:42:11.761Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2329
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T17:10:06.929Z to 2026-12-18T17:10:07.343Z, HTTP 200, SHA-256 8d4d8a67249e518693b76db49e007aed909f0421cc99c7721b73156d7d6b1908
+Page 2: 2026-12-18T17:10:07.348Z to 2026-12-18T17:10:07.846Z, HTTP 200, SHA-256 fb4d1ffae6bfe2f70b748858e94c2ac0172ab6530a242fd82b8c954c19ef09ae
+Page 3: 2026-12-18T17:10:07.851Z to 2026-12-18T17:10:08.134Z, HTTP 200, SHA-256 cedc7d9a5e4813fb86c7362ed30bb1405db17d08f12f269a485e6ca2eda6d3e9
+Private snapshot SHA-256 (uncompressed): 83e91b04f416211cd26f2ea22f22fbfe771f119a4e68d2a60cc52b1b165e0baa
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2333
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T20:42:10.589Z to 2026-12-18T20:42:11.001Z, HTTP 200, SHA-256 76aa0114524642ae7fb88a18cc748543f0db45d7ccf5ea795de7d243d1fd38b1
+Page 2: 2026-12-18T20:42:11.004Z to 2026-12-18T20:42:11.500Z, HTTP 200, SHA-256 5d10f71248210dc3abfb96e1cfe274c86d418f3f1447be0444857f6a122db868
+Page 3: 2026-12-18T20:42:11.506Z to 2026-12-18T20:42:11.761Z, HTTP 200, SHA-256 3d30ff9f705dbcab4b40d058d420f81dc542a1b62a9925a356145c0bae613c7c
+Private snapshot SHA-256 (uncompressed): 54edb70aa59eae7f8736aff08c2390ea8043903b7750e817006855c81050df58
