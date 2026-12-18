@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 143117630_FOLLOW_mttgrmm_AlexHollings52_779b4c6f8bf8
+Change: FOLLOW (inferred from account IDs)
+Source: @mttgrmm (ID 3256920204) https://x.com/mttgrmm
+Target: @AlexHollings52 (ID 2750388044) https://x.com/AlexHollings52
+X account fields (JSON extract): {"id":"2750388044","name":"Alex Hollings","username":"AlexHollings52"}
+Observed at (UTC): 2026-12-18T14:31:17.630Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 780
+GET https://api.twitter.com/2/users/3256920204/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T15:16:14.259Z to 2026-12-17T15:16:14.830Z, HTTP 200, SHA-256 250dbf4a172a902494b1f8c9d9d8ef2260a091b059394773f15938836fd120aa
+Private snapshot SHA-256 (uncompressed): 4a2e041185c3519e4c6f40c50cbfddbf6f0e9ffe803e0a0b42938ec20161f5de
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 781
+GET https://api.twitter.com/2/users/3256920204/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T14:31:17.266Z to 2026-12-18T14:31:17.630Z, HTTP 200, SHA-256 837b21751b005633ba56b8e4cbfbcf79cda3906cbbca1aaa9c0bafdaf5131749
+Private snapshot SHA-256 (uncompressed): fe9d8b810a858c4e1fd37cdb4e28fc7b60e5822ceb299e4fdac13196bde16062
