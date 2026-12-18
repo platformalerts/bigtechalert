@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 193026387_UNFOLLOW_arthurmensch_venturetwins_f1a1566fb347
+Change: UNFOLLOW (inferred from account IDs)
+Source: @arthurmensch (ID 51091819) https://x.com/arthurmensch
+Target: @venturetwins (ID 922955517030408192) https://x.com/venturetwins
+X account fields (JSON extract): {"id":"922955517030408192","name":"Justine Moore","username":"venturetwins"}
+Observed at (UTC): 2026-12-18T19:30:26.387Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 852
+GET https://api.twitter.com/2/users/51091819/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T11:43:20.327Z to 2026-12-18T11:43:20.778Z, HTTP 200, SHA-256 6eeeba641cafccc87d5508e0658aeb600fe99afed15f8ce76abbaf9f4b137f2e
+Private snapshot SHA-256 (uncompressed): f05030d0cc501e483786e3b880c0f5fa47645083c5b8c3dfe61f40f03a53514e
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 851
+GET https://api.twitter.com/2/users/51091819/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T19:30:25.979Z to 2026-12-18T19:30:26.387Z, HTTP 200, SHA-256 c4d9ee9df90d0c71ac3307cab36bccaf4601b026bf96135b35f9840dfef98572
+Private snapshot SHA-256 (uncompressed): def03978dbb4b85471f5933da85a7d763809afc21ca26f7f9f66037605391c7a
