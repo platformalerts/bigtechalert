@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 092241263_FOLLOW_denisyarats_DanTheManDev_da0d01fe6c35.txt
+Original SHA-256: 2a4a07d9f7bbd1e498066c32b60fb90ca0179aaf2ded693b97ed5941c43b2137
+Change: FOLLOW @denisyarats (ID 3279117936) -> @DanTheManDev (ID 1290501496727941120)
+Original observation (UTC): 2026-12-18T09:22:41.263Z
+Verified at (UTC): 2026-12-18T09:52:49.383Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T09:22:45.109Z
+Profile response SHA-256: 9aaebb0656da64cbcae14163c50211306f200a0f057f99d39829d73f17d7e26a
+Latest visible post (UTC): 2026-12-17T23:57:48Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 771
+GET https://api.twitter.com/2/users/3279117936/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T09:52:49.068Z to 2026-12-18T09:52:49.383Z, HTTP 200, SHA-256 1d5b897e45bbe27b30291fbb9897eca8796d4b56732ff7b58eca3dd326bc9b4a
+Private snapshot SHA-256 (uncompressed): 9bdd3f1ba9fa3f4e097b09c253680a1b882b0ab4172f58d32d5d2ad5b26908ba
