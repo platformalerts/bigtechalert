@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 061621801_FOLLOW_sbf_ftx_53A7713173_81dc25df1c6a.txt
+Original SHA-256: 3bd0d35bb83c89aa5c49c7b5b6b300515037f290a5ce16f876b9dfb355a762a9
+Change: FOLLOW @sbf_ftx (ID 1110877798820777986) -> @53A7713173 (ID 857080349880328192)
+Original observation (UTC): 2026-12-18T06:16:21.801Z
+Verified at (UTC): 2026-12-18T06:46:25.478Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T06:16:25.394Z
+Profile response SHA-256: 350584842b0adfc4ce609ecbe8910ddf45ef434971db57549f04539a35a1ec78
+Latest visible post (UTC): 2026-12-17T21:44:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3414
+GET https://api.twitter.com/2/users/1110877798820777986/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-18T06:46:23.842Z to 2026-12-18T06:46:24.226Z, HTTP 200, SHA-256 07995275fe0d7bac388fcfa267e0f7fd37022804049c267521689311b9a1642d
+Page 2: 2026-12-18T06:46:24.230Z to 2026-12-18T06:46:24.751Z, HTTP 200, SHA-256 f76d7de22f6fcef26ed6ff3f1fd885f3030cabb1e8f740e55b5a765c9e1295dc
+Page 3: 2026-12-18T06:46:24.760Z to 2026-12-18T06:46:25.149Z, HTTP 200, SHA-256 0b8392a2f4cfe6533cb2b2f9032b86268ef344567f7f24271cd9f462a7ca8002
+Page 4: 2026-12-18T06:46:25.158Z to 2026-12-18T06:46:25.478Z, HTTP 200, SHA-256 46589288b5f8f4af9a26944d45ec67893b4ad3d8562cb5451472d940c698f67d
+Private snapshot SHA-256 (uncompressed): b228b859f270fa2eb49481c6bb9726c59922894943539aaeb9d8ce79564fe683
