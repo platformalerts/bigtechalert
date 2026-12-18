@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 164008393_FOLLOW_eladgil_jareddk_b1166b05deb8.txt
+Original SHA-256: 5a9b5eeac096a430163e79e859339bba0c2dd8c90cc088d1b9ae5ba4422e37da
+Change: FOLLOW @eladgil (ID 6535212) -> @jareddk (ID 18786500)
+Original observation (UTC): 2026-12-18T16:40:08.393Z
+Verified at (UTC): 2026-12-18T17:10:13.610Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T16:40:17.500Z
+Profile response SHA-256: 9042a9afc0dea1fa602a8dc2a735bb3ae6f5456381a1bc4883b571323add5cc5
+Latest visible post (UTC): 2026-12-17T17:36:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1872
+GET https://api.twitter.com/2/users/6535212/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T17:10:12.853Z to 2026-12-18T17:10:13.240Z, HTTP 200, SHA-256 7d563103e12dc5cb472081934c7c97cd524acb9eceb7f443fda5e94de408359b
+Page 2: 2026-12-18T17:10:13.243Z to 2026-12-18T17:10:13.610Z, HTTP 200, SHA-256 fcea66cd4a2321ae477585226c52131646541d3506f68fec10d8a9513cab8a64
+Private snapshot SHA-256 (uncompressed): 5e261d2d914f965fb55bb1c2189a6e8c1515a2291a56ea4fa4ebd8417a7c3715
