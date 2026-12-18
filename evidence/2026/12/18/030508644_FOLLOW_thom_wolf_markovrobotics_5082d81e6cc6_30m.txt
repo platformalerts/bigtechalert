@@ -1,0 +1,32 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 030508644_FOLLOW_thom_wolf_markovrobotics_5082d81e6cc6.txt
+Original SHA-256: cbacdb965510a91d4bab206a1965a16fad072acd8d63cd08041675ddab7c52ea
+Change: FOLLOW @thom_wolf (ID 246939962) -> @markovrobotics (ID 1998662736788729858)
+Original observation (UTC): 2026-12-18T03:05:08.644Z
+Verified at (UTC): 2026-12-18T03:35:18.388Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T03:05:12.702Z
+Profile response SHA-256: 97e44620dff0399b13403f768c9b70b4a9173130fe51936c8be1b9d4b000d3c7
+Latest visible post (UTC): 2026-12-17T23:01:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 8302
+GET https://api.twitter.com/2/users/246939962/following?max_results=1000
+Pages: 9 (no further token)
+Page 1: 2026-12-18T03:35:14.853Z to 2026-12-18T03:35:15.245Z, HTTP 200, SHA-256 d1977f32040c6c6c386fd4d43996b2d44d336d6997596e581e74c7c64c5bb0ff
+Page 2: 2026-12-18T03:35:15.248Z to 2026-12-18T03:35:15.665Z, HTTP 200, SHA-256 0bfc2d0bf85d59d503cc8128b79f8f3b64bdb5f771fb23d90376e6ccc3ccfd3b
+Page 3: 2026-12-18T03:35:15.677Z to 2026-12-18T03:35:16.031Z, HTTP 200, SHA-256 f3558a436c0d7bb93bfd7a36f8f266b011d43ab7cc633fa7a15471a6f00342ec
+Page 4: 2026-12-18T03:35:16.042Z to 2026-12-18T03:35:16.444Z, HTTP 200, SHA-256 0cd0552f72be8aa36ac292ad818ae3ef391b4300e31f9ab0e2c1e17bcd18a11f
+Page 5: 2026-12-18T03:35:16.459Z to 2026-12-18T03:35:16.861Z, HTTP 200, SHA-256 d0b13ea487881970ed826fde17669de290a94a130a3bef73859bd3ff08aff9f8
+Page 6: 2026-12-18T03:35:16.871Z to 2026-12-18T03:35:17.248Z, HTTP 200, SHA-256 1462b93d2829013017068cc13a223860bafb0b5a2acac0835cf6c2f31ec92415
+Page 7: 2026-12-18T03:35:17.252Z to 2026-12-18T03:35:17.645Z, HTTP 200, SHA-256 0f6d7eee8d9b19f3dac9e1645e8340239666bda1a97fbaa0d11c5a648817c8ec
+Page 8: 2026-12-18T03:35:17.655Z to 2026-12-18T03:35:18.083Z, HTTP 200, SHA-256 8cb4663d0be2d1cf334921dd656a46bee1e0cc996f42e95b8a7c81f293504323
+Page 9: 2026-12-18T03:35:18.093Z to 2026-12-18T03:35:18.388Z, HTTP 200, SHA-256 0421e05ef67f9758d595d6a6fa631a46593f02bda1f8fbf1a4e3d80bbea12b29
+Private snapshot SHA-256 (uncompressed): a6e7caaeee98a180b8269bdfc7e93bb94103e5544acce643d543b6282f129456
