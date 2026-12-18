@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 122107053_FOLLOW_ashtom_safishamsii_7239d68f30b2
+Change: FOLLOW (inferred from account IDs)
+Source: @ashtom (ID 14237533) https://x.com/ashtom
+Target: @safishamsii (ID 893351817962192896) https://x.com/safishamsii
+X account fields (JSON extract): {"id":"893351817962192896","name":"Safi","username":"safishamsii"}
+Observed at (UTC): 2026-12-18T12:21:07.053Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 514
+GET https://api.twitter.com/2/users/14237533/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T09:04:10.826Z to 2026-12-17T09:04:11.148Z, HTTP 200, SHA-256 dd9f8fb073a37c7aff49dcac112e972cfeeb70d21ac7a6cc2a45a8acc2eb9f7a
+Private snapshot SHA-256 (uncompressed): c0adc97b30a3c6bbf8d5d1c6ffa9b814306993a0532159e634a1f1c4b8ede55f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 515
+GET https://api.twitter.com/2/users/14237533/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T12:21:06.763Z to 2026-12-18T12:21:07.053Z, HTTP 200, SHA-256 8b67899aae956c397ac76562cfd080c0c8498ba124c96bb8e0724078dc030df5
+Private snapshot SHA-256 (uncompressed): c7579a6d449917aff15dee2a9e6d6ad1a3252e76f821e2cdf6fac88f34fade85
