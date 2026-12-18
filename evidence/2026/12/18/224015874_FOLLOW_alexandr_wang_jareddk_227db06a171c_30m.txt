@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 224015874_FOLLOW_alexandr_wang_jareddk_227db06a171c.txt
+Original SHA-256: c3504c4bf27f8c7471524a7cb9b5f7d251badb0fc19080f858b7f9a660222785
+Change: FOLLOW @alexandr_wang (ID 615818451) -> @jareddk (ID 18786500)
+Original observation (UTC): 2026-12-18T22:40:15.874Z
+Verified at (UTC): 2026-12-18T23:10:19.842Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T22:40:22.265Z
+Profile response SHA-256: 9042a9afc0dea1fa602a8dc2a735bb3ae6f5456381a1bc4883b571323add5cc5
+Latest visible post (UTC): 2026-12-17T17:36:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 932
+GET https://api.twitter.com/2/users/615818451/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T23:10:19.368Z to 2026-12-18T23:10:19.842Z, HTTP 200, SHA-256 c0531d7406a49ec8dff34038e246ae711c08ad97c36efe2440260099af325731
+Private snapshot SHA-256 (uncompressed): 36666f5ae6e997f7281685b523a90d912744cfd15303f0597901800c98d614cd
