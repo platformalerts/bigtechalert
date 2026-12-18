@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 062727943_FOLLOW_zizhpan_onloglogn_06cf31485d53.txt
+Original SHA-256: 1c2062c6f0563982d3ba9c350f90c660c0eaff029c56d6dbdb630bcaefd1622b
+Change: FOLLOW @zizhpan (ID 1496348031494819842) -> @onloglogn (ID 877868973026455553)
+Original observation (UTC): 2026-12-18T06:27:27.943Z
+Verified at (UTC): 2026-12-18T06:57:32.586Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T06:27:36.292Z
+Profile response SHA-256: a1a01bc378d49ee6db7441af9ead879106cf0354d4c6b2c6b3ccac6d02d83650
+Latest visible post (UTC): 2026-12-17T08:12:49Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1086
+GET https://api.twitter.com/2/users/1496348031494819842/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T06:57:31.838Z to 2026-12-18T06:57:32.348Z, HTTP 200, SHA-256 6c40b3105ad33dd7ecc75ad1baa54341d2753fa0339a2bda535a6e424daf1a84
+Page 2: 2026-12-18T06:57:32.351Z to 2026-12-18T06:57:32.586Z, HTTP 200, SHA-256 8bcd8b1f586ccb62ba4c3a481bd2ac105d5fc321fb8abda0a552a76e9fdbe871
+Private snapshot SHA-256 (uncompressed): 88d7c0858a0bf00982acf5a320bb643f2ef0cc9d7f9237469685520c4dca630f
