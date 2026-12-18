@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190127107_FOLLOW_garrytan_ananayarora_e9e1db18172d.txt
+Original SHA-256: 206a5b7434828f2f97ac77f599376226ef98778d2b0b1fae0460e5d5f6f31e7a
+Change: FOLLOW @garrytan (ID 11768582) -> @ananayarora (ID 598977971)
+Original observation (UTC): 2026-12-18T19:01:27.107Z
+Verified at (UTC): 2026-12-18T19:31:38.452Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T19:01:38.846Z
+Profile response SHA-256: 0b47605f1435192a63b47c592eecb6fa9c9b1f4cfe0688f45eec8b4daaf31e67
+Latest visible post (UTC): 2026-12-18T14:33:16Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5726
+GET https://api.twitter.com/2/users/11768582/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-18T19:31:35.855Z to 2026-12-18T19:31:36.311Z, HTTP 200, SHA-256 7448d533e9518204bc4a27e6206b976183977d7b1ff85f22277f3712c7b82725
+Page 2: 2026-12-18T19:31:36.314Z to 2026-12-18T19:31:36.684Z, HTTP 200, SHA-256 9bde0a0aa341db7b7978bef511eec722ce242dafd34d28f59a71a7181b153cc4
+Page 3: 2026-12-18T19:31:36.693Z to 2026-12-18T19:31:37.135Z, HTTP 200, SHA-256 45e3ca843e266eb2c108b00337e5984b6f4638fda4afade0053a35e3f364ebf1
+Page 4: 2026-12-18T19:31:37.141Z to 2026-12-18T19:31:37.571Z, HTTP 200, SHA-256 4772b3263568a9cd82037715a76d7f0aaf5a26da1057ca9fee2f4406d3b26f33
+Page 5: 2026-12-18T19:31:37.577Z to 2026-12-18T19:31:37.951Z, HTTP 200, SHA-256 d54d241895d4a9970e0e936a207fadc605af63fe6a1a38f61677335076ac5071
+Page 6: 2026-12-18T19:31:37.956Z to 2026-12-18T19:31:38.452Z, HTTP 200, SHA-256 d0efc32a1b9c16b294150e3af289c1ec5b69807f4f08565682a05adc0718b65c
+Private snapshot SHA-256 (uncompressed): 7f6a3a6306722ee520435d04ae1a757d9a4fa76de98d2f0817b3664f94acb46e
