@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 040142294_UNFOLLOW_jackclarksf__danielle_carr_926c23ab40ba
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jackclarksf (ID 86351835) https://x.com/jackclarksf
+Target: @_danielle_carr (ID 1072315255517298688) https://x.com/_danielle_carr
+X account fields (JSON extract): {"id":"1072315255517298688","name":"danielle","username":"_danielle_carr"}
+Observed at (UTC): 2026-12-18T04:01:42.294Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4613
+GET https://api.twitter.com/2/users/86351835/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T19:30:16.876Z to 2026-12-17T19:30:17.266Z, HTTP 200, SHA-256 cda32c9053229a7200e857517bccc13302f06bad47a59edfbcf8ad861de4e4e1
+Page 2: 2026-12-17T19:30:17.272Z to 2026-12-17T19:30:17.768Z, HTTP 200, SHA-256 cf57cfb1a0fad1b2170dca72ab84a37c22ae597ac3bcd8fc92a04ab9a4d8d991
+Page 3: 2026-12-17T19:30:17.775Z to 2026-12-17T19:30:18.164Z, HTTP 200, SHA-256 a573e3e3edf73a00f5f286d3c5846c938e09b7545f3bb45aa0b815a6f32a0940
+Page 4: 2026-12-17T19:30:18.170Z to 2026-12-17T19:30:18.578Z, HTTP 200, SHA-256 65dec1e87f38ec6613d9caed442eea0c2edf10521487ba187562c02ddcdbd897
+Page 5: 2026-12-17T19:30:18.582Z to 2026-12-17T19:30:18.912Z, HTTP 200, SHA-256 10d53ecd1950675c9ef4707f450a635a728f02741bd04a080928fdebd6a7e79b
+Private snapshot SHA-256 (uncompressed): 2a98cf1ff6f2e29627be7a448d31fd01b0061a6b7a77ad7791d7822a3e077efa
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4611
+GET https://api.twitter.com/2/users/86351835/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T04:01:40.298Z to 2026-12-18T04:01:40.654Z, HTTP 200, SHA-256 cda32c9053229a7200e857517bccc13302f06bad47a59edfbcf8ad861de4e4e1
+Page 2: 2026-12-18T04:01:40.657Z to 2026-12-18T04:01:41.088Z, HTTP 200, SHA-256 766f4505c9294be2915862ee54f71184580611274f7aeb0e99dc453eaa7edff9
+Page 3: 2026-12-18T04:01:41.094Z to 2026-12-18T04:01:41.468Z, HTTP 200, SHA-256 2d17eec157b50e537b6b1c8f5cbe6a223fde4627502fc4459f72c091c5f1d4b3
+Page 4: 2026-12-18T04:01:41.473Z to 2026-12-18T04:01:41.931Z, HTTP 200, SHA-256 457087447bccd12d1decf793ab1961ff262146ba47b93d9761326991aabc0e07
+Page 5: 2026-12-18T04:01:41.935Z to 2026-12-18T04:01:42.294Z, HTTP 200, SHA-256 989a890a09e6cda89c63047ea2cf29c7c52db3f71b81b4194b98b9b70497baa0
+Private snapshot SHA-256 (uncompressed): 686d96cbac9e5e92432f9e74de9941e6771b8ec5088aa5baec9c31c22a88199c
