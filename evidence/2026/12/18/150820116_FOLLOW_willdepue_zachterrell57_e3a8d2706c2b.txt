@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 150820116_FOLLOW_willdepue_zachterrell57_e3a8d2706c2b
+Change: FOLLOW (inferred from account IDs)
+Source: @willdepue (ID 998575387067142144) https://x.com/willdepue
+Target: @zachterrell57 (ID 2275519256) https://x.com/zachterrell57
+X account fields (JSON extract): {"id":"2275519256","name":"Zach","username":"zachterrell57"}
+Observed at (UTC): 2026-12-18T15:08:20.116Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2874
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T05:00:05.365Z to 2026-12-18T05:00:05.716Z, HTTP 200, SHA-256 c97fbc6a9477e4685ab5af874343b304b2d8f6bc8efbbf8e9bed3ae6d83846b4
+Page 2: 2026-12-18T05:00:05.723Z to 2026-12-18T05:00:06.141Z, HTTP 200, SHA-256 408b4abe664f99ab81395367746a031c4750c5e29d06a2219494603d1e3fc527
+Page 3: 2026-12-18T05:00:06.151Z to 2026-12-18T05:00:06.538Z, HTTP 200, SHA-256 e35e026099b2a9158464106ce494d5fb694694b5de9637bf4eae8a9d8fbd6bb0
+Private snapshot SHA-256 (uncompressed): 62f8afba0e232ab99819aa93823b5d4390edf2b1184a4cf167a73d4c5a203916
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2875
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T15:08:18.638Z to 2026-12-18T15:08:19.307Z, HTTP 200, SHA-256 b1b1fc3c1a489182ba91bed92cf3de4cb738b03d503bc5b602a5dd35fb049216
+Page 2: 2026-12-18T15:08:19.312Z to 2026-12-18T15:08:19.683Z, HTTP 200, SHA-256 9d13c786643f33794e0077216ae34f347346eb4ce2cd10f00d734e618e1aed60
+Page 3: 2026-12-18T15:08:19.693Z to 2026-12-18T15:08:20.116Z, HTTP 200, SHA-256 cd0815196221a7e74e42f468ffcff919872e6530df16a7b67549275fa2b7766c
+Private snapshot SHA-256 (uncompressed): f9b363126c45827b05fd7163f126e9e23c084c186e0c50e77df8221a2ddcca2f
