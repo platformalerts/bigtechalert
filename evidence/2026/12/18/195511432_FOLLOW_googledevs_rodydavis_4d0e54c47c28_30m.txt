@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 195511432_FOLLOW_googledevs_rodydavis_4d0e54c47c28.txt
+Original SHA-256: 09ad5b102fbbe765d83ddd7e0549d28d5d1c9ea4395ba614d15f3de1f3c00f4f
+Change: FOLLOW @googledevs (ID 50090898) -> @rodydavis (ID 196758036)
+Original observation (UTC): 2026-12-18T19:55:11.432Z
+Verified at (UTC): 2026-12-18T20:25:15.142Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T19:55:12.067Z
+Profile response SHA-256: 587f6da9a7e036e06467e522a6bfe56979d240a4b22a59e0b7806f15956f605e
+Latest visible post (UTC): 2026-12-18T18:11:06Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 316
+GET https://api.twitter.com/2/users/50090898/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T20:25:14.873Z to 2026-12-18T20:25:15.142Z, HTTP 200, SHA-256 77b448138b5d687c8456134d6ced463efdc8a922ac60fbd36a7b164fb0873757
+Private snapshot SHA-256 (uncompressed): c367ca5c11faba68818f438435a9ac84ec486fe8c743bbdb0783e66142cdfbd4
