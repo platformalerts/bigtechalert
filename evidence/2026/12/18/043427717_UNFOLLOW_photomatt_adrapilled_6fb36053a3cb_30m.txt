@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 043427717_UNFOLLOW_photomatt_adrapilled_6fb36053a3cb.txt
+Original SHA-256: c2437cc6b064ca01934180ff13c4f5dc21d1a62426c3e04b550a31ccca33a7e7
+Change: UNFOLLOW @photomatt (ID 13479) -> @adrapilled (ID 2190541841)
+Original observation (UTC): 2026-12-18T04:34:27.717Z
+Verified at (UTC): 2026-12-18T05:04:37.482Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T04:34:40.229Z
+Profile response SHA-256: 75a1382913e60abc526aee5cd1b86731cb7bf04947cf4bea7e60953f1b41f453
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4763
+GET https://api.twitter.com/2/users/13479/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T05:04:34.856Z to 2026-12-18T05:04:35.385Z, HTTP 200, SHA-256 c57641af7045ffa891ec654128bece37638ae216d2536d10f0bfe771641610c1
+Page 2: 2026-12-18T05:04:35.387Z to 2026-12-18T05:04:36.049Z, HTTP 200, SHA-256 573abd56a87beec5b2204c6147924783c38f49ab7e815a70acb09ba626f3ac8b
+Page 3: 2026-12-18T05:04:36.056Z to 2026-12-18T05:04:36.559Z, HTTP 200, SHA-256 e5bf49283574739560c90398c5c45afcf7d9d995cb507a91df2bb0f53f290772
+Page 4: 2026-12-18T05:04:36.565Z to 2026-12-18T05:04:37.153Z, HTTP 200, SHA-256 3298e824a610311bb9b0e53fcb1981d6d20ec1c518f6b85164da12ec2613161a
+Page 5: 2026-12-18T05:04:37.157Z to 2026-12-18T05:04:37.482Z, HTTP 200, SHA-256 f966fdfcc8eba9167ad7acfe570c033db1256806eceb26ee52a5b048ff179204
+Private snapshot SHA-256 (uncompressed): 01e0c40142bd9389c405bf26ef3d5eb9c13f29a38a403e171a75c409e0bf01de
