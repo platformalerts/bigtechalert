@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 185610876_FOLLOW_cristianoamon_michaelsikand_b333a44dd827.txt
+Original SHA-256: 9754caf69d942665e06d8445fbb0e6ef6aecf7393b2811918f989cbfcc668734
+Change: FOLLOW @cristianoamon (ID 234930762) -> @michaelsikand (ID 3007206859)
+Original observation (UTC): 2026-12-18T18:56:10.876Z
+Verified at (UTC): 2026-12-18T19:26:13.243Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T18:56:12.040Z
+Profile response SHA-256: 96b33668a4a1a0ee01383d64703f1ec044eedbf17eeef74dc1de0b8887a9b34b
+Latest visible post (UTC): 2026-12-18T18:46:57Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 926
+GET https://api.twitter.com/2/users/234930762/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T19:26:12.859Z to 2026-12-18T19:26:13.243Z, HTTP 200, SHA-256 b4a747b7e83c6d21971c7ccb872724d8efcff23d62b466f0f787a87ed58c9e13
+Private snapshot SHA-256 (uncompressed): a9264bf88e3d99496b18351d625f979bc0025278b9102fb2c7e749dc7a446e4e
