@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 062727943_FOLLOW_zizhpan_onloglogn_06cf31485d53
+Change: FOLLOW (inferred from account IDs)
+Source: @zizhpan (ID 1496348031494819842) https://x.com/zizhpan
+Target: @onloglogn (ID 877868973026455553) https://x.com/onloglogn
+X account fields (JSON extract): {"id":"877868973026455553","name":"Ruixiang Zhang","username":"onloglogn"}
+Observed at (UTC): 2026-12-18T06:27:27.943Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1083
+GET https://api.twitter.com/2/users/1496348031494819842/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T20:38:23.121Z to 2026-12-17T20:38:23.624Z, HTTP 200, SHA-256 73e9ce81a73fd1f17aef6074f6d25b058e70e47ff2cab02ec83094a6b4f2deec
+Page 2: 2026-12-17T20:38:23.629Z to 2026-12-17T20:38:23.910Z, HTTP 200, SHA-256 161b7d85e9ea9928e363cb0635956707971149b3125abd6d9d3fa00a3a714c83
+Private snapshot SHA-256 (uncompressed): ae7401beb432f63c3abc73916f81ff4817fe2ec4c2b6321bd92c81d3d07e9047
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1086
+GET https://api.twitter.com/2/users/1496348031494819842/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T06:27:27.229Z to 2026-12-18T06:27:27.705Z, HTTP 200, SHA-256 6c40b3105ad33dd7ecc75ad1baa54341d2753fa0339a2bda535a6e424daf1a84
+Page 2: 2026-12-18T06:27:27.709Z to 2026-12-18T06:27:27.943Z, HTTP 200, SHA-256 8bcd8b1f586ccb62ba4c3a481bd2ac105d5fc321fb8abda0a552a76e9fdbe871
+Private snapshot SHA-256 (uncompressed): 0d078417909445d27db492958d967e68edc631cedaceeb97ec808fdf7f28d6f9
