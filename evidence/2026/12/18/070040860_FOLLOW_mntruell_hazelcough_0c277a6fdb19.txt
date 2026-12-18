@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 070040860_FOLLOW_mntruell_hazelcough_0c277a6fdb19
+Change: FOLLOW (inferred from account IDs)
+Source: @mntruell (ID 2755860644) https://x.com/mntruell
+Target: @hazelcough (ID 387488818) https://x.com/hazelcough
+X account fields (JSON extract): {"id":"387488818","name":"michelle 👻","username":"hazelcough"}
+Observed at (UTC): 2026-12-18T07:00:40.860Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 967
+GET https://api.twitter.com/2/users/2755860644/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T02:44:01.885Z to 2026-12-18T02:44:02.292Z, HTTP 200, SHA-256 6aef5d0ea97979dcb72fc9b44030293957b542318cae880a00b4753a6a179a44
+Private snapshot SHA-256 (uncompressed): 4e0e16e5aba9bc3d84c0e50a47abf2d073929c36f1139465eac5aa02fa00e457
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 968
+GET https://api.twitter.com/2/users/2755860644/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T07:00:40.382Z to 2026-12-18T07:00:40.860Z, HTTP 200, SHA-256 48ee73343adcda7bed0a5bad2a0951f35db4d2e20c09c72c70aca2fd3f4f5db0
+Private snapshot SHA-256 (uncompressed): a8ff08a627077f93b752488a67e13e60556dac9cb30bb50714c40fc21b69bfd2
