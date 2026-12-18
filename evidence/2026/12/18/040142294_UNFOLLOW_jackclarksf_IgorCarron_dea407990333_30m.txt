@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 040142294_UNFOLLOW_jackclarksf_IgorCarron_dea407990333.txt
+Original SHA-256: 249f26b2a3cc56e26d5715c4160e73e7905bbf10527ff469f72b3126f66f691d
+Change: UNFOLLOW @jackclarksf (ID 86351835) -> @IgorCarron (ID 14286412)
+Original observation (UTC): 2026-12-18T04:01:42.294Z
+Verified at (UTC): 2026-12-18T04:31:47.717Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T04:01:49.323Z
+Profile response SHA-256: b80e238ecbbe9e09029a3a5ddfcb0249c52651f49ab195265852f84774df41e1
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4611
+GET https://api.twitter.com/2/users/86351835/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T04:31:45.853Z to 2026-12-18T04:31:46.255Z, HTTP 200, SHA-256 cda32c9053229a7200e857517bccc13302f06bad47a59edfbcf8ad861de4e4e1
+Page 2: 2026-12-18T04:31:46.257Z to 2026-12-18T04:31:46.593Z, HTTP 200, SHA-256 766f4505c9294be2915862ee54f71184580611274f7aeb0e99dc453eaa7edff9
+Page 3: 2026-12-18T04:31:46.600Z to 2026-12-18T04:31:47.045Z, HTTP 200, SHA-256 2d17eec157b50e537b6b1c8f5cbe6a223fde4627502fc4459f72c091c5f1d4b3
+Page 4: 2026-12-18T04:31:47.051Z to 2026-12-18T04:31:47.394Z, HTTP 200, SHA-256 457087447bccd12d1decf793ab1961ff262146ba47b93d9761326991aabc0e07
+Page 5: 2026-12-18T04:31:47.398Z to 2026-12-18T04:31:47.717Z, HTTP 200, SHA-256 989a890a09e6cda89c63047ea2cf29c7c52db3f71b81b4194b98b9b70497baa0
+Private snapshot SHA-256 (uncompressed): 6a48fffb486977af622e53e0ea8e0f07096907bf215d03e595f6fd916eb02289
