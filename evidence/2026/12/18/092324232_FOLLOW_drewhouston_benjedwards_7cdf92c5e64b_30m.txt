@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 092324232_FOLLOW_drewhouston_benjedwards_7cdf92c5e64b.txt
+Original SHA-256: 608f210dba885f73fa8f9e7b9da12c772d597216482d44041d0988d6d534a5ca
+Change: FOLLOW @drewhouston (ID 14225267) -> @benjedwards (ID 19948217)
+Original observation (UTC): 2026-12-18T09:23:24.232Z
+Verified at (UTC): 2026-12-18T09:53:33.554Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T09:23:28.868Z
+Profile response SHA-256: abdd5a8d6d399790c989e0a7606041a5647447e9dcffc4791ac0df940a53059a
+Latest visible post (UTC): 2026-12-18T04:18:55Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1464
+GET https://api.twitter.com/2/users/14225267/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T09:53:32.811Z to 2026-12-18T09:53:33.216Z, HTTP 200, SHA-256 3f299d44d8ba106809f85fd094963b1dc9d50c6c3c50171f1e057ebc05fe6e3e
+Page 2: 2026-12-18T09:53:33.221Z to 2026-12-18T09:53:33.554Z, HTTP 200, SHA-256 369a1653c91421f4498a1b177a08e3f31a6e9bdca708b983078a6510fb41884a
+Private snapshot SHA-256 (uncompressed): b7a4a483a793b4dd71df7aaa179abbf697966142c67d37cab7560942cc0e3852
