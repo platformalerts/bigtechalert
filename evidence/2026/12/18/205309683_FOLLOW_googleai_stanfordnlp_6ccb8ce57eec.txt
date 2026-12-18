@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 205309683_FOLLOW_googleai_stanfordnlp_6ccb8ce57eec
+Change: FOLLOW (inferred from account IDs)
+Source: @googleai (ID 33838201) https://x.com/googleai
+Target: @stanfordnlp (ID 118263124) https://x.com/stanfordnlp
+X account fields (JSON extract): {"id":"118263124","name":"Stanford NLP Group","username":"stanfordnlp"}
+Observed at (UTC): 2026-12-18T20:53:09.683Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 30
+GET https://api.twitter.com/2/users/33838201/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T20:32:14.697Z to 2026-12-18T20:32:14.929Z, HTTP 200, SHA-256 0ad093b4e8483f39ea5674a76c9f0e053d6ac1c6c225024119700edca20076bb
+Private snapshot SHA-256 (uncompressed): a2dcf8026acd6858fc2b7952c80658f6defbbeaa6a19dffd2fa4ce26834726bb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 31
+GET https://api.twitter.com/2/users/33838201/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T20:53:09.460Z to 2026-12-18T20:53:09.683Z, HTTP 200, SHA-256 d4fd8a4ba5ec70385d5acabd2636fdcee11bb59487d7636bce676a5bf2c3714e
+Private snapshot SHA-256 (uncompressed): 813ad4d8cd00a0c7806cf3108aa98c155f0e40bd5d893d76205ff381545b308b
