@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 173910003_FOLLOW_petersellis_AndrewCurran__0142c070a51f.txt
+Original SHA-256: 02d98257559d891aa283d17e531166a075d6d98c8e85dffe81c1ecf3c0f8baa2
+Change: FOLLOW @petersellis (ID 15093118) -> @AndrewCurran_ (ID 1538525334781370368)
+Original observation (UTC): 2026-12-18T17:39:10.003Z
+Verified at (UTC): 2026-12-18T18:09:19.824Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T17:39:11.048Z
+Profile response SHA-256: 93d2bdde6e26af8ae715f678c4b71161752bddbaff4a629b31fac349d094548e
+Latest visible post (UTC): 2026-12-18T17:25:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1252
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T18:09:19.225Z to 2026-12-18T18:09:19.583Z, HTTP 200, SHA-256 f7c4c4aedc54aafb0ac9942bdbfe4eded18267af6c9feb973fd25a7790d2b2fc
+Page 2: 2026-12-18T18:09:19.586Z to 2026-12-18T18:09:19.824Z, HTTP 200, SHA-256 50c4d688355b5c407b7327f3fac94221388e64c8095cfbc5fa7ba6a136a0c2c8
+Private snapshot SHA-256 (uncompressed): 231278da063cd761b64c3e6b8b4a8639aab6c908c3650bb20097a30871d90c91
