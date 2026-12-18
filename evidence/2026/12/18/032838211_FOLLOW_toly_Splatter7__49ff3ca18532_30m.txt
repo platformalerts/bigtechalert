@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 032838211_FOLLOW_toly_Splatter7__49ff3ca18532.txt
+Original SHA-256: 478e139d750693e4ae33a67ebabf5f9585b7388001c1cb58e8e771b761466acf
+Change: FOLLOW @toly (ID 2327407569) -> @Splatter7_ (ID 1507867098470662146)
+Original observation (UTC): 2026-12-18T03:28:38.211Z
+Verified at (UTC): 2026-12-18T03:58:49.070Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T03:28:41.336Z
+Profile response SHA-256: 3d86f17f031a05e4c972a7820b1809d1c35a1423327386aa076eacc30a0b8d46
+Latest visible post (UTC): 2026-12-17T23:07:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 7500
+GET https://api.twitter.com/2/users/2327407569/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-18T03:58:45.846Z to 2026-12-18T03:58:46.287Z, HTTP 200, SHA-256 19ecfb605e339f7f1afd67876fc10ed18cea44f91de6a3d39f9194d069fc3fa4
+Page 2: 2026-12-18T03:58:46.290Z to 2026-12-18T03:58:46.682Z, HTTP 200, SHA-256 45c5b72898cba44982a1072504727129eae447dbf3503a99c56066d3c5b9d52b
+Page 3: 2026-12-18T03:58:46.688Z to 2026-12-18T03:58:47.084Z, HTTP 200, SHA-256 f6d3e14cf7bd91f2d598bcb864093d863c91753cdbaf9aeae178b8b7770f0709
+Page 4: 2026-12-18T03:58:47.096Z to 2026-12-18T03:58:47.567Z, HTTP 200, SHA-256 935ca8268a4fb10a389e1c7fa27c4910f1a3db3be57815b6f3fe350f87e8a972
+Page 5: 2026-12-18T03:58:47.583Z to 2026-12-18T03:58:47.991Z, HTTP 200, SHA-256 ecc5cf53b7afbbe673b35e409bc8dcf0d0cd07817369c0fd0a3cc5ad3931d228
+Page 6: 2026-12-18T03:58:48.003Z to 2026-12-18T03:58:48.438Z, HTTP 200, SHA-256 982f4572ec93e030ee290fa7807279bc936129d606910b2710766a248196cea3
+Page 7: 2026-12-18T03:58:48.448Z to 2026-12-18T03:58:48.780Z, HTTP 200, SHA-256 d016cab2ef413bfa8800b4ae87301744afd8dcd51f8a46937bcfaef9410eb947
+Page 8: 2026-12-18T03:58:48.785Z to 2026-12-18T03:58:49.070Z, HTTP 200, SHA-256 5aa9eb34e9b7dd00ea21b62d5ef8d005bf8442fd30b5a9247f1aa5c9cbe5ef58
+Private snapshot SHA-256 (uncompressed): 8dc3acce9a590deac0d60428f5ec861756ceb776ef498c95bf2c1328a3b093a7
