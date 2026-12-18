@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 061621801_UNFOLLOW_sbf_ftx_jielove233_575a858236a1
+Change: UNFOLLOW (inferred from account IDs)
+Source: @sbf_ftx (ID 1110877798820777986) https://x.com/sbf_ftx
+Target: @jielove233 (ID 1909804985921200128) https://x.com/jielove233
+X account fields (JSON extract): {"id":"1909804985921200128","name":"是 阿 杰 吖","username":"jielove233"}
+Observed at (UTC): 2026-12-18T06:16:21.801Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3412
+GET https://api.twitter.com/2/users/1110877798820777986/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T17:22:25.864Z to 2026-12-17T17:22:26.252Z, HTTP 200, SHA-256 61c9831e36d43f8d6ff549940d2e433b9b87463d3475ae29ce681f9e9372ad46
+Page 2: 2026-12-17T17:22:26.260Z to 2026-12-17T17:22:26.649Z, HTTP 200, SHA-256 6b81b9372b47df64589c58030324baae94f5559bda34dc8ac8c1e1e8f4f6f697
+Page 3: 2026-12-17T17:22:26.659Z to 2026-12-17T17:22:27.224Z, HTTP 200, SHA-256 6ee319804d204b7e2b8abee7b7a5be31443cfbfe884c5c57ee52d379f984ef27
+Page 4: 2026-12-17T17:22:27.236Z to 2026-12-17T17:22:27.491Z, HTTP 200, SHA-256 b3000910a1f151a729f972915056372aec7b7f5db83ef9b604bf1fd0e4deb098
+Private snapshot SHA-256 (uncompressed): 25d2e3d1b4ca5de0746319e762f1e7cab210345c4b7d6662056074cc8c4fafd2
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3414
+GET https://api.twitter.com/2/users/1110877798820777986/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-18T06:16:20.335Z to 2026-12-18T06:16:20.744Z, HTTP 200, SHA-256 07995275fe0d7bac388fcfa267e0f7fd37022804049c267521689311b9a1642d
+Page 2: 2026-12-18T06:16:20.751Z to 2026-12-18T06:16:21.134Z, HTTP 200, SHA-256 f76d7de22f6fcef26ed6ff3f1fd885f3030cabb1e8f740e55b5a765c9e1295dc
+Page 3: 2026-12-18T06:16:21.143Z to 2026-12-18T06:16:21.504Z, HTTP 200, SHA-256 0b8392a2f4cfe6533cb2b2f9032b86268ef344567f7f24271cd9f462a7ca8002
+Page 4: 2026-12-18T06:16:21.514Z to 2026-12-18T06:16:21.801Z, HTTP 200, SHA-256 46589288b5f8f4af9a26944d45ec67893b4ad3d8562cb5451472d940c698f67d
+Private snapshot SHA-256 (uncompressed): 6bcbcf9630b7facc6dc7ff66bb57067124019be9b31ae2cd6687e2607d20eaa5
