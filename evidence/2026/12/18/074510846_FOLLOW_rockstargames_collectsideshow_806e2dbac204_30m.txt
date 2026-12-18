@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 074510846_FOLLOW_rockstargames_collectsideshow_806e2dbac204.txt
+Original SHA-256: 3742607629e5fab7d6eeadf14b16c211cd85008bea4b289fb65cc67ad6839a7f
+Change: FOLLOW @rockstargames (ID 29758446) -> @collectsideshow (ID 15430647)
+Original observation (UTC): 2026-12-18T07:45:10.846Z
+Verified at (UTC): 2026-12-18T08:15:19.177Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T07:45:20.047Z
+Profile response SHA-256: b8714af4fd9a979b2aac304cd2b5302e662bbf727eaf0fc8c4d14728a232ee36
+Latest visible post (UTC): 2026-12-18T01:02:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1432
+GET https://api.twitter.com/2/users/29758446/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T08:15:18.484Z to 2026-12-18T08:15:18.896Z, HTTP 200, SHA-256 0bba99ae92c53ed9ba14f5dab57a3846390b99ee1276bc57909400e7e7d09767
+Page 2: 2026-12-18T08:15:18.900Z to 2026-12-18T08:15:19.177Z, HTTP 200, SHA-256 b237e956d59b17bdb6ee08b033449815e4f854b6d53eb793b21b1dc3bd9a061b
+Private snapshot SHA-256 (uncompressed): 849904a9882bf1a81feafc54952887bd70d798d4733901724da4b42e8e67732c
