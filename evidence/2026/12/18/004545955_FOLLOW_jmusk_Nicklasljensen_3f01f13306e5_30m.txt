@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004545955_FOLLOW_jmusk_Nicklasljensen_3f01f13306e5.txt
+Original SHA-256: dd4675d3f235ccfc5af36c36702ab61e03d9b9343ec51c399538ad337f0ace92
+Change: FOLLOW @jmusk (ID 1845238708779483138) -> @Nicklasljensen (ID 110604750)
+Original observation (UTC): 2026-12-18T00:45:45.955Z
+Verified at (UTC): 2026-12-18T01:15:54.281Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T00:45:49.168Z
+Profile response SHA-256: 0d62db404d48279522a87115498a154b3bb6ec14d70542d3df6a7e5d93cbbbdb
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 511
+GET https://api.twitter.com/2/users/1845238708779483138/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T01:15:53.913Z to 2026-12-18T01:15:54.281Z, HTTP 200, SHA-256 b2a91d207ec279a6ef44f63417629627cb5cf0907d215984f6f65b7f7d48ad6f
+Private snapshot SHA-256 (uncompressed): bfc37bcd004bb5de30ed191991fa347baeb8ca13c5fd1c5988e72c416edf3d6c
