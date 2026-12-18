@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 210625197_FOLLOW_pdhsu_jareddk_65a905c51a99.txt
+Original SHA-256: 6805babb053be2be81c195585656bb815aeef66ff93e3754e85b9ddbc7bfcac0
+Change: FOLLOW @pdhsu (ID 24828810) -> @jareddk (ID 18786500)
+Original observation (UTC): 2026-12-18T21:06:25.197Z
+Verified at (UTC): 2026-12-18T21:36:28.097Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T21:06:31.041Z
+Profile response SHA-256: 9042a9afc0dea1fa602a8dc2a735bb3ae6f5456381a1bc4883b571323add5cc5
+Latest visible post (UTC): 2026-12-17T17:36:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3332
+GET https://api.twitter.com/2/users/24828810/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-18T21:36:26.601Z to 2026-12-18T21:36:27.011Z, HTTP 200, SHA-256 401be6010ccc1dd1a79cfc071ef77d1f8a4672675e654612a350404adf60d66a
+Page 2: 2026-12-18T21:36:27.014Z to 2026-12-18T21:36:27.438Z, HTTP 200, SHA-256 a683510455c5dd8b75bc081a9349fa028b357d91af1d6d5ef9d59dd3b71e5552
+Page 3: 2026-12-18T21:36:27.444Z to 2026-12-18T21:36:27.807Z, HTTP 200, SHA-256 b497f85e2e85e015d99e5b4a69a1557bbfc1171c0948ab6f4102751fb76d1e95
+Page 4: 2026-12-18T21:36:27.815Z to 2026-12-18T21:36:28.097Z, HTTP 200, SHA-256 d5fb024369793c6f57e259c6a1c33c222119639321a97628a9199c0ecace09f1
+Private snapshot SHA-256 (uncompressed): f014db1676aba8e244a702dafa6a14b053cebb733a3fac29a151f7827fbdf092
