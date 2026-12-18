@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 044007684_FOLLOW_elonmusk_FirstLadyOffice_51a2de53f5e6
+Change: FOLLOW (inferred from account IDs)
+Source: @elonmusk (ID 44196397) https://x.com/elonmusk
+Target: @FirstLadyOffice (ID 1929924941740421122) https://x.com/FirstLadyOffice
+X account fields (JSON extract): {"id":"1929924941740421122","name":"Office of the First Lady","username":"FirstLadyOffice"}
+Observed at (UTC): 2026-12-18T04:40:07.684Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1429
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T04:35:07.560Z to 2026-12-18T04:35:08.234Z, HTTP 200, SHA-256 6ca500f6db627f1a701d81d9f9260d5ecd5557b8835c0e1e164239c99f5364db
+Page 2: 2026-12-18T04:35:08.237Z to 2026-12-18T04:35:08.519Z, HTTP 200, SHA-256 7d60a1561c4bf37afcb4ab39a01b87a88111d063878abd769d3b50efc29a01ec
+Private snapshot SHA-256 (uncompressed): 0b74766f7b81c52e2ab6d318e919e06f5c20ca17837f8139a9afbe60a7511737
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1430
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T04:40:06.953Z to 2026-12-18T04:40:07.395Z, HTTP 200, SHA-256 3812143502e6ea310fcb4ee07ed94920dc5274a7d82ebf2f73a98f97c4fa16f2
+Page 2: 2026-12-18T04:40:07.400Z to 2026-12-18T04:40:07.684Z, HTTP 200, SHA-256 98f322c13898f86e4d0346f2c2a772bead3a497e231a592052c288ff70f21f1c
+Private snapshot SHA-256 (uncompressed): b3b57c9244596470daa02e9f5fb1be311dceb01194a4f32ef4d7308665eda753
