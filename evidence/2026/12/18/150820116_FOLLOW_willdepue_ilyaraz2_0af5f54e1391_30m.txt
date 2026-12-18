@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 150820116_FOLLOW_willdepue_ilyaraz2_0af5f54e1391.txt
+Original SHA-256: 4606a6c2d501537a305af3c2f1ddd6126304ef91c042073ce6c5371d993615d0
+Change: FOLLOW @willdepue (ID 998575387067142144) -> @ilyaraz2 (ID 2099579487545630720)
+Original observation (UTC): 2026-12-18T15:08:20.116Z
+Verified at (UTC): 2026-12-18T15:38:24.512Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T15:08:25.155Z
+Profile response SHA-256: a482ae502d47746eeb540f8039ba29d105af4ff33ff7f7963582aac5af25fd8b
+Latest visible post (UTC): 2026-12-18T08:31:48Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2875
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T15:38:23.164Z to 2026-12-18T15:38:23.591Z, HTTP 200, SHA-256 b1b1fc3c1a489182ba91bed92cf3de4cb738b03d503bc5b602a5dd35fb049216
+Page 2: 2026-12-18T15:38:23.594Z to 2026-12-18T15:38:24.008Z, HTTP 200, SHA-256 9d13c786643f33794e0077216ae34f347346eb4ce2cd10f00d734e618e1aed60
+Page 3: 2026-12-18T15:38:24.017Z to 2026-12-18T15:38:24.512Z, HTTP 200, SHA-256 cd0815196221a7e74e42f468ffcff919872e6530df16a7b67549275fa2b7766c
+Private snapshot SHA-256 (uncompressed): 87e5d5260061f6248d96ff2750dbc460a0eefa4758e042d50de92dd30bb63dd8
