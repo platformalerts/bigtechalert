@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 105618609_FOLLOW_stephengillett_jxnlco_bc5ebfa65f91.txt
+Original SHA-256: a127f1db8d2a41cc0f4390a0c5bbd039a034b8aa444a185eac906883307f1678
+Change: FOLLOW @stephengillett (ID 16847211) -> @jxnlco (ID 17203692)
+Original observation (UTC): 2026-12-18T10:56:18.609Z
+Verified at (UTC): 2026-12-18T11:26:24.246Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T10:56:25.301Z
+Profile response SHA-256: 6aef61307ec8314fea4641e36d7daa7437aa448e84db4cd450921ad2957c393b
+Latest visible post (UTC): 2026-12-18T06:48:46Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 955
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T11:26:23.846Z to 2026-12-18T11:26:24.246Z, HTTP 200, SHA-256 439e2bd6c4e0464765aa74f5bf1b687d6b79f223f000c05b6498278b00c9cd56
+Private snapshot SHA-256 (uncompressed): feb209e89cc65909acbf00cdb44c8e1ea60156d789cdf9ee6595c3481afc9134
