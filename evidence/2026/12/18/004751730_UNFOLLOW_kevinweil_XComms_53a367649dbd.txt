@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 004751730_UNFOLLOW_kevinweil_XComms_53a367649dbd
+Change: UNFOLLOW (inferred from account IDs)
+Source: @kevinweil (ID 3452911) https://x.com/kevinweil
+Target: @XComms (ID 234489024) https://x.com/XComms
+X account fields (JSON extract): {"id":"234489024","name":"Twitter Comms","username":"XComms"}
+Observed at (UTC): 2026-12-18T00:47:51.730Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2772
+GET https://api.twitter.com/2/users/3452911/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T04:06:06.605Z to 2026-12-17T04:06:06.977Z, HTTP 200, SHA-256 e260e77d325877d464e04a16b64a817014dbdd4d4290df792421f3c9d5ac8b08
+Page 2: 2026-12-17T04:06:06.980Z to 2026-12-17T04:06:07.439Z, HTTP 200, SHA-256 aca6e72ad48a3db2dfebb38ad6d5b2c736852f2b67d3c561d4b4daa9ce8723d6
+Page 3: 2026-12-17T04:06:07.444Z to 2026-12-17T04:06:07.830Z, HTTP 200, SHA-256 a8a98ad9e51ee661e8b84d26ff4f29530c7433bc139dd9d988fd0540d386656a
+Private snapshot SHA-256 (uncompressed): a30e064c11e2c44d404b8a987094865890eec6ab6459db9bed838c59a1709d87
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2768
+GET https://api.twitter.com/2/users/3452911/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T00:47:50.654Z to 2026-12-18T00:47:50.999Z, HTTP 200, SHA-256 15911ae1b5b587d4c1d5f635a048f1a05db575c034580608a5ae40c014ad82ae
+Page 2: 2026-12-18T00:47:51.003Z to 2026-12-18T00:47:51.382Z, HTTP 200, SHA-256 14873cbd5e34b2b6ef3824aebb155ff4df34111a9cd8d2c16a0632bb829f8982
+Page 3: 2026-12-18T00:47:51.389Z to 2026-12-18T00:47:51.730Z, HTTP 200, SHA-256 df71ef38a777c02df87da3d1f67032d0b41bb6ee210c75bbaee1652e318967bb
+Private snapshot SHA-256 (uncompressed): 339870059fd3ed200c72e216d16252f4f09dbd0984909a7335c8bcf79ad65f63
