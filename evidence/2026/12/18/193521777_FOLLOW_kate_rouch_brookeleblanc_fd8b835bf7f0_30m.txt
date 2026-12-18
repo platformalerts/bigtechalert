@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 193521777_FOLLOW_kate_rouch_brookeleblanc_fd8b835bf7f0.txt
+Original SHA-256: abd0196e97fabce840b21b8d7d89209ce16d71ad5cae261ea6844a4472aecf16
+Change: FOLLOW @kate_rouch (ID 2462442644) -> @brookeleblanc (ID 331382754)
+Original observation (UTC): 2026-12-18T19:35:21.777Z
+Verified at (UTC): 2026-12-18T20:05:23.148Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T19:35:25.071Z
+Profile response SHA-256: 215b4b0261889af2744630658f23b07ac9c0a3c7fbfb518b70277ea5ef0871af
+Latest visible post (UTC): 2026-10-29T22:58:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2945
+GET https://api.twitter.com/2/users/2462442644/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T20:05:21.855Z to 2026-12-18T20:05:22.243Z, HTTP 200, SHA-256 dbe765ee30e4345e566b29870a668d5e1cf6719c18bf989cf8477ebb97811f1e
+Page 2: 2026-12-18T20:05:22.247Z to 2026-12-18T20:05:22.722Z, HTTP 200, SHA-256 9a58acda53647431621e4ca6ce11483b9d61282fce04e4603423afca3301c37b
+Page 3: 2026-12-18T20:05:22.729Z to 2026-12-18T20:05:23.148Z, HTTP 200, SHA-256 0de4ece6b24a0f4eface17139129e72de4df1a42b2ab37e6ad9fc8fc927e7612
+Private snapshot SHA-256 (uncompressed): 83740e6eb31f2994151858b9149ee371b7bac91ec3e3c0ad666baae084153e9f
