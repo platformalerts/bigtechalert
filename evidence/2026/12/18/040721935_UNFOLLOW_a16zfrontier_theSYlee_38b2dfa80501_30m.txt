@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 040721935_UNFOLLOW_a16zfrontier_theSYlee_38b2dfa80501.txt
+Original SHA-256: 6753ea0ed87d546a12f5dc4253b9defbec0ad8cef5ffc875d5ee19107120f5d1
+Change: UNFOLLOW @a16zfrontier (ID 1539681011696603137) -> @theSYlee (ID 1360423440)
+Original observation (UTC): 2026-12-18T04:07:21.935Z
+Verified at (UTC): 2026-12-18T04:37:24.996Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T04:07:28.269Z
+Profile response SHA-256: bbd1b940462527d18e725e161d3e7411bb919a792155ae94f328933b8fd3421d
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 621
+GET https://api.twitter.com/2/users/1539681011696603137/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T04:37:24.667Z to 2026-12-18T04:37:24.996Z, HTTP 200, SHA-256 1d6488c9ed84fa1c657b2c99cb1769cd7cc1d636eebebf45c2c4abe55912f0c7
+Private snapshot SHA-256 (uncompressed): 7eab9fc5d7412e1653bf42904c33d22a1a618aeaf4f03e43d0f11f8047a0f578
