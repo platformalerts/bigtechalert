@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024449077_UNFOLLOW_wolfejosh_TwitterMoments_7651f97b098e.txt
+Original SHA-256: f67bd2079c5de8e791cbb3584ce197d791edc7b47c5d853c0dd05362a7adba53
+Change: UNFOLLOW @wolfejosh (ID 15370019) -> @TwitterMoments (ID 3260518932)
+Original observation (UTC): 2026-12-18T02:44:49.077Z
+Verified at (UTC): 2026-12-18T03:14:55.206Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T02:44:52.042Z
+Profile response SHA-256: f539a1180b21caa376d8a48f3baa8dc5ee6c682c0f1420d41245df47856e46f9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 7973
+GET https://api.twitter.com/2/users/15370019/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-18T03:14:51.846Z to 2026-12-18T03:14:52.257Z, HTTP 200, SHA-256 53e06ab49e833bca299f6de0d8c5a78324b63366ba371e99bf90ed0c58ac08b5
+Page 2: 2026-12-18T03:14:52.261Z to 2026-12-18T03:14:52.768Z, HTTP 200, SHA-256 6ebe472080d738b58c291a4363c665ad86e6e95152c15aa7470886decad8bdb1
+Page 3: 2026-12-18T03:14:52.777Z to 2026-12-18T03:14:53.180Z, HTTP 200, SHA-256 f4dec4b445841fce278efd18283f8ddf211d4f0b7ee3c03078036bcaa0d32ff3
+Page 4: 2026-12-18T03:14:53.189Z to 2026-12-18T03:14:53.554Z, HTTP 200, SHA-256 0b9506358aa3502fccdf57cf5f5a44743ac31f1000e94368d6c3a49f4749e1a8
+Page 5: 2026-12-18T03:14:53.561Z to 2026-12-18T03:14:53.932Z, HTTP 200, SHA-256 1afe722beb2ad43f8f483b3d0339b0f07bf74e99cd20f02bb0f25edea3e65b4d
+Page 6: 2026-12-18T03:14:53.937Z to 2026-12-18T03:14:54.401Z, HTTP 200, SHA-256 d527818df701ae705128b3d9685c835faae0a19b40cd946c47fe5b7caba44cf2
+Page 7: 2026-12-18T03:14:54.405Z to 2026-12-18T03:14:54.829Z, HTTP 200, SHA-256 958751095ad39a27b3453101a214897f6fb8e1415f82689719732a35b3ac10c0
+Page 8: 2026-12-18T03:14:54.833Z to 2026-12-18T03:14:55.206Z, HTTP 200, SHA-256 1bd652f910b338d76e7e17bd4714ef97b18923db4f25fb996378b024b6964b55
+Private snapshot SHA-256 (uncompressed): fad15de0fedbe6c45855bc42c5c68ecf9c9af132a5afc7b10be89a29b6993eca
