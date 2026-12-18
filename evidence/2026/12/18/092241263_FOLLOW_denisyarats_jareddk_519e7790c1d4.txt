@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 092241263_FOLLOW_denisyarats_jareddk_519e7790c1d4
+Change: FOLLOW (inferred from account IDs)
+Source: @denisyarats (ID 3279117936) https://x.com/denisyarats
+Target: @jareddk (ID 18786500) https://x.com/jareddk
+X account fields (JSON extract): {"id":"18786500","name":"Jared Kaplan","username":"jareddk"}
+Observed at (UTC): 2026-12-18T09:22:41.263Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 769
+GET https://api.twitter.com/2/users/3279117936/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T01:11:46.784Z to 2026-12-18T01:11:47.097Z, HTTP 200, SHA-256 4cd7eb3c1be864c6e8aa91e3844cc6eb363af20863ca6b8dd3bf68e87ae65423
+Private snapshot SHA-256 (uncompressed): 9949a57ff5541d98dce88a6c6afa9197b9dede0bb15d2837a55bac4879e26e32
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 771
+GET https://api.twitter.com/2/users/3279117936/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T09:22:40.910Z to 2026-12-18T09:22:41.263Z, HTTP 200, SHA-256 1d5b897e45bbe27b30291fbb9897eca8796d4b56732ff7b58eca3dd326bc9b4a
+Private snapshot SHA-256 (uncompressed): 174b7d865655b7b0aff837021475a310e3b41a0d2d2f401317b06fcc6c03a117
