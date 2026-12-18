@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 004545955_FOLLOW_jmusk_Nicklasljensen_3f01f13306e5
+Change: FOLLOW (inferred from account IDs)
+Source: @jmusk (ID 1845238708779483138) https://x.com/jmusk
+Target: @Nicklasljensen (ID 110604750) https://x.com/Nicklasljensen
+X account fields (JSON extract): {"id":"110604750","name":"Nicklas Jensen","username":"Nicklasljensen"}
+Observed at (UTC): 2026-12-18T00:45:45.955Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 510
+GET https://api.twitter.com/2/users/1845238708779483138/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T14:14:09.307Z to 2026-12-17T14:14:09.642Z, HTTP 200, SHA-256 85268a17ed84d7ebbce3f74a1d9504fde6b540417594e0a6b38d415c5e250fd4
+Private snapshot SHA-256 (uncompressed): 16fcf9866c1700a79d3814a16f06c2209a44be917cae70ea667b177e09e627d3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 511
+GET https://api.twitter.com/2/users/1845238708779483138/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T00:45:45.659Z to 2026-12-18T00:45:45.955Z, HTTP 200, SHA-256 b2a91d207ec279a6ef44f63417629627cb5cf0907d215984f6f65b7f7d48ad6f
+Private snapshot SHA-256 (uncompressed): ff960a829b03145a95c742b539aae703870e13afa0788968553c9bb170072ee3
