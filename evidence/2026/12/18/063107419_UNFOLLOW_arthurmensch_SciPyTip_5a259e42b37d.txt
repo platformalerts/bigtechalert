@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 063107419_UNFOLLOW_arthurmensch_SciPyTip_5a259e42b37d
+Change: UNFOLLOW (inferred from account IDs)
+Source: @arthurmensch (ID 51091819) https://x.com/arthurmensch
+Target: @SciPyTip (ID 254791849) https://x.com/SciPyTip
+X account fields (JSON extract): {"id":"254791849","name":"Scientific Python","username":"SciPyTip"}
+Observed at (UTC): 2026-12-18T06:31:07.419Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 853
+GET https://api.twitter.com/2/users/51091819/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T15:37:07.620Z to 2026-12-17T15:37:08.051Z, HTTP 200, SHA-256 33a938b968ad380033290e893b35e3dffa1152aef8b227aae653d327bc4a35d2
+Private snapshot SHA-256 (uncompressed): 4afcfdaabd6eeffbb7b33da71207ac5816984bfe426c13acb5e6bfed1605a516
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 852
+GET https://api.twitter.com/2/users/51091819/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T06:31:07.002Z to 2026-12-18T06:31:07.419Z, HTTP 200, SHA-256 6eeeba641cafccc87d5508e0658aeb600fe99afed15f8ce76abbaf9f4b137f2e
+Private snapshot SHA-256 (uncompressed): 150e84594094a6d444cd7728e7ccaa34dbee5c92a50acb94f6287a26c3aefe6f
