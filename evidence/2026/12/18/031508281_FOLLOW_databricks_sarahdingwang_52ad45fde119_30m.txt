@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 031508281_FOLLOW_databricks_sarahdingwang_52ad45fde119.txt
+Original SHA-256: 993fe62a9e4902082109ee4acf63ff7647f1be89e43044f59b91eea31174dd23
+Change: FOLLOW @databricks (ID 1562518867) -> @sarahdingwang (ID 1142210344678379520)
+Original observation (UTC): 2026-12-18T03:15:08.281Z
+Verified at (UTC): 2026-12-18T03:45:12.463Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T03:15:17.370Z
+Profile response SHA-256: 81a53b16dbc451197407286eb49e217680528e21816c3cd8d2d9bc8549e6664d
+Latest visible post (UTC): 2026-12-18T03:05:42Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1121
+GET https://api.twitter.com/2/users/1562518867/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T03:45:11.853Z to 2026-12-18T03:45:12.217Z, HTTP 200, SHA-256 8731b8400edd569da6a9bdb620799d74b46fd54cabfaee6ab012fcf8753c1281
+Page 2: 2026-12-18T03:45:12.219Z to 2026-12-18T03:45:12.463Z, HTTP 200, SHA-256 72ef3c2b582421a3529e97715e47943b0f073553bdda5b9bdad38f15c5509a59
+Private snapshot SHA-256 (uncompressed): 5d2d189e60853c32049acda2b4c02d664a91722d79678932d80f5d18705c1d07
