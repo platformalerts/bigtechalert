@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 164008393_FOLLOW_eladgil_jareddk_b1166b05deb8
+Change: FOLLOW (inferred from account IDs)
+Source: @eladgil (ID 6535212) https://x.com/eladgil
+Target: @jareddk (ID 18786500) https://x.com/jareddk
+X account fields (JSON extract): {"id":"18786500","name":"Jared Kaplan","username":"jareddk"}
+Observed at (UTC): 2026-12-18T16:40:08.393Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1871
+GET https://api.twitter.com/2/users/6535212/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T18:44:04.875Z to 2026-12-17T18:44:05.298Z, HTTP 200, SHA-256 93513f87fff7dc5f83e5fcacd9676753cf948af768344f39603df557844a3d4f
+Page 2: 2026-12-17T18:44:05.304Z to 2026-12-17T18:44:05.789Z, HTTP 200, SHA-256 c9164415ba7bb608f3770e84bf113bd7e46afe2f6464f77f6c5c67298480824a
+Private snapshot SHA-256 (uncompressed): fab68bec643723fb97c7488583e0f7a59ad7b52d47b33b85b39c447a4a23b846
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1872
+GET https://api.twitter.com/2/users/6535212/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T16:40:07.265Z to 2026-12-18T16:40:07.888Z, HTTP 200, SHA-256 7d563103e12dc5cb472081934c7c97cd524acb9eceb7f443fda5e94de408359b
+Page 2: 2026-12-18T16:40:07.895Z to 2026-12-18T16:40:08.393Z, HTTP 200, SHA-256 fcea66cd4a2321ae477585226c52131646541d3506f68fec10d8a9513cab8a64
+Private snapshot SHA-256 (uncompressed): 8d5da46974f2978294583f6edb7ea27944d63fb1e4b9c5a7bfeef74d739ddcfe
