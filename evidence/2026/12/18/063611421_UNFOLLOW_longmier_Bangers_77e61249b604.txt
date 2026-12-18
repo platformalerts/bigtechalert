@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 063611421_UNFOLLOW_longmier_Bangers_77e61249b604
+Change: UNFOLLOW (inferred from account IDs)
+Source: @longmier (ID 3082161613) https://x.com/longmier
+Target: @Bangers (ID 1982879428268232704) https://x.com/Bangers
+X account fields (JSON extract): {"id":"1982879428268232704","name":"Bangers","username":"Bangers"}
+Observed at (UTC): 2026-12-18T06:36:11.421Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 392
+GET https://api.twitter.com/2/users/3082161613/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T17:27:16.703Z to 2026-12-17T17:27:16.982Z, HTTP 200, SHA-256 7bf848562082782b467a5973a87cf1f58a05d9581d9054512e87125918f752b0
+Private snapshot SHA-256 (uncompressed): 0461e58336e666d3583cf9130cc831b5b82881ac531fbc54018d23ac3ae43c78
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 391
+GET https://api.twitter.com/2/users/3082161613/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T06:36:11.121Z to 2026-12-18T06:36:11.421Z, HTTP 200, SHA-256 ac09d4215bff4fe4e0e70a3e1dc046ee48ddb5e9732cdf3906047f7a658b84a2
+Private snapshot SHA-256 (uncompressed): c0d2cb1479133635787afa8f4aef4016f6731b84a6454a9f5b9ef4051d938fc8
