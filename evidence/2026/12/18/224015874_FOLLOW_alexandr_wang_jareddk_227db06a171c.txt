@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 224015874_FOLLOW_alexandr_wang_jareddk_227db06a171c
+Change: FOLLOW (inferred from account IDs)
+Source: @alexandr_wang (ID 615818451) https://x.com/alexandr_wang
+Target: @jareddk (ID 18786500) https://x.com/jareddk
+X account fields (JSON extract): {"id":"18786500","name":"Jared Kaplan","username":"jareddk"}
+Observed at (UTC): 2026-12-18T22:40:15.874Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 931
+GET https://api.twitter.com/2/users/615818451/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T18:37:09.984Z to 2026-12-17T18:37:10.490Z, HTTP 200, SHA-256 e270458884081ddc10e114c8f0a046d8e6c2bdf7b403886691f0d684dec2aa5c
+Private snapshot SHA-256 (uncompressed): f72c6f055e38169b8fb17c2d6dfcdae5d8880e793789a51d17799712ba26471a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 932
+GET https://api.twitter.com/2/users/615818451/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T22:40:15.519Z to 2026-12-18T22:40:15.874Z, HTTP 200, SHA-256 c0531d7406a49ec8dff34038e246ae711c08ad97c36efe2440260099af325731
+Private snapshot SHA-256 (uncompressed): 4eedd6e7b1a40682500b6fabbe4b5af4e83fc7a60faeb4042cd64c64dda2f0a1
