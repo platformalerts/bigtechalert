@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 020845946_UNFOLLOW_netflix_Blackbirds_966dd03110cf
+Change: UNFOLLOW (inferred from account IDs)
+Source: @netflix (ID 16573941) https://x.com/netflix
+Target: @Blackbirds (ID 2548985366) https://x.com/Blackbirds
+X account fields (JSON extract): {"id":"2548985366","name":"Twitter Blackbirds","username":"Blackbirds"}
+Observed at (UTC): 2026-12-18T02:08:45.946Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2239
+GET https://api.twitter.com/2/users/16573941/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T14:11:06.808Z to 2026-12-17T14:11:07.238Z, HTTP 200, SHA-256 ca186edb815151fd12e597c59bffcb146a71e7ed14a1ccf193b54a8a44047c95
+Page 2: 2026-12-17T14:11:07.242Z to 2026-12-17T14:11:07.644Z, HTTP 200, SHA-256 d27b2c950d3673ebba318c3d3726af00630afea9cfa92e5f435af006c41acf2f
+Page 3: 2026-12-17T14:11:07.649Z to 2026-12-17T14:11:08.002Z, HTTP 200, SHA-256 8dffab469b808587c570651bb40282441d2d60525de379c54c4106eb207b3586
+Private snapshot SHA-256 (uncompressed): 867ef8abada0f8a7af13f26fb8cd395819d4062e99b0fd45df74f29839588030
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2238
+GET https://api.twitter.com/2/users/16573941/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T02:08:44.907Z to 2026-12-18T02:08:45.281Z, HTTP 200, SHA-256 ca186edb815151fd12e597c59bffcb146a71e7ed14a1ccf193b54a8a44047c95
+Page 2: 2026-12-18T02:08:45.284Z to 2026-12-18T02:08:45.677Z, HTTP 200, SHA-256 c2aee234904b65540f13c2dc19ab48c4ce41ae644743d161e113e39e8fe09c31
+Page 3: 2026-12-18T02:08:45.679Z to 2026-12-18T02:08:45.946Z, HTTP 200, SHA-256 3920e0bfc2cd5e8408e6cdbdb10d04229a2bb733433b90957da634f9322e4c83
+Private snapshot SHA-256 (uncompressed): 6bdb42e2a7a980776be83aeaac3adb360f3577cb825602244bf9a659559a87f0
