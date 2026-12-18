@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 133220523_FOLLOW_grayscale_prjctCTRL_41e3cd744477
+Change: FOLLOW (inferred from account IDs)
+Source: @grayscale (ID 2800345565) https://x.com/grayscale
+Target: @prjctCTRL (ID 2118017465405911040) https://x.com/prjctCTRL
+X account fields (JSON extract): {"id":"2118017465405911040","name":"Project Ctrl","username":"prjctCTRL"}
+Observed at (UTC): 2026-12-18T13:32:20.523Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 525
+GET https://api.twitter.com/2/users/2800345565/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T09:22:14.736Z to 2026-12-17T09:22:15.045Z, HTTP 200, SHA-256 13dabf096ab49c7fda6c68795130364c0e39c743a1d8c34af7d83e5d499cef86
+Private snapshot SHA-256 (uncompressed): d45e2b25806eae602641c9a38b71410b0ed9a34a451f46d67383c07473084a30
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 527
+GET https://api.twitter.com/2/users/2800345565/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T13:32:20.125Z to 2026-12-18T13:32:20.523Z, HTTP 200, SHA-256 7449a65a6504a7f52f2e6fb257f4c95ca9aa1dc53fddd370d263209ac8e8a961
+Private snapshot SHA-256 (uncompressed): ee9e49c49cc038bdf9fa28d6867b4164c9090d6589ba62fdcbd44b870dbba5d0
