@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 221916268_FOLLOW_as400495_aanegola_cc12cff57948.txt
+Original SHA-256: 13e3abae8decbdfc37b96e189469b211f1fe100261d958c4434481fb22c91736
+Change: FOLLOW @as400495 (ID 1455993364529262601) -> @aanegola (ID 1803468267996303360)
+Original observation (UTC): 2026-12-18T22:19:16.268Z
+Verified at (UTC): 2026-12-18T22:49:23.165Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T22:19:18.068Z
+Profile response SHA-256: 710ea70ed4ae79e2332cc3feb2650f69b954fa26946ef4aa9133a3c4f77c6a22
+Latest visible post (UTC): 2026-12-11T19:58:26Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 325
+GET https://api.twitter.com/2/users/1455993364529262601/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T22:49:22.860Z to 2026-12-18T22:49:23.165Z, HTTP 200, SHA-256 ac2d1aa53533a62c028f8d3c33e52bba10eabdfb0da662da01ffc2e2ad45cdcf
+Private snapshot SHA-256 (uncompressed): f328d29f077a5fb19bf1d76bd840abe368d92ffea3c97f68d39fbbdb64315d49
