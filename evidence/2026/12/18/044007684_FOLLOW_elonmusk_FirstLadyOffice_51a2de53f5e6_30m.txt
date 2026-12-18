@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 044007684_FOLLOW_elonmusk_FirstLadyOffice_51a2de53f5e6.txt
+Original SHA-256: 782a3ee6c723d57396285630eb6bc872049d22fd0b0da5cc4d1c27b248bdd485
+Change: FOLLOW @elonmusk (ID 44196397) -> @FirstLadyOffice (ID 1929924941740421122)
+Original observation (UTC): 2026-12-18T04:40:07.684Z
+Verified at (UTC): 2026-12-18T05:10:15.467Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T04:40:18.375Z
+Profile response SHA-256: e58dfbc7d9d9e91b0a65cbdb73ee147f7a8d8922f5bbf3ec62c55c9036e4346c
+Latest visible post (UTC): 2026-12-17T20:59:41Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1430
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T05:10:14.794Z to 2026-12-18T05:10:15.197Z, HTTP 200, SHA-256 3812143502e6ea310fcb4ee07ed94920dc5274a7d82ebf2f73a98f97c4fa16f2
+Page 2: 2026-12-18T05:10:15.200Z to 2026-12-18T05:10:15.467Z, HTTP 200, SHA-256 98f322c13898f86e4d0346f2c2a772bead3a497e231a592052c288ff70f21f1c
+Private snapshot SHA-256 (uncompressed): 87f84c7623b104201341cd5c00205b4f7cfa862f878bfb1a194253f0251f62e3
