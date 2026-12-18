@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 040808700_UNFOLLOW_chrispark_Subscriptions___34b0cb4d73c4.txt
+Original SHA-256: 70c4745015175d97a886cd649f10a60638d82d3a8befbf3773fa899e002f27c2
+Change: UNFOLLOW @chrispark (ID 2533341854) -> @Subscriptions__ (ID 1425859260248854535)
+Original observation (UTC): 2026-12-18T04:08:08.700Z
+Verified at (UTC): 2026-12-18T04:38:09.720Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T04:08:12.275Z
+Profile response SHA-256: c61114a402e3c27c1029c4a56060a2e5b1fe4082f51245c8005f64eb290b5bed
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1994
+GET https://api.twitter.com/2/users/2533341854/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T04:38:08.854Z to 2026-12-18T04:38:09.348Z, HTTP 200, SHA-256 d0c3068d821b22f38bb06adefae3226ed3b131bcffe5974eecfa303059a1d618
+Page 2: 2026-12-18T04:38:09.351Z to 2026-12-18T04:38:09.720Z, HTTP 200, SHA-256 7881b031ee4caf873fe16806b4cf17efab1709c72f3e1952c8520186fc9807f6
+Private snapshot SHA-256 (uncompressed): 87ca04c1eae294f2aa524ba7d136cf988cfe4ec94a5e1ab5b613635713a52a6c
