@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 201912221_FOLLOW_google_ChanduThota_197b815745f8.txt
+Original SHA-256: 4588ec350f552e334d8394721ec69eaaac9b118c97c8276333a2b82952c99491
+Change: FOLLOW @google (ID 20536157) -> @ChanduThota (ID 5950212)
+Original observation (UTC): 2026-12-18T20:19:12.221Z
+Verified at (UTC): 2026-12-18T20:49:23.292Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T20:19:20.079Z
+Profile response SHA-256: 55b4a309efcf6e0a6518a06efbdb8b331e678ccf781ded10b39b8fbefb72cfef
+Latest visible post (UTC): 2026-12-18T18:45:28Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 305
+GET https://api.twitter.com/2/users/20536157/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T20:49:22.856Z to 2026-12-18T20:49:23.292Z, HTTP 200, SHA-256 37967148c8710afa1cf165abadf197312d13baf5c5d466b9475d19a218715bf0
+Private snapshot SHA-256 (uncompressed): ebc69597b29fca26031d0c84e49e8fe2e2c25688def807aa5075291eaaa87ea7
