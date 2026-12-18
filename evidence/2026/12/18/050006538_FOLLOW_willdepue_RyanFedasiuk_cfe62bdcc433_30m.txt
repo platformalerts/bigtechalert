@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 050006538_FOLLOW_willdepue_RyanFedasiuk_cfe62bdcc433.txt
+Original SHA-256: f626882d6fba5e8384ba4439a4ab26351374f8dd81de9622a477e315dec24a34
+Change: FOLLOW @willdepue (ID 998575387067142144) -> @RyanFedasiuk (ID 495192622)
+Original observation (UTC): 2026-12-18T05:00:06.538Z
+Verified at (UTC): 2026-12-18T05:30:14.153Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T05:00:15.332Z
+Profile response SHA-256: 7f6b88d49b74ebe01749cc845ee3e7423f5f93db7359936ac64cba5ef8a2d2be
+Latest visible post (UTC): 2026-12-18T02:11:48Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2873
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T05:30:12.859Z to 2026-12-18T05:30:13.279Z, HTTP 200, SHA-256 c97fbc6a9477e4685ab5af874343b304b2d8f6bc8efbbf8e9bed3ae6d83846b4
+Page 2: 2026-12-18T05:30:13.282Z to 2026-12-18T05:30:13.796Z, HTTP 200, SHA-256 e7d78dbe06e25844e68c8f0e58e966541b96f5a8875f186a5f3075ffb2b870ac
+Page 3: 2026-12-18T05:30:13.806Z to 2026-12-18T05:30:14.153Z, HTTP 200, SHA-256 80ec747f2835ab2dab4085720926c685eb04ebd7fbfd65200a60b611e11ab48a
+Private snapshot SHA-256 (uncompressed): 634478aec8289dd6b06f3e8041134d851e275301c43f3d5176a297258c20bdc8
