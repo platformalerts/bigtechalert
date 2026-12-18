@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 105618609_FOLLOW_stephengillett_theburntpeanut_799735a23398
+Change: FOLLOW (inferred from account IDs)
+Source: @stephengillett (ID 16847211) https://x.com/stephengillett
+Target: @theburntpeanut (ID 1585832402546561027) https://x.com/theburntpeanut
+X account fields (JSON extract): {"id":"1585832402546561027","name":"theburntpeanut","username":"theburntpeanut"}
+Observed at (UTC): 2026-12-18T10:56:18.609Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 952
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T22:36:06.901Z to 2026-12-17T22:36:07.387Z, HTTP 200, SHA-256 d981e92051447b17f3744482f38aea7e24868f5e94c05dd3b62d001d685c1cd6
+Private snapshot SHA-256 (uncompressed): fc772d4732a599ff39b52d9c07364bfa95d61902f2e11a078f000e10028df52a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 955
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T10:56:18.215Z to 2026-12-18T10:56:18.609Z, HTTP 200, SHA-256 439e2bd6c4e0464765aa74f5bf1b687d6b79f223f000c05b6498278b00c9cd56
+Private snapshot SHA-256 (uncompressed): 0b6972aae0fa1e610b22adad3cc50cabafd832f7c3dedbfc45da939bc2d18002
