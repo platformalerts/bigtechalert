@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 170015211_FOLLOW_alive__marcoarment_ff106c81e4e4.txt
+Original SHA-256: 9ab1afe04546c197bbccaecf1b677c37d3cd19a0276d6f256cb339fce48b5162
+Change: FOLLOW @alive_ (ID 14470738) -> @marcoarment (ID 14231571)
+Original observation (UTC): 2026-12-18T17:00:15.211Z
+Verified at (UTC): 2026-12-18T17:30:20.469Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T17:00:20.560Z
+Profile response SHA-256: 4d19776ef06a301642a811c11671d7f4cb5ab2bf4388d81787efcfecacb83df8
+Latest visible post (UTC): 2026-12-18T14:27:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4530
+GET https://api.twitter.com/2/users/14470738/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T17:30:18.095Z to 2026-12-18T17:30:18.464Z, HTTP 200, SHA-256 f24b2e1799146d3ee7c629ddda8ffbd95cb5d66baac2b29452796d3fbadf304b
+Page 2: 2026-12-18T17:30:18.470Z to 2026-12-18T17:30:18.924Z, HTTP 200, SHA-256 d2a0b9de1c806d6a206837d9dfbde9ad73df40c75a4ea473d3c1dcf8294d0bab
+Page 3: 2026-12-18T17:30:18.934Z to 2026-12-18T17:30:19.704Z, HTTP 200, SHA-256 d727b900795c2d190c314b90ebe6d1b20a64b15296ea4d3bfa31975c74001a77
+Page 4: 2026-12-18T17:30:19.708Z to 2026-12-18T17:30:20.111Z, HTTP 200, SHA-256 093741aa402fc876ffd63da750ac7c48ed38876e36dac877a775fd4e51b0b16e
+Page 5: 2026-12-18T17:30:20.119Z to 2026-12-18T17:30:20.469Z, HTTP 200, SHA-256 e4a5075509f2fba6c382b7597f90e44c275bedecf68b99daf31fc40dec453c0e
+Private snapshot SHA-256 (uncompressed): 51775e23eabfaf64faf75f015a9f5ff6fab27fe6a957a404dece4763d2453b97
