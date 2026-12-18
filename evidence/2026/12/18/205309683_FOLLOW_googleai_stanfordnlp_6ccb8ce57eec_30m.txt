@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 205309683_FOLLOW_googleai_stanfordnlp_6ccb8ce57eec.txt
+Original SHA-256: 07c91273588e372e783aeb7af28cb9db6d6e040bb354bd235b066945d516184e
+Change: FOLLOW @googleai (ID 33838201) -> @stanfordnlp (ID 118263124)
+Original observation (UTC): 2026-12-18T20:53:09.683Z
+Verified at (UTC): 2026-12-18T21:23:12.070Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T20:53:11.111Z
+Profile response SHA-256: 0472f8226e494e7a2f50b4c4349cb133f2339d6ce54f43dc477e56a579be0576
+Latest visible post (UTC): 2026-12-18T01:43:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 31
+GET https://api.twitter.com/2/users/33838201/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T21:23:11.850Z to 2026-12-18T21:23:12.070Z, HTTP 200, SHA-256 d4fd8a4ba5ec70385d5acabd2636fdcee11bb59487d7636bce676a5bf2c3714e
+Private snapshot SHA-256 (uncompressed): 7c590ca2f1849409e1ffaa5a4bee6b14b6eba00e5fdca54f2baa1df355509cde
