@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 040808700_FOLLOW_chrispark_travers00_ac21cc82e6fe
+Change: FOLLOW (inferred from account IDs)
+Source: @chrispark (ID 2533341854) https://x.com/chrispark
+Target: @travers00 (ID 1425688887691599875) https://x.com/travers00
+X account fields (JSON extract): {"id":"1425688887691599875","name":"Travers","username":"travers00"}
+Observed at (UTC): 2026-12-18T04:08:08.700Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1999
+GET https://api.twitter.com/2/users/2533341854/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T11:34:13.465Z to 2026-12-17T11:34:13.889Z, HTTP 200, SHA-256 63ac743b8867f0ac17688dcaa1a8ee0562dc645ddb6d35fa5d351debce799ee3
+Page 2: 2026-12-17T11:34:13.897Z to 2026-12-17T11:34:14.366Z, HTTP 200, SHA-256 48be0a7a9c4b800dd167ce151e9b6b4fb0bf3a7bb844ef3a0bbe856bb3b808ae
+Private snapshot SHA-256 (uncompressed): c50ad6e5db0e0c58a6b7439b88d64c57b29eed37b45846788b9afcc277d2b51f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1994
+GET https://api.twitter.com/2/users/2533341854/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T04:08:07.891Z to 2026-12-18T04:08:08.257Z, HTTP 200, SHA-256 d0c3068d821b22f38bb06adefae3226ed3b131bcffe5974eecfa303059a1d618
+Page 2: 2026-12-18T04:08:08.261Z to 2026-12-18T04:08:08.700Z, HTTP 200, SHA-256 7881b031ee4caf873fe16806b4cf17efab1709c72f3e1952c8520186fc9807f6
+Private snapshot SHA-256 (uncompressed): 889a4540240a9d49d023138d939f905da3989815a014d867df7e27a6d9d47e31
