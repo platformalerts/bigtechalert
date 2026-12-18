@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 134210603_UNFOLLOW_adcock_brett_JoshPayneNscale_19a036b8a336.txt
+Original SHA-256: 5342acc0637230afc71a46202e68f60ec0cd284a1779e8a069faed6ca706b856
+Change: UNFOLLOW @adcock_brett (ID 3222018178) -> @JoshPayneNscale (ID 1708450861892935680)
+Original observation (UTC): 2026-12-18T13:42:10.603Z
+Verified at (UTC): 2026-12-18T14:12:21.082Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T13:42:14.087Z
+Profile response SHA-256: b89ba6dff924835a417ae5d6347eb44610c25818df9a9ab2e1287acf29bd3563
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 27
+GET https://api.twitter.com/2/users/3222018178/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T14:12:20.861Z to 2026-12-18T14:12:21.082Z, HTTP 200, SHA-256 0d0631f3151a11f51f5e42a9715655090427e81a1067f1823bf3cf78b6030af3
+Private snapshot SHA-256 (uncompressed): 4fb37575ec98d3aff0f1f2841c06f294e3d60400fccb32afdbddec3aed63dbd8
