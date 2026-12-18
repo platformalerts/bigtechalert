@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 020845946_UNFOLLOW_netflix_Blackbirds_966dd03110cf.txt
+Original SHA-256: 7612954b254c0c6ce0bd1e93b16084872f5c17500eb76b12702ae80b1dcaad9d
+Change: UNFOLLOW @netflix (ID 16573941) -> @Blackbirds (ID 2548985366)
+Original observation (UTC): 2026-12-18T02:08:45.946Z
+Verified at (UTC): 2026-12-18T02:38:49.823Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T02:08:49.200Z
+Profile response SHA-256: 8f5af216028b68741ed8e5905885cb7e997dcb1569f2b68d4765564859188406
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2238
+GET https://api.twitter.com/2/users/16573941/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T02:38:48.844Z to 2026-12-18T02:38:49.198Z, HTTP 200, SHA-256 ca186edb815151fd12e597c59bffcb146a71e7ed14a1ccf193b54a8a44047c95
+Page 2: 2026-12-18T02:38:49.200Z to 2026-12-18T02:38:49.546Z, HTTP 200, SHA-256 c2aee234904b65540f13c2dc19ab48c4ce41ae644743d161e113e39e8fe09c31
+Page 3: 2026-12-18T02:38:49.551Z to 2026-12-18T02:38:49.823Z, HTTP 200, SHA-256 3920e0bfc2cd5e8408e6cdbdb10d04229a2bb733433b90957da634f9322e4c83
+Private snapshot SHA-256 (uncompressed): 098def205e4111cf2dcd85fd3845e048d34c8d1b4c8994cf6dd3c5ad61e05a7e
