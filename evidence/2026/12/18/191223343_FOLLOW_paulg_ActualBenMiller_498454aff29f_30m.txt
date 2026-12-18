@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 191223343_FOLLOW_paulg_ActualBenMiller_498454aff29f.txt
+Original SHA-256: 85278061aec456e0aa8fe1bca303dd266319045641e27b2434b1f1f3ac26903e
+Change: FOLLOW @paulg (ID 183749519) -> @ActualBenMiller (ID 20280009)
+Original observation (UTC): 2026-12-18T19:12:23.343Z
+Verified at (UTC): 2026-12-18T19:42:29.192Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-18T19:12:30.203Z
+Profile response SHA-256: e2a9574728ffb66f40e49220646f8538c54d3a87f426ed507b99bba2e5b5467c
+Latest visible post (UTC): 2026-05-01T16:43:42Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 807
+GET https://api.twitter.com/2/users/183749519/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T19:42:28.842Z to 2026-12-18T19:42:29.192Z, HTTP 200, SHA-256 64a160edd7d5a37952f162fb8cac929110488513749c63e4cb131883b2d38b8e
+Private snapshot SHA-256 (uncompressed): 75c0169312690f585c61447dceb95183f6d636d92798c0d59b686c2fe183fd30
