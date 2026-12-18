@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 043427717_FOLLOW_photomatt_stevewoz_714ceb457aaf
+Change: FOLLOW (inferred from account IDs)
+Source: @photomatt (ID 13479) https://x.com/photomatt
+Target: @stevewoz (ID 22938914) https://x.com/stevewoz
+X account fields (JSON extract): {"id":"22938914","name":"Steve Wozniak","username":"stevewoz"}
+Observed at (UTC): 2026-12-18T04:34:27.717Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4763
+GET https://api.twitter.com/2/users/13479/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T21:32:05.653Z to 2026-12-17T21:32:06.124Z, HTTP 200, SHA-256 30e3623625219895436e729b7b339304c75ffcd7e712734803b9f5a044ce99f6
+Page 2: 2026-12-17T21:32:06.129Z to 2026-12-17T21:32:06.654Z, HTTP 200, SHA-256 b9f4e6cee7d35bb9c8a3d9c4e0aaf9e5e2e13255fe1c429c27b2c954df7c1a34
+Page 3: 2026-12-17T21:32:06.661Z to 2026-12-17T21:32:07.095Z, HTTP 200, SHA-256 268616d8321ef06135b1d22f980af2d1b989af10cbd1260e422e210a3fb6e31e
+Page 4: 2026-12-17T21:32:07.100Z to 2026-12-17T21:32:07.561Z, HTTP 200, SHA-256 3298e824a610311bb9b0e53fcb1981d6d20ec1c518f6b85164da12ec2613161a
+Page 5: 2026-12-17T21:32:07.564Z to 2026-12-17T21:32:07.872Z, HTTP 200, SHA-256 f966fdfcc8eba9167ad7acfe570c033db1256806eceb26ee52a5b048ff179204
+Private snapshot SHA-256 (uncompressed): 615039d85145cf0ce413ac153f5a488b99e9d8f092aee72041ca3bcd18e1ea28
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4763
+GET https://api.twitter.com/2/users/13479/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T04:34:25.370Z to 2026-12-18T04:34:26.122Z, HTTP 200, SHA-256 c57641af7045ffa891ec654128bece37638ae216d2536d10f0bfe771641610c1
+Page 2: 2026-12-18T04:34:26.127Z to 2026-12-18T04:34:26.591Z, HTTP 200, SHA-256 573abd56a87beec5b2204c6147924783c38f49ab7e815a70acb09ba626f3ac8b
+Page 3: 2026-12-18T04:34:26.599Z to 2026-12-18T04:34:26.969Z, HTTP 200, SHA-256 e5bf49283574739560c90398c5c45afcf7d9d995cb507a91df2bb0f53f290772
+Page 4: 2026-12-18T04:34:26.977Z to 2026-12-18T04:34:27.339Z, HTTP 200, SHA-256 3298e824a610311bb9b0e53fcb1981d6d20ec1c518f6b85164da12ec2613161a
+Page 5: 2026-12-18T04:34:27.346Z to 2026-12-18T04:34:27.717Z, HTTP 200, SHA-256 f966fdfcc8eba9167ad7acfe570c033db1256806eceb26ee52a5b048ff179204
+Private snapshot SHA-256 (uncompressed): 562a81cc54f52e50698b334aee759895fc2134a591a377f1ee67674b06acba35
