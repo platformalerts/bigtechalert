@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 185610876_FOLLOW_cristianoamon_michaelsikand_b333a44dd827
+Change: FOLLOW (inferred from account IDs)
+Source: @cristianoamon (ID 234930762) https://x.com/cristianoamon
+Target: @michaelsikand (ID 3007206859) https://x.com/michaelsikand
+X account fields (JSON extract): {"id":"3007206859","name":"Michael Sikand","username":"michaelsikand"}
+Observed at (UTC): 2026-12-18T18:56:10.876Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 925
+GET https://api.twitter.com/2/users/234930762/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T17:37:14.091Z to 2026-12-18T17:37:14.473Z, HTTP 200, SHA-256 a6cfb0ec75ec1c84654c87946a7f57deeab317c89460e31bd78f8107c6b94ffe
+Private snapshot SHA-256 (uncompressed): 72c338839f1708dc773cacec3275538c090b14a6914d272b4e24594fdcd37e9d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 926
+GET https://api.twitter.com/2/users/234930762/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T18:56:10.465Z to 2026-12-18T18:56:10.876Z, HTTP 200, SHA-256 b4a747b7e83c6d21971c7ccb872724d8efcff23d62b466f0f787a87ed58c9e13
+Private snapshot SHA-256 (uncompressed): 0a6655dbcffb1cdea61f9ac934ab6c7c65006e45d535c71d735a12f0049b85b1
