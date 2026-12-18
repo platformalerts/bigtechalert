@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 061621801_UNFOLLOW_sbf_ftx_jielove233_575a858236a1.txt
+Original SHA-256: 689852507fa762614e2c69ae7a11733c8abf68dfc24e2f86d63a8d741bdf25d2
+Change: UNFOLLOW @sbf_ftx (ID 1110877798820777986) -> @jielove233 (ID 1909804985921200128)
+Original observation (UTC): 2026-12-18T06:16:21.801Z
+Verified at (UTC): 2026-12-18T06:46:25.478Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-18T06:16:26.102Z
+Profile response SHA-256: 1a6bec1966ca252a6039286feb34bfe93f1a367cc1a3090fc41ef7712322f91e
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3414
+GET https://api.twitter.com/2/users/1110877798820777986/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-18T06:46:23.842Z to 2026-12-18T06:46:24.226Z, HTTP 200, SHA-256 07995275fe0d7bac388fcfa267e0f7fd37022804049c267521689311b9a1642d
+Page 2: 2026-12-18T06:46:24.230Z to 2026-12-18T06:46:24.751Z, HTTP 200, SHA-256 f76d7de22f6fcef26ed6ff3f1fd885f3030cabb1e8f740e55b5a765c9e1295dc
+Page 3: 2026-12-18T06:46:24.760Z to 2026-12-18T06:46:25.149Z, HTTP 200, SHA-256 0b8392a2f4cfe6533cb2b2f9032b86268ef344567f7f24271cd9f462a7ca8002
+Page 4: 2026-12-18T06:46:25.158Z to 2026-12-18T06:46:25.478Z, HTTP 200, SHA-256 46589288b5f8f4af9a26944d45ec67893b4ad3d8562cb5451472d940c698f67d
+Private snapshot SHA-256 (uncompressed): b228b859f270fa2eb49481c6bb9726c59922894943539aaeb9d8ce79564fe683
