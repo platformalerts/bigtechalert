@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004751730_UNFOLLOW_kevinweil_XData_ea2cd0b36521.txt
+Original SHA-256: b5288197aac944e97ae56dc5ca86e87a3bf4deef0a0caf2a5ee6230ce5bd5dca
+Change: UNFOLLOW @kevinweil (ID 3452911) -> @XData (ID 1526228120)
+Original observation (UTC): 2026-12-18T00:47:51.730Z
+Verified at (UTC): 2026-12-18T01:17:55.135Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T00:48:00.155Z
+Profile response SHA-256: a1ac98e2849242d865a441bb29037e24c27966ee682b92c05b95025fdf3d802a
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2768
+GET https://api.twitter.com/2/users/3452911/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T01:17:53.967Z to 2026-12-18T01:17:54.376Z, HTTP 200, SHA-256 15911ae1b5b587d4c1d5f635a048f1a05db575c034580608a5ae40c014ad82ae
+Page 2: 2026-12-18T01:17:54.379Z to 2026-12-18T01:17:54.751Z, HTTP 200, SHA-256 14873cbd5e34b2b6ef3824aebb155ff4df34111a9cd8d2c16a0632bb829f8982
+Page 3: 2026-12-18T01:17:54.752Z to 2026-12-18T01:17:55.135Z, HTTP 200, SHA-256 df71ef38a777c02df87da3d1f67032d0b41bb6ee210c75bbaee1652e318967bb
+Private snapshot SHA-256 (uncompressed): 43e21639442fdaed8f96de694cbe91d017a64e00ce3c0ccb933b36f2bcd317a9
