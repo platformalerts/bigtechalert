@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 052312492_FOLLOW_mosseri_bnj_8dff7da053e0.txt
+Original SHA-256: 5da358ec79b16875373b75ddc977527ad205ff8b7eb1af7331f38890a9d229c2
+Change: FOLLOW @mosseri (ID 6573352) -> @bnj (ID 14598116)
+Original observation (UTC): 2026-12-18T05:23:12.492Z
+Verified at (UTC): 2026-12-18T05:53:16.280Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T05:23:18.058Z
+Profile response SHA-256: 9dcea23287e39c786d3eeb7df384812d3003a484bc63bbe1edf9178ae3730254
+Latest visible post (UTC): 2026-12-18T02:06:44Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 936
+GET https://api.twitter.com/2/users/6573352/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T05:53:15.872Z to 2026-12-18T05:53:16.280Z, HTTP 200, SHA-256 96ab18c9a07b7344bb6a2474efce956fe419fcc4f479273e3b51e647a660971b
+Private snapshot SHA-256 (uncompressed): a85778a5e0cfa4fe03075a305fcd59dbc2001eb4cf2ddfebf9fe061a185714ee
