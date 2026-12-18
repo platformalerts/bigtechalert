@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 191223343_FOLLOW_paulg_ActualBenMiller_498454aff29f
+Change: FOLLOW (inferred from account IDs)
+Source: @paulg (ID 183749519) https://x.com/paulg
+Target: @ActualBenMiller (ID 20280009) https://x.com/ActualBenMiller
+X account fields (JSON extract): {"id":"20280009","name":"Ben Miller","username":"ActualBenMiller"}
+Observed at (UTC): 2026-12-18T19:12:23.343Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 806
+GET https://api.twitter.com/2/users/183749519/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T10:52:12.110Z to 2026-12-18T10:52:12.533Z, HTTP 200, SHA-256 abaa8165087f3e93a26c49ae88bc4d1554d30f1a71d1519935f921fac51e0685
+Private snapshot SHA-256 (uncompressed): 8e0fd5e83a8cdbd3b43114aacc7b4b2cc26913cecd8df7ad4b023d505b9c0475
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 807
+GET https://api.twitter.com/2/users/183749519/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T19:12:22.857Z to 2026-12-18T19:12:23.343Z, HTTP 200, SHA-256 64a160edd7d5a37952f162fb8cac929110488513749c63e4cb131883b2d38b8e
+Private snapshot SHA-256 (uncompressed): 73e281b77a5d71a7e7f333c7a3b0d7fdd925a12d669185f1ec8345f89b7cfe12
