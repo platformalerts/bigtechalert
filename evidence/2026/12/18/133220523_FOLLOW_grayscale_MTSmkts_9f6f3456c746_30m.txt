@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 133220523_FOLLOW_grayscale_MTSmkts_9f6f3456c746.txt
+Original SHA-256: 3350ffed79cd97ebbf47ac6ff92bcb0ef607153b7e3e3dee8b6ee24e796e8b9a
+Change: FOLLOW @grayscale (ID 2800345565) -> @MTSmkts (ID 2125623257650937856)
+Original observation (UTC): 2026-12-18T13:32:20.523Z
+Verified at (UTC): 2026-12-18T14:02:23.207Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T13:32:25.045Z
+Profile response SHA-256: dd5abfbc09e75917f4be3456289535b5fbe64c8f816f378fb6a67d8ec146eafe
+Latest visible post (UTC): 2026-12-18T05:28:49Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 527
+GET https://api.twitter.com/2/users/2800345565/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T14:02:22.850Z to 2026-12-18T14:02:23.207Z, HTTP 200, SHA-256 7449a65a6504a7f52f2e6fb257f4c95ca9aa1dc53fddd370d263209ac8e8a961
+Private snapshot SHA-256 (uncompressed): f67a392c9774be6107a51b1a9e766ddf86a813d589be9421520d65432cdf1e03
