@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 063811858_FOLLOW_tobyphln_lmariscal_9fdba4d73b3e.txt
+Original SHA-256: 0ef1efefaf67de470a0c564f24a10353adbd35880c461d5506ee34d92a511ca5
+Change: FOLLOW @tobyphln (ID 1023014000) -> @lmariscal (ID 3192742874)
+Original observation (UTC): 2026-12-18T06:38:11.858Z
+Verified at (UTC): 2026-12-18T07:08:20.200Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T06:38:12.863Z
+Profile response SHA-256: 746405f3b334eae3b77ff5552b07bf6d9b3c2acdb1b1ff39566e300f7fadbab0
+Latest visible post (UTC): 2026-12-17T22:34:17Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 642
+GET https://api.twitter.com/2/users/1023014000/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T07:08:19.849Z to 2026-12-18T07:08:20.200Z, HTTP 200, SHA-256 aa1035a66395208475d6e5512a659f25f5653a3575a957503f78aaace93483fe
+Private snapshot SHA-256 (uncompressed): c37cfec0b7300b110a8255166cbab38df8d5c1a819a55875d551a3627ef193d4
