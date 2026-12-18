@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 103624965_FOLLOW_debliu__dnsme_290f48c15873
+Change: FOLLOW (inferred from account IDs)
+Source: @debliu_ (ID 1486435330676989960) https://x.com/debliu_
+Target: @dnsme (ID 1381057820464975879) https://x.com/dnsme
+X account fields (JSON extract): {"id":"1381057820464975879","name":"Denis Medeiros","username":"dnsme"}
+Observed at (UTC): 2026-12-18T10:36:24.965Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 305
+GET https://api.twitter.com/2/users/1486435330676989960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T03:23:05.301Z to 2026-12-18T03:23:05.741Z, HTTP 200, SHA-256 56ffda814508a9dce827b4ed23afb1905289bec81634e604728cdf2e5c16c55c
+Private snapshot SHA-256 (uncompressed): e8f5729f721307c6c5be1f36bc2d22776e30d01fab616c1681809220efdbcf0a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 306
+GET https://api.twitter.com/2/users/1486435330676989960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T10:36:24.659Z to 2026-12-18T10:36:24.965Z, HTTP 200, SHA-256 3bb79966defc9756da27c89ce9495c3646624f2086a921fa074237486060678b
+Private snapshot SHA-256 (uncompressed): b105b5d7a7315f2fbe6b287ef19c4658cfabf31ff9e48fbc52956a8af6709f7f
