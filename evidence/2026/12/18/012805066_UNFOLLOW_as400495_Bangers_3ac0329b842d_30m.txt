@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 012805066_UNFOLLOW_as400495_Bangers_3ac0329b842d.txt
+Original SHA-256: 9d15006f760672d40773d9777359df81b83de4b2c15b2182b61a3f1fb8cde11d
+Change: UNFOLLOW @as400495 (ID 1455993364529262601) -> @Bangers (ID 1982879428268232704)
+Original observation (UTC): 2026-12-18T01:28:05.066Z
+Verified at (UTC): 2026-12-18T01:58:07.188Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T01:28:10.531Z
+Profile response SHA-256: a799b160019459c642559d1c3206ab99802e908318e437f8659999896adf5135
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 324
+GET https://api.twitter.com/2/users/1455993364529262601/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T01:58:06.851Z to 2026-12-18T01:58:07.188Z, HTTP 200, SHA-256 a19cbe23b389716d486ff1f4abeee528138a55352a2ac0b85f20b3f2d5fdcb94
+Private snapshot SHA-256 (uncompressed): e0fb12dd9d2916d7f7983d2e4397c8d55d1a166dfcaeebcf35af90c6e40e1291
