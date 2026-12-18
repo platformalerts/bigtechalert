@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 063308896_UNFOLLOW_justinsuntron_theSYlee_5c7d043faa9c.txt
+Original SHA-256: 0967d8233af359a12f4ca6a199ece0a2e23f4a93c0bff6e893785789f3c90225
+Change: UNFOLLOW @justinsuntron (ID 902839045356744704) -> @theSYlee (ID 1360423440)
+Original observation (UTC): 2026-12-18T06:33:08.896Z
+Verified at (UTC): 2026-12-18T07:03:19.657Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T06:33:11.287Z
+Profile response SHA-256: bbd1b940462527d18e725e161d3e7411bb919a792155ae94f328933b8fd3421d
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3994
+GET https://api.twitter.com/2/users/902839045356744704/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-18T07:03:18.044Z to 2026-12-18T07:03:18.449Z, HTTP 200, SHA-256 c27428fd91e6e87c8a75603b48190158e93fc7de587fda970372cfdbea6a7eba
+Page 2: 2026-12-18T07:03:18.452Z to 2026-12-18T07:03:18.834Z, HTTP 200, SHA-256 4bed944db2d62042d186d17692636d60c8a0b5c6f4acccea9dece5d45c9efb87
+Page 3: 2026-12-18T07:03:18.846Z to 2026-12-18T07:03:19.227Z, HTTP 200, SHA-256 f1f0d07dc1a4aaa1c5d5579cdd030f37c572cccda70ecb9f32bf3ac493b9b5ac
+Page 4: 2026-12-18T07:03:19.235Z to 2026-12-18T07:03:19.657Z, HTTP 200, SHA-256 bc6ab4e75782e99de6d0e4edd2af85eb487f3b159b9dc91b59a552ae31db5e90
+Private snapshot SHA-256 (uncompressed): 772a872686bc19d609878ee4216c6df31a8e2d077e9675fce4bad6a770278346
