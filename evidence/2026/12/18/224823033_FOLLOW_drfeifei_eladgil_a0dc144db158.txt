@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 224823033_FOLLOW_drfeifei_eladgil_a0dc144db158
+Change: FOLLOW (inferred from account IDs)
+Source: @drfeifei (ID 130745589) https://x.com/drfeifei
+Target: @eladgil (ID 6535212) https://x.com/eladgil
+X account fields (JSON extract): {"id":"6535212","name":"Elad Gil","username":"eladgil"}
+Observed at (UTC): 2026-12-18T22:48:23.033Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1214
+GET https://api.twitter.com/2/users/130745589/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T08:05:12.208Z to 2026-12-18T08:05:12.642Z, HTTP 200, SHA-256 20176169de06412c15508e910a25ba5e9fdb1baab355efad6a01a3664f122708
+Page 2: 2026-12-18T08:05:12.645Z to 2026-12-18T08:05:12.898Z, HTTP 200, SHA-256 71c14173b1b776d02038a0734fb5ff3a7251164a9319c240519c2400963c13fa
+Private snapshot SHA-256 (uncompressed): 4710c805f6c11d1e943dcb9257b2b9c870a66a66f5a67485378aab9c25ea45da
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1215
+GET https://api.twitter.com/2/users/130745589/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T22:48:22.257Z to 2026-12-18T22:48:22.755Z, HTTP 200, SHA-256 81fe9e375026e21694000a9dab496f036e0a8fd66309a37285d5a5a0a09608eb
+Page 2: 2026-12-18T22:48:22.759Z to 2026-12-18T22:48:23.033Z, HTTP 200, SHA-256 d5d7b4ce923f72d2b69b4ec2835dbc0a92ac5603b9b906dcfee59672124d296d
+Private snapshot SHA-256 (uncompressed): 6e80499597dac0bfdc40d143f3eac602e805857d7cd3e213a34f0ea0cb33c197
