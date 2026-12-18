@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 184624826_UNFOLLOW_photomatt_Spacew3asel_28d364f3c37e.txt
+Original SHA-256: cf8ce0e9a8bac0d3d1ef1dfd8cb2a59c4dff06d92dc338ea483d6858f112b1cf
+Change: UNFOLLOW @photomatt (ID 13479) -> @Spacew3asel (ID 1757452173514780672)
+Original observation (UTC): 2026-12-18T18:46:24.826Z
+Verified at (UTC): 2026-12-18T19:16:30.773Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-18T18:46:32.353Z
+Profile response SHA-256: 55010fd6c365a99bd96890d08279016b66d36ec51c3abd2db826be006b8c077d
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4762
+GET https://api.twitter.com/2/users/13479/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T19:16:28.871Z to 2026-12-18T19:16:29.260Z, HTTP 200, SHA-256 68af572af9c4fbe2000e3ca23dbbdfc0062c8f022ea3ef5b619067cd506d488c
+Page 2: 2026-12-18T19:16:29.263Z to 2026-12-18T19:16:29.634Z, HTTP 200, SHA-256 d3021c8858fc634bee0ebf0de274b7c07d9ae960641754e75f8c4c3980510f87
+Page 3: 2026-12-18T19:16:29.641Z to 2026-12-18T19:16:30.044Z, HTTP 200, SHA-256 cfc446ed9cf67fbf9d1caab6668b967ef47ac69e0da10b0a6aec67853acd3f63
+Page 4: 2026-12-18T19:16:30.050Z to 2026-12-18T19:16:30.412Z, HTTP 200, SHA-256 5d9c8bc253c147c0a0be930dc7f42f1bf48bdc3cc17a67ce30bff9905c699354
+Page 5: 2026-12-18T19:16:30.417Z to 2026-12-18T19:16:30.773Z, HTTP 200, SHA-256 11885d79acb36691317edcb91c52b3a54b4574b5766cd0ce7f11025690aa6628
+Private snapshot SHA-256 (uncompressed): f3a3963d1754da7444879106c1d54e0eb00bb3db2e9dccf73116cade73bafb54
