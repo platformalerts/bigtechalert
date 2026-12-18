@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 012805066_UNFOLLOW_as400495_Bangers_3ac0329b842d
+Change: UNFOLLOW (inferred from account IDs)
+Source: @as400495 (ID 1455993364529262601) https://x.com/as400495
+Target: @Bangers (ID 1982879428268232704) https://x.com/Bangers
+X account fields (JSON extract): {"id":"1982879428268232704","name":"Bangers","username":"Bangers"}
+Observed at (UTC): 2026-12-18T01:28:05.066Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 325
+GET https://api.twitter.com/2/users/1455993364529262601/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T17:33:21.588Z to 2026-12-17T17:33:21.865Z, HTTP 200, SHA-256 c3f2a39b85cd7a4a0fc210a6638c4b5ff8540817d9cafd813f9b0bca8b70b174
+Private snapshot SHA-256 (uncompressed): 1caa3c7568f512e1cf8541cce4af156464005d35569c1699d2e8271d434fb7c5
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 324
+GET https://api.twitter.com/2/users/1455993364529262601/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T01:28:04.780Z to 2026-12-18T01:28:05.066Z, HTTP 200, SHA-256 a19cbe23b389716d486ff1f4abeee528138a55352a2ac0b85f20b3f2d5fdcb94
+Private snapshot SHA-256 (uncompressed): 2b586b397d6f220ffb83f1b122da84266c2f6016a413686c21a3d1da29cf45ba
