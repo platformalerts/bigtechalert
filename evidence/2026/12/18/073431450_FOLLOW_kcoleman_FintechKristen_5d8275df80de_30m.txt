@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 073431450_FOLLOW_kcoleman_FintechKristen_5d8275df80de.txt
+Original SHA-256: a9203c6bd13ca0aa678e8cfbc4e865f8b00effbefc0ee657943183fba4264c49
+Change: FOLLOW @kcoleman (ID 1076061) -> @FintechKristen (ID 2202027271)
+Original observation (UTC): 2026-12-18T07:34:31.450Z
+Verified at (UTC): 2026-12-18T08:04:38.332Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T07:34:38.432Z
+Profile response SHA-256: 49d6dbf63c9b4c9d368473334fbd13db3e881b524a287988fabbb98594c549b7
+Latest visible post (UTC): 2026-12-18T00:14:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 940
+GET https://api.twitter.com/2/users/1076061/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T08:04:37.849Z to 2026-12-18T08:04:38.332Z, HTTP 200, SHA-256 f222f6b95d93ee44d88fe34fbfb299781e4e75222f042452dec91082bb04cc26
+Private snapshot SHA-256 (uncompressed): 1ff306882fb3b90467380e6bd7a3bcd71834483c171ec00d1e78898bea8831c6
