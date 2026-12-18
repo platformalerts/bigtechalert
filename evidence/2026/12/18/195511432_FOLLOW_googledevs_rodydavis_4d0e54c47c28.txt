@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 195511432_FOLLOW_googledevs_rodydavis_4d0e54c47c28
+Change: FOLLOW (inferred from account IDs)
+Source: @googledevs (ID 50090898) https://x.com/googledevs
+Target: @rodydavis (ID 196758036) https://x.com/rodydavis
+X account fields (JSON extract): {"id":"196758036","name":"Rody Davis","username":"rodydavis"}
+Observed at (UTC): 2026-12-18T19:55:11.432Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 315
+GET https://api.twitter.com/2/users/50090898/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T17:36:22.383Z to 2026-12-18T17:36:22.710Z, HTTP 200, SHA-256 c151d08327b43a9b438f508fb17cfc8ce781670a2a1c4072d1f57af205f81af8
+Private snapshot SHA-256 (uncompressed): 9247ab5a6b809ab721cabf4ddd434fe21631f172525bcfa5c5f0bfdf786de689
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 316
+GET https://api.twitter.com/2/users/50090898/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T19:55:11.140Z to 2026-12-18T19:55:11.432Z, HTTP 200, SHA-256 77b448138b5d687c8456134d6ced463efdc8a922ac60fbd36a7b164fb0873757
+Private snapshot SHA-256 (uncompressed): e8a2ac34f36e5045a78e4d20e1b2bb17ceacafb866853d5503b86cfc917c3d62
