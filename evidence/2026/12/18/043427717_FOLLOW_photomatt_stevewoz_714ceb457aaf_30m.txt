@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 043427717_FOLLOW_photomatt_stevewoz_714ceb457aaf.txt
+Original SHA-256: 1542aa2d92841d743b87d9363cdfc20c414fb5f451617bf0d26b8589e8f280c3
+Change: FOLLOW @photomatt (ID 13479) -> @stevewoz (ID 22938914)
+Original observation (UTC): 2026-12-18T04:34:27.717Z
+Verified at (UTC): 2026-12-18T05:04:37.482Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T04:34:40.057Z
+Profile response SHA-256: 20805589b13c2ccc0ad5a3071284b8e03c0c9fbac7dae3b23ae0bc1ce6be993f
+Latest visible post (UTC): 2026-11-26T16:18:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4763
+GET https://api.twitter.com/2/users/13479/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T05:04:34.856Z to 2026-12-18T05:04:35.385Z, HTTP 200, SHA-256 c57641af7045ffa891ec654128bece37638ae216d2536d10f0bfe771641610c1
+Page 2: 2026-12-18T05:04:35.387Z to 2026-12-18T05:04:36.049Z, HTTP 200, SHA-256 573abd56a87beec5b2204c6147924783c38f49ab7e815a70acb09ba626f3ac8b
+Page 3: 2026-12-18T05:04:36.056Z to 2026-12-18T05:04:36.559Z, HTTP 200, SHA-256 e5bf49283574739560c90398c5c45afcf7d9d995cb507a91df2bb0f53f290772
+Page 4: 2026-12-18T05:04:36.565Z to 2026-12-18T05:04:37.153Z, HTTP 200, SHA-256 3298e824a610311bb9b0e53fcb1981d6d20ec1c518f6b85164da12ec2613161a
+Page 5: 2026-12-18T05:04:37.157Z to 2026-12-18T05:04:37.482Z, HTTP 200, SHA-256 f966fdfcc8eba9167ad7acfe570c033db1256806eceb26ee52a5b048ff179204
+Private snapshot SHA-256 (uncompressed): 01e0c40142bd9389c405bf26ef3d5eb9c13f29a38a403e171a75c409e0bf01de
