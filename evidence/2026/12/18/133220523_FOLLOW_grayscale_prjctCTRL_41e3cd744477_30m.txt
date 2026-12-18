@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 133220523_FOLLOW_grayscale_prjctCTRL_41e3cd744477.txt
+Original SHA-256: 95adacac43f69e68744b85348952a16f80bad9f9b931f992285760be49b69c15
+Change: FOLLOW @grayscale (ID 2800345565) -> @prjctCTRL (ID 2118017465405911040)
+Original observation (UTC): 2026-12-18T13:32:20.523Z
+Verified at (UTC): 2026-12-18T14:02:23.207Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T13:32:25.277Z
+Profile response SHA-256: c8606d90ec58d1efcc80ae598b316cd7d96c43908419c490f2a59faf8a64df2d
+Latest visible post (UTC): 2026-12-17T17:03:11Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 527
+GET https://api.twitter.com/2/users/2800345565/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T14:02:22.850Z to 2026-12-18T14:02:23.207Z, HTTP 200, SHA-256 7449a65a6504a7f52f2e6fb257f4c95ca9aa1dc53fddd370d263209ac8e8a961
+Private snapshot SHA-256 (uncompressed): f67a392c9774be6107a51b1a9e766ddf86a813d589be9421520d65432cdf1e03
