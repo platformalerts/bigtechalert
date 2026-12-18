@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 052312492_FOLLOW_mosseri_bnj_8dff7da053e0
+Change: FOLLOW (inferred from account IDs)
+Source: @mosseri (ID 6573352) https://x.com/mosseri
+Target: @bnj (ID 14598116) https://x.com/bnj
+X account fields (JSON extract): {"id":"14598116","name":"Ben South","username":"bnj"}
+Observed at (UTC): 2026-12-18T05:23:12.492Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 935
+GET https://api.twitter.com/2/users/6573352/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T12:26:19.135Z to 2026-12-17T12:26:19.688Z, HTTP 200, SHA-256 a284fe0eac09a1d412758a42d681f67f58d8974b437331384bb533562eb18982
+Private snapshot SHA-256 (uncompressed): 23f84c9e28c6cf2f7dad887d642373977edb5aa25ac953e499b793f88ac571bf
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 936
+GET https://api.twitter.com/2/users/6573352/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T05:23:12.063Z to 2026-12-18T05:23:12.492Z, HTTP 200, SHA-256 96ab18c9a07b7344bb6a2474efce956fe419fcc4f479273e3b51e647a660971b
+Private snapshot SHA-256 (uncompressed): 883763db180680ba9981af4d137b324c71d1c938e11c040fb7628df1fe02ddd7
