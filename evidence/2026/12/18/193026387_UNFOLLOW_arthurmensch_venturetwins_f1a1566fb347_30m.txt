@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 193026387_UNFOLLOW_arthurmensch_venturetwins_f1a1566fb347.txt
+Original SHA-256: 912a7ed52e5fd3f009411542514e1cc624fb5bcb2b897222a4e1defb727d41ea
+Change: UNFOLLOW @arthurmensch (ID 51091819) -> @venturetwins (ID 922955517030408192)
+Original observation (UTC): 2026-12-18T19:30:26.387Z
+Verified at (UTC): 2026-12-18T20:00:31.302Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T19:30:31.112Z
+Profile response SHA-256: 2c0cd29726534ce21ab282019881891191a24a617a594fd7be1de834e998ba59
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 851
+GET https://api.twitter.com/2/users/51091819/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T20:00:30.870Z to 2026-12-18T20:00:31.302Z, HTTP 200, SHA-256 c4d9ee9df90d0c71ac3307cab36bccaf4601b026bf96135b35f9840dfef98572
+Private snapshot SHA-256 (uncompressed): 3ed2740fcf05e158ea15be621274f8d3599e6e47731d442a693f113d71519e2d
