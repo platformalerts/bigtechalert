@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 155329538_FOLLOW_timsweeneyepic_Ian_cadle_0c62814f9bd7.txt
+Original SHA-256: a9ad6c8c7a84a45b4065927368dca96fe6a6d993eb21c1e55c80a09c7f7f1cfb
+Change: FOLLOW @timsweeneyepic (ID 1686323288) -> @Ian_cadle (ID 2086817941354328064)
+Original observation (UTC): 2026-12-18T15:53:29.538Z
+Verified at (UTC): 2026-12-18T16:23:39.475Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T15:53:39.358Z
+Profile response SHA-256: ef01ce6d9abce266030f57c2ad604adba128e4c12c603bca898c3c008e359d11
+Latest visible post (UTC): 2026-12-18T15:15:43Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1261
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T16:23:38.853Z to 2026-12-18T16:23:39.217Z, HTTP 200, SHA-256 e1265f971b9687b4182f7dde2c35e05f9868feb5d9323b900a14f675185286c9
+Page 2: 2026-12-18T16:23:39.220Z to 2026-12-18T16:23:39.475Z, HTTP 200, SHA-256 8473ddcb5337bfbd4d4ab74dbce870f69f5508c680ab2ff5fd7bb30f6e56c837
+Private snapshot SHA-256 (uncompressed): f8f3fd2165889dc057b3a7c837499cdbb7af152add9c79173f7d1fdb7b486498
