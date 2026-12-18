@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 113234560_UNFOLLOW_nikitabier_Bangers_2d80183c0cdf
+Change: UNFOLLOW (inferred from account IDs)
+Source: @nikitabier (ID 636513296) https://x.com/nikitabier
+Target: @Bangers (ID 1982879428268232704) https://x.com/Bangers
+X account fields (JSON extract): {"id":"1982879428268232704","name":"Bangers","username":"Bangers"}
+Observed at (UTC): 2026-12-18T11:32:34.560Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2070
+GET https://api.twitter.com/2/users/636513296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T04:07:09.270Z to 2026-12-17T04:07:09.747Z, HTTP 200, SHA-256 d311776358afb635880e671fad2ae9f4db2da0f0e56b8510e1cf46ec28179f22
+Page 2: 2026-12-17T04:07:09.751Z to 2026-12-17T04:07:10.096Z, HTTP 200, SHA-256 f29f254642a2a5ebd9d1a8df4940e89f94c84fe6303bc184816080020bb9ea62
+Page 3: 2026-12-17T04:07:10.101Z to 2026-12-17T04:07:10.316Z, HTTP 200, SHA-256 7a33cb32f392ecbc9ddef820ec6409e610fcc89dc898d097b72ace009523c5a2
+Private snapshot SHA-256 (uncompressed): 8fdd3a02e8ba84cf585dc62e3e6cc3b4711afa77831634c7c2fcd70db8bb45ef
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2068
+GET https://api.twitter.com/2/users/636513296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T11:32:33.047Z to 2026-12-18T11:32:33.543Z, HTTP 200, SHA-256 a96ece43a6f2ef5832e36ada31c6ca1a8653ea24dbb24a217dca80cc8572844e
+Page 2: 2026-12-18T11:32:33.547Z to 2026-12-18T11:32:34.063Z, HTTP 200, SHA-256 16152588aadb06ae505244a292ba173b6a8ea7b9fb6b4ece03ff1cdebfc1a19d
+Page 3: 2026-12-18T11:32:34.071Z to 2026-12-18T11:32:34.560Z, HTTP 200, SHA-256 2ca2e242cee278c5a0a625bb993dfb4e05339652d5093898d8028a4cb7888012
+Private snapshot SHA-256 (uncompressed): 0632d7c51b238ac839c42999cc22ad0547ef9705af28331f536a5bb5b14b872c
