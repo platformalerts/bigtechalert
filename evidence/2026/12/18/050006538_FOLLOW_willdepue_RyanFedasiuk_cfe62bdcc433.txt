@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 050006538_FOLLOW_willdepue_RyanFedasiuk_cfe62bdcc433
+Change: FOLLOW (inferred from account IDs)
+Source: @willdepue (ID 998575387067142144) https://x.com/willdepue
+Target: @RyanFedasiuk (ID 495192622) https://x.com/RyanFedasiuk
+X account fields (JSON extract): {"id":"495192622","name":"Ryan Fedasiuk","username":"RyanFedasiuk"}
+Observed at (UTC): 2026-12-18T05:00:06.538Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2874
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T22:52:15.310Z to 2026-12-17T22:52:15.738Z, HTTP 200, SHA-256 04b0edd17615b3e84e9bdbd7bd4c9a60529fef8b9d7d9acf2976d2ca7009a73d
+Page 2: 2026-12-17T22:52:15.742Z to 2026-12-17T22:52:16.215Z, HTTP 200, SHA-256 32ab2d2e5ac622ce5ba336536c1568611972e65c2a7cc0539122f05a7db5c824
+Page 3: 2026-12-17T22:52:16.225Z to 2026-12-17T22:52:16.680Z, HTTP 200, SHA-256 3c4d77e48cc116bab9f6de73dbe77c986134f95c528abc1d365db5f2faa31cb5
+Private snapshot SHA-256 (uncompressed): 5beca73f23cf4bace75bcb980758adfe4c1523a16950617921bc9a7e606c1c38
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2874
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T05:00:05.365Z to 2026-12-18T05:00:05.716Z, HTTP 200, SHA-256 c97fbc6a9477e4685ab5af874343b304b2d8f6bc8efbbf8e9bed3ae6d83846b4
+Page 2: 2026-12-18T05:00:05.723Z to 2026-12-18T05:00:06.141Z, HTTP 200, SHA-256 408b4abe664f99ab81395367746a031c4750c5e29d06a2219494603d1e3fc527
+Page 3: 2026-12-18T05:00:06.151Z to 2026-12-18T05:00:06.538Z, HTTP 200, SHA-256 e35e026099b2a9158464106ce494d5fb694694b5de9637bf4eae8a9d8fbd6bb0
+Private snapshot SHA-256 (uncompressed): 62f8afba0e232ab99819aa93823b5d4390edf2b1184a4cf167a73d4c5a203916
