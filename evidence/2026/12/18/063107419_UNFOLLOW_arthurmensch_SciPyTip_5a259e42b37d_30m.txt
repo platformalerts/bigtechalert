@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 063107419_UNFOLLOW_arthurmensch_SciPyTip_5a259e42b37d.txt
+Original SHA-256: 74d854398d5b0102ad331b207067388bd6b8763847d390da61fe195846264165
+Change: UNFOLLOW @arthurmensch (ID 51091819) -> @SciPyTip (ID 254791849)
+Original observation (UTC): 2026-12-18T06:31:07.419Z
+Verified at (UTC): 2026-12-18T07:01:10.226Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T06:31:12.063Z
+Profile response SHA-256: dae98e6693e13e49d19e3acdc9365cd44e9eaffa2bf22013ca58315af8bc29cc
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 852
+GET https://api.twitter.com/2/users/51091819/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T07:01:09.852Z to 2026-12-18T07:01:10.226Z, HTTP 200, SHA-256 6eeeba641cafccc87d5508e0658aeb600fe99afed15f8ce76abbaf9f4b137f2e
+Private snapshot SHA-256 (uncompressed): a1788382e92b4af0da57635408cd0ff3be729cda10f8a9e49a1f9ef0fe199e26
