@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 091010037_FOLLOW_petersellis_miramurati_04e4d056b2ea.txt
+Original SHA-256: 6f40076eab1e88d0ca65ed5b19de552e9393c153c1f7b40443243502f98d3954
+Change: FOLLOW @petersellis (ID 15093118) -> @miramurati (ID 180115578)
+Original observation (UTC): 2026-12-18T09:10:10.037Z
+Verified at (UTC): 2026-12-18T09:40:12.490Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T09:10:12.086Z
+Profile response SHA-256: 38eb9f73a7e1f541c756acfb4cae8f9b857bdeb32e6c6b2e47d22b31f5ef877b
+Latest visible post (UTC): 2026-12-18T07:00:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1250
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T09:40:11.878Z to 2026-12-18T09:40:12.236Z, HTTP 200, SHA-256 6b0e559fc7e7bca4d2066279084d58760b0e8d80d96ae28293ca63a36612491b
+Page 2: 2026-12-18T09:40:12.238Z to 2026-12-18T09:40:12.490Z, HTTP 200, SHA-256 bdbdb733e965b007e77501d737626cb9b470c77ad9e6f19aed5d166a383d75af
+Private snapshot SHA-256 (uncompressed): ffbdf01640a6f49fcc7c04170d3dad2d5e2f19c1d402d34d050980fa04878ddd
