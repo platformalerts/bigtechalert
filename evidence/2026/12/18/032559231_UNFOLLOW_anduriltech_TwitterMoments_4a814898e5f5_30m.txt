@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 032559231_UNFOLLOW_anduriltech_TwitterMoments_4a814898e5f5.txt
+Original SHA-256: 72e910dd340a2b8b934380d5515effd5ffe9897070931626acd98929184a1eb0
+Change: UNFOLLOW @anduriltech (ID 876836424036659200) -> @TwitterMoments (ID 3260518932)
+Original observation (UTC): 2026-12-18T03:25:59.231Z
+Verified at (UTC): 2026-12-18T03:56:04.138Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T03:26:09.488Z
+Profile response SHA-256: f539a1180b21caa376d8a48f3baa8dc5ee6c682c0f1420d41245df47856e46f9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 292
+GET https://api.twitter.com/2/users/876836424036659200/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T03:56:03.867Z to 2026-12-18T03:56:04.138Z, HTTP 200, SHA-256 3fd1572fe31aa4527a6666d06e22c6a6925db68400befe9eb1c7ef8eeb1ea851
+Private snapshot SHA-256 (uncompressed): 0fce00454c7af015bcc9efd2a817e72fcc66922a02bf906310e22ebd58ca3fe9
