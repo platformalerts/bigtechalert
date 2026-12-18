@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 032305741_FOLLOW_debliu__sm_f44c33d95894.txt
+Original SHA-256: a8996d545385614f1cbfea49606cd812c59c2b307c4d980fc77012b07d60c88f
+Change: FOLLOW @debliu_ (ID 1486435330676989960) -> @sm (ID 22273667)
+Original observation (UTC): 2026-12-18T03:23:05.741Z
+Verified at (UTC): 2026-12-18T03:53:10.149Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T03:23:07.032Z
+Profile response SHA-256: f71ecbaa3cddc2fa18b265df83e617757eb7631ce7d4a92f02915abeaa9b0f33
+Latest visible post (UTC): 2026-12-18T02:30:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 305
+GET https://api.twitter.com/2/users/1486435330676989960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T03:53:09.858Z to 2026-12-18T03:53:10.149Z, HTTP 200, SHA-256 56ffda814508a9dce827b4ed23afb1905289bec81634e604728cdf2e5c16c55c
+Private snapshot SHA-256 (uncompressed): 83b8d5279de793369f649482843d3ef8a63687dd253dac2eb9ebae8c602a9988
