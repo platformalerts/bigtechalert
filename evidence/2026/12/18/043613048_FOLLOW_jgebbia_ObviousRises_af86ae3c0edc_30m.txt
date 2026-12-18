@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 043613048_FOLLOW_jgebbia_ObviousRises_af86ae3c0edc.txt
+Original SHA-256: 05876d0c398dd3108853beeb01eb2a7a0756022bdf03136a02fb9cf38de93a84
+Change: FOLLOW @jgebbia (ID 11417802) -> @ObviousRises (ID 1535427768703275008)
+Original observation (UTC): 2026-12-18T04:36:13.048Z
+Verified at (UTC): 2026-12-18T05:06:14.582Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T04:36:17.047Z
+Profile response SHA-256: 017f0abf7c08161ea7e3bc01eaa91cf7513baaafe3502a9251c331566e99d630
+Latest visible post (UTC): 2026-12-18T04:35:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1493
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T05:06:13.860Z to 2026-12-18T05:06:14.274Z, HTTP 200, SHA-256 588c800d1f82922cab562a0a1d26e69b97500ba90cfec6eb8f31293faa99ab1e
+Page 2: 2026-12-18T05:06:14.276Z to 2026-12-18T05:06:14.582Z, HTTP 200, SHA-256 ff59a009ba6aac938e54e7ea8b4000a57fc3c7c731dc742112e49963208906f0
+Private snapshot SHA-256 (uncompressed): 78bd811b6cab26c8bd8f27c31c2b6c80469cd2e3532cceb567de892789149f0c
