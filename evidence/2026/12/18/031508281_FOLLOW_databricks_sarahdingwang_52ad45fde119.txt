@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 031508281_FOLLOW_databricks_sarahdingwang_52ad45fde119
+Change: FOLLOW (inferred from account IDs)
+Source: @databricks (ID 1562518867) https://x.com/databricks
+Target: @sarahdingwang (ID 1142210344678379520) https://x.com/sarahdingwang
+X account fields (JSON extract): {"id":"1142210344678379520","name":"Sarah Wang","username":"sarahdingwang"}
+Observed at (UTC): 2026-12-18T03:15:08.281Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1120
+GET https://api.twitter.com/2/users/1562518867/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T19:03:20.924Z to 2026-12-17T19:03:21.337Z, HTTP 200, SHA-256 4cc13a8a88bc8c36f1ac07361cd84ced01decbcb27913f3d648beefca5e5ae29
+Page 2: 2026-12-17T19:03:21.341Z to 2026-12-17T19:03:21.621Z, HTTP 200, SHA-256 a0eca7f1449ade5f0e4a6342aa023137912f88b3fcce556ad9183a3faaea3f4a
+Private snapshot SHA-256 (uncompressed): 5c49f28f7fc0f93e32c2f20b9196aec7248178756fd0087405bf66bc4c34e03b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1121
+GET https://api.twitter.com/2/users/1562518867/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T03:15:07.600Z to 2026-12-18T03:15:08.010Z, HTTP 200, SHA-256 8731b8400edd569da6a9bdb620799d74b46fd54cabfaee6ab012fcf8753c1281
+Page 2: 2026-12-18T03:15:08.014Z to 2026-12-18T03:15:08.281Z, HTTP 200, SHA-256 72ef3c2b582421a3529e97715e47943b0f073553bdda5b9bdad38f15c5509a59
+Private snapshot SHA-256 (uncompressed): 4a6707504a538f72c168c374a3cff3948d1ff0f499f62ef7ba40c753d2539d8f
