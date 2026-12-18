@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 155329538_FOLLOW_timsweeneyepic_ribided_591de67ce2b6
+Change: FOLLOW (inferred from account IDs)
+Source: @timsweeneyepic (ID 1686323288) https://x.com/timsweeneyepic
+Target: @ribided (ID 225024372) https://x.com/ribided
+X account fields (JSON extract): {"id":"225024372","name":"XOR","username":"ribided"}
+Observed at (UTC): 2026-12-18T15:53:29.538Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1258
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T03:20:12.066Z to 2026-12-18T03:20:12.478Z, HTTP 200, SHA-256 40c20e859ba11eabfcebf902a634b250501d461f8648b96583562b5f3bf4086d
+Page 2: 2026-12-18T03:20:12.483Z to 2026-12-18T03:20:12.777Z, HTTP 200, SHA-256 28e4830946464e5dfe0beb6bb8147005e74b5eed819fa01b89c0a60a98203f3a
+Private snapshot SHA-256 (uncompressed): dee224c3906b66fabf6c11aa0e1a67e88b3c0d06fe747774c6cfc7eb15df7b22
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1261
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T15:53:28.858Z to 2026-12-18T15:53:29.271Z, HTTP 200, SHA-256 e1265f971b9687b4182f7dde2c35e05f9868feb5d9323b900a14f675185286c9
+Page 2: 2026-12-18T15:53:29.275Z to 2026-12-18T15:53:29.538Z, HTTP 200, SHA-256 8473ddcb5337bfbd4d4ab74dbce870f69f5508c680ab2ff5fd7bb30f6e56c837
+Private snapshot SHA-256 (uncompressed): a19c9cfa33f993308205c3468273f8ddb7724e34af049cfe75f8bcb28ae19aad
