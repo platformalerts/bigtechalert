@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 173408904_FOLLOW_googledeepmind_ralucaadapopa_e5016639ec74
+Change: FOLLOW (inferred from account IDs)
+Source: @googledeepmind (ID 4783690002) https://x.com/googledeepmind
+Target: @ralucaadapopa (ID 3466862294) https://x.com/ralucaadapopa
+X account fields (JSON extract): {"id":"3466862294","name":"Raluca Ada Popa","username":"ralucaadapopa"}
+Observed at (UTC): 2026-12-18T17:34:08.904Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 264
+GET https://api.twitter.com/2/users/4783690002/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T11:39:25.841Z to 2026-12-18T11:39:26.116Z, HTTP 200, SHA-256 f640e437d14b05ec9ce5e332b3b482c3bde5618b21736fdf821aeb906313aa05
+Private snapshot SHA-256 (uncompressed): b686417f4ec061d503c15dd9daedb19b85be0242a1ec6874b8aec874bbfaad06
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 265
+GET https://api.twitter.com/2/users/4783690002/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T17:34:08.558Z to 2026-12-18T17:34:08.904Z, HTTP 200, SHA-256 cb87c99cf9609677c2802d4adb4724df5b412cbfc6b40813da0ecd69aae4fb49
+Private snapshot SHA-256 (uncompressed): 45215e1c5d2504f4516f797feed77fde1c320691a969c09027738fe524a9ae97
