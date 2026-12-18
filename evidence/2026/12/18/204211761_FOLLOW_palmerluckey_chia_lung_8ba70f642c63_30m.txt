@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 204211761_FOLLOW_palmerluckey_chia_lung_8ba70f642c63.txt
+Original SHA-256: 0994ad8da8ce18eaa9661eae6df4287123c7693b7e4514796867f102a3390116
+Change: FOLLOW @palmerluckey (ID 294306372) -> @chia_lung (ID 63744646)
+Original observation (UTC): 2026-12-18T20:42:11.761Z
+Verified at (UTC): 2026-12-18T21:12:18.150Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T20:42:21.257Z
+Profile response SHA-256: 8739a15a63eccc767822a5e4a0a31652e7f7b58a7c034f12d64c5e9a9d8f5dbe
+Latest visible post (UTC): 2026-12-18T02:08:31Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2334
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T21:12:16.856Z to 2026-12-18T21:12:17.266Z, HTTP 200, SHA-256 76aa0114524642ae7fb88a18cc748543f0db45d7ccf5ea795de7d243d1fd38b1
+Page 2: 2026-12-18T21:12:17.270Z to 2026-12-18T21:12:17.833Z, HTTP 200, SHA-256 0b4a031ada8e37fbfa1e074afd7f002213ea6821854e57fe8d76398c93715af5
+Page 3: 2026-12-18T21:12:17.842Z to 2026-12-18T21:12:18.150Z, HTTP 200, SHA-256 601a2293e07404918e91c0b03733bade8a5478f095b1a0d606da342cba84d4b5
+Private snapshot SHA-256 (uncompressed): 6f6a78c6361406e16c276e179665c0c6c3a079fac6208c99f301821c408682df
