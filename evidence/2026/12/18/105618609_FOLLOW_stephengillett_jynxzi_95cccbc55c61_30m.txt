@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 105618609_FOLLOW_stephengillett_jynxzi_95cccbc55c61.txt
+Original SHA-256: 07a0b13e811763909401b4ee2a9cffdaa4a8cfca61b336dfd625bbb1012116fd
+Change: FOLLOW @stephengillett (ID 16847211) -> @jynxzi (ID 1165011598672650240)
+Original observation (UTC): 2026-12-18T10:56:18.609Z
+Verified at (UTC): 2026-12-18T11:26:24.246Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T10:56:25.512Z
+Profile response SHA-256: 3e989e271b783b8fc6c6760fcc242b015bc5aca3d5e9f620c2fbce5fc7d29646
+Latest visible post (UTC): 2026-12-03T16:59:32Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 955
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T11:26:23.846Z to 2026-12-18T11:26:24.246Z, HTTP 200, SHA-256 439e2bd6c4e0464765aa74f5bf1b687d6b79f223f000c05b6498278b00c9cd56
+Private snapshot SHA-256 (uncompressed): feb209e89cc65909acbf00cdb44c8e1ea60156d789cdf9ee6595c3481afc9134
