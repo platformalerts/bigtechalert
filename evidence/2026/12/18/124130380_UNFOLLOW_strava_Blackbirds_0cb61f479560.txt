@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 124130380_UNFOLLOW_strava_Blackbirds_0cb61f479560
+Change: UNFOLLOW (inferred from account IDs)
+Source: @strava (ID 42924530) https://x.com/strava
+Target: @Blackbirds (ID 2548985366) https://x.com/Blackbirds
+X account fields (JSON extract): {"id":"2548985366","name":"Twitter Blackbirds","username":"Blackbirds"}
+Observed at (UTC): 2026-12-18T12:41:30.380Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1115
+GET https://api.twitter.com/2/users/42924530/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T16:54:14.225Z to 2026-12-17T16:54:14.704Z, HTTP 200, SHA-256 936fd49318d80bf0e9f1a66bbd1111d7a8578506b2bdf2e210ef2e71fd85685f
+Page 2: 2026-12-17T16:54:14.707Z to 2026-12-17T16:54:14.949Z, HTTP 200, SHA-256 90484b566ae83075039d0d4245b223d1aae699baa2a6ef5b6a3c6c0491251ad2
+Private snapshot SHA-256 (uncompressed): dbcf0fb8e488c83cc60047d46ca95b5163e454cae0aa3d8ad66b76df161e58b3
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1114
+GET https://api.twitter.com/2/users/42924530/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T12:41:29.768Z to 2026-12-18T12:41:30.149Z, HTTP 200, SHA-256 0f90ebf8d90ca31080555989a0b0e2884035af7fab579badceffb6245f5b16ea
+Page 2: 2026-12-18T12:41:30.153Z to 2026-12-18T12:41:30.380Z, HTTP 200, SHA-256 be19c6cc45d41710cc252b0fc5b0af2c0ce5f7bc9b6519081a0fc2d05e787017
+Private snapshot SHA-256 (uncompressed): 53df8f2f7ef1ade7bcd000f31436a6a3aa3c9dc9a0f22eed540b89bf116f0770
