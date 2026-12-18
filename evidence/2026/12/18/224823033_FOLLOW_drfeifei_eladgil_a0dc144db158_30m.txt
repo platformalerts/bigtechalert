@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 224823033_FOLLOW_drfeifei_eladgil_a0dc144db158.txt
+Original SHA-256: 2a12d4408a6d51fb22e79337734014436675f62d4b232bfe707ee9998680f7de
+Change: FOLLOW @drfeifei (ID 130745589) -> @eladgil (ID 6535212)
+Original observation (UTC): 2026-12-18T22:48:23.033Z
+Verified at (UTC): 2026-12-18T23:18:28.980Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T22:48:28.498Z
+Profile response SHA-256: d2664cb7024bf0ae6e36aaf661144a59c9616593adb723cd88a1b603d88e6379
+Latest visible post (UTC): 2026-12-18T22:17:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1215
+GET https://api.twitter.com/2/users/130745589/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T23:18:28.409Z to 2026-12-18T23:18:28.742Z, HTTP 200, SHA-256 81fe9e375026e21694000a9dab496f036e0a8fd66309a37285d5a5a0a09608eb
+Page 2: 2026-12-18T23:18:28.745Z to 2026-12-18T23:18:28.980Z, HTTP 200, SHA-256 d5d7b4ce923f72d2b69b4ec2835dbc0a92ac5603b9b906dcfee59672124d296d
+Private snapshot SHA-256 (uncompressed): 74fe72c4047b03e4bea0e278492a3350f9dc274758bc4f57320007c251eb6877
