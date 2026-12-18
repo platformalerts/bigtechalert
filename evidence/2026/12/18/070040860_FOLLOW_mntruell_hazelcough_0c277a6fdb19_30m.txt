@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 070040860_FOLLOW_mntruell_hazelcough_0c277a6fdb19.txt
+Original SHA-256: 2555979d55c2fc2c1242a82490f4290e7c4b7cbcd454dad3ab4de8fe8cff52f3
+Change: FOLLOW @mntruell (ID 2755860644) -> @hazelcough (ID 387488818)
+Original observation (UTC): 2026-12-18T07:00:40.860Z
+Verified at (UTC): 2026-12-18T07:30:52.236Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T07:00:48.130Z
+Profile response SHA-256: 2c40f010edf420a2770977373513d2c623a98e134ba3b36ef9f3a5f62b4dcbcf
+Latest visible post (UTC): 2026-12-17T19:40:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 968
+GET https://api.twitter.com/2/users/2755860644/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T07:30:51.853Z to 2026-12-18T07:30:52.236Z, HTTP 200, SHA-256 48ee73343adcda7bed0a5bad2a0951f35db4d2e20c09c72c70aca2fd3f4f5db0
+Private snapshot SHA-256 (uncompressed): 844e542052e7bc8367c221395ce18328e32daf6e0a17e7bc4fd8d028357a5c1b
