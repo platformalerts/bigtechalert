@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 102128513_FOLLOW_vmware_Round1_official_9620a8762e2f
+Change: FOLLOW (inferred from account IDs)
+Source: @vmware (ID 12092012) https://x.com/vmware
+Target: @Round1_official (ID 762837038) https://x.com/Round1_official
+X account fields (JSON extract): {"id":"762837038","name":"【公式】ラウンドワン","username":"Round1_official"}
+Observed at (UTC): 2026-12-18T10:21:28.513Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 759
+GET https://api.twitter.com/2/users/12092012/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T01:18:11.337Z to 2026-12-18T01:18:11.914Z, HTTP 200, SHA-256 f136c76d67cb4385f3bc98415ef9a53464fe824966e1ce831c428529bfe23ace
+Private snapshot SHA-256 (uncompressed): e86bd405098dad5f2d1d8af0278d383c398181fd9991dbf075492e669f02154e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 760
+GET https://api.twitter.com/2/users/12092012/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T10:21:28.138Z to 2026-12-18T10:21:28.513Z, HTTP 200, SHA-256 20b0277e8404db8ae19715237893fbed1f8f2b9275512b25609615ec66e6dac8
+Private snapshot SHA-256 (uncompressed): 71fdb7c92ce8ea4c4787788ffca20eabec4d9d0ab8b3c1098a02aaa3e67f1b77
