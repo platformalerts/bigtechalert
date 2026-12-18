@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 172712493_FOLLOW_willdepue_RealJoshBloom_7d511a7965a9
+Change: FOLLOW (inferred from account IDs)
+Source: @willdepue (ID 998575387067142144) https://x.com/willdepue
+Target: @RealJoshBloom (ID 2103522702741159936) https://x.com/RealJoshBloom
+X account fields (JSON extract): {"id":"2103522702741159936","name":"Josh Bloom","username":"RealJoshBloom"}
+Observed at (UTC): 2026-12-18T17:27:12.493Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2875
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T15:34:10.550Z to 2026-12-18T15:34:11.054Z, HTTP 200, SHA-256 b1b1fc3c1a489182ba91bed92cf3de4cb738b03d503bc5b602a5dd35fb049216
+Page 2: 2026-12-18T15:34:11.058Z to 2026-12-18T15:34:11.429Z, HTTP 200, SHA-256 9d13c786643f33794e0077216ae34f347346eb4ce2cd10f00d734e618e1aed60
+Page 3: 2026-12-18T15:34:11.439Z to 2026-12-18T15:34:11.829Z, HTTP 200, SHA-256 cd0815196221a7e74e42f468ffcff919872e6530df16a7b67549275fa2b7766c
+Private snapshot SHA-256 (uncompressed): 3df6a535fd3a0d1d2e7337020b1890b623c4beea516d0f27f9205ee4984637fd
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2876
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T17:27:11.274Z to 2026-12-18T17:27:11.694Z, HTTP 200, SHA-256 ae306c21c162b68ad4a3e6a732aa3ab8dd4be5b389e5ef7c7fd4e65650c240b9
+Page 2: 2026-12-18T17:27:11.700Z to 2026-12-18T17:27:12.063Z, HTTP 200, SHA-256 4fa6a033259543fe5acf139bf043ce5531559e8f0308e4c1ddce3919ebb7aecd
+Page 3: 2026-12-18T17:27:12.072Z to 2026-12-18T17:27:12.493Z, HTTP 200, SHA-256 ff9555367b963c57f5c92f6c3403b523654eb7f1c6ec745e891ee05b2dff9efd
+Private snapshot SHA-256 (uncompressed): e799f4390b534fcd8d1465fdf22ef87cf739cb0d7675c7e6c98edfb3dd007cf3
