@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 121043733_UNFOLLOW_binance_crypticjay01_7e8ed1602c05
+Change: UNFOLLOW (inferred from account IDs)
+Source: @binance (ID 877807935493033984) https://x.com/binance
+Target: @crypticjay01 (ID 1159609662469263360) https://x.com/crypticjay01
+X account fields (JSON extract): {"id":"1159609662469263360","name":"crypticjay","username":"crypticjay01"}
+Observed at (UTC): 2026-12-18T12:10:43.733Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 567
+GET https://api.twitter.com/2/users/877807935493033984/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T03:00:09.027Z to 2026-12-18T03:00:09.343Z, HTTP 200, SHA-256 9863b4cd3914e1a40f8bf5fc47c513f7ae3893ed3f4d1fce7bbfcdc1972a8a38
+Private snapshot SHA-256 (uncompressed): 1038dcfd6fbae2c4a8c9adddd84af281da719732cc390c1b5bc9bf1c6adbeac4
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 566
+GET https://api.twitter.com/2/users/877807935493033984/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T12:10:43.392Z to 2026-12-18T12:10:43.733Z, HTTP 200, SHA-256 8e89c8068861a8b69cfa6f71fdd9631a3ddbb4f38ed02775fc8026eaa2db2a72
+Private snapshot SHA-256 (uncompressed): fa931551127e3a34aa1784b3238cbc837912b6a29c7a670c980b48a58abdf0b3
