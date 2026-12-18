@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 032136894_FOLLOW_benioff_fergal_reid_c9b32ba96794.txt
+Original SHA-256: d0c25b51f2606bd3412b1d3f820ead27e55bed9d2ea56e9a64dfdbaf63cf0f53
+Change: FOLLOW @benioff (ID 22330739) -> @fergal_reid (ID 72135763)
+Original observation (UTC): 2026-12-18T03:21:36.894Z
+Verified at (UTC): 2026-12-18T03:51:43.979Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T03:21:40.462Z
+Profile response SHA-256: 42f335ec85d58855a5f237a527538d51c487e586064e84cb5982b62a6215cc22
+Latest visible post (UTC): 2026-12-18T00:43:17Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4456
+GET https://api.twitter.com/2/users/22330739/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T03:51:41.849Z to 2026-12-18T03:51:42.250Z, HTTP 200, SHA-256 7e8c7668a8c7649a16c18c9662e869ffcb62316af20f15ad961d0f18ce760ac7
+Page 2: 2026-12-18T03:51:42.253Z to 2026-12-18T03:51:42.660Z, HTTP 200, SHA-256 b5c949c3a750d5720da33dc29823ea713427d61e61d01d7f8da2b22f152dbb20
+Page 3: 2026-12-18T03:51:42.667Z to 2026-12-18T03:51:43.198Z, HTTP 200, SHA-256 eabeeef4f56861aa926d5463a6b8ad3d1cdf1bde3d2b9b12a56b455c0ac0c312
+Page 4: 2026-12-18T03:51:43.204Z to 2026-12-18T03:51:43.594Z, HTTP 200, SHA-256 23b4cf8358d8d699dac14d86388d51239f8b38dcd1039072814c0d3eaf5d04d6
+Page 5: 2026-12-18T03:51:43.597Z to 2026-12-18T03:51:43.979Z, HTTP 200, SHA-256 08d05bcdc5789c811cf7b1a138878c23e3c359f7ac2588bf7ff53b2a65361c05
+Private snapshot SHA-256 (uncompressed): 29a808731cd28d6d6b8326e1acb577669ffae0df3ee4ec0567e2ece1bcde23b6
