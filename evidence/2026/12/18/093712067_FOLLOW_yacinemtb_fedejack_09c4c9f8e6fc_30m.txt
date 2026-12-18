@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 093712067_FOLLOW_yacinemtb_fedejack_09c4c9f8e6fc.txt
+Original SHA-256: 91c06668445b94915eb31db8d241854a02280509025df554fee54fc441b356b9
+Change: FOLLOW @yacinemtb (ID 1173552893003255808) -> @fedejack (ID 17026527)
+Original observation (UTC): 2026-12-18T09:37:12.067Z
+Verified at (UTC): 2026-12-18T10:07:23.533Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T09:37:17.697Z
+Profile response SHA-256: ab1e819931253ed64dd0bdf93bcf5bdfb738d774457b97c4c9b28a617afb563a
+Latest visible post (UTC): 2026-12-17T21:40:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6601
+GET https://api.twitter.com/2/users/1173552893003255808/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-18T10:07:20.858Z to 2026-12-18T10:07:21.198Z, HTTP 200, SHA-256 b3339e83ab3b539485307542d5cb15fb0265a3dab7ae47a3f939cc2cb529899c
+Page 2: 2026-12-18T10:07:21.201Z to 2026-12-18T10:07:21.529Z, HTTP 200, SHA-256 046c3d40912f89fd94d0a28f3916acf7ac20110b64fa9a8117ed2d7168c8f0e8
+Page 3: 2026-12-18T10:07:21.542Z to 2026-12-18T10:07:21.945Z, HTTP 200, SHA-256 20b7aa1c14a2f12de6b446f0e6750d27149a28d997e87f4f2e8bdac8ca84e2d0
+Page 4: 2026-12-18T10:07:21.950Z to 2026-12-18T10:07:22.377Z, HTTP 200, SHA-256 0f2916228cdfb3d4f731571c7f1887c8ce69b97994a1ccce1b995cebb94732ae
+Page 5: 2026-12-18T10:07:22.383Z to 2026-12-18T10:07:22.816Z, HTTP 200, SHA-256 650c1ce857b0a6f91a93931b2fa747443f1313e7cfb11efd7db31a4f6b530cf6
+Page 6: 2026-12-18T10:07:22.820Z to 2026-12-18T10:07:23.185Z, HTTP 200, SHA-256 8927db68b0272aaa7c92e353b6975e57488e12d95d78527c0a73215b462c48d2
+Page 7: 2026-12-18T10:07:23.189Z to 2026-12-18T10:07:23.533Z, HTTP 200, SHA-256 e1a48bba8a9234fdcf0fc7b3790df113ceb3e159f268d33fb3f5074f806ef45c
+Private snapshot SHA-256 (uncompressed): 04a0673ff728ff3cb1a72ea816facb836a22f18ea2a04e96c00de6f0f77b0360
