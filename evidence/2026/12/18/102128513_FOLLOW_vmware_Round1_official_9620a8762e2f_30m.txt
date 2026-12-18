@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 102128513_FOLLOW_vmware_Round1_official_9620a8762e2f.txt
+Original SHA-256: d92eba5fede2b148d9c7caccfc13004816d29567e3dff1f559b02f9ae3ebd938
+Change: FOLLOW @vmware (ID 12092012) -> @Round1_official (ID 762837038)
+Original observation (UTC): 2026-12-18T10:21:28.513Z
+Verified at (UTC): 2026-12-18T10:51:35.151Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T10:21:30.051Z
+Profile response SHA-256: a805d8036365059392395ae7df54ef9abb0ccd9e9ca918f7c581ae777c67a08a
+Latest visible post (UTC): 2026-12-18T09:00:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 760
+GET https://api.twitter.com/2/users/12092012/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T10:51:34.849Z to 2026-12-18T10:51:35.151Z, HTTP 200, SHA-256 20b0277e8404db8ae19715237893fbed1f8f2b9275512b25609615ec66e6dac8
+Private snapshot SHA-256 (uncompressed): c5821e9b8ee88105678a45fd5acfbb8398a13e66b359290b4e438ad576c15996
