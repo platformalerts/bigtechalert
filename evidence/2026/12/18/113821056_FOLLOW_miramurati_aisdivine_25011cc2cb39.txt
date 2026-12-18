@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 113821056_FOLLOW_miramurati_aisdivine_25011cc2cb39
+Change: FOLLOW (inferred from account IDs)
+Source: @miramurati (ID 180115578) https://x.com/miramurati
+Target: @aisdivine (ID 2191653616) https://x.com/aisdivine
+X account fields (JSON extract): {"id":"2191653616","name":"Divine Keetle-Maloney","username":"aisdivine"}
+Observed at (UTC): 2026-12-18T11:38:21.056Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 668
+GET https://api.twitter.com/2/users/180115578/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T15:52:19.617Z to 2026-12-17T15:52:19.979Z, HTTP 200, SHA-256 a6a8fbc3ae57694998aa64c8ee956e40cc0955bd518a01011a9e7f1956899648
+Private snapshot SHA-256 (uncompressed): 3465a0535b51a2641b53f775ab5df7301546c33c2696e3e8d7ee2460da098d3b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 669
+GET https://api.twitter.com/2/users/180115578/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T11:38:20.653Z to 2026-12-18T11:38:21.056Z, HTTP 200, SHA-256 89b27f3b95a7de21f50216404df77b3b8ea6b86ea6e661564c1dcf89b87eb80c
+Private snapshot SHA-256 (uncompressed): e3628f9283de8e0830af0ebe7d0b81c0d3161f7d9b4ff3f146cc7dfe1fc7a7b3
