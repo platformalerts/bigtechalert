@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 173910003_FOLLOW_petersellis_AndrewCurran__0142c070a51f
+Change: FOLLOW (inferred from account IDs)
+Source: @petersellis (ID 15093118) https://x.com/petersellis
+Target: @AndrewCurran_ (ID 1538525334781370368) https://x.com/AndrewCurran_
+X account fields (JSON extract): {"id":"1538525334781370368","name":"Andrew Curran","username":"AndrewCurran_"}
+Observed at (UTC): 2026-12-18T17:39:10.003Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1250
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T10:40:11.693Z to 2026-12-18T10:40:12.145Z, HTTP 200, SHA-256 6b0e559fc7e7bca4d2066279084d58760b0e8d80d96ae28293ca63a36612491b
+Page 2: 2026-12-18T10:40:12.150Z to 2026-12-18T10:40:12.415Z, HTTP 200, SHA-256 bdbdb733e965b007e77501d737626cb9b470c77ad9e6f19aed5d166a383d75af
+Private snapshot SHA-256 (uncompressed): 990277e4cd227b5b88b79ff68d050feb9e264146c5ad2b6aeb29c707cff3b829
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1251
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T17:39:09.053Z to 2026-12-18T17:39:09.735Z, HTTP 200, SHA-256 521c0f242bbbfbd1612247cd02aeb28823bc3f7e840fa07ddb05143038f5c724
+Page 2: 2026-12-18T17:39:09.740Z to 2026-12-18T17:39:10.003Z, HTTP 200, SHA-256 89d734740dd25db5d36bc71c96625db847052de5650be47e2636d8c1c44ffe97
+Private snapshot SHA-256 (uncompressed): 99bc5f853f34e502f10e34194bd28c82877ec5500f3f6c6a3fc09f0256913810
