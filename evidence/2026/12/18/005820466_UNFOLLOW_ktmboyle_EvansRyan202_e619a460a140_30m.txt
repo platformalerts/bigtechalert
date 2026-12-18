@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 005820466_UNFOLLOW_ktmboyle_EvansRyan202_e619a460a140.txt
+Original SHA-256: fc1ed83b18714b6d35bffa371c6ee48192affcce3690edf3c3df7895539bc6bb
+Change: UNFOLLOW @ktmboyle (ID 78822934) -> @EvansRyan202 (ID 418609418)
+Original observation (UTC): 2026-12-18T00:58:20.466Z
+Verified at (UTC): 2026-12-18T01:28:21.510Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T00:58:31.122Z
+Profile response SHA-256: 350a678ffec12293f51b6a88a259a86067386196b5c5550394db1f5b9e2b3165
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1067
+GET https://api.twitter.com/2/users/78822934/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T01:28:20.881Z to 2026-12-18T01:28:21.264Z, HTTP 200, SHA-256 cf337c4d04354afef2480bcc4c71e2dbc3d3dae62b54add85d1de9a29582da3a
+Page 2: 2026-12-18T01:28:21.267Z to 2026-12-18T01:28:21.510Z, HTTP 200, SHA-256 922971634030676a773193d8af4e3a9b61cadb410e949ef0f793ff55fcca9b0e
+Private snapshot SHA-256 (uncompressed): 7425b77aa63aea2512f9a2621dad017e138e9c1ce1592818acde6f61a092ab94
