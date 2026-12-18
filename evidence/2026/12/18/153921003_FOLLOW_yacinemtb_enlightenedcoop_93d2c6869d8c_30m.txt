@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 153921003_FOLLOW_yacinemtb_enlightenedcoop_93d2c6869d8c.txt
+Original SHA-256: 3f8e4e4761d34d42223ba2a674d72e4753566074d101d238e2a3e8d185986200
+Change: FOLLOW @yacinemtb (ID 1173552893003255808) -> @enlightenedcoop (ID 1484666150600548355)
+Original observation (UTC): 2026-12-18T15:39:21.003Z
+Verified at (UTC): 2026-12-18T16:09:32.818Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T15:39:27.210Z
+Profile response SHA-256: e7293571387305009010951f3fd42c923ca0af6e64eac31c377cf276f59f390f
+Latest visible post (UTC): 2026-12-17T23:25:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6601
+GET https://api.twitter.com/2/users/1173552893003255808/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-18T16:09:29.852Z to 2026-12-18T16:09:30.221Z, HTTP 200, SHA-256 fa79fd482ffb6a1026dfdf263aebb00fd462b60865b16416a3646eba7b337892
+Page 2: 2026-12-18T16:09:30.225Z to 2026-12-18T16:09:30.639Z, HTTP 200, SHA-256 24e95461181dc1651ea04b9cbc5fc18aefc95a318c3d95fcb94d7c31fd0761da
+Page 3: 2026-12-18T16:09:30.652Z to 2026-12-18T16:09:30.989Z, HTTP 200, SHA-256 20b7aa1c14a2f12de6b446f0e6750d27149a28d997e87f4f2e8bdac8ca84e2d0
+Page 4: 2026-12-18T16:09:31.000Z to 2026-12-18T16:09:31.568Z, HTTP 200, SHA-256 120ba638cb3f92789b94e8afef39159bc0cf4d5da088e84287e75950521819a0
+Page 5: 2026-12-18T16:09:31.582Z to 2026-12-18T16:09:32.062Z, HTTP 200, SHA-256 650c1ce857b0a6f91a93931b2fa747443f1313e7cfb11efd7db31a4f6b530cf6
+Page 6: 2026-12-18T16:09:32.070Z to 2026-12-18T16:09:32.452Z, HTTP 200, SHA-256 1534b6011646fe508f41119752cefc452975168e306a2f9af5c9fada63890830
+Page 7: 2026-12-18T16:09:32.463Z to 2026-12-18T16:09:32.818Z, HTTP 200, SHA-256 e1a48bba8a9234fdcf0fc7b3790df113ceb3e159f268d33fb3f5074f806ef45c
+Private snapshot SHA-256 (uncompressed): 403320a5252379969bd69975de2b28504af218bc447b33c495251a86331a8248
