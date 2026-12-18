@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 162713917_FOLLOW_roelofbotha_1autc_0f0406e02490.txt
+Original SHA-256: dfc8a5ac8a9c67225c6471eff99a8637813554ee2e845108ca278a715a4d88d4
+Change: FOLLOW @roelofbotha (ID 1190051) -> @1autc (ID 1895375541714247680)
+Original observation (UTC): 2026-12-18T16:27:13.917Z
+Verified at (UTC): 2026-12-18T16:57:16.152Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T16:27:25.091Z
+Profile response SHA-256: 16a68a93e788d0b0a9a9c881ae4d8f47c692b960f380eb34602122cc407614cc
+Latest visible post (UTC): 2026-12-18T15:12:46Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 411
+GET https://api.twitter.com/2/users/1190051/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T16:57:15.861Z to 2026-12-18T16:57:16.152Z, HTTP 200, SHA-256 152b8088c34dea0e363f5f94d76b37a924c760ac627bc840639c3e05a9edbda3
+Private snapshot SHA-256 (uncompressed): afdbf456fac8c8b19609fb610650acc5c9061e3bb0689fe0f12bd9f722a43259
