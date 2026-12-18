@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 221916268_FOLLOW_as400495_aanegola_cc12cff57948
+Change: FOLLOW (inferred from account IDs)
+Source: @as400495 (ID 1455993364529262601) https://x.com/as400495
+Target: @aanegola (ID 1803468267996303360) https://x.com/aanegola
+X account fields (JSON extract): {"id":"1803468267996303360","name":"Aakash Aanegola","username":"aanegola"}
+Observed at (UTC): 2026-12-18T22:19:16.268Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 324
+GET https://api.twitter.com/2/users/1455993364529262601/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T21:54:14.521Z to 2026-12-18T21:54:14.796Z, HTTP 200, SHA-256 a19cbe23b389716d486ff1f4abeee528138a55352a2ac0b85f20b3f2d5fdcb94
+Private snapshot SHA-256 (uncompressed): 1411388d824e0d34b6b2d7fc28e9acf78d638a3f621be627cfe5fe23e1fb4e06
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 325
+GET https://api.twitter.com/2/users/1455993364529262601/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T22:19:16.018Z to 2026-12-18T22:19:16.268Z, HTTP 200, SHA-256 ac2d1aa53533a62c028f8d3c33e52bba10eabdfb0da662da01ffc2e2ad45cdcf
+Private snapshot SHA-256 (uncompressed): 84edc46df899e03071bd89f2d58167eafad1dfe7aaaca24667b89cec3f56dfa2
