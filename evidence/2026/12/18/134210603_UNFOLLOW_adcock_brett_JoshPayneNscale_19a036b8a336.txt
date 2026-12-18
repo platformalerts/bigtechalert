@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 134210603_UNFOLLOW_adcock_brett_JoshPayneNscale_19a036b8a336
+Change: UNFOLLOW (inferred from account IDs)
+Source: @adcock_brett (ID 3222018178) https://x.com/adcock_brett
+Target: @JoshPayneNscale (ID 1708450861892935680) https://x.com/JoshPayneNscale
+X account fields (JSON extract): {"id":"1708450861892935680","name":"Josh Payne","username":"JoshPayneNscale"}
+Observed at (UTC): 2026-12-18T13:42:10.603Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 28
+GET https://api.twitter.com/2/users/3222018178/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T07:49:23.575Z to 2026-12-17T07:49:23.837Z, HTTP 200, SHA-256 05c63f54fe5e04b879e0858fc2a6e1222447475c4f35e4f36cef7ac58c949aca
+Private snapshot SHA-256 (uncompressed): c6959874b18fda8cee04ee448ad45ac98e078f4932d2017e2cd3ef1786406904
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 27
+GET https://api.twitter.com/2/users/3222018178/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T13:42:10.360Z to 2026-12-18T13:42:10.603Z, HTTP 200, SHA-256 0d0631f3151a11f51f5e42a9715655090427e81a1067f1823bf3cf78b6030af3
+Private snapshot SHA-256 (uncompressed): 6c8e75392670b3220a045e322c65e617eb84dac1f3855870df83b55671745d44
