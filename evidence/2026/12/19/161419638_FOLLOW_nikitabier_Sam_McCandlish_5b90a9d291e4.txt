@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 161419638_FOLLOW_nikitabier_Sam_McCandlish_5b90a9d291e4
+Change: FOLLOW (inferred from account IDs)
+Source: @nikitabier (ID 636513296) https://x.com/nikitabier
+Target: @Sam_McCandlish (ID 2118413905093607424) https://x.com/Sam_McCandlish
+X account fields (JSON extract): {"id":"2118413905093607424","name":"Sam McCandlish","username":"Sam_McCandlish"}
+Observed at (UTC): 2026-12-19T16:14:19.638Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2069
+GET https://api.twitter.com/2/users/636513296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T21:36:11.652Z to 2026-12-18T21:36:12.086Z, HTTP 200, SHA-256 a96ece43a6f2ef5832e36ada31c6ca1a8653ea24dbb24a217dca80cc8572844e
+Page 2: 2026-12-18T21:36:12.090Z to 2026-12-18T21:36:12.492Z, HTTP 200, SHA-256 4d3a6d48b594798e17c760288e31711dc6f2d90288c3a4d06cf6266c1b783a8a
+Page 3: 2026-12-18T21:36:12.495Z to 2026-12-18T21:36:12.718Z, HTTP 200, SHA-256 455792a04b16594949598027c138ed2f247bda27c65f49b23c7cc09f8d7fb3df
+Private snapshot SHA-256 (uncompressed): fac0ea4244e9a50ddadac87c15e1e4551cd9957ffca5acd3393fc45ba77d01a6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2069
+GET https://api.twitter.com/2/users/636513296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T16:14:18.350Z to 2026-12-19T16:14:18.744Z, HTTP 200, SHA-256 568cdfeb150a6941adc1d2f7ab961c71a712853c64780e5e1e255a2955fab2b7
+Page 2: 2026-12-19T16:14:18.753Z to 2026-12-19T16:14:19.397Z, HTTP 200, SHA-256 026a6f7dd82391918047aeb014945411d8988a6a189361460ac2388f8eb43896
+Page 3: 2026-12-19T16:14:19.401Z to 2026-12-19T16:14:19.638Z, HTTP 200, SHA-256 455792a04b16594949598027c138ed2f247bda27c65f49b23c7cc09f8d7fb3df
+Private snapshot SHA-256 (uncompressed): e36e4d5ffe53f5fcbbfc363918fac7fd73515b52a57ca835da627a2a64058264
