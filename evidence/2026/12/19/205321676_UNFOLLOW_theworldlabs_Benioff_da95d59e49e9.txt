@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 205321676_UNFOLLOW_theworldlabs_Benioff_da95d59e49e9
+Change: UNFOLLOW (inferred from account IDs)
+Source: @theworldlabs (ID 1741642915871600640) https://x.com/theworldlabs
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-19T20:53:21.676Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 57
+GET https://api.twitter.com/2/users/1741642915871600640/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T06:21:20.531Z to 2026-12-19T06:21:20.758Z, HTTP 200, SHA-256 aeeda298902b2e9cecba2ad888fcba10f4cfb402c8f65dee0e6f9ab90f48e002
+Private snapshot SHA-256 (uncompressed): 5956c6cfde33456fa62ed1eec8de7fc28b81fc5c08094a5b63866242d55530ad
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 56
+GET https://api.twitter.com/2/users/1741642915871600640/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T20:53:21.431Z to 2026-12-19T20:53:21.676Z, HTTP 200, SHA-256 7dc58106db3b48acdaf524cc5aec1d7b30ef0b761f954c3f40925e04612fc56a
+Private snapshot SHA-256 (uncompressed): 66fbca3d0aa6e0ac0b9daf64e25a0c422a9576518fe74588ac1ce4d6e3fe2e07
