@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 062131164_FOLLOW_jackclarksf_jareddk_f01f42843539
+Change: FOLLOW (inferred from account IDs)
+Source: @jackclarksf (ID 86351835) https://x.com/jackclarksf
+Target: @jareddk (ID 18786500) https://x.com/jareddk
+X account fields (JSON extract): {"id":"18786500","name":"Jared Kaplan","username":"jareddk"}
+Observed at (UTC): 2026-12-19T06:21:31.164Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4611
+GET https://api.twitter.com/2/users/86351835/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T23:53:04.947Z to 2026-12-18T23:53:05.361Z, HTTP 200, SHA-256 cda32c9053229a7200e857517bccc13302f06bad47a59edfbcf8ad861de4e4e1
+Page 2: 2026-12-18T23:53:05.369Z to 2026-12-18T23:53:05.739Z, HTTP 200, SHA-256 766f4505c9294be2915862ee54f71184580611274f7aeb0e99dc453eaa7edff9
+Page 3: 2026-12-18T23:53:05.743Z to 2026-12-18T23:53:06.185Z, HTTP 200, SHA-256 2d17eec157b50e537b6b1c8f5cbe6a223fde4627502fc4459f72c091c5f1d4b3
+Page 4: 2026-12-18T23:53:06.188Z to 2026-12-18T23:53:06.541Z, HTTP 200, SHA-256 457087447bccd12d1decf793ab1961ff262146ba47b93d9761326991aabc0e07
+Page 5: 2026-12-18T23:53:06.545Z to 2026-12-18T23:53:06.876Z, HTTP 200, SHA-256 989a890a09e6cda89c63047ea2cf29c7c52db3f71b81b4194b98b9b70497baa0
+Private snapshot SHA-256 (uncompressed): 3dd7d1ddca13e3dd84504c3a7e6ccb911f1e01db39eaeb375cbf8176f9c2c1b6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4612
+GET https://api.twitter.com/2/users/86351835/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T06:21:29.173Z to 2026-12-19T06:21:29.573Z, HTTP 200, SHA-256 df91c2552ee28ee695a4ea93463e316c2732597c906d71cfbd7c16d4280e8fe2
+Page 2: 2026-12-19T06:21:29.580Z to 2026-12-19T06:21:30.029Z, HTTP 200, SHA-256 8bd65088ccb661578ace89fc05c8035616b578a081b98f695ff4be4d964f0611
+Page 3: 2026-12-19T06:21:30.036Z to 2026-12-19T06:21:30.416Z, HTTP 200, SHA-256 a573e3e3edf73a00f5f286d3c5846c938e09b7545f3bb45aa0b815a6f32a0940
+Page 4: 2026-12-19T06:21:30.419Z to 2026-12-19T06:21:30.823Z, HTTP 200, SHA-256 f64ecdf102ac2d064e8c547932870ab02c72b2863c6e83414eec0a8eaca1730d
+Page 5: 2026-12-19T06:21:30.827Z to 2026-12-19T06:21:31.164Z, HTTP 200, SHA-256 61008b5127562fe990a1b149eb234161c44b6865110d363bda12eb65fc269fe4
+Private snapshot SHA-256 (uncompressed): e076245e1e5944fb6cd08aa8a7e695a651c2763658339764e6b09bd3a66c0cd7
