@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 015405824_UNFOLLOW_parrot_CDNAutoNews_aa178a85fbf9
+Change: UNFOLLOW (inferred from account IDs)
+Source: @parrot (ID 45519721) https://x.com/parrot
+Target: @CDNAutoNews (ID 21272046) https://x.com/CDNAutoNews
+X account fields (JSON extract): {"id":"21272046","name":"CanadianAutoNews","username":"CDNAutoNews"}
+Observed at (UTC): 2026-12-19T01:54:05.824Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 368
+GET https://api.twitter.com/2/users/45519721/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T00:21:26.782Z to 2026-12-19T00:21:27.080Z, HTTP 200, SHA-256 28b980e76cdf526ab27e056878d33fce8323e8fcd1e699dfc868442494744f80
+Private snapshot SHA-256 (uncompressed): c6ad6ea5e8242fdbf3e5059b47bb06c5327d695e5983d03a8115b66140753698
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 367
+GET https://api.twitter.com/2/users/45519721/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T01:54:05.532Z to 2026-12-19T01:54:05.824Z, HTTP 200, SHA-256 bd040819feef596bff62b8d1eccce0cb197d1ae2122b7771c5cbbf1c8ecaf867
+Private snapshot SHA-256 (uncompressed): 7e50a970acf7fd7d5547213972d79642faf0a14b76ec5923f10ff562f31f63d4
