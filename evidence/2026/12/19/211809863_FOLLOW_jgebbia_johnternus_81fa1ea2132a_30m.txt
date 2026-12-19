@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 211809863_FOLLOW_jgebbia_johnternus_81fa1ea2132a.txt
+Original SHA-256: e8b2759a21ef8b585fadb530910ba7e2727ab884ab145800d81f56b052055266
+Change: FOLLOW @jgebbia (ID 11417802) -> @johnternus (ID 2067675948074582016)
+Original observation (UTC): 2026-12-19T21:18:09.863Z
+Verified at (UTC): 2026-12-19T21:48:12.586Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T21:18:20.597Z
+Profile response SHA-256: b8cec8bac1f78e087a564aead0bd2b06143bc231c3bfd1e2c832b1113ed598cb
+Latest visible post (UTC): 2026-12-15T12:05:43Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1495
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T21:48:11.848Z to 2026-12-19T21:48:12.269Z, HTTP 200, SHA-256 52cc4fbf2e49750ddea9c39cc6415e5cab9567d9016c6b6003503ba6aa7b991a
+Page 2: 2026-12-19T21:48:12.272Z to 2026-12-19T21:48:12.586Z, HTTP 200, SHA-256 ad86fd485e57778f82eaf62ae646039bdede18bced77172f3e36ae5160e838d9
+Private snapshot SHA-256 (uncompressed): f0cdae9b6c07d5d69e1671e2843d36029958d17b561f35b287ff316375bb3471
