@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 203905976_UNFOLLOW_pgelsinger_Benioff_a3d3c2678cd3.txt
+Original SHA-256: 97a4c41365fdd4e4075e5fc19ed4bdfd529dea48402693a4d6640c4250c82a40
+Change: UNFOLLOW @pgelsinger (ID 3339261074) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-19T20:39:05.976Z
+Verified at (UTC): 2026-12-19T21:09:09.090Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T20:39:12.009Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 158
+GET https://api.twitter.com/2/users/3339261074/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T21:09:08.836Z to 2026-12-19T21:09:09.090Z, HTTP 200, SHA-256 be373a84334f1cc7d0004209488c2e17619f0e2cd176e9f6873794594240c72c
+Private snapshot SHA-256 (uncompressed): 39df002221528131b4a16266a0295540c336fc470a5736bcfa12a89c7c063fc9
