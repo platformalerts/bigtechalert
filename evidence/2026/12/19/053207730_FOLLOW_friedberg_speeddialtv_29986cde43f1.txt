@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 053207730_FOLLOW_friedberg_speeddialtv_29986cde43f1
+Change: FOLLOW (inferred from account IDs)
+Source: @friedberg (ID 16359535) https://x.com/friedberg
+Target: @speeddialtv (ID 2081765663006236673) https://x.com/speeddialtv
+X account fields (JSON extract): {"id":"2081765663006236673","name":"Speed Dial","username":"speeddialtv"}
+Observed at (UTC): 2026-12-19T05:32:07.730Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 988
+GET https://api.twitter.com/2/users/16359535/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T07:54:16.723Z to 2026-12-18T07:54:17.072Z, HTTP 200, SHA-256 f8118d43a94a36695c5e2bdb75e2fce2ee6f3f244dfb2f00702d0cb4b9c92720
+Private snapshot SHA-256 (uncompressed): 5b25fcbd5fe01f74dc913de53601c627d7f2949d13aa18c66da8f059c432f31b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 990
+GET https://api.twitter.com/2/users/16359535/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T05:32:07.271Z to 2026-12-19T05:32:07.730Z, HTTP 200, SHA-256 d06f7cca80a5b1fc371662375fc3cccd18557b04b30fc80cfe93cadbdc3d6549
+Private snapshot SHA-256 (uncompressed): 6b4a6743c01ba21675625b8053e53e9db1c084eec6f85f47ef58722a7fe181dd
