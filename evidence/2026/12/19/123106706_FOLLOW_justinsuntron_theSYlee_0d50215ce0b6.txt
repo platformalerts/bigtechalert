@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 123106706_FOLLOW_justinsuntron_theSYlee_0d50215ce0b6
+Change: FOLLOW (inferred from account IDs)
+Source: @justinsuntron (ID 902839045356744704) https://x.com/justinsuntron
+Target: @theSYlee (ID 1360423440) https://x.com/theSYlee
+X account fields (JSON extract): {"id":"1360423440","name":"SY Lee","username":"theSYlee"}
+Observed at (UTC): 2026-12-19T12:31:06.706Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3994
+GET https://api.twitter.com/2/users/902839045356744704/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-18T23:32:25.789Z to 2026-12-18T23:32:26.150Z, HTTP 200, SHA-256 164582ef4980d90e364e40807134c91f96d571bf28349c889739565ba1a984dd
+Page 2: 2026-12-18T23:32:26.155Z to 2026-12-18T23:32:26.518Z, HTTP 200, SHA-256 4bed944db2d62042d186d17692636d60c8a0b5c6f4acccea9dece5d45c9efb87
+Page 3: 2026-12-18T23:32:26.530Z to 2026-12-18T23:32:27.065Z, HTTP 200, SHA-256 f1f0d07dc1a4aaa1c5d5579cdd030f37c572cccda70ecb9f32bf3ac493b9b5ac
+Page 4: 2026-12-18T23:32:27.073Z to 2026-12-18T23:32:27.474Z, HTTP 200, SHA-256 bc6ab4e75782e99de6d0e4edd2af85eb487f3b159b9dc91b59a552ae31db5e90
+Private snapshot SHA-256 (uncompressed): 3b2985274b9d309499b6b86420b6be994859b93a8e5c580ae023db6cd4f6c44f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3996
+GET https://api.twitter.com/2/users/902839045356744704/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-19T12:31:04.866Z to 2026-12-19T12:31:05.329Z, HTTP 200, SHA-256 b05072646ff934e81e82891a8ff8bbc6d90f3404e83b8e758b40e02948620846
+Page 2: 2026-12-19T12:31:05.336Z to 2026-12-19T12:31:05.745Z, HTTP 200, SHA-256 0102054659eef1de4615a8244e0add1c8858d9a0b5c693079f5e8a6f7ec93d7d
+Page 3: 2026-12-19T12:31:05.757Z to 2026-12-19T12:31:06.264Z, HTTP 200, SHA-256 674963a6a6495444b6b0e7dcc7aac4d47157e68a81bc3f1b6fdcce2636505f9b
+Page 4: 2026-12-19T12:31:06.275Z to 2026-12-19T12:31:06.706Z, HTTP 200, SHA-256 94f69467a59547550475855ffb375a1fe4ad2af74aaa3fa4cb7f55d2c1c35fb9
+Private snapshot SHA-256 (uncompressed): 2ef4883aca825a481e4edb8fe874327a25a3b5001088b14980d1c7f78715730e
