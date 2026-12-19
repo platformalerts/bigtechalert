@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 100811049_FOLLOW_roelofbotha_1andrewpuryear_caec15e42300.txt
+Original SHA-256: 0850fd55d84ec5f46920f89d29ce23254d87615a30081556023615ab3f3416a2
+Change: FOLLOW @roelofbotha (ID 1190051) -> @1andrewpuryear (ID 2121322376562442240)
+Original observation (UTC): 2026-12-19T10:08:11.049Z
+Verified at (UTC): 2026-12-19T10:38:15.139Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T10:08:16.538Z
+Profile response SHA-256: f69547100816311a475740914a41483740ceec710a19c901ade333e60cf479fb
+Latest visible post (UTC): 2026-12-18T15:01:15Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 412
+GET https://api.twitter.com/2/users/1190051/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T10:38:14.859Z to 2026-12-19T10:38:15.139Z, HTTP 200, SHA-256 193f7535f2a1c4904913a8722de1e6f39d824a89b230f2cf97f3378fbf2fb501
+Private snapshot SHA-256 (uncompressed): 8ad38aaa21c9fae20475038f3527f7826e3a3206814c8ddf7d7ef29c075294db
