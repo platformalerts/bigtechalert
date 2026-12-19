@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 200509423_FOLLOW_ibab_alexxshev_c228538e6ce0
+Change: FOLLOW (inferred from account IDs)
+Source: @ibab (ID 1233216503626924033) https://x.com/ibab
+Target: @alexxshev (ID 139553167) https://x.com/alexxshev
+X account fields (JSON extract): {"id":"139553167","name":"Alex S","username":"alexxshev"}
+Observed at (UTC): 2026-12-19T20:05:09.423Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 907
+GET https://api.twitter.com/2/users/1233216503626924033/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T10:11:42.698Z to 2026-12-19T10:11:43.110Z, HTTP 200, SHA-256 1acb1f104c066e894168dc90e0717e62d182a8c3f808990994ce1de7c513f0b4
+Private snapshot SHA-256 (uncompressed): cba7a9e4cfb27dc3528550c1f68e9e93637d0d5747828b407a06dbd33d89d2c3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 909
+GET https://api.twitter.com/2/users/1233216503626924033/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T20:05:09.017Z to 2026-12-19T20:05:09.423Z, HTTP 200, SHA-256 44499ce699f833f8706859495f67172fe8552c89a8b77b54af6267c237589362
+Private snapshot SHA-256 (uncompressed): 375f400420daf63f0ea2a732edf7ed30b94500bcb4ec33295b980073000cccdb
