@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 070953823_UNFOLLOW_as400495_alexxshev_ce9567cd5948.txt
+Original SHA-256: e06317f7e06ee767fb5e664255fdbde0989a85739d7fc701d63b8998f7335f90
+Change: UNFOLLOW @as400495 (ID 1455993364529262601) -> @alexxshev (ID 139553167)
+Original observation (UTC): 2026-12-19T07:09:53.823Z
+Verified at (UTC): 2026-12-19T07:39:56.159Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T07:09:58.128Z
+Profile response SHA-256: d371740053808398a5ca12c8ba7ed29ff9306bea1e12b1bb17cc299bc0430a85
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 324
+GET https://api.twitter.com/2/users/1455993364529262601/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T07:39:55.846Z to 2026-12-19T07:39:56.159Z, HTTP 200, SHA-256 b19cf4196b282e8dec65936f7f023742ae1398ae4ebdab207edeee8acb6986b4
+Private snapshot SHA-256 (uncompressed): 4652088e4ae571b736c52af5225303f57da59f2e4db52c7e05a071220e94b67b
