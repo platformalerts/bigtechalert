@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 100811049_FOLLOW_roelofbotha_1andrewpuryear_caec15e42300
+Change: FOLLOW (inferred from account IDs)
+Source: @roelofbotha (ID 1190051) https://x.com/roelofbotha
+Target: @1andrewpuryear (ID 2121322376562442240) https://x.com/1andrewpuryear
+X account fields (JSON extract): {"id":"2121322376562442240","name":"Andrew Puryear","username":"1andrewpuryear"}
+Observed at (UTC): 2026-12-19T10:08:11.049Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 411
+GET https://api.twitter.com/2/users/1190051/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T16:27:13.629Z to 2026-12-18T16:27:13.917Z, HTTP 200, SHA-256 152b8088c34dea0e363f5f94d76b37a924c760ac627bc840639c3e05a9edbda3
+Private snapshot SHA-256 (uncompressed): 85431ac4c438adc12e6241e3789b4724f615d355182c4dab7ef806a37075f850
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 412
+GET https://api.twitter.com/2/users/1190051/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T10:08:10.744Z to 2026-12-19T10:08:11.049Z, HTTP 200, SHA-256 193f7535f2a1c4904913a8722de1e6f39d824a89b230f2cf97f3378fbf2fb501
+Private snapshot SHA-256 (uncompressed): 37e8783faade394854504a2103ab1a26501720fa181d453ed3df1a48604b3e24
