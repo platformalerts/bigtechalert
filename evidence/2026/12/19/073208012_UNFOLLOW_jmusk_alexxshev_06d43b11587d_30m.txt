@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 073208012_UNFOLLOW_jmusk_alexxshev_06d43b11587d.txt
+Original SHA-256: e1964bee6f064ab9e36c9a776a5b4b58d560b7a2a45effa1661e648209e02a51
+Change: UNFOLLOW @jmusk (ID 1845238708779483138) -> @alexxshev (ID 139553167)
+Original observation (UTC): 2026-12-19T07:32:08.012Z
+Verified at (UTC): 2026-12-19T08:02:14.168Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T07:32:13.566Z
+Profile response SHA-256: d371740053808398a5ca12c8ba7ed29ff9306bea1e12b1bb17cc299bc0430a85
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 510
+GET https://api.twitter.com/2/users/1845238708779483138/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T08:02:13.863Z to 2026-12-19T08:02:14.168Z, HTTP 200, SHA-256 486c3bbeb0f0bc6571fee21788598a1412ee2f11a640acb47531957686687401
+Private snapshot SHA-256 (uncompressed): 0863491800f8fa42b54efd5831ed34fce1c50511c7ba64888878da3b68735e3f
