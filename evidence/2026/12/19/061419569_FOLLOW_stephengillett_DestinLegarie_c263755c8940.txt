@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 061419569_FOLLOW_stephengillett_DestinLegarie_c263755c8940
+Change: FOLLOW (inferred from account IDs)
+Source: @stephengillett (ID 16847211) https://x.com/stephengillett
+Target: @DestinLegarie (ID 16463030) https://x.com/DestinLegarie
+X account fields (JSON extract): {"id":"16463030","name":"Destin","username":"DestinLegarie"}
+Observed at (UTC): 2026-12-19T06:14:19.569Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 955
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T10:56:18.215Z to 2026-12-18T10:56:18.609Z, HTTP 200, SHA-256 439e2bd6c4e0464765aa74f5bf1b687d6b79f223f000c05b6498278b00c9cd56
+Private snapshot SHA-256 (uncompressed): 0b6972aae0fa1e610b22adad3cc50cabafd832f7c3dedbfc45da939bc2d18002
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 958
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T06:14:19.174Z to 2026-12-19T06:14:19.569Z, HTTP 200, SHA-256 52948efe9fe44a4f4b798d37633f2344e20378e38d8b22b83222330787a85198
+Private snapshot SHA-256 (uncompressed): ddf68dbf8b6b42be3e00c5f01c1dbaefa01336491603cfa65a20386544f2b429
