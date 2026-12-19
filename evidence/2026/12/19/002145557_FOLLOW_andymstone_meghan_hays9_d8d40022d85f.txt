@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 002145557_FOLLOW_andymstone_meghan_hays9_d8d40022d85f
+Change: FOLLOW (inferred from account IDs)
+Source: @andymstone (ID 40319114) https://x.com/andymstone
+Target: @meghan_hays9 (ID 19770938) https://x.com/meghan_hays9
+X account fields (JSON extract): {"id":"19770938","name":"Meghan Hays","username":"meghan_hays9"}
+Observed at (UTC): 2026-12-19T00:21:45.557Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1806
+GET https://api.twitter.com/2/users/40319114/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T16:05:07.269Z to 2026-12-18T16:05:07.638Z, HTTP 200, SHA-256 d8f3c9c16c6b8b20c1e0132ba6cd38c5b008f77222fe44658c46ebd07984dfc0
+Page 2: 2026-12-18T16:05:07.643Z to 2026-12-18T16:05:08.127Z, HTTP 200, SHA-256 725161f7d0b8a5b1dc386ee3c40cc59c485c4e2497ee59ff59c789dd1eb3ed25
+Private snapshot SHA-256 (uncompressed): 71ef2414f50ddcb7bacc020fef9a99e0f7889542184405a584872e3a2184ec4c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1807
+GET https://api.twitter.com/2/users/40319114/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T00:21:44.744Z to 2026-12-19T00:21:45.195Z, HTTP 200, SHA-256 70632d9e1076af511559f122e8d643c09660aaf44491a90f66c66c6c1ecded56
+Page 2: 2026-12-19T00:21:45.199Z to 2026-12-19T00:21:45.557Z, HTTP 200, SHA-256 ce24dddf77225f0471531b642508db33adf411954473012e51fc1fb7c75abc4e
+Private snapshot SHA-256 (uncompressed): 40f9137c7bd8cd99e2d1c8fd5eb5a5837453fb9439999a5c66153ec6dfb58c61
