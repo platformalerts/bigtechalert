@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 081552827_UNFOLLOW_boomsupersonic_questCNN_ef3f0d567814
+Change: UNFOLLOW (inferred from account IDs)
+Source: @boomsupersonic (ID 702688843934277632) https://x.com/boomsupersonic
+Target: @questCNN (ID 705091592) https://x.com/questCNN
+X account fields (JSON extract): {"id":"705091592","name":"Quest Means Business","username":"questCNN"}
+Observed at (UTC): 2026-12-19T08:15:52.827Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1721
+GET https://api.twitter.com/2/users/702688843934277632/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T10:36:07.765Z to 2026-12-18T10:36:08.153Z, HTTP 200, SHA-256 83e402de138249e15bcac098d54023faa662c401c86d8e04285effe85d4bd0e1
+Page 2: 2026-12-18T10:36:08.155Z to 2026-12-18T10:36:08.449Z, HTTP 200, SHA-256 d4c04453d7196a9a7bcb1a53abe775f9c8ee739d143435a12063908258de1560
+Private snapshot SHA-256 (uncompressed): 10903fcf4fb89139a69ac2a0e07189608f8e522721e2a800332cf71d6b1a3987
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1720
+GET https://api.twitter.com/2/users/702688843934277632/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T08:15:51.973Z to 2026-12-19T08:15:52.511Z, HTTP 200, SHA-256 58dc85c736960d8a970e21d815120ebb71fe71cbb5a293bef12affcc0217ae7c
+Page 2: 2026-12-19T08:15:52.514Z to 2026-12-19T08:15:52.827Z, HTTP 200, SHA-256 e45abab5ea53d3e7f98a6c8911cb8c931922698bb2c5981f1532dc0c04dc5da8
+Private snapshot SHA-256 (uncompressed): 63183785a6beb14818d7de289d897f9288bd13d293ead0d848ccb646ee93c616
