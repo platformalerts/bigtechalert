@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 164236326_FOLLOW_jeiting_dannyow_c1cf6d8d1197.txt
+Original SHA-256: f9d46cd5f7a7808d8540f35d6c531fdd4eccf834fe3e4aa0e13733a459ebc403
+Change: FOLLOW @jeiting (ID 2381521) -> @dannyow (ID 314406557)
+Original observation (UTC): 2026-12-19T16:42:36.326Z
+Verified at (UTC): 2026-12-19T17:12:41.016Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T16:42:44.463Z
+Profile response SHA-256: b2167471dd3f5657c1a5dd3e0d45fbf36c696072a757f50506c1a287d4dfcd61
+Latest visible post (UTC): 2026-12-19T16:06:17Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5076
+GET https://api.twitter.com/2/users/2381521/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-19T17:12:38.839Z to 2026-12-19T17:12:39.198Z, HTTP 200, SHA-256 142617a7bc90c7b0b390ae444dc9b50fe83bf3e4525898dd8bf6f190add2bf94
+Page 2: 2026-12-19T17:12:39.205Z to 2026-12-19T17:12:39.543Z, HTTP 200, SHA-256 61e7d8acbdca9494a92a10e95c83900cdcd075e62c6c3f3b233e7e8b65a5edb3
+Page 3: 2026-12-19T17:12:39.552Z to 2026-12-19T17:12:39.953Z, HTTP 200, SHA-256 5121aa59c3dbe70613de296116e5a629f310f7021805a3ab93a5fa613ca952f1
+Page 4: 2026-12-19T17:12:39.959Z to 2026-12-19T17:12:40.276Z, HTTP 200, SHA-256 bf3051ef844bd0c190fa421dae2614420e53cd2d7058c4751405db35354d301e
+Page 5: 2026-12-19T17:12:40.282Z to 2026-12-19T17:12:40.770Z, HTTP 200, SHA-256 e6a133c04ae22c1be3455c434c6e034832a2d17400bf723efd8c7baf993e049a
+Page 6: 2026-12-19T17:12:40.775Z to 2026-12-19T17:12:41.016Z, HTTP 200, SHA-256 bdf6d4a3300de4efc3640241f8bdbac34f28aa5ddf1982b05fb2e4cbb92d1ebb
+Private snapshot SHA-256 (uncompressed): 37201191ed3b682c420ba0ddafc5a679f06a6be8992bda0a13add28637a74d52
