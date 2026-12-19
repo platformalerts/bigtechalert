@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 154908955_FOLLOW_jmusk_alexxshev_27b39a875da5
+Change: FOLLOW (inferred from account IDs)
+Source: @jmusk (ID 1845238708779483138) https://x.com/jmusk
+Target: @alexxshev (ID 139553167) https://x.com/alexxshev
+X account fields (JSON extract): {"id":"139553167","name":"Alex S","username":"alexxshev"}
+Observed at (UTC): 2026-12-19T15:49:08.955Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 510
+GET https://api.twitter.com/2/users/1845238708779483138/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T12:25:07.925Z to 2026-12-19T12:25:08.228Z, HTTP 200, SHA-256 486c3bbeb0f0bc6571fee21788598a1412ee2f11a640acb47531957686687401
+Private snapshot SHA-256 (uncompressed): 260b765d170dc15aa5d46a061c0c222bb5d75bd14f65d2f1f34bbcb656ba9185
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 511
+GET https://api.twitter.com/2/users/1845238708779483138/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T15:49:08.648Z to 2026-12-19T15:49:08.955Z, HTTP 200, SHA-256 ce5e3707cf5ceff1d51cec75b43b13202b02dacd2c66f10caf3c41054cedb2c8
+Private snapshot SHA-256 (uncompressed): 44ab03f311a25b2d15b2788eb91154e289e78777f2ceb95d267ac55f53b26709
