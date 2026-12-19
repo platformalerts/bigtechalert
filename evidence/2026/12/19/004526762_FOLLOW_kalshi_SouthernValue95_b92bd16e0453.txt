@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 004526762_FOLLOW_kalshi_SouthernValue95_b92bd16e0453
+Change: FOLLOW (inferred from account IDs)
+Source: @kalshi (ID 1071484733543079936) https://x.com/kalshi
+Target: @SouthernValue95 (ID 1142421861176942592) https://x.com/SouthernValue95
+X account fields (JSON extract): {"id":"1142421861176942592","name":"SouthernValue","username":"SouthernValue95"}
+Observed at (UTC): 2026-12-19T00:45:26.762Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1982
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T11:54:04.433Z to 2026-12-18T11:54:04.948Z, HTTP 200, SHA-256 c2ab6f5ecad8aecf72399b4724f36a6ee8cb3b9612afea4d6926d85474be4160
+Page 2: 2026-12-18T11:54:04.953Z to 2026-12-18T11:54:05.298Z, HTTP 200, SHA-256 ae9ce3f2579165a3431fc3dc6032317dd8be4137af3f4aca37f7812b550aa88a
+Private snapshot SHA-256 (uncompressed): cc74f95a750a7d21d59e19bbcecf20dddb738e3fc47a23540eff6993d547c0fa
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1983
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T00:45:26.031Z to 2026-12-19T00:45:26.411Z, HTTP 200, SHA-256 bd3a08ef6c7d9762f4325047c45e95145e5c22ea2f96df8a5d7b88e377568b87
+Page 2: 2026-12-19T00:45:26.416Z to 2026-12-19T00:45:26.762Z, HTTP 200, SHA-256 1e68c8b9804d3147fedc62d20631ae76d03f71bcf944f5a3ac8606a8bdbe4b81
+Private snapshot SHA-256 (uncompressed): 62c82cfc90c7a2d8439a5c0cd902cbb898b8a193529ea44d85af7747f9dff8b3
