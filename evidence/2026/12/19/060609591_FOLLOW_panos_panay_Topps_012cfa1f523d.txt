@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 060609591_FOLLOW_panos_panay_Topps_012cfa1f523d
+Change: FOLLOW (inferred from account IDs)
+Source: @panos_panay (ID 20416077) https://x.com/panos_panay
+Target: @Topps (ID 57645939) https://x.com/Topps
+X account fields (JSON extract): {"id":"57645939","name":"Topps","username":"Topps"}
+Observed at (UTC): 2026-12-19T06:06:09.591Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 523
+GET https://api.twitter.com/2/users/20416077/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T15:00:43.708Z to 2026-12-18T15:00:44.022Z, HTTP 200, SHA-256 9818df8db94a8d9b3814ce3dd8ca57aa680736f07af18bfef3797441ef50dbd0
+Private snapshot SHA-256 (uncompressed): 609b66ff2ca6994333b7a8e70c87841bc43d9cc779a87dd0ac56f1dd7286104d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 524
+GET https://api.twitter.com/2/users/20416077/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T06:06:09.254Z to 2026-12-19T06:06:09.591Z, HTTP 200, SHA-256 3a796c23e9fc59a0db2ccfdca46cfa6f74c6660b8484d481fb851530217c69e1
+Private snapshot SHA-256 (uncompressed): bd2dfd91fc3f17750e2decd0ffcd74892e17137986caaac7095d8819dd0b85cc
