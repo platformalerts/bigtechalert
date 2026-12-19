@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 043735096_FOLLOW_jtlonsdale_BobbyBorkIII_5557d1715934
+Change: FOLLOW (inferred from account IDs)
+Source: @jtlonsdale (ID 134321104) https://x.com/jtlonsdale
+Target: @BobbyBorkIII (ID 805094288) https://x.com/BobbyBorkIII
+X account fields (JSON extract): {"id":"805094288","name":"Robert Bork III","username":"BobbyBorkIII"}
+Observed at (UTC): 2026-12-19T04:37:35.096Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 533
+GET https://api.twitter.com/2/users/134321104/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T19:21:06.505Z to 2026-12-18T19:21:06.813Z, HTTP 200, SHA-256 d748bdbe7766e3989923c51a3d4e738a1dfac0c353445697482d753359f61f0c
+Private snapshot SHA-256 (uncompressed): 14ed9663b91cb8e5d5f859a2aa016ce560f46164959c1758d76ad49eb81126a2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 535
+GET https://api.twitter.com/2/users/134321104/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T04:37:34.811Z to 2026-12-19T04:37:35.096Z, HTTP 200, SHA-256 2d6379ff628be394a255c21370903f4d6aa138e708ef2a19cb712c433361cf6d
+Private snapshot SHA-256 (uncompressed): 2abcecb9d60bd182ddddfccf28d7ffa338ba84d8ea017676f7f0b0829023343f
