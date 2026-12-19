@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004526762_FOLLOW_kalshi_SouthernValue95_b92bd16e0453.txt
+Original SHA-256: 5e9ba395ddfcd647ed1d624bfb278dc9548391f69cad34b8ee7589d68a72331b
+Change: FOLLOW @kalshi (ID 1071484733543079936) -> @SouthernValue95 (ID 1142421861176942592)
+Original observation (UTC): 2026-12-19T00:45:26.762Z
+Verified at (UTC): 2026-12-19T01:15:30.962Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T00:45:29.099Z
+Profile response SHA-256: aea296ab423c06a2724aa8793fffa1f3e2b7e716655ed04bec47107079dff6bc
+Latest visible post (UTC): 2026-12-18T23:37:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1983
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T01:15:29.901Z to 2026-12-19T01:15:30.311Z, HTTP 200, SHA-256 bd3a08ef6c7d9762f4325047c45e95145e5c22ea2f96df8a5d7b88e377568b87
+Page 2: 2026-12-19T01:15:30.315Z to 2026-12-19T01:15:30.962Z, HTTP 200, SHA-256 1e68c8b9804d3147fedc62d20631ae76d03f71bcf944f5a3ac8606a8bdbe4b81
+Private snapshot SHA-256 (uncompressed): 69ead722236194964af3cc627ab37810aec4a71eef906518f6393dd7b72bfc56
