@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 101209313_UNFOLLOW_karpathy_hojonathanho_cb2a6de8dcd3.txt
+Original SHA-256: 092c051e49e40018f3486fc328fd76fd5ff386f950e4e2eecde56c8459d42cd1
+Change: UNFOLLOW @karpathy (ID 33836629) -> @hojonathanho (ID 1476702158)
+Original observation (UTC): 2026-12-19T10:12:09.313Z
+Verified at (UTC): 2026-12-19T10:42:15.415Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-19T10:12:19.306Z
+Profile response SHA-256: c1066c431a1630e6473e6c6cd92a25e4aabbccff3e1027b50da82c7226e83808
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1153
+GET https://api.twitter.com/2/users/33836629/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T10:42:14.853Z to 2026-12-19T10:42:15.184Z, HTTP 200, SHA-256 6e54cf075f8d8ea273a360c46b92bc1f42767d3543a7c00c45e6f2edd0a28815
+Page 2: 2026-12-19T10:42:15.188Z to 2026-12-19T10:42:15.415Z, HTTP 200, SHA-256 ae1894b433bdc0d96dd2763c03e337d3cad9200a56a4eac24706065925e34458
+Private snapshot SHA-256 (uncompressed): e9d3917178bf997172f2eb78ff83537ac7234a3682b15b2d402278ebd62c7c88
