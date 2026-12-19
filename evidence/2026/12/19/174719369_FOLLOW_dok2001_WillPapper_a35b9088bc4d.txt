@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 174719369_FOLLOW_dok2001_WillPapper_a35b9088bc4d
+Change: FOLLOW (inferred from account IDs)
+Source: @dok2001 (ID 34799361) https://x.com/dok2001
+Target: @WillPapper (ID 565865827) https://x.com/WillPapper
+X account fields (JSON extract): {"id":"565865827","name":"Will Papper","username":"WillPapper"}
+Observed at (UTC): 2026-12-19T17:47:19.369Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2283
+GET https://api.twitter.com/2/users/34799361/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T20:32:24.333Z to 2026-12-17T20:32:24.771Z, HTTP 200, SHA-256 90d48b68bab1005def7fc6b6354279017e156dc0f4306aed4ad1f7004466c9fe
+Page 2: 2026-12-17T20:32:24.776Z to 2026-12-17T20:32:25.236Z, HTTP 200, SHA-256 939af33dc9bcd090682823f5ec4bfa805f089f916ca113973c55720d35a4155b
+Page 3: 2026-12-17T20:32:25.240Z to 2026-12-17T20:32:25.519Z, HTTP 200, SHA-256 443288baa5e6ca5436d28531ec6b83e17cf376c26b3ff8c59b660c113e9fa48e
+Private snapshot SHA-256 (uncompressed): 1d89b83d08bc422b527d33456fc5b8148bbc522fd5da589ee9edf974d84cdb97
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2285
+GET https://api.twitter.com/2/users/34799361/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T17:47:17.963Z to 2026-12-19T17:47:18.649Z, HTTP 200, SHA-256 fef0738a3cf98e78a58979abc22490ccc1ec393ebc8e23160eb57a287b1fc4f3
+Page 2: 2026-12-19T17:47:18.654Z to 2026-12-19T17:47:19.076Z, HTTP 200, SHA-256 64fe98b041dcea35327800cfd8b510fd42189def5d5f0f4ff11177e6305e2ee1
+Page 3: 2026-12-19T17:47:19.082Z to 2026-12-19T17:47:19.369Z, HTTP 200, SHA-256 36f669ff0aca10e79ccedeb45b9800e0c441ff9eb68ca96f047b687f721888ff
+Private snapshot SHA-256 (uncompressed): 942becc00c3fe58587d0e11e10cdd55b579da048481caba6e389717aaaa5dd8d
