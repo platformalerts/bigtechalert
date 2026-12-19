@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 030508883_FOLLOW_a16zfrontier_theSYlee_0d201ab421ca
+Change: FOLLOW (inferred from account IDs)
+Source: @a16zfrontier (ID 1539681011696603137) https://x.com/a16zfrontier
+Target: @theSYlee (ID 1360423440) https://x.com/theSYlee
+X account fields (JSON extract): {"id":"1360423440","name":"SY Lee","username":"theSYlee"}
+Observed at (UTC): 2026-12-19T03:05:08.883Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 621
+GET https://api.twitter.com/2/users/1539681011696603137/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T09:52:14.149Z to 2026-12-18T09:52:14.470Z, HTTP 200, SHA-256 1d6488c9ed84fa1c657b2c99cb1769cd7cc1d636eebebf45c2c4abe55912f0c7
+Private snapshot SHA-256 (uncompressed): da952d2d235c205ef1069b0c4fe59a3e8cfb3cda29e1835495b54d326641e325
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 622
+GET https://api.twitter.com/2/users/1539681011696603137/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T03:05:08.481Z to 2026-12-19T03:05:08.883Z, HTTP 200, SHA-256 566381c1adc68271ea918cb950340f34dc2d38e2949a3d598105f1beb6bdfa11
+Private snapshot SHA-256 (uncompressed): 9d7d54ad099d59b8b542c1a1db6e858351db638f1b6c498096375c4e7f1dbd93
