@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 105317231_FOLLOW_ericmigi_whereisreveny_6a586379a361
+Change: FOLLOW (inferred from account IDs)
+Source: @ericmigi (ID 12286362) https://x.com/ericmigi
+Target: @whereisreveny (ID 2025666859731951616) https://x.com/whereisreveny
+X account fields (JSON extract): {"id":"2025666859731951616","name":"reveny","username":"whereisreveny"}
+Observed at (UTC): 2026-12-19T10:53:17.231Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1629
+GET https://api.twitter.com/2/users/12286362/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T14:10:11.332Z to 2026-12-18T14:10:11.885Z, HTTP 200, SHA-256 feccbe9f96da3f4e71c92a7795e06ea69409a760d15a07d027fbde77d92a0403
+Page 2: 2026-12-18T14:10:11.888Z to 2026-12-18T14:10:12.180Z, HTTP 200, SHA-256 14a861954898db7b7a547c9da417fa7bc215f8efc3374abe3d4ad52c2b131ee8
+Private snapshot SHA-256 (uncompressed): e12ef353374b14979b54baa31579bedcc07f41277470c118686f43d6fc956b62
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1631
+GET https://api.twitter.com/2/users/12286362/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T10:53:16.295Z to 2026-12-19T10:53:16.935Z, HTTP 200, SHA-256 f65adaeb66c7ddc6e5787384443828599a2d303357e6f5b84768ac79bcb26e6a
+Page 2: 2026-12-19T10:53:16.937Z to 2026-12-19T10:53:17.231Z, HTTP 200, SHA-256 86775bfd3e7e2c3b63d230c045ef9054780db50649af78926beabf701e561260
+Private snapshot SHA-256 (uncompressed): db2e1bce3f39fb90c8ee1bcdf8c4a33b5404366f0ed65fc13f18636bb36a0550
