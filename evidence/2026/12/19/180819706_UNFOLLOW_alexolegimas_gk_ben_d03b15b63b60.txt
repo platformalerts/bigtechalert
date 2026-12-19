@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 180819706_UNFOLLOW_alexolegimas_gk_ben_d03b15b63b60
+Change: UNFOLLOW (inferred from account IDs)
+Source: @alexolegimas (ID 1761533439566639105) https://x.com/alexolegimas
+Target: @gk_ben (ID 590175311) https://x.com/gk_ben
+X account fields (JSON extract): {"id":"590175311","name":"Benedict Guttman-Kenney","username":"gk_ben"}
+Observed at (UTC): 2026-12-19T18:08:19.706Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2185
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T03:20:08.548Z to 2026-12-19T03:20:08.927Z, HTTP 200, SHA-256 4ce55ee079046b2264333413004fe8200bb54ad084e2e6f6cfb145b0c1df5acc
+Page 2: 2026-12-19T03:20:08.930Z to 2026-12-19T03:20:09.459Z, HTTP 200, SHA-256 e80c99e20c03877453be0f0c482cae64560ee19b85c74032f6d7ae63427cab7d
+Page 3: 2026-12-19T03:20:09.464Z to 2026-12-19T03:20:09.711Z, HTTP 200, SHA-256 7c6a7220779fb6cf0a200791cf926b99413a1cf3692d610e84b1b7dce24e0a14
+Private snapshot SHA-256 (uncompressed): ea4edc0589a304a1fb5ba27a9002b49b2436957cfef4f8281973580551871472
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2184
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T18:08:18.576Z to 2026-12-19T18:08:18.985Z, HTTP 200, SHA-256 4ce55ee079046b2264333413004fe8200bb54ad084e2e6f6cfb145b0c1df5acc
+Page 2: 2026-12-19T18:08:18.988Z to 2026-12-19T18:08:19.438Z, HTTP 200, SHA-256 e80c99e20c03877453be0f0c482cae64560ee19b85c74032f6d7ae63427cab7d
+Page 3: 2026-12-19T18:08:19.441Z to 2026-12-19T18:08:19.706Z, HTTP 200, SHA-256 fd43c9b6fe8d18bd3f82a970faebf9663d7fa652ac6067aede401cfea2eb4b67
+Private snapshot SHA-256 (uncompressed): c58bffa915175925ad6aa86d44e84b5a39c7dbdb24fa99880dbc90eee5036f39
