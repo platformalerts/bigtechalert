@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 105317231_FOLLOW_ericmigi_whereisreveny_6a586379a361.txt
+Original SHA-256: ee0f497c06ee5a44a0e5465004989e0bbd135ed03416fb662eb947fa6df67ff3
+Change: FOLLOW @ericmigi (ID 12286362) -> @whereisreveny (ID 2025666859731951616)
+Original observation (UTC): 2026-12-19T10:53:17.231Z
+Verified at (UTC): 2026-12-19T11:23:18.602Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T10:53:27.321Z
+Profile response SHA-256: eb3a064dca5e3bf091e45557e52cb8a9666a39d6143ce2ccabe0708f89a3cdca
+Latest visible post (UTC): 2026-12-18T19:44:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1631
+GET https://api.twitter.com/2/users/12286362/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T11:23:17.857Z to 2026-12-19T11:23:18.324Z, HTTP 200, SHA-256 f65adaeb66c7ddc6e5787384443828599a2d303357e6f5b84768ac79bcb26e6a
+Page 2: 2026-12-19T11:23:18.327Z to 2026-12-19T11:23:18.602Z, HTTP 200, SHA-256 86775bfd3e7e2c3b63d230c045ef9054780db50649af78926beabf701e561260
+Private snapshot SHA-256 (uncompressed): 279b7b9058731087735c38c845b1158e4c5b80ba960a3c158acc9991a9013790
