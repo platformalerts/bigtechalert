@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 081552827_UNFOLLOW_boomsupersonic_questCNN_ef3f0d567814.txt
+Original SHA-256: d2fa894a8b7c368d23c813a9f9c72b800162422ce608255199ec2f573448bef6
+Change: UNFOLLOW @boomsupersonic (ID 702688843934277632) -> @questCNN (ID 705091592)
+Original observation (UTC): 2026-12-19T08:15:52.827Z
+Verified at (UTC): 2026-12-19T08:46:01.516Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-19T08:15:54.029Z
+Profile response SHA-256: e7adcc75aec47110d46774c0edf233e06ccb8b8167fbabba4ae58fe89f6a0cbf
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1720
+GET https://api.twitter.com/2/users/702688843934277632/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T08:46:00.834Z to 2026-12-19T08:46:01.184Z, HTTP 200, SHA-256 58dc85c736960d8a970e21d815120ebb71fe71cbb5a293bef12affcc0217ae7c
+Page 2: 2026-12-19T08:46:01.188Z to 2026-12-19T08:46:01.516Z, HTTP 200, SHA-256 e45abab5ea53d3e7f98a6c8911cb8c931922698bb2c5981f1532dc0c04dc5da8
+Private snapshot SHA-256 (uncompressed): 175bc8638198b7345adf166331ec9c0d2c92350e8ef121f6c15995b9c22f5859
