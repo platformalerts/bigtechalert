@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 234323133_UNFOLLOW_jimkxa_emilysavesusa_42a35bc121cd
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jimkxa (ID 2596655520) https://x.com/jimkxa
+Target: @emilysavesusa (ID 1365403511429632003) https://x.com/emilysavesusa
+X account fields (JSON extract): {"id":"1365403511429632003","name":"Emily Saves America","username":"emilysavesusa"}
+Observed at (UTC): 2026-12-19T23:43:23.133Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 175
+GET https://api.twitter.com/2/users/2596655520/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T18:43:11.261Z to 2026-12-19T18:43:11.502Z, HTTP 200, SHA-256 5c7ff416b8e91a7f20fc8bd1a0f4f0fb384609d59b48c99162a843bd3acf1020
+Private snapshot SHA-256 (uncompressed): 294916a84ae1f675f2b612dd6994b07765d1bad7abbfb5f7c9db349edb8bbddb
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 174
+GET https://api.twitter.com/2/users/2596655520/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T23:43:22.851Z to 2026-12-19T23:43:23.133Z, HTTP 200, SHA-256 ae6c0b748a6f3cd9324cd05ba2042894da65f5ee1cd55e26cc76c9286c173f2c
+Private snapshot SHA-256 (uncompressed): ce5d2499e5e6d937238ee363655a125e77cccfd6e94b63590dd6abb078cc0389
