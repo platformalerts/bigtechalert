@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 233820351_FOLLOW_jgebbia_MaximLevoshin_b6cfe67f61db.txt
+Original SHA-256: 568e91eb3de0cf9893b72e455c391e8e22f971ee797bf07aee6fb2c2e6523d36
+Change: FOLLOW @jgebbia (ID 11417802) -> @MaximLevoshin (ID 1553503975)
+Original observation (UTC): 2026-12-18T23:38:20.351Z
+Verified at (UTC): 2026-12-19T00:08:21.620Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T23:38:26.024Z
+Profile response SHA-256: 8698f773542a3264aaad6b0ceed1e552df3e7be18ae9c515e46478b6c507dba2
+Latest visible post (UTC): 2026-12-18T23:35:33Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1494
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T00:08:20.852Z to 2026-12-19T00:08:21.301Z, HTTP 200, SHA-256 b492f0957ad4d42ac4d23c67f0a223f4ed87a34efcc01ae72d5b51cbbd59d0b7
+Page 2: 2026-12-19T00:08:21.304Z to 2026-12-19T00:08:21.620Z, HTTP 200, SHA-256 d58e118d2c5ff2f34cffa6681751fd75b845f98aba3fad29235015effc4ac0b1
+Private snapshot SHA-256 (uncompressed): fac24bbc90bf0ab553f168b4d78fc7ae5ff10af5daa8e607a8a68df426aacfed
