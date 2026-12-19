@@ -1,0 +1,60 @@
+{
+    "schema_version": 1,
+    "capture_id": "2134404245030068551-20261219T214508Z-4a7f166411d9",
+    "tweet_id": "2134404245030068551",
+    "username": "sama",
+    "source_url": "https://x.com/sama/status/2134404245030068551",
+    "post_published_at_utc": "2026-12-19T21:43:21Z",
+    "capture_requested_at_utc": "2026-12-19T21:45:03Z",
+    "local_archive_completed_at_utc": "2026-12-19T21:45:08Z",
+    "record_prepared_at_utc": "2026-12-19T21:46:01Z",
+    "provider_rendered_at_utc": null,
+    "provider_cache_status": "unknown",
+    "provider": "shot-scraper",
+    "microlink_asset_url": null,
+    "local_asset_url": "https://barredo.work/alerts/tweet_screenshots/2134404245030068551.png",
+    "render_url": "https://platform.twitter.com/embed/Tweet.html?id=2134404245030068551&lang=en&theme=light",
+    "capture_method": "official_x_embed",
+    "request_parameters": {
+        "tool": "shot-scraper",
+        "version": "1.12",
+        "render_url": "https://platform.twitter.com/embed/Tweet.html?id=2134404245030068551&lang=en&theme=light",
+        "viewport": {
+            "width": 1000,
+            "height": 1200,
+            "device_scale_factor": 2
+        },
+        "layout": "adaptive_x_widget_v2",
+        "frame": {
+            "width": 1080,
+            "height": 1358,
+            "padding": 24
+        },
+        "widget": {
+            "width": 1100,
+            "height": 1396,
+            "sha256": "f8da6e28ab91d3618d80bba687a7a33824e705858ee316172ee57ffcb5f606e4"
+        },
+        "content_validation": "post_permalink_and_collected_text_v2",
+        "rendered_post": {
+            "requested_id": "2134404245030068551",
+            "id": "2134383291226787907",
+            "url": "https://x.com/trq212/status/2134383291226787907",
+            "relation": "retweet"
+        },
+        "authenticated": false
+    },
+    "capture_configuration_source": "saved_request_parameters",
+    "image": {
+        "filename": "screenshot.png",
+        "media_type": "image/png",
+        "bytes": 310404,
+        "width": 1080,
+        "height": 1358,
+        "sha256": "4a7f166411d9f1e83a79f3cda663da72f021207b61929ec3916d7054ab10988b"
+    },
+    "archive_repositories": [
+        "platformalerts/bigtechalert"
+    ],
+    "github_path": "captures/2026/12/19/sama-2134404245030068551/20261219T214508Z-4a7f166411d9"
+}
