@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 072418434_FOLLOW_teamspeak_ProtonVPN_e04681d7002b
+Change: FOLLOW (inferred from account IDs)
+Source: @teamspeak (ID 14844917) https://x.com/teamspeak
+Target: @ProtonVPN (ID 4894231615) https://x.com/ProtonVPN
+X account fields (JSON extract): {"id":"4894231615","name":"Proton VPN","username":"ProtonVPN"}
+Observed at (UTC): 2026-12-19T07:24:18.434Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 655
+GET https://api.twitter.com/2/users/14844917/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T15:37:11.642Z to 2026-12-18T15:37:12.009Z, HTTP 200, SHA-256 dd8ba855134dae92690a79e0a2f1055cb6edf428e7b2fd7ecc773a65a47f4393
+Private snapshot SHA-256 (uncompressed): 8d99d95fee22a5181c17086831e0f47db4e0a1cbed7194e96a7c787da9903319
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 656
+GET https://api.twitter.com/2/users/14844917/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T07:24:18.130Z to 2026-12-19T07:24:18.434Z, HTTP 200, SHA-256 646c25e2c33d29fc63b16d870abba5e0109abe4d4f63b8f302fcd9891ae821a8
+Private snapshot SHA-256 (uncompressed): bd6df34f019c3ea4f8eb5e816582e06c1cdc3d0490ec74c2269d00082d3de0d6
