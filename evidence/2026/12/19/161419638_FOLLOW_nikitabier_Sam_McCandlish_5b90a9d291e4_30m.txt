@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 161419638_FOLLOW_nikitabier_Sam_McCandlish_5b90a9d291e4.txt
+Original SHA-256: 54bfa54d3b7c2806395c0add2397f670a6950405cf596a5c3a950e5d6757ee65
+Change: FOLLOW @nikitabier (ID 636513296) -> @Sam_McCandlish (ID 2118413905093607424)
+Original observation (UTC): 2026-12-19T16:14:19.638Z
+Verified at (UTC): 2026-12-19T16:44:31.736Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T16:14:21.253Z
+Profile response SHA-256: d687611f5a27355ca374af9f90166c2a5f26afc2c9463d64b3b8f63e1448ac68
+Latest visible post (UTC): 2026-12-19T02:49:29Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2069
+GET https://api.twitter.com/2/users/636513296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T16:44:30.725Z to 2026-12-19T16:44:31.070Z, HTTP 200, SHA-256 568cdfeb150a6941adc1d2f7ab961c71a712853c64780e5e1e255a2955fab2b7
+Page 2: 2026-12-19T16:44:31.073Z to 2026-12-19T16:44:31.489Z, HTTP 200, SHA-256 026a6f7dd82391918047aeb014945411d8988a6a189361460ac2388f8eb43896
+Page 3: 2026-12-19T16:44:31.493Z to 2026-12-19T16:44:31.736Z, HTTP 200, SHA-256 455792a04b16594949598027c138ed2f247bda27c65f49b23c7cc09f8d7fb3df
+Private snapshot SHA-256 (uncompressed): 819f52bb7c32909505e460b2925aea65ebc7cd83de6ae5d2b46488b95fe6623d
