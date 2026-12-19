@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 105317231_FOLLOW_ericmigi_montessoriboy_2fd9b8b8b2bf.txt
+Original SHA-256: 6863d5ead480f814d1fefdf510d271dcccee30ce1fbbb8a05eb87b72952a4d8b
+Change: FOLLOW @ericmigi (ID 12286362) -> @montessoriboy (ID 1743330331413929984)
+Original observation (UTC): 2026-12-19T10:53:17.231Z
+Verified at (UTC): 2026-12-19T11:23:18.602Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T10:53:27.051Z
+Profile response SHA-256: d14db6b104b22ebb398efce28a9599d125ad2524444290bc188a33f1c68cd513
+Latest visible post (UTC): 2026-12-19T03:32:49Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1631
+GET https://api.twitter.com/2/users/12286362/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T11:23:17.857Z to 2026-12-19T11:23:18.324Z, HTTP 200, SHA-256 f65adaeb66c7ddc6e5787384443828599a2d303357e6f5b84768ac79bcb26e6a
+Page 2: 2026-12-19T11:23:18.327Z to 2026-12-19T11:23:18.602Z, HTTP 200, SHA-256 86775bfd3e7e2c3b63d230c045ef9054780db50649af78926beabf701e561260
+Private snapshot SHA-256 (uncompressed): 279b7b9058731087735c38c845b1158e4c5b80ba960a3c158acc9991a9013790
