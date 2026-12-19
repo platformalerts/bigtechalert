@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 221731203_FOLLOW_timsweeneyepic_NilesSankey_088c03fe4448.txt
+Original SHA-256: 38c9f85a3970626d7c41b7263768182f9660c2be4cde18026fd4e97e69a0b000
+Change: FOLLOW @timsweeneyepic (ID 1686323288) -> @NilesSankey (ID 725369069902286848)
+Original observation (UTC): 2026-12-19T22:17:31.203Z
+Verified at (UTC): 2026-12-19T22:47:40.642Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T22:17:41.273Z
+Profile response SHA-256: 6c7957bb32925475d98f7a1e68e517495d1d3a2b2d9037c8f4418f44ffd8feac
+Latest visible post (UTC): 2026-12-19T21:32:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1272
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T22:47:39.866Z to 2026-12-19T22:47:40.386Z, HTTP 200, SHA-256 471bdadb641eb0dd65e20ae12b7355b90de471fd230c7f68b208852059f3703d
+Page 2: 2026-12-19T22:47:40.391Z to 2026-12-19T22:47:40.642Z, HTTP 200, SHA-256 6d7ae6916e9eee989ff10c626396059543ba50550da491d2a946dde4e5a56059
+Private snapshot SHA-256 (uncompressed): 6c08bcd2bb0e85d2f1c8f5fd31bde32d91b16aecc27ac33a0ba70ab1647e01f7
