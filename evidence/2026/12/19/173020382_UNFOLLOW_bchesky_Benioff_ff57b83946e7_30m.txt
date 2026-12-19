@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 173020382_UNFOLLOW_bchesky_Benioff_ff57b83946e7.txt
+Original SHA-256: 6cc542b1883a58b78bbaafe92cb0290bdca8e2f8623c4690bf04562d304ed12d
+Change: UNFOLLOW @bchesky (ID 12901712) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-19T17:30:20.382Z
+Verified at (UTC): 2026-12-19T18:00:31.095Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T17:30:21.041Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 156
+GET https://api.twitter.com/2/users/12901712/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T18:00:30.852Z to 2026-12-19T18:00:31.095Z, HTTP 200, SHA-256 df613276165e97b7704f05fc67bb4646cd995d94b11d262cf825eeb8a5888aba
+Private snapshot SHA-256 (uncompressed): 48cc6dff359dd094f2aeb97ff3898718f82fea5152c9071a3171128daa235613
