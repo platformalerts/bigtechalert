@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 043735096_FOLLOW_jtlonsdale_BobbyBorkIII_5557d1715934.txt
+Original SHA-256: 6293859dfb6f8dd17e686681b8822142e503eda14d1fe85b839e688bbe77c3a9
+Change: FOLLOW @jtlonsdale (ID 134321104) -> @BobbyBorkIII (ID 805094288)
+Original observation (UTC): 2026-12-19T04:37:35.096Z
+Verified at (UTC): 2026-12-19T05:07:38.112Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T04:37:43.300Z
+Profile response SHA-256: 8b9101fed18045e20cd67c9de7197c88324faa4bc7338fdf308de44d7d08dcca
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 535
+GET https://api.twitter.com/2/users/134321104/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T05:07:37.845Z to 2026-12-19T05:07:38.112Z, HTTP 200, SHA-256 2d6379ff628be394a255c21370903f4d6aa138e708ef2a19cb712c433361cf6d
+Private snapshot SHA-256 (uncompressed): 0338ffbcb447ae3aaca33b71b020f41f53043b1877c777030bddf97020287cc6
