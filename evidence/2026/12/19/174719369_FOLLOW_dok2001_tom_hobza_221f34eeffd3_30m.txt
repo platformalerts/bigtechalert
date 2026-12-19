@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 174719369_FOLLOW_dok2001_tom_hobza_221f34eeffd3.txt
+Original SHA-256: a6df513ce9f91893169bc0755cc83d1c17f80a2c03e994c3b489b234d517ea77
+Change: FOLLOW @dok2001 (ID 34799361) -> @tom_hobza (ID 1009024534194814976)
+Original observation (UTC): 2026-12-19T17:47:19.369Z
+Verified at (UTC): 2026-12-19T18:17:23.852Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T17:47:20.264Z
+Profile response SHA-256: 2d8d8a752a840b4daad9a5372a64939b1c56411ca9187c920e48fc370d1a0e6d
+Latest visible post (UTC): 2026-12-18T15:25:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2285
+GET https://api.twitter.com/2/users/34799361/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T18:17:22.862Z to 2026-12-19T18:17:23.211Z, HTTP 200, SHA-256 fef0738a3cf98e78a58979abc22490ccc1ec393ebc8e23160eb57a287b1fc4f3
+Page 2: 2026-12-19T18:17:23.215Z to 2026-12-19T18:17:23.600Z, HTTP 200, SHA-256 64fe98b041dcea35327800cfd8b510fd42189def5d5f0f4ff11177e6305e2ee1
+Page 3: 2026-12-19T18:17:23.606Z to 2026-12-19T18:17:23.852Z, HTTP 200, SHA-256 36f669ff0aca10e79ccedeb45b9800e0c441ff9eb68ca96f047b687f721888ff
+Private snapshot SHA-256 (uncompressed): 4296d3906a7daab76af55d26159839b8069060d9544f49463ca4ee2f3b344e7a
