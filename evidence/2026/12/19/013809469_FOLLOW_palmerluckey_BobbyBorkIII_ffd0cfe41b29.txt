@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 013809469_FOLLOW_palmerluckey_BobbyBorkIII_ffd0cfe41b29
+Change: FOLLOW (inferred from account IDs)
+Source: @palmerluckey (ID 294306372) https://x.com/palmerluckey
+Target: @BobbyBorkIII (ID 805094288) https://x.com/BobbyBorkIII
+X account fields (JSON extract): {"id":"805094288","name":"Robert Bork III","username":"BobbyBorkIII"}
+Observed at (UTC): 2026-12-19T01:38:09.469Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2333
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T20:42:10.589Z to 2026-12-18T20:42:11.001Z, HTTP 200, SHA-256 76aa0114524642ae7fb88a18cc748543f0db45d7ccf5ea795de7d243d1fd38b1
+Page 2: 2026-12-18T20:42:11.004Z to 2026-12-18T20:42:11.500Z, HTTP 200, SHA-256 5d10f71248210dc3abfb96e1cfe274c86d418f3f1447be0444857f6a122db868
+Page 3: 2026-12-18T20:42:11.506Z to 2026-12-18T20:42:11.761Z, HTTP 200, SHA-256 3d30ff9f705dbcab4b40d058d420f81dc542a1b62a9925a356145c0bae613c7c
+Private snapshot SHA-256 (uncompressed): 54edb70aa59eae7f8736aff08c2390ea8043903b7750e817006855c81050df58
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2334
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T01:38:08.416Z to 2026-12-19T01:38:08.787Z, HTTP 200, SHA-256 1cc1316f548a1fa05d11ba8a436447e2f94e0f045ac9fb64c2ce045f647f9058
+Page 2: 2026-12-19T01:38:08.792Z to 2026-12-19T01:38:09.172Z, HTTP 200, SHA-256 4035c1e89a21d1e56dd4768d77180d11ab4ee47d9713082c42eca762420c6727
+Page 3: 2026-12-19T01:38:09.180Z to 2026-12-19T01:38:09.469Z, HTTP 200, SHA-256 601a2293e07404918e91c0b03733bade8a5478f095b1a0d606da342cba84d4b5
+Private snapshot SHA-256 (uncompressed): 3e6c1371d8647ca159db2b5e67dd636a69ad11245cbdc758472d0bb3cd497f78
