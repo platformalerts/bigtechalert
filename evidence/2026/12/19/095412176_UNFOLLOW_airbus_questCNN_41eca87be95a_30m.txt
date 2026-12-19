@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 095412176_UNFOLLOW_airbus_questCNN_41eca87be95a.txt
+Original SHA-256: d1a45702cf313e5579beb7edf78379bc58ec4f0c9500a9b6e75e90cdb3ae49dd
+Change: UNFOLLOW @airbus (ID 15425377) -> @questCNN (ID 705091592)
+Original observation (UTC): 2026-12-19T09:54:12.176Z
+Verified at (UTC): 2026-12-19T10:24:15.469Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-19T09:54:16.503Z
+Profile response SHA-256: e7adcc75aec47110d46774c0edf233e06ccb8b8167fbabba4ae58fe89f6a0cbf
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1160
+GET https://api.twitter.com/2/users/15425377/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T10:24:14.849Z to 2026-12-19T10:24:15.241Z, HTTP 200, SHA-256 63400dc8ad0a9bbd49ad5d689358668b5b3d9b243cea8fa2a36ad07fe2c9be69
+Page 2: 2026-12-19T10:24:15.245Z to 2026-12-19T10:24:15.469Z, HTTP 200, SHA-256 f1affd3a32127d3034aa09e6298ae1dd344e8ff897dbaa1c519a88a1bad5f417
+Private snapshot SHA-256 (uncompressed): 6e2c8a58c2f4c0bfb040ad6701a8c8de2cc20ed858f90b708896f355fd4573af
