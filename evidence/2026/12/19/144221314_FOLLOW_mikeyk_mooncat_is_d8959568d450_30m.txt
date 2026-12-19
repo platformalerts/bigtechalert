@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 144221314_FOLLOW_mikeyk_mooncat_is_d8959568d450.txt
+Original SHA-256: 2f541984d51ace7426064f5ade97f88ca777217c9882e6e0b8d7fc83a24ca4ff
+Change: FOLLOW @mikeyk (ID 12831) -> @mooncat_is (ID 906627822)
+Original observation (UTC): 2026-12-19T14:42:21.314Z
+Verified at (UTC): 2026-12-19T15:12:32.127Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T14:42:25.067Z
+Profile response SHA-256: 1eaa53e16a86829fb177a6f82e356d5f7b07ff6998ba4fc3c5f42d790ddc8a94
+Latest visible post (UTC): 2026-12-19T02:12:26Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 273
+GET https://api.twitter.com/2/users/12831/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T15:12:31.868Z to 2026-12-19T15:12:32.127Z, HTTP 200, SHA-256 84133b580a692c7610fb61ee2e4b6e8d2fdf96d2a9b6889108fc68835d113c37
+Private snapshot SHA-256 (uncompressed): cb402cfea30346fe1765b5452c6402f683955ae50fa7991409dfd6392de97b28
