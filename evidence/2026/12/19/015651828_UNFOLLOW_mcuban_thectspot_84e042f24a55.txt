@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 015651828_UNFOLLOW_mcuban_thectspot_84e042f24a55
+Change: UNFOLLOW (inferred from account IDs)
+Source: @mcuban (ID 16228398) https://x.com/mcuban
+Target: @thectspot (ID 28605330) https://x.com/thectspot
+X account fields (JSON extract): {"id":"28605330","name":"Ethan Caldwell","username":"thectspot"}
+Observed at (UTC): 2026-12-19T01:56:51.828Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1808
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T21:47:25.445Z to 2026-12-17T21:47:25.980Z, HTTP 200, SHA-256 e5579da9810acfe4e487472f00c33f89ccdddb3eb6230512070c5f4bc3977350
+Page 2: 2026-12-17T21:47:25.983Z to 2026-12-17T21:47:26.348Z, HTTP 200, SHA-256 e6c5dd43461a1c4382ee66e0570b0c9426a35709a2b6edc75c36e189a8653952
+Private snapshot SHA-256 (uncompressed): de1e6c566d7a9123f60bb1d9df27058262439f56d2550270070c6b15517444db
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1807
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T01:56:51.087Z to 2026-12-19T01:56:51.472Z, HTTP 200, SHA-256 c9166b29fc819e1d4935167094544ad616f5efd8ff4f701b3a15511d6a8a06a3
+Page 2: 2026-12-19T01:56:51.476Z to 2026-12-19T01:56:51.828Z, HTTP 200, SHA-256 0d0214bbf7062c9769f9a63c0ba901294b6f539a3e540784caccee6c7d3b967e
+Private snapshot SHA-256 (uncompressed): 16b4cf870033155e22f7ee982832880e9a19ab150a29ea61267ea22ef8991c0e
