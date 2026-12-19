@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 173020382_UNFOLLOW_bchesky_Benioff_ff57b83946e7
+Change: UNFOLLOW (inferred from account IDs)
+Source: @bchesky (ID 12901712) https://x.com/bchesky
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-19T17:30:20.382Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 157
+GET https://api.twitter.com/2/users/12901712/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T12:28:25.095Z to 2026-12-19T12:28:25.335Z, HTTP 200, SHA-256 c1b842604a04750f0f780fc6e752192f66278a4380349c141cd367ebe8233e3f
+Private snapshot SHA-256 (uncompressed): ee000b776d546e49e29a26aa7e911bb363771dfe50aa49af7bcf3f4afdc74012
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 156
+GET https://api.twitter.com/2/users/12901712/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T17:30:20.119Z to 2026-12-19T17:30:20.382Z, HTTP 200, SHA-256 df613276165e97b7704f05fc67bb4646cd995d94b11d262cf825eeb8a5888aba
+Private snapshot SHA-256 (uncompressed): 6de48880c08539867437fbf8f53ebfee23b910d5d7c16ef049d93c5419504508
