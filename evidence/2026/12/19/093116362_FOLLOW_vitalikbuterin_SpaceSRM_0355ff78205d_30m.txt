@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 093116362_FOLLOW_vitalikbuterin_SpaceSRM_0355ff78205d.txt
+Original SHA-256: 0a2c5c66d29b01f9fec275d2a6c40f9455121dcbde214d727d155a5b0def54f6
+Change: FOLLOW @vitalikbuterin (ID 295218901) -> @SpaceSRM (ID 1631055913187676160)
+Original observation (UTC): 2026-12-19T09:31:16.362Z
+Verified at (UTC): 2026-12-19T10:01:17.170Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T09:31:25.722Z
+Profile response SHA-256: 073d30d124f0ef1d97ccf2231722140639f8dea2c6a971b0f191832466036672
+Latest visible post (UTC): 2026-12-19T03:12:04Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 555
+GET https://api.twitter.com/2/users/295218901/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T10:01:16.849Z to 2026-12-19T10:01:17.170Z, HTTP 200, SHA-256 38dd2218466dc676fb93a0f4b0b1070e6b7ab51116cadeed9fd0ae6589969b60
+Private snapshot SHA-256 (uncompressed): e4a7dc6041efd6272f5e706b8b04457ed77d61665a4e9305c90314dee82e9a20
