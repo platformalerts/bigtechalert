@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 041707119_FOLLOW_vishalshahis_inafried_f67ae7fad2c2
+Change: FOLLOW (inferred from account IDs)
+Source: @vishalshahis (ID 3245235668) https://x.com/vishalshahis
+Target: @inafried (ID 16120265) https://x.com/inafried
+X account fields (JSON extract): {"id":"16120265","name":"Ina Fried","username":"inafried"}
+Observed at (UTC): 2026-12-19T04:17:07.119Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 272
+GET https://api.twitter.com/2/users/3245235668/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T18:24:18.978Z to 2026-12-18T18:24:19.258Z, HTTP 200, SHA-256 624d9f66f5ed0186fda1bf829f10216b4ae89f41ba7f134d65c045cd679ddd7b
+Private snapshot SHA-256 (uncompressed): 22bc09c5e7a844232bceb73ee5652ffc4f37f3531061695c9cf581ab3b1e7da9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 274
+GET https://api.twitter.com/2/users/3245235668/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T04:17:06.834Z to 2026-12-19T04:17:07.119Z, HTTP 200, SHA-256 0d2752295efc96108aa5bbfed9d85df3479125d7111bc38ac45cb72295a1e1de
+Private snapshot SHA-256 (uncompressed): d84073c667050b71490c27c22297f0a78240c4ba3a5707905cd898c40ecae6fa
