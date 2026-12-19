@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 072418434_FOLLOW_teamspeak_ProtonVPN_e04681d7002b.txt
+Original SHA-256: 29457c264246fe6ab30d38de2163c5459205af1fd5dfb3644034d2cc654366e9
+Change: FOLLOW @teamspeak (ID 14844917) -> @ProtonVPN (ID 4894231615)
+Original observation (UTC): 2026-12-19T07:24:18.434Z
+Verified at (UTC): 2026-12-19T07:54:22.209Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T07:24:20.064Z
+Profile response SHA-256: 639c9b22dea2acf8125adccd8fb86ca2ae8d1e1a0b5d11e6ecd400bfadb05ec1
+Latest visible post (UTC): 2026-12-17T13:00:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 656
+GET https://api.twitter.com/2/users/14844917/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T07:54:21.866Z to 2026-12-19T07:54:22.209Z, HTTP 200, SHA-256 646c25e2c33d29fc63b16d870abba5e0109abe4d4f63b8f302fcd9891ae821a8
+Private snapshot SHA-256 (uncompressed): 7bfeb0153278c91a12eccacf39662b0fa303108fe8c319467214c9c3e59a666d
