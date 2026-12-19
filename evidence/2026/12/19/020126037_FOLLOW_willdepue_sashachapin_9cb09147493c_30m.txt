@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 020126037_FOLLOW_willdepue_sashachapin_9cb09147493c.txt
+Original SHA-256: afa65ac1ba59d4d7f22a2c010a5e54398182c7e87772891ce5cddf2a01425739
+Change: FOLLOW @willdepue (ID 998575387067142144) -> @sashachapin (ID 2568851817)
+Original observation (UTC): 2026-12-19T02:01:26.037Z
+Verified at (UTC): 2026-12-19T02:31:30.929Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-19T02:01:35.351Z
+Profile response SHA-256: d3fe592fd7481b025536af4c8a754031b4cb57e2a92428ea4ce4605ebad01778
+Latest visible post (UTC): 2024-12-01T19:30:59Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2881
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T02:31:29.871Z to 2026-12-19T02:31:30.244Z, HTTP 200, SHA-256 aa6b964bbd78fd0e036d2b0c18b943a8d04b65e4a084ab140d71575a810b8cc2
+Page 2: 2026-12-19T02:31:30.248Z to 2026-12-19T02:31:30.565Z, HTTP 200, SHA-256 d79d5c4b53ad848ae59246bc7081649dfa0632f06350f1ae7e369e97d30bf885
+Page 3: 2026-12-19T02:31:30.571Z to 2026-12-19T02:31:30.929Z, HTTP 200, SHA-256 a7fcbb68160b2593cc863693fa21b660a72501c5a8f881a5d082fa13e50aef42
+Private snapshot SHA-256 (uncompressed): 4c948835fbe4673b5fb72e7b250e41212483d49be09a517b99a7b29cfb5f96a6
