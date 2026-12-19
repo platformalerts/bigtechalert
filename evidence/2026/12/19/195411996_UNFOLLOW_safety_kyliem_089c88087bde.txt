@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 195411996_UNFOLLOW_safety_kyliem_089c88087bde
+Change: UNFOLLOW (inferred from account IDs)
+Source: @safety (ID 95731075) https://x.com/safety
+Target: @kyliem (ID 1612178973345345537) https://x.com/kyliem
+X account fields (JSON extract): {"id":"1612178973345345537","name":"Kylie @safety","username":"kyliem"}
+Observed at (UTC): 2026-12-19T19:54:11.996Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 133
+GET https://api.twitter.com/2/users/95731075/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T09:12:24.818Z to 2026-12-19T09:12:25.059Z, HTTP 200, SHA-256 7df1fd33becf03459d26a0be0dc91d16a0b5661673a89ed6bd2b533c87c96661
+Private snapshot SHA-256 (uncompressed): 963a028a29a55e0f074c238f7b62c64ad474221f48211677463780ac39159524
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 132
+GET https://api.twitter.com/2/users/95731075/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T19:54:11.749Z to 2026-12-19T19:54:11.996Z, HTTP 200, SHA-256 7519a793b4fb16c1251829f05b65676e47757b1f3321aed6e8ae01522b0c9205
+Private snapshot SHA-256 (uncompressed): af890547ef243d94c29d00854b9344c9b014d794c9dd86230a2080f2ab7f07eb
