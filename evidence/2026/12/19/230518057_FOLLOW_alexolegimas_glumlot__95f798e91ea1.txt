@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 230518057_FOLLOW_alexolegimas_glumlot__95f798e91ea1
+Change: FOLLOW (inferred from account IDs)
+Source: @alexolegimas (ID 1761533439566639105) https://x.com/alexolegimas
+Target: @glumlot_ (ID 1256629724555730951) https://x.com/glumlot_
+X account fields (JSON extract): {"id":"1256629724555730951","name":"GLUMLOT","username":"glumlot_"}
+Observed at (UTC): 2026-12-19T23:05:18.057Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2184
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T18:08:18.576Z to 2026-12-19T18:08:18.985Z, HTTP 200, SHA-256 4ce55ee079046b2264333413004fe8200bb54ad084e2e6f6cfb145b0c1df5acc
+Page 2: 2026-12-19T18:08:18.988Z to 2026-12-19T18:08:19.438Z, HTTP 200, SHA-256 e80c99e20c03877453be0f0c482cae64560ee19b85c74032f6d7ae63427cab7d
+Page 3: 2026-12-19T18:08:19.441Z to 2026-12-19T18:08:19.706Z, HTTP 200, SHA-256 fd43c9b6fe8d18bd3f82a970faebf9663d7fa652ac6067aede401cfea2eb4b67
+Private snapshot SHA-256 (uncompressed): c58bffa915175925ad6aa86d44e84b5a39c7dbdb24fa99880dbc90eee5036f39
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2186
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T23:05:17.126Z to 2026-12-19T23:05:17.437Z, HTTP 200, SHA-256 4bb6e596d3f1e354bb200e80adce8d4ae573dc8af08c4ec06e6649dc6cb23b8b
+Page 2: 2026-12-19T23:05:17.440Z to 2026-12-19T23:05:17.814Z, HTTP 200, SHA-256 e739d3b0c0ba775484c6a9f92fa7b9fbdca658d0025f8f0a3c04f33095215b23
+Page 3: 2026-12-19T23:05:17.818Z to 2026-12-19T23:05:18.057Z, HTTP 200, SHA-256 54bdfd76dd273016fe74daf708f6d5fd635064176352798f89786a549383d9bf
+Private snapshot SHA-256 (uncompressed): 822d1a302de6e5bc84bed16311686bceb9ca9ba037c8eb47f955958a2bb996e9
