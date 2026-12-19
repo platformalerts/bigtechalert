@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 221731203_FOLLOW_timsweeneyepic_merlindru_1cd2cbe75908
+Change: FOLLOW (inferred from account IDs)
+Source: @timsweeneyepic (ID 1686323288) https://x.com/timsweeneyepic
+Target: @merlindru (ID 1585704083503169536) https://x.com/merlindru
+X account fields (JSON extract): {"id":"1585704083503169536","name":"merlin","username":"merlindru"}
+Observed at (UTC): 2026-12-19T22:17:31.203Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1269
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T06:29:12.583Z to 2026-12-19T06:29:13.083Z, HTTP 200, SHA-256 2fcdd90293d054aca898456c39c1e4f3b0933576782a04943702346bd671d0ef
+Page 2: 2026-12-19T06:29:13.088Z to 2026-12-19T06:29:13.379Z, HTTP 200, SHA-256 bb1246168a00ba3330c28c1acd2765d17e50d3d28f9eac61a008a2973a2f7897
+Private snapshot SHA-256 (uncompressed): a2b5e8839da460f0645b652c00f0b6075bac14bb400fc2538bea5d4973da1b20
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1272
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T22:17:30.547Z to 2026-12-19T22:17:30.921Z, HTTP 200, SHA-256 471bdadb641eb0dd65e20ae12b7355b90de471fd230c7f68b208852059f3703d
+Page 2: 2026-12-19T22:17:30.926Z to 2026-12-19T22:17:31.203Z, HTTP 200, SHA-256 6d7ae6916e9eee989ff10c626396059543ba50550da491d2a946dde4e5a56059
+Private snapshot SHA-256 (uncompressed): 21df89696ffefeea489d5b5f5dba299e4a2c9c7fe80613280e76a2d3f3522cd9
