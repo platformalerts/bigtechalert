@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200509423_FOLLOW_ibab_BigFitzEnergy_a73c012069db.txt
+Original SHA-256: 1707e950742c74c9ca184d7f33753083868fa876d795e12e68dcd0a2d75d010b
+Change: FOLLOW @ibab (ID 1233216503626924033) -> @BigFitzEnergy (ID 1525907321854914560)
+Original observation (UTC): 2026-12-19T20:05:09.423Z
+Verified at (UTC): 2026-12-19T20:35:14.207Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T20:05:12.047Z
+Profile response SHA-256: 9bda3afde682f8cfc68223fd74dc9e00a5987740dbd379b4597339eb7d49dfa0
+Latest visible post (UTC): 2026-12-19T18:14:15Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 909
+GET https://api.twitter.com/2/users/1233216503626924033/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T20:35:13.849Z to 2026-12-19T20:35:14.207Z, HTTP 200, SHA-256 44499ce699f833f8706859495f67172fe8552c89a8b77b54af6267c237589362
+Private snapshot SHA-256 (uncompressed): ac9fe14b21a9338cf009d624345d4cd3f682cd78e0f740187975fff26d2b5cb7
