@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 193122345_FOLLOW_eldsjal_METR_Evals_f5891ed3e352.txt
+Original SHA-256: 3da6740f5a864092320dc390d25cd3c76b0ca6b4837ab21c26aedc98f67201af
+Change: FOLLOW @eldsjal (ID 11094232) -> @METR_Evals (ID 1706770561903497216)
+Original observation (UTC): 2026-12-19T19:31:22.345Z
+Verified at (UTC): 2026-12-19T20:01:24.198Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T19:31:32.361Z
+Profile response SHA-256: 581594845de8ddb31005ff32e83c5877994f80c3b6db08ad24cdbec6a0e81b07
+Latest visible post (UTC): 2026-12-18T20:37:05Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 953
+GET https://api.twitter.com/2/users/11094232/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T20:01:23.847Z to 2026-12-19T20:01:24.198Z, HTTP 200, SHA-256 c9902bdc7838cef2b7c1e7d669e8983e40570750ec029a3377b8269853603370
+Private snapshot SHA-256 (uncompressed): 996476bf3ddc3a98918b7f43ccdb36387c1d4a63e43003f82f59ad93706a8e89
