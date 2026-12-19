@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 101730099_UNFOLLOW_maithra_raghu_hojonathanho_8782acfce22e
+Change: UNFOLLOW (inferred from account IDs)
+Source: @maithra_raghu (ID 888216099757490176) https://x.com/maithra_raghu
+Target: @hojonathanho (ID 1476702158) https://x.com/hojonathanho
+X account fields (JSON extract): {"id":"1476702158","name":"Jonathan Ho","username":"hojonathanho"}
+Observed at (UTC): 2026-12-19T10:17:30.099Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 542
+GET https://api.twitter.com/2/users/888216099757490176/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T02:34:41.336Z to 2026-12-19T02:34:41.606Z, HTTP 200, SHA-256 709e917344f0981ec516f4af7ccb48dd3b4fcdffbfaff0099338819ad7780613
+Private snapshot SHA-256 (uncompressed): f21166607e82cd6f3de403660687586ad8d901ea883a162c3ba49d134644d02b
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 541
+GET https://api.twitter.com/2/users/888216099757490176/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T10:17:29.793Z to 2026-12-19T10:17:30.099Z, HTTP 200, SHA-256 99667f3c8bccef24ee399f0e258ef55d29bea0a6b052fdf13a26fd193c668651
+Private snapshot SHA-256 (uncompressed): 6cc22d71707a80d879c3f72fe625bef69bcb741e57160744d7393b776ba8ac5d
