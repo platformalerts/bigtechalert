@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230518057_FOLLOW_alexolegimas_glumlot__95f798e91ea1.txt
+Original SHA-256: ffa63f7a378acba9203600e5cadd990110fab5da5efa177c6ccb146007df0ff3
+Change: FOLLOW @alexolegimas (ID 1761533439566639105) -> @glumlot_ (ID 1256629724555730951)
+Original observation (UTC): 2026-12-19T23:05:18.057Z
+Verified at (UTC): 2026-12-19T23:35:27.827Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T23:05:21.492Z
+Profile response SHA-256: 05dbadd8f493c262fcb4fc8de7b8076fde79d45b5acef0b61a208860a5ec869b
+Latest visible post (UTC): 2026-12-19T13:40:47Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2186
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T23:35:26.863Z to 2026-12-19T23:35:27.242Z, HTTP 200, SHA-256 4bb6e596d3f1e354bb200e80adce8d4ae573dc8af08c4ec06e6649dc6cb23b8b
+Page 2: 2026-12-19T23:35:27.245Z to 2026-12-19T23:35:27.578Z, HTTP 200, SHA-256 e739d3b0c0ba775484c6a9f92fa7b9fbdca658d0025f8f0a3c04f33095215b23
+Page 3: 2026-12-19T23:35:27.582Z to 2026-12-19T23:35:27.827Z, HTTP 200, SHA-256 54bdfd76dd273016fe74daf708f6d5fd635064176352798f89786a549383d9bf
+Private snapshot SHA-256 (uncompressed): 7da33565d3bf2800179aae8079afc86d8c28548c76f3f647c279b489561448ea
