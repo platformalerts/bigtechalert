@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 180819706_UNFOLLOW_alexolegimas_gk_ben_d03b15b63b60.txt
+Original SHA-256: 0be48e263e5e65ec3c29827f293e253906a7d76d5d485df47f04ea8a7d374a08
+Change: UNFOLLOW @alexolegimas (ID 1761533439566639105) -> @gk_ben (ID 590175311)
+Original observation (UTC): 2026-12-19T18:08:19.706Z
+Verified at (UTC): 2026-12-19T18:38:25.506Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-19T18:08:40.126Z
+Profile response SHA-256: 191b3530d0feeb64ca6e93246d891d426b2c45ed21c944022f9a90e2416b8757
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2184
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T18:38:24.458Z to 2026-12-19T18:38:24.861Z, HTTP 200, SHA-256 4ce55ee079046b2264333413004fe8200bb54ad084e2e6f6cfb145b0c1df5acc
+Page 2: 2026-12-19T18:38:24.863Z to 2026-12-19T18:38:25.259Z, HTTP 200, SHA-256 e80c99e20c03877453be0f0c482cae64560ee19b85c74032f6d7ae63427cab7d
+Page 3: 2026-12-19T18:38:25.265Z to 2026-12-19T18:38:25.506Z, HTTP 200, SHA-256 fd43c9b6fe8d18bd3f82a970faebf9663d7fa652ac6067aede401cfea2eb4b67
+Private snapshot SHA-256 (uncompressed): 31956966b1c1f53a795dfe9100df1a02a61fadf13a89703871f839ba83a6bb1d
