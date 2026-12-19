@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 053310603_UNFOLLOW_wikileaks_chrhnk_49079c762bbf.txt
+Original SHA-256: 9f1fc28492444946ae8f591c7e347fb2eccd50430676a162ad16e8a655ccee10
+Change: UNFOLLOW @wikileaks (ID 16589206) -> @chrhnk (ID 252143646)
+Original observation (UTC): 2026-12-19T05:33:10.603Z
+Verified at (UTC): 2026-12-19T06:03:17.556Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-19T05:33:23.206Z
+Profile response SHA-256: 6ff99a7d0b4e62d60fd9ac8ca73ad0943f132a798330645e0a3f5ddf96b90778
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6873
+GET https://api.twitter.com/2/users/16589206/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-19T06:03:14.850Z to 2026-12-19T06:03:15.259Z, HTTP 200, SHA-256 94a5f8d127e00c4d430ad3246b766869f8732cb8085f6cabe24dbc70006e269c
+Page 2: 2026-12-19T06:03:15.263Z to 2026-12-19T06:03:15.611Z, HTTP 200, SHA-256 03a1f32f3f98b56e91a4d931248810fd9af265dcda43dd24a306e69d350bc60b
+Page 3: 2026-12-19T06:03:15.614Z to 2026-12-19T06:03:16.012Z, HTTP 200, SHA-256 326c952ef90b25f66948447705f89b8356d3a6eb6e2ac8f67ccd6e3774e9ee27
+Page 4: 2026-12-19T06:03:16.015Z to 2026-12-19T06:03:16.465Z, HTTP 200, SHA-256 9feb23d23180ce0030216c162edb7058e276963a9c1f20735a4cd0fb0169ccd0
+Page 5: 2026-12-19T06:03:16.468Z to 2026-12-19T06:03:16.860Z, HTTP 200, SHA-256 2b5df2ea2dc6d2d3b5ad221e0cd4249f7ce8fb3414cc14c18318f9ba3c2c0ce4
+Page 6: 2026-12-19T06:03:16.862Z to 2026-12-19T06:03:17.215Z, HTTP 200, SHA-256 4f51ca0c7b0944213ba16d01c4840ccaab4f7b2a0a7b7bef79d6043b0c64bd56
+Page 7: 2026-12-19T06:03:17.219Z to 2026-12-19T06:03:17.556Z, HTTP 200, SHA-256 919a7e02f797656e1b0403c6e9bfe6e9e1d9585f3b3d8430e277c9f7a0e6844c
+Private snapshot SHA-256 (uncompressed): 294d1398d0de9cfde66a017123c61cc65d9dc6666259e31e48204794c81905c4
