@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 030508883_FOLLOW_a16zfrontier_theSYlee_0d201ab421ca.txt
+Original SHA-256: 6ff283e5e9f31da5fd940458c53cd9005188d7138ee1fdc1e6678ad15e29f418
+Change: FOLLOW @a16zfrontier (ID 1539681011696603137) -> @theSYlee (ID 1360423440)
+Original observation (UTC): 2026-12-19T03:05:08.883Z
+Verified at (UTC): 2026-12-19T03:35:20.449Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T03:05:10.064Z
+Profile response SHA-256: e62fe325c67d25173734690e5315a086e0dd0c0f238389b6e18f24958e4737e5
+Latest visible post (UTC): 2026-11-23T01:30:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 622
+GET https://api.twitter.com/2/users/1539681011696603137/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T03:35:20.144Z to 2026-12-19T03:35:20.449Z, HTTP 200, SHA-256 566381c1adc68271ea918cb950340f34dc2d38e2949a3d598105f1beb6bdfa11
+Private snapshot SHA-256 (uncompressed): 3b32d3f6d85e0509fb167f3605c6bfeaa6f749edc6e3e32434ec2c6510644cdd
