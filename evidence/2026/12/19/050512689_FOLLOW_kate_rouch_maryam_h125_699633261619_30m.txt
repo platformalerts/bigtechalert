@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 050512689_FOLLOW_kate_rouch_maryam_h125_699633261619.txt
+Original SHA-256: 59c45a700596975de81f5671574a0222924537ff5bca9b3568ec3e329d1b3968
+Change: FOLLOW @kate_rouch (ID 2462442644) -> @maryam_h125 (ID 2084876576349437952)
+Original observation (UTC): 2026-12-19T05:05:12.689Z
+Verified at (UTC): 2026-12-19T05:35:22.046Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T05:05:17.371Z
+Profile response SHA-256: 782b0c1bbe5b76fe69beae9a9fab82c7f222c5206433ca8a282fd05b280cb64c
+Latest visible post (UTC): 2026-12-18T23:11:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2946
+GET https://api.twitter.com/2/users/2462442644/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T05:35:20.856Z to 2026-12-19T05:35:21.232Z, HTTP 200, SHA-256 6134342d6b244d6a3e6a0562aa34df16ce2954688d3c862d254b209647ed1441
+Page 2: 2026-12-19T05:35:21.234Z to 2026-12-19T05:35:21.622Z, HTTP 200, SHA-256 4a31cb22ea650e1bd0ec0f1ff39c76c8d845250e0588897bdd01792240fe59ad
+Page 3: 2026-12-19T05:35:21.628Z to 2026-12-19T05:35:22.046Z, HTTP 200, SHA-256 f110f9d682c8f1a6bb14392645e70a0e68c40905c580c294d15b5ec9d238895a
+Private snapshot SHA-256 (uncompressed): b9252e203337ee37e66c26c8f9872ab031216b8d17e314c218481f2e9215897c
