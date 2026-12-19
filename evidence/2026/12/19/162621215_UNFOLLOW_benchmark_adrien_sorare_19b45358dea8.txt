@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 162621215_UNFOLLOW_benchmark_adrien_sorare_19b45358dea8
+Change: UNFOLLOW (inferred from account IDs)
+Source: @benchmark (ID 43976252) https://x.com/benchmark
+Target: @adrien_sorare (ID 38836398) https://x.com/adrien_sorare
+X account fields (JSON extract): {"id":"38836398","name":"Adrien Montfort","username":"adrien_sorare"}
+Observed at (UTC): 2026-12-19T16:26:21.215Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 514
+GET https://api.twitter.com/2/users/43976252/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T20:36:06.343Z to 2026-12-18T20:36:06.700Z, HTTP 200, SHA-256 a810b03f0c2d4bd2071dfdcf68235697656123406937522be852f880ae7fadc5
+Private snapshot SHA-256 (uncompressed): 6330b74ef0bad9d485ad3a3656712c2f7af04e118afe5c2971d3ee16d7ca349f
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 513
+GET https://api.twitter.com/2/users/43976252/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T16:26:20.876Z to 2026-12-19T16:26:21.215Z, HTTP 200, SHA-256 7b6295b0efc956545b0e8a25cdbf44b619e6b82cfa26e5263b240fe3021d937d
+Private snapshot SHA-256 (uncompressed): aa232e182a2c1d70708440c9fdc6e5a7ed632792a55b7745b42f2c449701d027
