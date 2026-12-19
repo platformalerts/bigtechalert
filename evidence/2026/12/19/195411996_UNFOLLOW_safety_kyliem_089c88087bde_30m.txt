@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 195411996_UNFOLLOW_safety_kyliem_089c88087bde.txt
+Original SHA-256: d93c02e755d9c21093f84efdeda00f4b7dde38041f4f78838a5cdab4b5db1f00
+Change: UNFOLLOW @safety (ID 95731075) -> @kyliem (ID 1612178973345345537)
+Original observation (UTC): 2026-12-19T19:54:11.996Z
+Verified at (UTC): 2026-12-19T20:24:15.126Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T19:54:17.307Z
+Profile response SHA-256: e49d12876ec982e61b43f675d995562e0d1b3d2e9eac7668d9b71c4a3119def4
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 132
+GET https://api.twitter.com/2/users/95731075/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T20:24:14.893Z to 2026-12-19T20:24:15.126Z, HTTP 200, SHA-256 7519a793b4fb16c1251829f05b65676e47757b1f3321aed6e8ae01522b0c9205
+Private snapshot SHA-256 (uncompressed): e47a107d0a4d8274f003f8415dfffe732622929a908be72fe738e519bf078b64
