@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 041707119_FOLLOW_vishalshahis__tim_brooks_b719da37e60d.txt
+Original SHA-256: b79779689854dc88178c3639497fff89cdbd66cde2cab9578cce9d552c85c9c5
+Change: FOLLOW @vishalshahis (ID 3245235668) -> @_tim_brooks (ID 1572277146261032966)
+Original observation (UTC): 2026-12-19T04:17:07.119Z
+Verified at (UTC): 2026-12-19T04:47:16.105Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T04:17:12.318Z
+Profile response SHA-256: 6d2ef4152f685cdd89e6a115ed479e9df00c5599dc086360a60263725da2e72d
+Latest visible post (UTC): 2026-12-18T20:19:55Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 274
+GET https://api.twitter.com/2/users/3245235668/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T04:47:15.850Z to 2026-12-19T04:47:16.105Z, HTTP 200, SHA-256 0d2752295efc96108aa5bbfed9d85df3479125d7111bc38ac45cb72295a1e1de
+Private snapshot SHA-256 (uncompressed): 0ed97dc54e03768aafae929e3d0606b703ddf249889fe889ae15630d6ef10ff7
