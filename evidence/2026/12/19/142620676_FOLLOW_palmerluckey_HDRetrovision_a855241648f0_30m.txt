@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 142620676_FOLLOW_palmerluckey_HDRetrovision_a855241648f0.txt
+Original SHA-256: 6016f56268a22b1ba8a53c57367a1adf96f9ea5bd47e77ae5e5ed53fbe9d1694
+Change: FOLLOW @palmerluckey (ID 294306372) -> @HDRetrovision (ID 2724600660)
+Original observation (UTC): 2026-12-19T14:26:20.676Z
+Verified at (UTC): 2026-12-19T14:56:28.945Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T14:26:27.286Z
+Profile response SHA-256: 094693271e2feb08c4a31eeaf3d446397822ac0afbdea9d3445a381ed163f29c
+Latest visible post (UTC): 2026-12-19T05:47:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2336
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T14:56:27.857Z to 2026-12-19T14:56:28.290Z, HTTP 200, SHA-256 d12348a09a25457ea8f8b799f6354a4d18d8257d155ee5fce5092bba999ed947
+Page 2: 2026-12-19T14:56:28.293Z to 2026-12-19T14:56:28.689Z, HTTP 200, SHA-256 20147693b4e89ce919e69b1b135a641137ba192affc0decdfb6d146e5cc9ca6c
+Page 3: 2026-12-19T14:56:28.695Z to 2026-12-19T14:56:28.945Z, HTTP 200, SHA-256 40c4a251f995c6173abf1dbd10b8d8096fb36fefe9f20e3aab40a7acd908f270
+Private snapshot SHA-256 (uncompressed): adb789f58bf69d4de6892ccce3e698e63b535951034f7b537bab2bb5e7ec9626
