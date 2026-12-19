@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 062131164_FOLLOW_jackclarksf_jareddk_f01f42843539.txt
+Original SHA-256: 345a0376c93de3eee1a479d7beab91eb974647ac2913f75d2ae795d7bc7bcc5a
+Change: FOLLOW @jackclarksf (ID 86351835) -> @jareddk (ID 18786500)
+Original observation (UTC): 2026-12-19T06:21:31.164Z
+Verified at (UTC): 2026-12-19T06:51:43.869Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T06:21:40.426Z
+Profile response SHA-256: 9042a9afc0dea1fa602a8dc2a735bb3ae6f5456381a1bc4883b571323add5cc5
+Latest visible post (UTC): 2026-12-17T17:36:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4612
+GET https://api.twitter.com/2/users/86351835/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T06:51:41.873Z to 2026-12-19T06:51:42.256Z, HTTP 200, SHA-256 df91c2552ee28ee695a4ea93463e316c2732597c906d71cfbd7c16d4280e8fe2
+Page 2: 2026-12-19T06:51:42.258Z to 2026-12-19T06:51:42.615Z, HTTP 200, SHA-256 8bd65088ccb661578ace89fc05c8035616b578a081b98f695ff4be4d964f0611
+Page 3: 2026-12-19T06:51:42.621Z to 2026-12-19T06:51:43.129Z, HTTP 200, SHA-256 a573e3e3edf73a00f5f286d3c5846c938e09b7545f3bb45aa0b815a6f32a0940
+Page 4: 2026-12-19T06:51:43.134Z to 2026-12-19T06:51:43.575Z, HTTP 200, SHA-256 f64ecdf102ac2d064e8c547932870ab02c72b2863c6e83414eec0a8eaca1730d
+Page 5: 2026-12-19T06:51:43.580Z to 2026-12-19T06:51:43.869Z, HTTP 200, SHA-256 61008b5127562fe990a1b149eb234161c44b6865110d363bda12eb65fc269fe4
+Private snapshot SHA-256 (uncompressed): 4af449fa1c701192e92863eb7994d0619482f6a60c0cdf1d93945eb9158f7aeb
