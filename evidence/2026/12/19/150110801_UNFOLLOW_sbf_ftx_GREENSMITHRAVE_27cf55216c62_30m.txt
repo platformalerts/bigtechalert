@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 150110801_UNFOLLOW_sbf_ftx_GREENSMITHRAVE_27cf55216c62.txt
+Original SHA-256: fa4dd9b3752dee7cdd06bcff1ea5e1909d856483a0cc256a099c239a1b44377a
+Change: UNFOLLOW @sbf_ftx (ID 1110877798820777986) -> @GREENSMITHRAVE (ID 1698697184894439424)
+Original observation (UTC): 2026-12-19T15:01:10.801Z
+Verified at (UTC): 2026-12-19T15:31:12.439Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-19T15:01:20.981Z
+Profile response SHA-256: fbf540e2c127747a90e5d327653652ee796c569ef8236aa51edc3f0834a3dfac
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3412
+GET https://api.twitter.com/2/users/1110877798820777986/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-19T15:31:10.841Z to 2026-12-19T15:31:11.281Z, HTTP 200, SHA-256 ff4039a075bcb18621fb53d1ef2f9ad4d99e0216f32ac862be9e8f0470335e43
+Page 2: 2026-12-19T15:31:11.286Z to 2026-12-19T15:31:11.735Z, HTTP 200, SHA-256 610e09cc3702ecda2bb232b433307376633f18d2cdf9339cb62eab7c01272900
+Page 3: 2026-12-19T15:31:11.746Z to 2026-12-19T15:31:12.097Z, HTTP 200, SHA-256 747b66ac5c04bae1cbd8197efcb8fe674bdc01a8d2474d5823f3eaff3b57ffd7
+Page 4: 2026-12-19T15:31:12.101Z to 2026-12-19T15:31:12.439Z, HTTP 200, SHA-256 b3000910a1f151a729f972915056372aec7b7f5db83ef9b604bf1fd0e4deb098
+Private snapshot SHA-256 (uncompressed): 6fc4580f61593781570fbf24b5fb163fa0093053e277d3946ff8345521f6a11e
