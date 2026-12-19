@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 090415441_FOLLOW_eladgil_sujayakar314_f77560858e3e.txt
+Original SHA-256: b1f63dedea46400f6316c38efd263e92949385762ae05f3037e7aac2380ecb17
+Change: FOLLOW @eladgil (ID 6535212) -> @sujayakar314 (ID 16641887)
+Original observation (UTC): 2026-12-19T09:04:15.441Z
+Verified at (UTC): 2026-12-19T09:34:19.567Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T09:04:16.083Z
+Profile response SHA-256: 4f1eaef223dcf0028b19276b2768f8def3aa57dca0ec377690324f26aeab8f02
+Latest visible post (UTC): 2026-12-19T07:19:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1873
+GET https://api.twitter.com/2/users/6535212/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T09:34:18.851Z to 2026-12-19T09:34:19.243Z, HTTP 200, SHA-256 972cc5ec806aaaa2db67891b60fdc92502411ceeaec5bf20e69442ab1f8aa289
+Page 2: 2026-12-19T09:34:19.247Z to 2026-12-19T09:34:19.567Z, HTTP 200, SHA-256 c94dc1424f54e3ee64f33a00514c96ca1fa345ee5f1385b84e3aae3dea66bd2a
+Private snapshot SHA-256 (uncompressed): 1a68e07991bf0e1e99971c444e9ea5ad91ae2673d64a6884ee4b49dbbf88bd8e
