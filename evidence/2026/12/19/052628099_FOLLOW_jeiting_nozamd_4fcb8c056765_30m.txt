@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 052628099_FOLLOW_jeiting_nozamd_4fcb8c056765.txt
+Original SHA-256: 10a3637c6bf782500c9d996053a975e9b10733e64ae08df20964c54dc7c9a042
+Change: FOLLOW @jeiting (ID 2381521) -> @nozamd (ID 3644739855)
+Original observation (UTC): 2026-12-19T05:26:28.099Z
+Verified at (UTC): 2026-12-19T05:56:34.151Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T05:26:40.347Z
+Profile response SHA-256: 9338cac00f09723a7912b5549fdec77e567af47d689b1fe2db9441831b3d481d
+Latest visible post (UTC): 2026-12-19T03:15:15Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5075
+GET https://api.twitter.com/2/users/2381521/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-19T05:56:31.948Z to 2026-12-19T05:56:32.279Z, HTTP 200, SHA-256 e2b156d2834071de74b59ba2ec31ca0e650b1e792df682a1713c6f29d7de048a
+Page 2: 2026-12-19T05:56:32.282Z to 2026-12-19T05:56:32.651Z, HTTP 200, SHA-256 4a4bcbed317fef957f48dcbfdb4087694982273d10c71c45686a248b6145f5e2
+Page 3: 2026-12-19T05:56:32.660Z to 2026-12-19T05:56:33.127Z, HTTP 200, SHA-256 5cfb3e1a466d1c10a0a5d0ed70944d529e9cb5b2d687e783f8c7a7f741464a50
+Page 4: 2026-12-19T05:56:33.130Z to 2026-12-19T05:56:33.544Z, HTTP 200, SHA-256 86fb7a2ad584b329aae2c9202ae18085aace40b05f5f254cf1d6a6047f4750ff
+Page 5: 2026-12-19T05:56:33.548Z to 2026-12-19T05:56:33.898Z, HTTP 200, SHA-256 d7042e0a9e5d2fd5b308c6b160000cae17aa26ab97da91e8f1559c7630145a58
+Page 6: 2026-12-19T05:56:33.901Z to 2026-12-19T05:56:34.151Z, HTTP 200, SHA-256 a1d06d8d82e6b34f8c18843bad7a9d64e0d1c2f5d439980b8c266d16f73d40ef
+Private snapshot SHA-256 (uncompressed): 7acbe2b11ca7df1fdb4884628622d3315e32039d3c37380cb58cbd24ab5676af
