@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 095412176_UNFOLLOW_airbus_questCNN_41eca87be95a
+Change: UNFOLLOW (inferred from account IDs)
+Source: @airbus (ID 15425377) https://x.com/airbus
+Target: @questCNN (ID 705091592) https://x.com/questCNN
+X account fields (JSON extract): {"id":"705091592","name":"Quest Means Business","username":"questCNN"}
+Observed at (UTC): 2026-12-19T09:54:12.176Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1161
+GET https://api.twitter.com/2/users/15425377/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T11:03:28.329Z to 2026-12-18T11:03:28.844Z, HTTP 200, SHA-256 8f16643cf7ae97b6ddbf42d2d80a3c6eb9eff5ee01d824c37935a79be01ebdb5
+Page 2: 2026-12-18T11:03:28.851Z to 2026-12-18T11:03:29.126Z, HTTP 200, SHA-256 817ec1d5ca1dc2eef8d0b5d7f33598996f30991ba597155ba953df15110074f4
+Private snapshot SHA-256 (uncompressed): 3b5a64838ce84d77695bbd6ee2094a02196f245ef460f5f842e958ed664ebc42
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1160
+GET https://api.twitter.com/2/users/15425377/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T09:54:11.574Z to 2026-12-19T09:54:11.920Z, HTTP 200, SHA-256 63400dc8ad0a9bbd49ad5d689358668b5b3d9b243cea8fa2a36ad07fe2c9be69
+Page 2: 2026-12-19T09:54:11.923Z to 2026-12-19T09:54:12.176Z, HTTP 200, SHA-256 f1affd3a32127d3034aa09e6298ae1dd344e8ff897dbaa1c519a88a1bad5f417
+Private snapshot SHA-256 (uncompressed): 426a0404f9cc77e94dc683dd7da464a7b4af10681319ed5f86a9e829a09c3848
