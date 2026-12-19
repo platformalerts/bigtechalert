@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 020126037_FOLLOW_willdepue_adamrpearce_a7d4743530cc
+Change: FOLLOW (inferred from account IDs)
+Source: @willdepue (ID 998575387067142144) https://x.com/willdepue
+Target: @adamrpearce (ID 555102816) https://x.com/adamrpearce
+X account fields (JSON extract): {"id":"555102816","name":"Adam Pearce","username":"adamrpearce"}
+Observed at (UTC): 2026-12-19T02:01:26.037Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2876
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T17:27:11.274Z to 2026-12-18T17:27:11.694Z, HTTP 200, SHA-256 ae306c21c162b68ad4a3e6a732aa3ab8dd4be5b389e5ef7c7fd4e65650c240b9
+Page 2: 2026-12-18T17:27:11.700Z to 2026-12-18T17:27:12.063Z, HTTP 200, SHA-256 4fa6a033259543fe5acf139bf043ce5531559e8f0308e4c1ddce3919ebb7aecd
+Page 3: 2026-12-18T17:27:12.072Z to 2026-12-18T17:27:12.493Z, HTTP 200, SHA-256 ff9555367b963c57f5c92f6c3403b523654eb7f1c6ec745e891ee05b2dff9efd
+Private snapshot SHA-256 (uncompressed): e799f4390b534fcd8d1465fdf22ef87cf739cb0d7675c7e6c98edfb3dd007cf3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2881
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T02:01:24.801Z to 2026-12-19T02:01:25.343Z, HTTP 200, SHA-256 aa6b964bbd78fd0e036d2b0c18b943a8d04b65e4a084ab140d71575a810b8cc2
+Page 2: 2026-12-19T02:01:25.347Z to 2026-12-19T02:01:25.691Z, HTTP 200, SHA-256 d79d5c4b53ad848ae59246bc7081649dfa0632f06350f1ae7e369e97d30bf885
+Page 3: 2026-12-19T02:01:25.700Z to 2026-12-19T02:01:26.037Z, HTTP 200, SHA-256 a7fcbb68160b2593cc863693fa21b660a72501c5a8f881a5d082fa13e50aef42
+Private snapshot SHA-256 (uncompressed): 79b10ccded99ca6e7c86b177b627f85e12369c58fe2ab4cdc6fafa201b96c7e8
