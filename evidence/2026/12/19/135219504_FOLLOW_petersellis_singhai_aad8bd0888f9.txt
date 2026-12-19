@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 135219504_FOLLOW_petersellis_singhai_aad8bd0888f9
+Change: FOLLOW (inferred from account IDs)
+Source: @petersellis (ID 15093118) https://x.com/petersellis
+Target: @singhai (ID 1839569058817323008) https://x.com/singhai
+X account fields (JSON extract): {"id":"1839569058817323008","name":"Mridul Singhai","username":"singhai"}
+Observed at (UTC): 2026-12-19T13:52:19.504Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1251
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T17:39:09.053Z to 2026-12-18T17:39:09.735Z, HTTP 200, SHA-256 521c0f242bbbfbd1612247cd02aeb28823bc3f7e840fa07ddb05143038f5c724
+Page 2: 2026-12-18T17:39:09.740Z to 2026-12-18T17:39:10.003Z, HTTP 200, SHA-256 89d734740dd25db5d36bc71c96625db847052de5650be47e2636d8c1c44ffe97
+Private snapshot SHA-256 (uncompressed): 99bc5f853f34e502f10e34194bd28c82877ec5500f3f6c6a3fc09f0256913810
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1252
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T13:52:18.732Z to 2026-12-19T13:52:19.172Z, HTTP 200, SHA-256 328b53882fa8eab5e326b1c447003c614a4ce6ecc0c3608b3cc0e0de7c047d82
+Page 2: 2026-12-19T13:52:19.175Z to 2026-12-19T13:52:19.504Z, HTTP 200, SHA-256 50c4d688355b5c407b7327f3fac94221388e64c8095cfbc5fa7ba6a136a0c2c8
+Private snapshot SHA-256 (uncompressed): 499b8b0373df34bc6e2df6774d3c121d039f80ffe87cfc6f0c619ce0c7b06896
