@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 123106706_FOLLOW_justinsuntron_eladgil_7619f39a9ef8.txt
+Original SHA-256: b9b87933121b8ebacbf24d3175f0d9ca624f6acff2e89212b970efdb5ff29dec
+Change: FOLLOW @justinsuntron (ID 902839045356744704) -> @eladgil (ID 6535212)
+Original observation (UTC): 2026-12-19T12:31:06.706Z
+Verified at (UTC): 2026-12-19T13:01:14.525Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T12:31:10.990Z
+Profile response SHA-256: d2664cb7024bf0ae6e36aaf661144a59c9616593adb723cd88a1b603d88e6379
+Latest visible post (UTC): 2026-12-18T22:17:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3996
+GET https://api.twitter.com/2/users/902839045356744704/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-19T13:01:12.849Z to 2026-12-19T13:01:13.252Z, HTTP 200, SHA-256 b05072646ff934e81e82891a8ff8bbc6d90f3404e83b8e758b40e02948620846
+Page 2: 2026-12-19T13:01:13.255Z to 2026-12-19T13:01:13.603Z, HTTP 200, SHA-256 0102054659eef1de4615a8244e0add1c8858d9a0b5c693079f5e8a6f7ec93d7d
+Page 3: 2026-12-19T13:01:13.612Z to 2026-12-19T13:01:14.115Z, HTTP 200, SHA-256 674963a6a6495444b6b0e7dcc7aac4d47157e68a81bc3f1b6fdcce2636505f9b
+Page 4: 2026-12-19T13:01:14.122Z to 2026-12-19T13:01:14.525Z, HTTP 200, SHA-256 94f69467a59547550475855ffb375a1fe4ad2af74aaa3fa4cb7f55d2c1c35fb9
+Private snapshot SHA-256 (uncompressed): 720a334326ff02f3073d18b04a6d21ab50563456b1c466f81de598e32ccd8f68
