@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202311035_FOLLOW_mntruell_lmcintosh_31aa31d88916.txt
+Original SHA-256: 53e9af82ccf99928fb940ecc166704a97a011a107ab86763f5d2ac4cc0bfc10f
+Change: FOLLOW @mntruell (ID 2755860644) -> @lmcintosh (ID 16431179)
+Original observation (UTC): 2026-12-19T20:23:11.035Z
+Verified at (UTC): 2026-12-19T20:53:17.669Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T20:23:17.663Z
+Profile response SHA-256: 33428c519b8033414bbfd190f73052673996e4689ea55153cd5469038acb1027
+Latest visible post (UTC): 2026-07-25T00:17:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 969
+GET https://api.twitter.com/2/users/2755860644/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T20:53:17.300Z to 2026-12-19T20:53:17.669Z, HTTP 200, SHA-256 f41685c1b383a415bcc89ad6fc93ec3b3635203be1df5e2660e0d851b09bb74a
+Private snapshot SHA-256 (uncompressed): 70f9fdc77004a0a2da50be515c85df41c943d3c46093ec14ba5c8218870e1588
