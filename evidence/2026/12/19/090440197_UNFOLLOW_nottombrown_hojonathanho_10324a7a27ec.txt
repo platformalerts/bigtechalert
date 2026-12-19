@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 090440197_UNFOLLOW_nottombrown_hojonathanho_10324a7a27ec
+Change: UNFOLLOW (inferred from account IDs)
+Source: @nottombrown (ID 51590414) https://x.com/nottombrown
+Target: @hojonathanho (ID 1476702158) https://x.com/hojonathanho
+X account fields (JSON extract): {"id":"1476702158","name":"Jonathan Ho","username":"hojonathanho"}
+Observed at (UTC): 2026-12-19T09:04:40.197Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 508
+GET https://api.twitter.com/2/users/51590414/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T20:16:07.766Z to 2026-12-18T20:16:08.065Z, HTTP 200, SHA-256 3c6db0c93748cf8db385d274cf738df8423f6a3d44243a4f0be9fb5521e92e66
+Private snapshot SHA-256 (uncompressed): 7ab1bac654a563b70075da770dd9abef8f03513d7038c4431221885807aa465e
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 507
+GET https://api.twitter.com/2/users/51590414/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T09:04:39.892Z to 2026-12-19T09:04:40.197Z, HTTP 200, SHA-256 59a445607a0e88994ae353964a46e068f739adb9b37d6b5fd66725ef75875b9b
+Private snapshot SHA-256 (uncompressed): c81b2ae0000ec1e27ca1c2c2253ed86f4b8a47c5465cda4f920b802c35210e23
