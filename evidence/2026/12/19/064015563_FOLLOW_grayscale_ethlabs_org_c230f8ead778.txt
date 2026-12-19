@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 064015563_FOLLOW_grayscale_ethlabs_org_c230f8ead778
+Change: FOLLOW (inferred from account IDs)
+Source: @grayscale (ID 2800345565) https://x.com/grayscale
+Target: @ethlabs_org (ID 2067697425721028609) https://x.com/ethlabs_org
+X account fields (JSON extract): {"id":"2067697425721028609","name":"Ethlabs","username":"ethlabs_org"}
+Observed at (UTC): 2026-12-19T06:40:15.563Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 527
+GET https://api.twitter.com/2/users/2800345565/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T17:04:07.824Z to 2026-12-18T17:04:08.120Z, HTTP 200, SHA-256 7449a65a6504a7f52f2e6fb257f4c95ca9aa1dc53fddd370d263209ac8e8a961
+Private snapshot SHA-256 (uncompressed): ad6e838a453a6286820e3543e80516dcff6997c8e034bb6be1032e9cabd55e36
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 528
+GET https://api.twitter.com/2/users/2800345565/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T06:40:15.271Z to 2026-12-19T06:40:15.563Z, HTTP 200, SHA-256 e1b7b9e80190347e91ba9870a44f30d17b4d5bf57f97880122e5c0fc50c8d236
+Private snapshot SHA-256 (uncompressed): ca34b7a1c633deb4e784cca4d200faaa7f62e43653c44a17d0ea321e31675a82
