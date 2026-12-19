@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 172721463_FOLLOW_debliu__felixleezd_d3c76356b187
+Change: FOLLOW (inferred from account IDs)
+Source: @debliu_ (ID 1486435330676989960) https://x.com/debliu_
+Target: @felixleezd (ID 751230109) https://x.com/felixleezd
+X account fields (JSON extract): {"id":"751230109","name":"Felix Lee","username":"felixleezd"}
+Observed at (UTC): 2026-12-19T17:27:21.463Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 306
+GET https://api.twitter.com/2/users/1486435330676989960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T09:15:20.317Z to 2026-12-19T09:15:20.557Z, HTTP 200, SHA-256 3bb79966defc9756da27c89ce9495c3646624f2086a921fa074237486060678b
+Private snapshot SHA-256 (uncompressed): c815c0005e91fb4f87c90319980539a1685962209f709eda420f2433bc52d3d5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 307
+GET https://api.twitter.com/2/users/1486435330676989960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T17:27:21.184Z to 2026-12-19T17:27:21.463Z, HTTP 200, SHA-256 171d4f8515ea1967c570bfc45bc08b667189435035f1f1ac4c6899fa3e05470d
+Private snapshot SHA-256 (uncompressed): ddeff0d9f0173b1385a64e8186a31e13e5df63bd7ce703bccc48af19e0ba6838
