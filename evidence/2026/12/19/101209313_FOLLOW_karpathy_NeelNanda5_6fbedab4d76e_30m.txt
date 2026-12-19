@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 101209313_FOLLOW_karpathy_NeelNanda5_6fbedab4d76e.txt
+Original SHA-256: 4c5a7022a4e826e99db582087882539fa448a60588e5ddc188658cca5b391bfa
+Change: FOLLOW @karpathy (ID 33836629) -> @NeelNanda5 (ID 1542528075128348674)
+Original observation (UTC): 2026-12-19T10:12:09.313Z
+Verified at (UTC): 2026-12-19T10:42:15.415Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T10:12:18.970Z
+Profile response SHA-256: facc2d85408797a8020b77a3200cf897a86c2665656c59455af3409939ad1ad8
+Latest visible post (UTC): 2026-12-19T05:36:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1153
+GET https://api.twitter.com/2/users/33836629/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T10:42:14.853Z to 2026-12-19T10:42:15.184Z, HTTP 200, SHA-256 6e54cf075f8d8ea273a360c46b92bc1f42767d3543a7c00c45e6f2edd0a28815
+Page 2: 2026-12-19T10:42:15.188Z to 2026-12-19T10:42:15.415Z, HTTP 200, SHA-256 ae1894b433bdc0d96dd2763c03e337d3cad9200a56a4eac24706065925e34458
+Private snapshot SHA-256 (uncompressed): e9d3917178bf997172f2eb78ff83537ac7234a3682b15b2d402278ebd62c7c88
