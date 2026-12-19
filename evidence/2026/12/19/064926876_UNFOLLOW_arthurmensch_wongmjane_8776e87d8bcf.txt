@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 064926876_UNFOLLOW_arthurmensch_wongmjane_8776e87d8bcf
+Change: UNFOLLOW (inferred from account IDs)
+Source: @arthurmensch (ID 51091819) https://x.com/arthurmensch
+Target: @wongmjane (ID 337119125) https://x.com/wongmjane
+X account fields (JSON extract): {"id":"337119125","name":"Jane Manchun Wong","username":"wongmjane"}
+Observed at (UTC): 2026-12-19T06:49:26.876Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 851
+GET https://api.twitter.com/2/users/51091819/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T20:34:08.325Z to 2026-12-18T20:34:08.827Z, HTTP 200, SHA-256 c4d9ee9df90d0c71ac3307cab36bccaf4601b026bf96135b35f9840dfef98572
+Private snapshot SHA-256 (uncompressed): 3a531e592e48e519bc51f1e61856807e444a19bfa09a8deed27de5bd096d4239
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 850
+GET https://api.twitter.com/2/users/51091819/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T06:49:26.481Z to 2026-12-19T06:49:26.876Z, HTTP 200, SHA-256 108a198cfa5aaef20fa24e6a8657befe224ad2af00692b491dc4ed5d15fdf0c6
+Private snapshot SHA-256 (uncompressed): 590ce1fecb468ac4baf5ce3978ddff1fe55174ab0af32cc29a765b9830e1d048
