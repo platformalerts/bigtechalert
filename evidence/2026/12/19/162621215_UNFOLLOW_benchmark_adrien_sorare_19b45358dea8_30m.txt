@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 162621215_UNFOLLOW_benchmark_adrien_sorare_19b45358dea8.txt
+Original SHA-256: 053f566cefe232a2931154ffb8873504068cb43ddd4a800a363ef6eb987bc170
+Change: UNFOLLOW @benchmark (ID 43976252) -> @adrien_sorare (ID 38836398)
+Original observation (UTC): 2026-12-19T16:26:21.215Z
+Verified at (UTC): 2026-12-19T16:56:28.155Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-19T16:26:27.155Z
+Profile response SHA-256: c75cf812136cedddcb7b8f4343ecf2b48064fbe7a70265ce4a568a08449339bd
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 513
+GET https://api.twitter.com/2/users/43976252/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T16:56:27.859Z to 2026-12-19T16:56:28.155Z, HTTP 200, SHA-256 7b6295b0efc956545b0e8a25cdbf44b619e6b82cfa26e5263b240fe3021d937d
+Private snapshot SHA-256 (uncompressed): 12db3e60b80554561ad2f8ebf5cc4599a35f5248baab0fd204d9011f6370dd9a
