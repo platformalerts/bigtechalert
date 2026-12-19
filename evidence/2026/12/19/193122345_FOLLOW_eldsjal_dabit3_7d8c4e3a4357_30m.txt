@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 193122345_FOLLOW_eldsjal_dabit3_7d8c4e3a4357.txt
+Original SHA-256: 9b95402368b044491872505e577d92b4bafc22195e600a4f9520385e55b378ec
+Change: FOLLOW @eldsjal (ID 11094232) -> @dabit3 (ID 17189394)
+Original observation (UTC): 2026-12-19T19:31:22.345Z
+Verified at (UTC): 2026-12-19T20:01:24.198Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T19:31:32.798Z
+Profile response SHA-256: aa322b1371f10f95bf0813fefcb40b837096c7acc0a3ca680866cb0d9891e047
+Latest visible post (UTC): 2026-12-19T17:19:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 953
+GET https://api.twitter.com/2/users/11094232/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T20:01:23.847Z to 2026-12-19T20:01:24.198Z, HTTP 200, SHA-256 c9902bdc7838cef2b7c1e7d669e8983e40570750ec029a3377b8269853603370
+Private snapshot SHA-256 (uncompressed): 996476bf3ddc3a98918b7f43ccdb36387c1d4a63e43003f82f59ad93706a8e89
