@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 081109716_FOLLOW_initialized_DavidReyesOS_944c87ba0f33.txt
+Original SHA-256: 2b4458afb55159853f126448ebaa0c4517fc25082f4bb76c5aaf936ba3fbf088
+Change: FOLLOW @initialized (ID 738803172991373312) -> @DavidReyesOS (ID 1486101880006590469)
+Original observation (UTC): 2026-12-19T08:11:09.716Z
+Verified at (UTC): 2026-12-19T08:41:20.486Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T08:11:13.066Z
+Profile response SHA-256: 5a301196f8b75356c510da5c3f52ce0d00364a375443e17a213765c2a36b6d94
+Latest visible post (UTC): 2026-10-26T04:51:32Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1211
+GET https://api.twitter.com/2/users/738803172991373312/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T08:41:19.882Z to 2026-12-19T08:41:20.225Z, HTTP 200, SHA-256 d40158c83db8230c69babc067d065dc75153f30dcbcadcd51fc0a4c8986ea935
+Page 2: 2026-12-19T08:41:20.227Z to 2026-12-19T08:41:20.486Z, HTTP 200, SHA-256 25221e76d04019751ffd68808d0be509d7c7100657a526a3e23a0c830512d7a0
+Private snapshot SHA-256 (uncompressed): 00b2dd9b19b522fedc3bc090ebc6785b3b94184dafd61763c49a473a1046153a
