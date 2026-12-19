@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 062611449_FOLLOW_garrytan_josusanmartin_b247fc2ec81b.txt
+Original SHA-256: 49228998deab319431557785497c2d25925050ffb6f0fcc3fdb6ea4a5e47e7f9
+Change: FOLLOW @garrytan (ID 11768582) -> @josusanmartin (ID 14076760)
+Original observation (UTC): 2026-12-19T06:26:11.449Z
+Verified at (UTC): 2026-12-19T06:56:17.620Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T06:26:21.836Z
+Profile response SHA-256: 1897cf6a339a6e260976599bf050b8e41b646379d22a333b4e3b144733df1871
+Latest visible post (UTC): 2026-12-19T03:53:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5728
+GET https://api.twitter.com/2/users/11768582/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-19T06:56:15.194Z to 2026-12-19T06:56:15.663Z, HTTP 200, SHA-256 1995475018e076abb5353a36e0f8382ca938a15f80ad9a2d3f5ce3cff9af04c8
+Page 2: 2026-12-19T06:56:15.671Z to 2026-12-19T06:56:16.087Z, HTTP 200, SHA-256 b2ecab537dc8c62936e5a4f1ee2f850efa7e84ae448de1e3b784cdef8635fbdb
+Page 3: 2026-12-19T06:56:16.091Z to 2026-12-19T06:56:16.529Z, HTTP 200, SHA-256 e6b0016cf6e016909b2f2ad74f25c1e840e423dfd586f728eecc132a9bf50b27
+Page 4: 2026-12-19T06:56:16.533Z to 2026-12-19T06:56:16.897Z, HTTP 200, SHA-256 f9051cb8f0f569902a0a748ba1662818ad15a551ef235c876d7414eac8d77fa7
+Page 5: 2026-12-19T06:56:16.903Z to 2026-12-19T06:56:17.261Z, HTTP 200, SHA-256 325f074690fce96cf47e3154e2f763052213f14418bb28ec4c312dfb2d2a61f9
+Page 6: 2026-12-19T06:56:17.268Z to 2026-12-19T06:56:17.620Z, HTTP 200, SHA-256 800a19678b847000c19c5038cd2c9d2b9b99369f4b9756932a7b8422e3ec4b57
+Private snapshot SHA-256 (uncompressed): e0afd60c4042ad5bffb86479b4757b0f7f7fbe2efb73e85cbe931c452f1ed035
