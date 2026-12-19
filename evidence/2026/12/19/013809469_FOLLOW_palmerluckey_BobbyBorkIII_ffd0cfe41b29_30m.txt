@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 013809469_FOLLOW_palmerluckey_BobbyBorkIII_ffd0cfe41b29.txt
+Original SHA-256: 6afba21325112dd80ca95f4f8a91ea86353723acf02a5706179a223a84fe4dbe
+Change: FOLLOW @palmerluckey (ID 294306372) -> @BobbyBorkIII (ID 805094288)
+Original observation (UTC): 2026-12-19T01:38:09.469Z
+Verified at (UTC): 2026-12-19T02:08:21.027Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T01:38:13.037Z
+Profile response SHA-256: 8b9101fed18045e20cd67c9de7197c88324faa4bc7338fdf308de44d7d08dcca
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2334
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T02:08:19.732Z to 2026-12-19T02:08:20.261Z, HTTP 200, SHA-256 1cc1316f548a1fa05d11ba8a436447e2f94e0f045ac9fb64c2ce045f647f9058
+Page 2: 2026-12-19T02:08:20.264Z to 2026-12-19T02:08:20.740Z, HTTP 200, SHA-256 4035c1e89a21d1e56dd4768d77180d11ab4ee47d9713082c42eca762420c6727
+Page 3: 2026-12-19T02:08:20.748Z to 2026-12-19T02:08:21.027Z, HTTP 200, SHA-256 601a2293e07404918e91c0b03733bade8a5478f095b1a0d606da342cba84d4b5
+Private snapshot SHA-256 (uncompressed): 0c501dc8a6376e9bcb58ad9db7441be72b5f8374e50d98b4cf8cadd7f3586803
