@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064015563_FOLLOW_grayscale_ethlabs_org_c230f8ead778.txt
+Original SHA-256: f06d350494a5a9d1ae6a94fde2d8f15d0dd6c0c26c27a09e0636eabf519abd22
+Change: FOLLOW @grayscale (ID 2800345565) -> @ethlabs_org (ID 2067697425721028609)
+Original observation (UTC): 2026-12-19T06:40:15.563Z
+Verified at (UTC): 2026-12-19T07:10:20.206Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T06:40:23.778Z
+Profile response SHA-256: f45aa29ed18ebe7631951b14c7765efc9aa69c0ebc06e9e5f6652e54b05f375b
+Latest visible post (UTC): 2026-12-19T00:28:16Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 528
+GET https://api.twitter.com/2/users/2800345565/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T07:10:19.848Z to 2026-12-19T07:10:20.206Z, HTTP 200, SHA-256 e1b7b9e80190347e91ba9870a44f30d17b4d5bf57f97880122e5c0fc50c8d236
+Private snapshot SHA-256 (uncompressed): fb1e2712103f125596417a1b82f519ac635ba211ca9dc3c2c044924be5037f31
