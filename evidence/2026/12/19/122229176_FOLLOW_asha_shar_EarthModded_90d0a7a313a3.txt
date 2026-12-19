@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 122229176_FOLLOW_asha_shar_EarthModded_90d0a7a313a3
+Change: FOLLOW (inferred from account IDs)
+Source: @asha_shar (ID 1352836620202860544) https://x.com/asha_shar
+Target: @EarthModded (ID 2132181809785892864) https://x.com/EarthModded
+X account fields (JSON extract): {"id":"2132181809785892864","name":"Earth (modded)","username":"EarthModded"}
+Observed at (UTC): 2026-12-19T12:22:29.176Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 118
+GET https://api.twitter.com/2/users/1352836620202860544/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T18:39:18.493Z to 2026-12-17T18:39:18.747Z, HTTP 200, SHA-256 92db3929d59bdc8660210d9b7abb9a6ea4cc9766aeaadee20027f9a599d5a65b
+Private snapshot SHA-256 (uncompressed): 39edd9451e5fe9b418a4a42024ded1df5cf00a6eae44b1822b5270387866464c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 119
+GET https://api.twitter.com/2/users/1352836620202860544/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T12:22:28.928Z to 2026-12-19T12:22:29.176Z, HTTP 200, SHA-256 856f9c2c6bcf4f51caf92c199fc53a76a6c1631460008c20b5f92b793d4e8256
+Private snapshot SHA-256 (uncompressed): 1ee4711a0de8dd50b4f0aa28e96e1e7dcee95a8077bcadb82edc952da2b2d490
