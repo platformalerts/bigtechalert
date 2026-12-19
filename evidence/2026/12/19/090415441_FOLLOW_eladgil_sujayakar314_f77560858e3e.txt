@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 090415441_FOLLOW_eladgil_sujayakar314_f77560858e3e
+Change: FOLLOW (inferred from account IDs)
+Source: @eladgil (ID 6535212) https://x.com/eladgil
+Target: @sujayakar314 (ID 16641887) https://x.com/sujayakar314
+X account fields (JSON extract): {"id":"16641887","name":"Sujay Jayakar","username":"sujayakar314"}
+Observed at (UTC): 2026-12-19T09:04:15.441Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1872
+GET https://api.twitter.com/2/users/6535212/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T16:40:07.265Z to 2026-12-18T16:40:07.888Z, HTTP 200, SHA-256 7d563103e12dc5cb472081934c7c97cd524acb9eceb7f443fda5e94de408359b
+Page 2: 2026-12-18T16:40:07.895Z to 2026-12-18T16:40:08.393Z, HTTP 200, SHA-256 fcea66cd4a2321ae477585226c52131646541d3506f68fec10d8a9513cab8a64
+Private snapshot SHA-256 (uncompressed): 8d5da46974f2978294583f6edb7ea27944d63fb1e4b9c5a7bfeef74d739ddcfe
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1873
+GET https://api.twitter.com/2/users/6535212/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T09:04:14.557Z to 2026-12-19T09:04:15.120Z, HTTP 200, SHA-256 972cc5ec806aaaa2db67891b60fdc92502411ceeaec5bf20e69442ab1f8aa289
+Page 2: 2026-12-19T09:04:15.122Z to 2026-12-19T09:04:15.441Z, HTTP 200, SHA-256 c94dc1424f54e3ee64f33a00514c96ca1fa345ee5f1385b84e3aae3dea66bd2a
+Private snapshot SHA-256 (uncompressed): c74f1f21a982cca334efdcfef9ac2369286a85b9294b2b7fd91a7901ae767fef
