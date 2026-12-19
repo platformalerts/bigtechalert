@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 080118055_FOLLOW_stevechen_anduriltech_f28eb553b200.txt
+Original SHA-256: 2886fc97902d8ccf248e412ae10b326a8845629686fdc12471009de144d4a12f
+Change: FOLLOW @stevechen (ID 4458791) -> @anduriltech (ID 876836424036659200)
+Original observation (UTC): 2026-12-19T08:01:18.055Z
+Verified at (UTC): 2026-12-19T08:31:25.550Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T08:01:21.325Z
+Profile response SHA-256: c32389f4141c2736c665527a7f142902e428e6d1d461d4ea3dbd4c22f5437e0b
+Latest visible post (UTC): 2026-12-16T18:51:08Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1590
+GET https://api.twitter.com/2/users/4458791/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T08:31:24.858Z to 2026-12-19T08:31:25.220Z, HTTP 200, SHA-256 3e557fe484c8d859685c19ca580618ee7c63b25480e4de012ea587d5c967f994
+Page 2: 2026-12-19T08:31:25.223Z to 2026-12-19T08:31:25.550Z, HTTP 200, SHA-256 83a02b9d675fc3796f6c30f02c9d0968d9438065e1c9c0d28a706baf14548b7c
+Private snapshot SHA-256 (uncompressed): bc0670091b0b80a87442e194184de5b10f995a815981f656e548ab53a5bec9d1
