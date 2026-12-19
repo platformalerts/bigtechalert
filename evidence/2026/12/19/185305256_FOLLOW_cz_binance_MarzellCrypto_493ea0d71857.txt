@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 185305256_FOLLOW_cz_binance_MarzellCrypto_493ea0d71857
+Change: FOLLOW (inferred from account IDs)
+Source: @cz_binance (ID 902926941413453824) https://x.com/cz_binance
+Target: @MarzellCrypto (ID 1251249987230609409) https://x.com/MarzellCrypto
+X account fields (JSON extract): {"id":"1251249987230609409","name":"Alex Marzell","username":"MarzellCrypto"}
+Observed at (UTC): 2026-12-19T18:53:05.256Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1280
+GET https://api.twitter.com/2/users/902926941413453824/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T09:27:31.093Z to 2026-12-19T09:27:31.498Z, HTTP 200, SHA-256 45c28d89e127db75356520de8d8dd7ca0efd487e169d330cafc7193d0476b5da
+Page 2: 2026-12-19T09:27:31.503Z to 2026-12-19T09:27:31.792Z, HTTP 200, SHA-256 f1e98544899fbf9f1c19f12ea110cbb56d6c3b96cf0b3073282702ef1bd59218
+Private snapshot SHA-256 (uncompressed): 4c8411adc43f5c2089754eba28d5ab5d2890577f074b2f6ab6c94e0a73b30669
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1282
+GET https://api.twitter.com/2/users/902926941413453824/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T18:53:04.491Z to 2026-12-19T18:53:04.888Z, HTTP 200, SHA-256 ab861d892424caa3169bb30e3c80bc2a4cf3d5babfc7c426609f6e36deb5d657
+Page 2: 2026-12-19T18:53:04.894Z to 2026-12-19T18:53:05.256Z, HTTP 200, SHA-256 a6348cf02e3024fdb7936a42db851f7b6186b3f92d4814f810af781efda81f97
+Private snapshot SHA-256 (uncompressed): d4473cd7af41539c24451063a45edc838208f317cbebbce3df675c22d45b7f08
