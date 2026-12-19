@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 203905976_UNFOLLOW_pgelsinger_Benioff_a3d3c2678cd3
+Change: UNFOLLOW (inferred from account IDs)
+Source: @pgelsinger (ID 3339261074) https://x.com/pgelsinger
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-19T20:39:05.976Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 159
+GET https://api.twitter.com/2/users/3339261074/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T10:37:41.024Z to 2026-12-19T10:37:41.334Z, HTTP 200, SHA-256 00a71ea3215d83a293924141672776dabf9002cfd5fb7742cc58c9305a321a1f
+Private snapshot SHA-256 (uncompressed): a00a5c83315609c953c40a2020a42b5136f77d4928ce3bb29c95b6b6b5f44d2d
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 158
+GET https://api.twitter.com/2/users/3339261074/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T20:39:05.739Z to 2026-12-19T20:39:05.976Z, HTTP 200, SHA-256 be373a84334f1cc7d0004209488c2e17619f0e2cd176e9f6873794594240c72c
+Private snapshot SHA-256 (uncompressed): de52bae1bdad233121339760e6d107b1a8183fcf98128147dc8473b6927f6e7e
