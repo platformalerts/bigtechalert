@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 201528297_FOLLOW_pter_me_irl_e1780166de85.txt
+Original SHA-256: 20a483e6f750832e00d351b22ab47ea83c6d6df90dd597b65cee33d5e890ca12
+Change: FOLLOW @pter (ID 14472428) -> @me_irl (ID 16142493)
+Original observation (UTC): 2026-12-19T20:15:28.297Z
+Verified at (UTC): 2026-12-19T20:45:32.113Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T20:15:32.314Z
+Profile response SHA-256: 57cb9595c9bafc5bfa37df00ad563dae7e2b58c016745a23c6632e80d9fa91fb
+Latest visible post (UTC): 2026-12-19T19:13:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 830
+GET https://api.twitter.com/2/users/14472428/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T20:45:31.799Z to 2026-12-19T20:45:32.113Z, HTTP 200, SHA-256 ccb087013e66d8c003803663f6201df7eb0034743269fd9f24a9aec3030f5224
+Private snapshot SHA-256 (uncompressed): ed640cd4349f895ef752899a69ae2c3a906bc124bee12149fbfeb51acfc6e727
