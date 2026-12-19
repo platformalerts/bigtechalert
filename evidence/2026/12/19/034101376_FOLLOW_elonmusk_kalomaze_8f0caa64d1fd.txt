@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 034101376_FOLLOW_elonmusk_kalomaze_8f0caa64d1fd
+Change: FOLLOW (inferred from account IDs)
+Source: @elonmusk (ID 44196397) https://x.com/elonmusk
+Target: @kalomaze (ID 1319397157913436163) https://x.com/kalomaze
+X account fields (JSON extract): {"id":"1319397157913436163","name":"kalomaze","username":"kalomaze"}
+Observed at (UTC): 2026-12-19T03:41:01.376Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1430
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T03:37:20.464Z to 2026-12-19T03:37:20.904Z, HTTP 200, SHA-256 82cb571de9a057157bde3df1e17074d125b704c86b7eecf9b7cd52bb739ac69e
+Page 2: 2026-12-19T03:37:20.909Z to 2026-12-19T03:37:21.180Z, HTTP 200, SHA-256 98f322c13898f86e4d0346f2c2a772bead3a497e231a592052c288ff70f21f1c
+Private snapshot SHA-256 (uncompressed): b54c65184116ca315fb03858eb1c9ddef6f5214955ffb1283b6fb6feccc44818
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1431
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T03:41:00.672Z to 2026-12-19T03:41:01.023Z, HTTP 200, SHA-256 792c99cfbeac02c8c2fe545c00cdd5053386f7aa74896455f9f6d78e27243de3
+Page 2: 2026-12-19T03:41:01.031Z to 2026-12-19T03:41:01.376Z, HTTP 200, SHA-256 d45963bce2e3a04e4d3789759079e59de3d2e9faa6c5dce6062d39ad26bce2bc
+Private snapshot SHA-256 (uncompressed): 75a413243ed5a31888266f3261ce4d98929b207912860d547e523bde74e4de72
