@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 034101376_FOLLOW_elonmusk_kalomaze_8f0caa64d1fd.txt
+Original SHA-256: 54e4484209621860ba0a511264697e8d5daa3803c6762f86950b31635248ab14
+Change: FOLLOW @elonmusk (ID 44196397) -> @kalomaze (ID 1319397157913436163)
+Original observation (UTC): 2026-12-19T03:41:01.376Z
+Verified at (UTC): 2026-12-19T04:11:08.569Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T03:41:14.142Z
+Profile response SHA-256: 89c8cde7268d1ff841667d704d0ab0c1c2019bc770bbacf01d30c9fbec938b9a
+Latest visible post (UTC): 2026-12-18T07:00:22Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1431
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T04:11:07.855Z to 2026-12-19T04:11:08.258Z, HTTP 200, SHA-256 792c99cfbeac02c8c2fe545c00cdd5053386f7aa74896455f9f6d78e27243de3
+Page 2: 2026-12-19T04:11:08.261Z to 2026-12-19T04:11:08.569Z, HTTP 200, SHA-256 d45963bce2e3a04e4d3789759079e59de3d2e9faa6c5dce6062d39ad26bce2bc
+Private snapshot SHA-256 (uncompressed): 1fb1e59c1097cbabb3eb0c71b0e4932f3ef23fb5dad33722bcbcaf0d5e0c1e50
