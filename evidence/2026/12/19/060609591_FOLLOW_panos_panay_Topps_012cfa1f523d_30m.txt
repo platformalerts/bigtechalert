@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 060609591_FOLLOW_panos_panay_Topps_012cfa1f523d.txt
+Original SHA-256: c87c90a0960b9490ccfc4a85460eace06828f050b9c2f3362441d083b607be37
+Change: FOLLOW @panos_panay (ID 20416077) -> @Topps (ID 57645939)
+Original observation (UTC): 2026-12-19T06:06:09.591Z
+Verified at (UTC): 2026-12-19T06:36:17.147Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T06:06:11.168Z
+Profile response SHA-256: 5d1b1d8a256c29247a5ce4fb556f80093a54b775952c808c96b0d099033dd58b
+Latest visible post (UTC): 2026-12-18T23:19:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 524
+GET https://api.twitter.com/2/users/20416077/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T06:36:16.854Z to 2026-12-19T06:36:17.147Z, HTTP 200, SHA-256 3a796c23e9fc59a0db2ccfdca46cfa6f74c6660b8484d481fb851530217c69e1
+Private snapshot SHA-256 (uncompressed): 8819f44f677b1b4d7fa48e2fad11fb4adf4bac95876218ada5ffb059245cc64f
