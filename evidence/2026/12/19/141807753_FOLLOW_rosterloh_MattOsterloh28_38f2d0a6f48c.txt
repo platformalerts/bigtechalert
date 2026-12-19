@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 141807753_FOLLOW_rosterloh_MattOsterloh28_38f2d0a6f48c
+Change: FOLLOW (inferred from account IDs)
+Source: @rosterloh (ID 7667442) https://x.com/rosterloh
+Target: @MattOsterloh28 (ID 2128375785132314624) https://x.com/MattOsterloh28
+X account fields (JSON extract): {"id":"2128375785132314624","name":"Matthew Osterloh","username":"MattOsterloh28"}
+Observed at (UTC): 2026-12-19T14:18:07.753Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 328
+GET https://api.twitter.com/2/users/7667442/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T23:23:10.617Z to 2026-12-18T23:23:10.928Z, HTTP 200, SHA-256 0f410eac69fa5c5a4c0465e8bee15c3ac914b2976ada9ca2c1a8ef2329f70f94
+Private snapshot SHA-256 (uncompressed): b060ff9faeef099d8ab3b045d885850952769e3d25cb8260c5cf3995c0b4815c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 329
+GET https://api.twitter.com/2/users/7667442/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T14:18:07.475Z to 2026-12-19T14:18:07.753Z, HTTP 200, SHA-256 d1636eb97096ea493b3b329a1f9c77be09b25a16b701df8ebf2a461bc925780c
+Private snapshot SHA-256 (uncompressed): 59cfff9c3eba7371275e79c44af300d22c39966a1066543196d53d113c2d2ff7
