@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 061419569_FOLLOW_stephengillett_TwitchUKI_a0e0b848aa57.txt
+Original SHA-256: 5bff662febeaec50b070b42f45c1a9791d2cb0e6022c8147c99437ea60f75397
+Change: FOLLOW @stephengillett (ID 16847211) -> @TwitchUKI (ID 1268575366219735042)
+Original observation (UTC): 2026-12-19T06:14:19.569Z
+Verified at (UTC): 2026-12-19T06:44:29.447Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T06:14:23.753Z
+Profile response SHA-256: ea11ca0d89dafbd043dac22dad1763716dce5f9d1f88adc379c4115acd43eea2
+Latest visible post (UTC): 2026-12-18T17:42:04Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 958
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T06:44:28.834Z to 2026-12-19T06:44:29.447Z, HTTP 200, SHA-256 52948efe9fe44a4f4b798d37633f2344e20378e38d8b22b83222330787a85198
+Private snapshot SHA-256 (uncompressed): 4aa81e1ea14bf460f9d3d0cc388fada3030e8f961dfe1e6efebf3ec8ad85a682
