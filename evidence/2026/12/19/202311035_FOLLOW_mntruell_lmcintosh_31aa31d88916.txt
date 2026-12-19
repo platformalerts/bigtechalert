@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 202311035_FOLLOW_mntruell_lmcintosh_31aa31d88916
+Change: FOLLOW (inferred from account IDs)
+Source: @mntruell (ID 2755860644) https://x.com/mntruell
+Target: @lmcintosh (ID 16431179) https://x.com/lmcintosh
+X account fields (JSON extract): {"id":"16431179","name":"Lane McIntosh","username":"lmcintosh"}
+Observed at (UTC): 2026-12-19T20:23:11.035Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 968
+GET https://api.twitter.com/2/users/2755860644/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T10:30:23.829Z to 2026-12-19T10:30:24.151Z, HTTP 200, SHA-256 48ee73343adcda7bed0a5bad2a0951f35db4d2e20c09c72c70aca2fd3f4f5db0
+Private snapshot SHA-256 (uncompressed): 4dda106eb58df00a8df60de546a096aeb8bdf557fca97934497e38592ac013e9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 969
+GET https://api.twitter.com/2/users/2755860644/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T20:23:10.661Z to 2026-12-19T20:23:11.035Z, HTTP 200, SHA-256 f41685c1b383a415bcc89ad6fc93ec3b3635203be1df5e2660e0d851b09bb74a
+Private snapshot SHA-256 (uncompressed): 6389d1d7a044179f86ccc110eb00d36fef7cda479e2260f179af5bc20fb7c8c3
