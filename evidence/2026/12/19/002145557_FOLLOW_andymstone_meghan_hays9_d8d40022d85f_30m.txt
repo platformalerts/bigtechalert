@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 002145557_FOLLOW_andymstone_meghan_hays9_d8d40022d85f.txt
+Original SHA-256: 75906ffb415881ad9cdce4cb7f0fd9020f7e1a012dd74b7c3563073dd98f29bf
+Change: FOLLOW @andymstone (ID 40319114) -> @meghan_hays9 (ID 19770938)
+Original observation (UTC): 2026-12-19T00:21:45.557Z
+Verified at (UTC): 2026-12-19T00:51:47.024Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T00:21:55.918Z
+Profile response SHA-256: b0a832f1b03c827f8af792636e7c48a5fea8d2dd7aac7d0076a6f501b72a9755
+Latest visible post (UTC): 2026-12-18T13:44:22Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1807
+GET https://api.twitter.com/2/users/40319114/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T00:51:46.193Z to 2026-12-19T00:51:46.592Z, HTTP 200, SHA-256 70632d9e1076af511559f122e8d643c09660aaf44491a90f66c66c6c1ecded56
+Page 2: 2026-12-19T00:51:46.594Z to 2026-12-19T00:51:47.024Z, HTTP 200, SHA-256 ce24dddf77225f0471531b642508db33adf411954473012e51fc1fb7c75abc4e
+Private snapshot SHA-256 (uncompressed): 3dc6d4641af389845b976371ce9257a9342e7a69670a5a5de49d3d836b5190e9
