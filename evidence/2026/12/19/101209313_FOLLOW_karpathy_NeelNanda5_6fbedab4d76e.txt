@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 101209313_FOLLOW_karpathy_NeelNanda5_6fbedab4d76e
+Change: FOLLOW (inferred from account IDs)
+Source: @karpathy (ID 33836629) https://x.com/karpathy
+Target: @NeelNanda5 (ID 1542528075128348674) https://x.com/NeelNanda5
+X account fields (JSON extract): {"id":"1542528075128348674","name":"Neel Nanda","username":"NeelNanda5"}
+Observed at (UTC): 2026-12-19T10:12:09.313Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1153
+GET https://api.twitter.com/2/users/33836629/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T20:13:15.680Z to 2026-12-18T20:13:16.057Z, HTTP 200, SHA-256 43a07e910603bb2b19ac4f50dd222af084bfb9ae19a8c18657bc52e5cd3c9a4a
+Page 2: 2026-12-18T20:13:16.062Z to 2026-12-18T20:13:16.319Z, HTTP 200, SHA-256 ae1894b433bdc0d96dd2763c03e337d3cad9200a56a4eac24706065925e34458
+Private snapshot SHA-256 (uncompressed): 757db4d40d0f3d681244970c3a8141c2cb37bd9f559a248934bae6c6ba4c9900
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1153
+GET https://api.twitter.com/2/users/33836629/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T10:12:08.718Z to 2026-12-19T10:12:09.062Z, HTTP 200, SHA-256 6e54cf075f8d8ea273a360c46b92bc1f42767d3543a7c00c45e6f2edd0a28815
+Page 2: 2026-12-19T10:12:09.070Z to 2026-12-19T10:12:09.313Z, HTTP 200, SHA-256 ae1894b433bdc0d96dd2763c03e337d3cad9200a56a4eac24706065925e34458
+Private snapshot SHA-256 (uncompressed): 87d5f2baf85de66a0544550ac64a482a6b5a5307d3b63cc4021d0aea677a90e8
