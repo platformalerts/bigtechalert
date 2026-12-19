@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 163310819_FOLLOW_mer__edith_CameronAbadi_1c4409cae980
+Change: FOLLOW (inferred from account IDs)
+Source: @mer__edith (ID 2492917412) https://x.com/mer__edith
+Target: @CameronAbadi (ID 238371968) https://x.com/CameronAbadi
+X account fields (JSON extract): {"id":"238371968","name":"Cameron Abadi","username":"CameronAbadi"}
+Observed at (UTC): 2026-12-19T16:33:10.819Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4322
+GET https://api.twitter.com/2/users/2492917412/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T05:49:06.886Z to 2026-12-19T05:49:07.397Z, HTTP 200, SHA-256 47038b88377d8ad758a579b36d57c33508df49c53e1ec5b1883284d99ca45abc
+Page 2: 2026-12-19T05:49:07.402Z to 2026-12-19T05:49:07.898Z, HTTP 200, SHA-256 78574c4d5ffe2a464346ad21b9ceafe35db1deb250f9729288d19c3fc180ac9a
+Page 3: 2026-12-19T05:49:07.901Z to 2026-12-19T05:49:08.223Z, HTTP 200, SHA-256 fb05b0528549dc1b0423796674c498eca63736fbaf61ccf9afdb4689f209b21c
+Page 4: 2026-12-19T05:49:08.226Z to 2026-12-19T05:49:08.631Z, HTTP 200, SHA-256 84cd50f5c67d6aff36d40b093312cb00a778b6627be1d18750267dfe6d4acffa
+Page 5: 2026-12-19T05:49:08.633Z to 2026-12-19T05:49:08.909Z, HTTP 200, SHA-256 1e5f7f0ef69697f3ca39582237c58379549bb4e4cafe958cd237eee577245fc6
+Private snapshot SHA-256 (uncompressed): f750bc8fe7a034e403a0839ab598976f313664f094ed61e78a7aa1e76a0ed0bf
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4323
+GET https://api.twitter.com/2/users/2492917412/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T16:33:08.899Z to 2026-12-19T16:33:09.311Z, HTTP 200, SHA-256 2209fb01594c6a2eb9bfb4c8a3a74ca8981b49dddb020ebfda2791a5d77b14ff
+Page 2: 2026-12-19T16:33:09.315Z to 2026-12-19T16:33:09.713Z, HTTP 200, SHA-256 8ed5fc194eb7c378c025274dc1bbb26c8842cbb6a9e31741af91d3a287d485f8
+Page 3: 2026-12-19T16:33:09.720Z to 2026-12-19T16:33:10.113Z, HTTP 200, SHA-256 da156445076cc326c8cb940277168b557c9073fc8d1affc11b569405d95b6771
+Page 4: 2026-12-19T16:33:10.117Z to 2026-12-19T16:33:10.527Z, HTTP 200, SHA-256 d5581b122c9292c2bf8e9c6aebfbe77e96209a7bb56b2afb17e5bb008313a730
+Page 5: 2026-12-19T16:33:10.532Z to 2026-12-19T16:33:10.819Z, HTTP 200, SHA-256 f32e5392a6f159db5f6508e20f40c1cee1c1c3a99c4736239d6bd454814ac4c3
+Private snapshot SHA-256 (uncompressed): 183f2f7a86fbc48a1def174ef168f8c3faa7929d9c0ccf85814dc005fe361905
