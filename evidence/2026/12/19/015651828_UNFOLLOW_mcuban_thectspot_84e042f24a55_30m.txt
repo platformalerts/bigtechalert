@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 015651828_UNFOLLOW_mcuban_thectspot_84e042f24a55.txt
+Original SHA-256: c1bafc16f8f4f14ba2da381ad0116b568af6d064c61a4fd56ccf7d7afe8e37ac
+Change: UNFOLLOW @mcuban (ID 16228398) -> @thectspot (ID 28605330)
+Original observation (UTC): 2026-12-19T01:56:51.828Z
+Verified at (UTC): 2026-12-19T02:27:02.697Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-19T01:56:54.024Z
+Profile response SHA-256: acf9fcea6c7a2e31b248375387a7a75132508962102e6d44f78d3acd138d4dc1
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1807
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T02:27:01.848Z to 2026-12-19T02:27:02.233Z, HTTP 200, SHA-256 c9166b29fc819e1d4935167094544ad616f5efd8ff4f701b3a15511d6a8a06a3
+Page 2: 2026-12-19T02:27:02.235Z to 2026-12-19T02:27:02.697Z, HTTP 200, SHA-256 0d0214bbf7062c9769f9a63c0ba901294b6f539a3e540784caccee6c7d3b967e
+Private snapshot SHA-256 (uncompressed): b98cdf8267b519ff52ef9e3f3333a0fd45361f37c3c47f9c57914421d2f056bd
