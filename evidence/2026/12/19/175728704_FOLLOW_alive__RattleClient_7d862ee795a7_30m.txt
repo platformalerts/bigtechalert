@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 175728704_FOLLOW_alive__RattleClient_7d862ee795a7.txt
+Original SHA-256: 87f0ccdbe237018e8c937600091f8a5a96aac17d627fdf997936888797fc304c
+Change: FOLLOW @alive_ (ID 14470738) -> @RattleClient (ID 2134035062622433280)
+Original observation (UTC): 2026-12-19T17:57:28.704Z
+Verified at (UTC): 2026-12-19T18:27:31.181Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T17:57:37.857Z
+Profile response SHA-256: 3db0aba5ec01f34d367bf0c85bea8b5fe0275e396e52cbc9de2035d4ab32adf2
+Latest visible post (UTC): 2026-12-19T17:24:19Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4540
+GET https://api.twitter.com/2/users/14470738/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T18:27:29.353Z to 2026-12-19T18:27:29.712Z, HTTP 200, SHA-256 988be92eddee42ed7ca2e27e07c3725b8994f83b6196aa0725b06e2416a84921
+Page 2: 2026-12-19T18:27:29.717Z to 2026-12-19T18:27:30.047Z, HTTP 200, SHA-256 35fc65c72e0541facfe6fc9a0ef4a49c83651d82bc86a441d08318cfa47c99b4
+Page 3: 2026-12-19T18:27:30.055Z to 2026-12-19T18:27:30.463Z, HTTP 200, SHA-256 f426766c1aa61b13db0ed712e4328c0200352d944bf256466b1ede4f2840dd68
+Page 4: 2026-12-19T18:27:30.472Z to 2026-12-19T18:27:30.827Z, HTTP 200, SHA-256 bb5ac677d749872da27842133386c43fa79429e969a19a00be69ffefb364e001
+Page 5: 2026-12-19T18:27:30.836Z to 2026-12-19T18:27:31.181Z, HTTP 200, SHA-256 68e18c0bc536de3f0c3e0165a26e34b5e2167265d261be21378f8fba5c7d0c68
+Private snapshot SHA-256 (uncompressed): be64e8c201535f7ba39f240838e752b148bd1e0d90697adc1a4d6c07218a90b1
