@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 142620676_FOLLOW_palmerluckey_HDRetrovision_a855241648f0
+Change: FOLLOW (inferred from account IDs)
+Source: @palmerluckey (ID 294306372) https://x.com/palmerluckey
+Target: @HDRetrovision (ID 2724600660) https://x.com/HDRetrovision
+X account fields (JSON extract): {"id":"2724600660","name":"hd retrovision","username":"HDRetrovision"}
+Observed at (UTC): 2026-12-19T14:26:20.676Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2334
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T01:38:08.416Z to 2026-12-19T01:38:08.787Z, HTTP 200, SHA-256 1cc1316f548a1fa05d11ba8a436447e2f94e0f045ac9fb64c2ce045f647f9058
+Page 2: 2026-12-19T01:38:08.792Z to 2026-12-19T01:38:09.172Z, HTTP 200, SHA-256 4035c1e89a21d1e56dd4768d77180d11ab4ee47d9713082c42eca762420c6727
+Page 3: 2026-12-19T01:38:09.180Z to 2026-12-19T01:38:09.469Z, HTTP 200, SHA-256 601a2293e07404918e91c0b03733bade8a5478f095b1a0d606da342cba84d4b5
+Private snapshot SHA-256 (uncompressed): 3e6c1371d8647ca159db2b5e67dd636a69ad11245cbdc758472d0bb3cd497f78
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2336
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T14:26:19.610Z to 2026-12-19T14:26:19.996Z, HTTP 200, SHA-256 d12348a09a25457ea8f8b799f6354a4d18d8257d155ee5fce5092bba999ed947
+Page 2: 2026-12-19T14:26:19.999Z to 2026-12-19T14:26:20.368Z, HTTP 200, SHA-256 20147693b4e89ce919e69b1b135a641137ba192affc0decdfb6d146e5cc9ca6c
+Page 3: 2026-12-19T14:26:20.374Z to 2026-12-19T14:26:20.676Z, HTTP 200, SHA-256 40c4a251f995c6173abf1dbd10b8d8096fb36fefe9f20e3aab40a7acd908f270
+Private snapshot SHA-256 (uncompressed): bc3218fdf42abd7d894ae0dc9d9f7388fc957c22b688676183d9bb220aef25dc
