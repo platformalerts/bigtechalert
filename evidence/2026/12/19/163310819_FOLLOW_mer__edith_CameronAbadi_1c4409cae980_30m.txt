@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 163310819_FOLLOW_mer__edith_CameronAbadi_1c4409cae980.txt
+Original SHA-256: 5f5af3be2cf669e70ea9509c2c837d764920a65b56a44e795849fd9c003ea484
+Change: FOLLOW @mer__edith (ID 2492917412) -> @CameronAbadi (ID 238371968)
+Original observation (UTC): 2026-12-19T16:33:10.819Z
+Verified at (UTC): 2026-12-19T17:03:22.704Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T16:33:18.990Z
+Profile response SHA-256: 7f9718f3fda5ae88a9d980ed08dd7ef00ec641149997a2d1fb47c47eed4caaf4
+Latest visible post (UTC): 2026-11-16T06:32:24Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4323
+GET https://api.twitter.com/2/users/2492917412/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T17:03:20.855Z to 2026-12-19T17:03:21.244Z, HTTP 200, SHA-256 2209fb01594c6a2eb9bfb4c8a3a74ca8981b49dddb020ebfda2791a5d77b14ff
+Page 2: 2026-12-19T17:03:21.247Z to 2026-12-19T17:03:21.636Z, HTTP 200, SHA-256 8ed5fc194eb7c378c025274dc1bbb26c8842cbb6a9e31741af91d3a287d485f8
+Page 3: 2026-12-19T17:03:21.642Z to 2026-12-19T17:03:21.986Z, HTTP 200, SHA-256 da156445076cc326c8cb940277168b557c9073fc8d1affc11b569405d95b6771
+Page 4: 2026-12-19T17:03:21.991Z to 2026-12-19T17:03:22.413Z, HTTP 200, SHA-256 d5581b122c9292c2bf8e9c6aebfbe77e96209a7bb56b2afb17e5bb008313a730
+Page 5: 2026-12-19T17:03:22.416Z to 2026-12-19T17:03:22.704Z, HTTP 200, SHA-256 f32e5392a6f159db5f6508e20f40c1cee1c1c3a99c4736239d6bd454814ac4c3
+Private snapshot SHA-256 (uncompressed): f521c1414109264f0e57e7d533ebcf2c3550157bd7e6688e55cf4099339fe369
