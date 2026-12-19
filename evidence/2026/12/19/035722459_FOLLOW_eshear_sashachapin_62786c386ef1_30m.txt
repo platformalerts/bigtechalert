@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 035722459_FOLLOW_eshear_sashachapin_62786c386ef1.txt
+Original SHA-256: bcbc15d826e5b599a3aedf0aa874519cc9963fdf776813bafd138a9726cbe231
+Change: FOLLOW @eshear (ID 905201) -> @sashachapin (ID 2568851817)
+Original observation (UTC): 2026-12-19T03:57:22.459Z
+Verified at (UTC): 2026-12-19T04:27:25.568Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-19T03:57:30.319Z
+Profile response SHA-256: d3fe592fd7481b025536af4c8a754031b4cb57e2a92428ea4ce4605ebad01778
+Latest visible post (UTC): 2024-12-01T19:30:59Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1280
+GET https://api.twitter.com/2/users/905201/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T04:27:24.849Z to 2026-12-19T04:27:25.303Z, HTTP 200, SHA-256 5e37067d5c145f1a6e275df90d727dd21d37dd0fd6817476baf6d3ab5ddef446
+Page 2: 2026-12-19T04:27:25.306Z to 2026-12-19T04:27:25.568Z, HTTP 200, SHA-256 bff91b20486f9f4d74ddb9fd2e732f34c979ca42bb11580214e08d860a2363e2
+Private snapshot SHA-256 (uncompressed): fb5e25a89ff1c70d02c22ffc0096f3ae93e3646d9043518dbe9266787d95b06d
