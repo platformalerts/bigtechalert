@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064926876_UNFOLLOW_arthurmensch_wongmjane_8776e87d8bcf.txt
+Original SHA-256: 5508d2182f855b335782ff015621d449f4b89aa47331906a5bf0987183b3d6ca
+Change: UNFOLLOW @arthurmensch (ID 51091819) -> @wongmjane (ID 337119125)
+Original observation (UTC): 2026-12-19T06:49:26.876Z
+Verified at (UTC): 2026-12-19T07:19:29.207Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T06:49:32.446Z
+Profile response SHA-256: 6322c41ef1b5d4437ca119fd79d2abdebc6fc89e671e558d4a43b3f5113bc2ac
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 850
+GET https://api.twitter.com/2/users/51091819/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T07:19:28.861Z to 2026-12-19T07:19:29.207Z, HTTP 200, SHA-256 108a198cfa5aaef20fa24e6a8657befe224ad2af00692b491dc4ed5d15fdf0c6
+Private snapshot SHA-256 (uncompressed): bf5ae7f5239fc5fcc6a53ff7abb5e100d8183055dc798c4923cb1ce66308eb93
