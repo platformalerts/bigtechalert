@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 153624578_FOLLOW_dwarkesh_sp_AdeleDeweyLopez_33cc2b6971e5
+Change: FOLLOW (inferred from account IDs)
+Source: @dwarkesh_sp (ID 1209960539390201864) https://x.com/dwarkesh_sp
+Target: @AdeleDeweyLopez (ID 3136991384) https://x.com/AdeleDeweyLopez
+X account fields (JSON extract): {"id":"3136991384","name":"Adele Dewey-Lopez","username":"AdeleDeweyLopez"}
+Observed at (UTC): 2026-12-19T15:36:24.578Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1126
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T17:48:27.150Z to 2026-12-18T17:48:27.584Z, HTTP 200, SHA-256 d474987f42af2f06e4f41c007234865b6f1e693fefa089dd963c21c435214266
+Page 2: 2026-12-18T17:48:27.589Z to 2026-12-18T17:48:27.857Z, HTTP 200, SHA-256 d331eb9102a1c5c1b7b5714a609a8255275affbbaa7cc50c9796c61f7441567b
+Private snapshot SHA-256 (uncompressed): 7c28d574303ef9d1496f9acf518f616d0b27e8f1fd8943ab96f4f09b1e715743
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1129
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T15:36:23.881Z to 2026-12-19T15:36:24.317Z, HTTP 200, SHA-256 208d1cc136b0025bb3045dbd42d4884ee6584ebd95d5d32a758f318f051cbde6
+Page 2: 2026-12-19T15:36:24.319Z to 2026-12-19T15:36:24.578Z, HTTP 200, SHA-256 50c8ac2d2a9765102c4d4cde6d68c31533e9a2fa74bce8fab22e50d29c5c1cae
+Private snapshot SHA-256 (uncompressed): b0acc3e4ac23e9b217e3b93e2c1c80450d88ca9632636340a239c8f6ee9b741c
