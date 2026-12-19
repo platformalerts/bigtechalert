@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 093116362_FOLLOW_vitalikbuterin_SpaceSRM_0355ff78205d
+Change: FOLLOW (inferred from account IDs)
+Source: @vitalikbuterin (ID 295218901) https://x.com/vitalikbuterin
+Target: @SpaceSRM (ID 1631055913187676160) https://x.com/SpaceSRM
+X account fields (JSON extract): {"id":"1631055913187676160","name":"Planetary Sunshade Institute","username":"SpaceSRM"}
+Observed at (UTC): 2026-12-19T09:31:16.362Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 554
+GET https://api.twitter.com/2/users/295218901/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T16:52:16.590Z to 2026-12-18T16:52:16.936Z, HTTP 200, SHA-256 f5837e53ec4fd2ad232bddca4b7b69566990186c8fd4d0610be4fe0a68338566
+Private snapshot SHA-256 (uncompressed): 492516fc9c4645c250ce46fc7ae37e9374947f254a6347051b89c36d9f7a8b3f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 555
+GET https://api.twitter.com/2/users/295218901/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T09:31:16.061Z to 2026-12-19T09:31:16.362Z, HTTP 200, SHA-256 38dd2218466dc676fb93a0f4b0b1070e6b7ab51116cadeed9fd0ae6589969b60
+Private snapshot SHA-256 (uncompressed): 64c9f6fcfab357ffaf0d0003103d89b3d412bcb177308af8312c2cd7e184df3e
