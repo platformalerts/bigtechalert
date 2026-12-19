@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 153624578_FOLLOW_dwarkesh_sp_RoyRinberg_f73713cf03f5.txt
+Original SHA-256: adcc33b8cf73858ac8b7366999d866ededdb04cfa1da8983ef7b2312b7d2d4db
+Change: FOLLOW @dwarkesh_sp (ID 1209960539390201864) -> @RoyRinberg (ID 730996581206478848)
+Original observation (UTC): 2026-12-19T15:36:24.578Z
+Verified at (UTC): 2026-12-19T16:06:28.431Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T15:36:29.553Z
+Profile response SHA-256: e05ec6a23439c2b40657d62d233dbdaaafe84f3dbac7b4b6df4633dd4467a89d
+Latest visible post (UTC): 2026-12-19T03:20:05Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1129
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T16:06:27.847Z to 2026-12-19T16:06:28.183Z, HTTP 200, SHA-256 208d1cc136b0025bb3045dbd42d4884ee6584ebd95d5d32a758f318f051cbde6
+Page 2: 2026-12-19T16:06:28.187Z to 2026-12-19T16:06:28.431Z, HTTP 200, SHA-256 50c8ac2d2a9765102c4d4cde6d68c31533e9a2fa74bce8fab22e50d29c5c1cae
+Private snapshot SHA-256 (uncompressed): 4e63d3c09f7d22275d1968b9de93000b42dda2fdd1ec45463e042bea1eac0336
