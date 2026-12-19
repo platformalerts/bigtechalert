@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 144221314_FOLLOW_mikeyk_mooncat_is_d8959568d450
+Change: FOLLOW (inferred from account IDs)
+Source: @mikeyk (ID 12831) https://x.com/mikeyk
+Target: @mooncat_is (ID 906627822) https://x.com/mooncat_is
+X account fields (JSON extract): {"id":"906627822","name":"julia","username":"mooncat_is"}
+Observed at (UTC): 2026-12-19T14:42:21.314Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 272
+GET https://api.twitter.com/2/users/12831/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T10:51:14.229Z to 2026-12-18T10:51:14.506Z, HTTP 200, SHA-256 71bd8f46562881eb628e7476f7994e71d43a12ff8043280e6c01cfef153babe9
+Private snapshot SHA-256 (uncompressed): 5cc956c63897b1e9232d5255010f840d6222d8a4ad7920d0173f0c7a5f532653
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 273
+GET https://api.twitter.com/2/users/12831/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T14:42:21.027Z to 2026-12-19T14:42:21.314Z, HTTP 200, SHA-256 84133b580a692c7610fb61ee2e4b6e8d2fdf96d2a9b6889108fc68835d113c37
+Private snapshot SHA-256 (uncompressed): 018a66e80e94625633a03eb169cd6e87c153d4df60fd45611173d79c83188536
