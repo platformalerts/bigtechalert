@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064911762_FOLLOW_kalshi_pmarca_b5ba7a9be5b3.txt
+Original SHA-256: 9264b8054c538419562148a36a2e5dd5e03a094141f1db6f945ed9faf7582fcb
+Change: FOLLOW @kalshi (ID 1071484733543079936) -> @pmarca (ID 5943622)
+Original observation (UTC): 2026-12-20T06:49:11.762Z
+Verified at (UTC): 2026-12-20T07:19:13.866Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T06:49:17.096Z
+Profile response SHA-256: fe223a10c11d852aa7bf64cce3d9d4f7607554361e8a08071a60a21fdfe0a21d
+Latest visible post (UTC): 2026-12-18T22:10:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1984
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T07:19:12.854Z to 2026-12-20T07:19:13.251Z, HTTP 200, SHA-256 55e678bcd0c153eb0075e0a814339e2f258c85e53b5a5765b4042bd89ffc9044
+Page 2: 2026-12-20T07:19:13.255Z to 2026-12-20T07:19:13.866Z, HTTP 200, SHA-256 705246ac65f7e28e931543ded805c4700a3f0f36948bce546763cab26cb5abbf
+Private snapshot SHA-256 (uncompressed): 4f956733504f0018cd8cec4a36a9b54b1d56ba26bcd986e35e2aebcdd1d2631e
