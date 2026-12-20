@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 091109727_FOLLOW_jtlonsdale_Sam_McCandlish_3a5b92e33015.txt
+Original SHA-256: 602d2fb15dd95bd3ab9603f9e5484794cbc2ac830a2a0922a2b64a3e244bf0f6
+Change: FOLLOW @jtlonsdale (ID 134321104) -> @Sam_McCandlish (ID 2118413905093607424)
+Original observation (UTC): 2026-12-20T09:11:09.727Z
+Verified at (UTC): 2026-12-20T09:41:11.186Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T09:11:17.051Z
+Profile response SHA-256: d64b7d5475b7f2c94a01d679de508b093c669d2f5503c1110753d9c82b380d2a
+Latest visible post (UTC): 2026-12-20T03:34:28Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 536
+GET https://api.twitter.com/2/users/134321104/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T09:41:10.853Z to 2026-12-20T09:41:11.186Z, HTTP 200, SHA-256 8bb3f1313e7f2313a04717e08636fb9c4bb9fe428553dc2ee54b845921e6c9f1
+Private snapshot SHA-256 (uncompressed): 2be156d69e5f15d4e0f1fd3e0cfdfaf7dfe303b458b322a328543dcc806b4907
