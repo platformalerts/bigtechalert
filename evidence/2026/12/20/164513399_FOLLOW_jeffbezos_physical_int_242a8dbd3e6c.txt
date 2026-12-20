@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 164513399_FOLLOW_jeffbezos_physical_int_242a8dbd3e6c
+Change: FOLLOW (inferred from account IDs)
+Source: @jeffbezos (ID 15506669) https://x.com/jeffbezos
+Target: @physical_int (ID 1767285662087348224) https://x.com/physical_int
+X account fields (JSON extract): {"id":"1767285662087348224","name":"Physical Intelligence","username":"physical_int"}
+Observed at (UTC): 2026-12-20T16:45:13.399Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 648
+GET https://api.twitter.com/2/users/15506669/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T23:10:17.423Z to 2026-12-19T23:10:17.781Z, HTTP 200, SHA-256 e1e1c0809e8edd7bbe579bf92db4721a8cc473f58378d3e08cdd2a7d2d26f4b2
+Private snapshot SHA-256 (uncompressed): fc2c672df4eb64b0934bc074c1c9981d833529c77650fd708b969d1eb8014905
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 648
+GET https://api.twitter.com/2/users/15506669/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T16:45:12.966Z to 2026-12-20T16:45:13.399Z, HTTP 200, SHA-256 51d5ea606f8459242add871a04cae0a13851f87fc4031fed2e1b70156dd15a18
+Private snapshot SHA-256 (uncompressed): 9378b3a9c287a00aa62e3c0642340c9819d429a2e8e6adcb7da613e3a19446db
