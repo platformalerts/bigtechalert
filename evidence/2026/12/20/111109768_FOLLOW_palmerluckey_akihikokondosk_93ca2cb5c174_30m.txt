@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 111109768_FOLLOW_palmerluckey_akihikokondosk_93ca2cb5c174.txt
+Original SHA-256: 5d3249170bfe2a67af24947d1f070493ca535a966070a659c5af6aa5c402c83e
+Change: FOLLOW @palmerluckey (ID 294306372) -> @akihikokondosk (ID 211765071)
+Original observation (UTC): 2026-12-20T11:11:09.768Z
+Verified at (UTC): 2026-12-20T11:41:14.009Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T11:11:15.596Z
+Profile response SHA-256: 490fd57a6e1283d16add2e052f5a45bf0fad73f70e8c1f9d39c12a8e4f49e766
+Latest visible post (UTC): 2026-12-20T10:58:39Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2337
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T11:41:12.848Z to 2026-12-20T11:41:13.213Z, HTTP 200, SHA-256 a022b2ef61b8a46655c4bfe983a38b9a158b285ed9b05c3b462107f9c68586e6
+Page 2: 2026-12-20T11:41:13.216Z to 2026-12-20T11:41:13.676Z, HTTP 200, SHA-256 a9f94a6c416e1e1749e0afd9f11bbeeaba451bb9cdac31cf8d2c62ad3f60547a
+Page 3: 2026-12-20T11:41:13.679Z to 2026-12-20T11:41:14.009Z, HTTP 200, SHA-256 27e96ac5896f14438e2d15a121fa70b8e3b286bfe06c50b9123e490987df5b2f
+Private snapshot SHA-256 (uncompressed): f889e316ebdb85dc034292f6049da79ecaf5fc1b0358be7527fc0ad15d6319c2
