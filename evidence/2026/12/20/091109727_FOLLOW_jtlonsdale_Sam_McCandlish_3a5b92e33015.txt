@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 091109727_FOLLOW_jtlonsdale_Sam_McCandlish_3a5b92e33015
+Change: FOLLOW (inferred from account IDs)
+Source: @jtlonsdale (ID 134321104) https://x.com/jtlonsdale
+Target: @Sam_McCandlish (ID 2118413905093607424) https://x.com/Sam_McCandlish
+X account fields (JSON extract): {"id":"2118413905093607424","name":"Sam McCandlish","username":"Sam_McCandlish"}
+Observed at (UTC): 2026-12-20T09:11:09.727Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 535
+GET https://api.twitter.com/2/users/134321104/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T03:43:05.918Z to 2026-12-20T03:43:06.239Z, HTTP 200, SHA-256 2d6379ff628be394a255c21370903f4d6aa138e708ef2a19cb712c433361cf6d
+Private snapshot SHA-256 (uncompressed): 17d9f2f235c280278fcca2409c6b5fe20e6cd9565c1484e86481526f63db3c92
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 536
+GET https://api.twitter.com/2/users/134321104/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T09:11:09.441Z to 2026-12-20T09:11:09.727Z, HTTP 200, SHA-256 8bb3f1313e7f2313a04717e08636fb9c4bb9fe428553dc2ee54b845921e6c9f1
+Private snapshot SHA-256 (uncompressed): 08c3d23bbaffe6b02283d5b5492056969fd7fe6ab6233917aea79bb337f83621
