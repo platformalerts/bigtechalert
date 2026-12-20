@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 180210068_FOLLOW_mcuban_secondaryguy_5c1ff855482b.txt
+Original SHA-256: 04b87df0cbec7a172c94d73f61368006556b81a919bd86163740ee5b3267a720
+Change: FOLLOW @mcuban (ID 16228398) -> @secondaryguy (ID 2082951783274717184)
+Original observation (UTC): 2026-12-20T18:02:10.068Z
+Verified at (UTC): 2026-12-20T18:32:20.624Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T18:02:13.311Z
+Profile response SHA-256: be07c0e76b6ba8abeb351e7fd887670e071cdc587fa488cfe26e40c53edb086c
+Latest visible post (UTC): 2026-12-20T17:57:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1810
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T18:32:19.847Z to 2026-12-20T18:32:20.262Z, HTTP 200, SHA-256 468b59fd9b22ce1230fcbea867c07579b521c8515aabc0338715377332cbcf32
+Page 2: 2026-12-20T18:32:20.265Z to 2026-12-20T18:32:20.624Z, HTTP 200, SHA-256 165b7078b592d8cbb1f6329b96b57903996287bed4c09b454eea913601a35853
+Private snapshot SHA-256 (uncompressed): e6e985977e44525bcbc8cae421032708d66b94a695204f793f710d9f01958c33
