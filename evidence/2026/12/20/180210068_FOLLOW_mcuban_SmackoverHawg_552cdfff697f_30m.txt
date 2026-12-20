@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 180210068_FOLLOW_mcuban_SmackoverHawg_552cdfff697f.txt
+Original SHA-256: 2d2a4dd7ddfee8721b4c06af22717e59275640bfd9cc8a805aba3eea23636de7
+Change: FOLLOW @mcuban (ID 16228398) -> @SmackoverHawg (ID 1823137996075565056)
+Original observation (UTC): 2026-12-20T18:02:10.068Z
+Verified at (UTC): 2026-12-20T18:32:20.624Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T18:02:13.105Z
+Profile response SHA-256: 331162fc3d389aee7f74e7cd7a1521fc79bd78a01b5fdf7f203a5665456d6ef8
+Latest visible post (UTC): 2026-12-20T17:04:08Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1810
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T18:32:19.847Z to 2026-12-20T18:32:20.262Z, HTTP 200, SHA-256 468b59fd9b22ce1230fcbea867c07579b521c8515aabc0338715377332cbcf32
+Page 2: 2026-12-20T18:32:20.265Z to 2026-12-20T18:32:20.624Z, HTTP 200, SHA-256 165b7078b592d8cbb1f6329b96b57903996287bed4c09b454eea913601a35853
+Private snapshot SHA-256 (uncompressed): e6e985977e44525bcbc8cae421032708d66b94a695204f793f710d9f01958c33
