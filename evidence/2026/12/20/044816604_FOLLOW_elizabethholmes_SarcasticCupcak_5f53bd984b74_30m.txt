@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 044816604_FOLLOW_elizabethholmes_SarcasticCupcak_5f53bd984b74.txt
+Original SHA-256: 8230c5beffe3543e7d2e850f64c8bb0a2c013cff2cf9bce3d00fab79f3eb4906
+Change: FOLLOW @elizabethholmes (ID 1629336979) -> @SarcasticCupcak (ID 1290880988420042753)
+Original observation (UTC): 2026-12-20T04:48:16.604Z
+Verified at (UTC): 2026-12-20T05:18:27.350Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T04:48:20.221Z
+Profile response SHA-256: 2e7987dc2357e16873d60e32831063b61a58666f6442a6ae5745989334ef43fb
+Latest visible post (UTC): 2026-12-20T04:43:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 273
+GET https://api.twitter.com/2/users/1629336979/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T05:18:27.091Z to 2026-12-20T05:18:27.350Z, HTTP 200, SHA-256 7bf5964d8dd27aa6252224f76a46509c814238765f777f3cd235ab3296466b20
+Private snapshot SHA-256 (uncompressed): 4a3c8e51a99e40e570a1710d8547501aac7abe15e7e2b73891200a970afcd8a9
