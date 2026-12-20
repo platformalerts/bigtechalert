@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 222008367_FOLLOW_alexolegimas_lorenz_system_c1dbb5c07353
+Change: FOLLOW (inferred from account IDs)
+Source: @alexolegimas (ID 1761533439566639105) https://x.com/alexolegimas
+Target: @lorenz_system (ID 1011118111301537794) https://x.com/lorenz_system
+X account fields (JSON extract): {"id":"1011118111301537794","name":"David “Build Back NYS” Lee 🌎","username":"lorenz_system"}
+Observed at (UTC): 2026-12-20T22:20:08.367Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2186
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T23:05:17.126Z to 2026-12-19T23:05:17.437Z, HTTP 200, SHA-256 4bb6e596d3f1e354bb200e80adce8d4ae573dc8af08c4ec06e6649dc6cb23b8b
+Page 2: 2026-12-19T23:05:17.440Z to 2026-12-19T23:05:17.814Z, HTTP 200, SHA-256 e739d3b0c0ba775484c6a9f92fa7b9fbdca658d0025f8f0a3c04f33095215b23
+Page 3: 2026-12-19T23:05:17.818Z to 2026-12-19T23:05:18.057Z, HTTP 200, SHA-256 54bdfd76dd273016fe74daf708f6d5fd635064176352798f89786a549383d9bf
+Private snapshot SHA-256 (uncompressed): 822d1a302de6e5bc84bed16311686bceb9ca9ba037c8eb47f955958a2bb996e9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2187
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T22:20:07.251Z to 2026-12-20T22:20:07.666Z, HTTP 200, SHA-256 eadaf231c3068e0544b8cd4f39a87040fa194b8b3a12819c15b4bd3b88d45797
+Page 2: 2026-12-20T22:20:07.671Z to 2026-12-20T22:20:08.077Z, HTTP 200, SHA-256 c7834c50c3547a125072242a90eb53c00edaecfd325a95c2cca84e6bf96bd321
+Page 3: 2026-12-20T22:20:08.089Z to 2026-12-20T22:20:08.367Z, HTTP 200, SHA-256 27f2e07c2ad5f2798926adb893c563c0906992ef1338964be9628f0356e23120
+Private snapshot SHA-256 (uncompressed): 6b1e00534c561bec19d1e16a74b49504f66aafacce9e2001e9530434770b7e58
