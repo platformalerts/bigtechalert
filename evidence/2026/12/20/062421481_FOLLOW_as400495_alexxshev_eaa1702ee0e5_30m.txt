@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 062421481_FOLLOW_as400495_alexxshev_eaa1702ee0e5.txt
+Original SHA-256: a88b69ba21903b860044e55ad3177e05e2f631590262f35c99209856511748b6
+Change: FOLLOW @as400495 (ID 1455993364529262601) -> @alexxshev (ID 139553167)
+Original observation (UTC): 2026-12-20T06:24:21.481Z
+Verified at (UTC): 2026-12-20T06:54:24.127Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T06:24:23.035Z
+Profile response SHA-256: bda76278c8a0801dc78a8c4d7bc246ceee786f71b62fb1a2ffd7c3fb75debc6a
+Latest visible post (UTC): 2026-12-16T19:03:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 325
+GET https://api.twitter.com/2/users/1455993364529262601/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T06:54:23.861Z to 2026-12-20T06:54:24.127Z, HTTP 200, SHA-256 ac2d1aa53533a62c028f8d3c33e52bba10eabdfb0da662da01ffc2e2ad45cdcf
+Private snapshot SHA-256 (uncompressed): 36c715582c4eba20dec8ca3d4dda4e3176eb5018e1808f8d6953c5adfb428aa9
