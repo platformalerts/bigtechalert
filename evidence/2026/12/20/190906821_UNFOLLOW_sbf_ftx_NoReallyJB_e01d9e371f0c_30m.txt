@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190906821_UNFOLLOW_sbf_ftx_NoReallyJB_e01d9e371f0c.txt
+Original SHA-256: fe2c2faf99187d89e81e61d3b569c18c39f69fcf0996507ad2799f016951c923
+Change: UNFOLLOW @sbf_ftx (ID 1110877798820777986) -> @NoReallyJB (ID 1095181474884546560)
+Original observation (UTC): 2026-12-20T19:09:06.821Z
+Verified at (UTC): 2026-12-20T19:39:17.392Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T19:09:12.297Z
+Profile response SHA-256: f9dcb1cc3fbe883afce86c60de710e428af7bfa848da29034b9f6a17a16898cb
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3412
+GET https://api.twitter.com/2/users/1110877798820777986/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-20T19:39:15.858Z to 2026-12-20T19:39:16.272Z, HTTP 200, SHA-256 2099a3ced20c97c189b9ec2d3b5288645544b2d3ed980c1b470fe9228c4233e0
+Page 2: 2026-12-20T19:39:16.275Z to 2026-12-20T19:39:16.689Z, HTTP 200, SHA-256 4765485c51908c6fa6da10f1d5721613bafc74d17f4c4384b2b72168f76e56db
+Page 3: 2026-12-20T19:39:16.698Z to 2026-12-20T19:39:17.103Z, HTTP 200, SHA-256 747b66ac5c04bae1cbd8197efcb8fe674bdc01a8d2474d5823f3eaff3b57ffd7
+Page 4: 2026-12-20T19:39:17.108Z to 2026-12-20T19:39:17.392Z, HTTP 200, SHA-256 b3000910a1f151a729f972915056372aec7b7f5db83ef9b604bf1fd0e4deb098
+Private snapshot SHA-256 (uncompressed): adc38e5b915b92a7c3e68b51050e9a1ca94d5abb4cffc240662183bf148174d3
