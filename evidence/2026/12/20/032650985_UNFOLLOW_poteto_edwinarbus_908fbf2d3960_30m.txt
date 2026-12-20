@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 032650985_UNFOLLOW_poteto_edwinarbus_908fbf2d3960.txt
+Original SHA-256: ab3b488f52dc35dd3cd025e4335b892071a965b60d00768074ad4c30541dfb4b
+Change: UNFOLLOW @poteto (ID 2832427459) -> @edwinarbus (ID 28830854)
+Original observation (UTC): 2026-12-20T03:26:50.985Z
+Verified at (UTC): 2026-12-20T03:56:56.277Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T03:27:01.320Z
+Profile response SHA-256: 1619485da4e9a9c42c9f22612a8e1c9cc292f07be5b58dbdb7dc6c7947de4709
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 910
+GET https://api.twitter.com/2/users/2832427459/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T03:56:55.843Z to 2026-12-20T03:56:56.277Z, HTTP 200, SHA-256 673a7ccf361a90b9452a9b67df171fbc140ae2110561c9ed578601a4233f09ba
+Private snapshot SHA-256 (uncompressed): 594221498d9e337d7be4df46040e779745a12dec7b67c642d804ed108f6bf0cc
