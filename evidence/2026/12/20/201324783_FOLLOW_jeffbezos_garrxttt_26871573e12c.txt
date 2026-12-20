@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 201324783_FOLLOW_jeffbezos_garrxttt_26871573e12c
+Change: FOLLOW (inferred from account IDs)
+Source: @jeffbezos (ID 15506669) https://x.com/jeffbezos
+Target: @garrxttt (ID 1947387069292285953) https://x.com/garrxttt
+X account fields (JSON extract): {"id":"1947387069292285953","name":"Garrett Wright","username":"garrxttt"}
+Observed at (UTC): 2026-12-20T20:13:24.783Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 648
+GET https://api.twitter.com/2/users/15506669/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T16:45:12.966Z to 2026-12-20T16:45:13.399Z, HTTP 200, SHA-256 51d5ea606f8459242add871a04cae0a13851f87fc4031fed2e1b70156dd15a18
+Private snapshot SHA-256 (uncompressed): 9378b3a9c287a00aa62e3c0642340c9819d429a2e8e6adcb7da613e3a19446db
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 649
+GET https://api.twitter.com/2/users/15506669/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T20:13:24.461Z to 2026-12-20T20:13:24.783Z, HTTP 200, SHA-256 ff97eae8346bcdcfe40cfff9071a6021aa707341cfd2690464b2e0b15cb9784e
+Private snapshot SHA-256 (uncompressed): 9f2463702c487f068e8af58638396a30e836a8f55c7d7a22711c106254a0119c
