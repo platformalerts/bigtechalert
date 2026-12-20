@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 065000804_FOLLOW_lisasu_Sam_McCandlish_432d5257fa52.txt
+Original SHA-256: cf836437de17e528b306f5e879dfa4f78a2f167c981353d76fed60fc688c9256
+Change: FOLLOW @lisasu (ID 836224570013138944) -> @Sam_McCandlish (ID 2118413905093607424)
+Original observation (UTC): 2026-12-20T06:50:00.804Z
+Verified at (UTC): 2026-12-20T07:20:08.150Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T06:50:02.057Z
+Profile response SHA-256: d64b7d5475b7f2c94a01d679de508b093c669d2f5503c1110753d9c82b380d2a
+Latest visible post (UTC): 2026-12-20T03:34:28Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 489
+GET https://api.twitter.com/2/users/836224570013138944/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T07:20:07.837Z to 2026-12-20T07:20:08.150Z, HTTP 200, SHA-256 2450901b3406ffefab2f0cc33ab701bb16b6a7941eb86d806cb2ded7c9a2f33e
+Private snapshot SHA-256 (uncompressed): 78fdf595b83e40a05a7fdbf0142abf4a05db60570cd9b46e6d93bbbd1d229293
