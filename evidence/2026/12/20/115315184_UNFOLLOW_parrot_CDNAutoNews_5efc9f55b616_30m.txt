@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 115315184_UNFOLLOW_parrot_CDNAutoNews_5efc9f55b616.txt
+Original SHA-256: 92528bff82fc03f911faac38261a2d642b2e777c745770318de716f3171f4337
+Change: UNFOLLOW @parrot (ID 45519721) -> @CDNAutoNews (ID 21272046)
+Original observation (UTC): 2026-12-20T11:53:15.184Z
+Verified at (UTC): 2026-12-20T12:23:16.198Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-20T11:53:25.008Z
+Profile response SHA-256: d7941577e7e0757ed025efab998330344ed1e6e77b97c960a6a47b9e39626e5a
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 367
+GET https://api.twitter.com/2/users/45519721/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T12:23:15.903Z to 2026-12-20T12:23:16.198Z, HTTP 200, SHA-256 bd040819feef596bff62b8d1eccce0cb197d1ae2122b7771c5cbbf1c8ecaf867
+Private snapshot SHA-256 (uncompressed): e1635e62a015cb5945acfe66895e1ac5ce717b8022d2e4307e2fe502714fd3ca
