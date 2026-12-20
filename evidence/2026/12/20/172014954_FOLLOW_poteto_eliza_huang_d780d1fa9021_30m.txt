@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 172014954_FOLLOW_poteto_eliza_huang_d780d1fa9021.txt
+Original SHA-256: ef331807956585de71d27b82be4429c6cc2903e13993d3e7d378418823990420
+Change: FOLLOW @poteto (ID 2832427459) -> @eliza_huang (ID 948371906796969984)
+Original observation (UTC): 2026-12-20T17:20:14.954Z
+Verified at (UTC): 2026-12-20T17:50:24.271Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T17:20:20.347Z
+Profile response SHA-256: 2ae3d3ac1afbd17ba3a5ed00e223584f24dbed9a3b36de3ffe0ad56a37aea24d
+Latest visible post (UTC): 2026-12-19T22:00:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 911
+GET https://api.twitter.com/2/users/2832427459/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T17:50:23.849Z to 2026-12-20T17:50:24.271Z, HTTP 200, SHA-256 51af39bb943148a130605dc1be73a1f466ed5c57cff0c0a7b9b59d02bfa17658
+Private snapshot SHA-256 (uncompressed): fce756f55ca49ace623e0515dc819422fa71d6ac7137f89d93c37a32a2ed17ff
