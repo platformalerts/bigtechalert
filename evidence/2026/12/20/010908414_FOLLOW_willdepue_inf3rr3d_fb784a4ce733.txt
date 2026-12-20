@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 010908414_FOLLOW_willdepue_inf3rr3d_fb784a4ce733
+Change: FOLLOW (inferred from account IDs)
+Source: @willdepue (ID 998575387067142144) https://x.com/willdepue
+Target: @inf3rr3d (ID 1531155228426240000) https://x.com/inf3rr3d
+X account fields (JSON extract): {"id":"1531155228426240000","name":"big E","username":"inf3rr3d"}
+Observed at (UTC): 2026-12-20T01:09:08.414Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2881
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T02:01:24.801Z to 2026-12-19T02:01:25.343Z, HTTP 200, SHA-256 aa6b964bbd78fd0e036d2b0c18b943a8d04b65e4a084ab140d71575a810b8cc2
+Page 2: 2026-12-19T02:01:25.347Z to 2026-12-19T02:01:25.691Z, HTTP 200, SHA-256 d79d5c4b53ad848ae59246bc7081649dfa0632f06350f1ae7e369e97d30bf885
+Page 3: 2026-12-19T02:01:25.700Z to 2026-12-19T02:01:26.037Z, HTTP 200, SHA-256 a7fcbb68160b2593cc863693fa21b660a72501c5a8f881a5d082fa13e50aef42
+Private snapshot SHA-256 (uncompressed): 79b10ccded99ca6e7c86b177b627f85e12369c58fe2ab4cdc6fafa201b96c7e8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2886
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T01:09:07.319Z to 2026-12-20T01:09:07.686Z, HTTP 200, SHA-256 18cb543508bbd51e193bbd1176b6641e57275b6ccc0748a50fd4edf8d9966cb8
+Page 2: 2026-12-20T01:09:07.692Z to 2026-12-20T01:09:08.089Z, HTTP 200, SHA-256 ef137b5fdac3941d71c203815f0e007238d4290390a0969eff29e206635ca298
+Page 3: 2026-12-20T01:09:08.093Z to 2026-12-20T01:09:08.414Z, HTTP 200, SHA-256 b8dea026fe4344db0f99bd970e10788e90b841d8b7dd011a94ea942b0130f115
+Private snapshot SHA-256 (uncompressed): 91b563a8280ca17e740301d05bf622a8bda781f156779abfd089edcae8b4df87
