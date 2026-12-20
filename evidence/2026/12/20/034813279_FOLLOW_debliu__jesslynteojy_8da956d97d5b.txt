@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 034813279_FOLLOW_debliu__jesslynteojy_8da956d97d5b
+Change: FOLLOW (inferred from account IDs)
+Source: @debliu_ (ID 1486435330676989960) https://x.com/debliu_
+Target: @jesslynteojy (ID 2036357913581854721) https://x.com/jesslynteojy
+X account fields (JSON extract): {"id":"2036357913581854721","name":"jesslyn","username":"jesslynteojy"}
+Observed at (UTC): 2026-12-20T03:48:13.279Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 307
+GET https://api.twitter.com/2/users/1486435330676989960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T17:27:21.184Z to 2026-12-19T17:27:21.463Z, HTTP 200, SHA-256 171d4f8515ea1967c570bfc45bc08b667189435035f1f1ac4c6899fa3e05470d
+Private snapshot SHA-256 (uncompressed): ddeff0d9f0173b1385a64e8186a31e13e5df63bd7ce703bccc48af19e0ba6838
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 308
+GET https://api.twitter.com/2/users/1486435330676989960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T03:48:13.015Z to 2026-12-20T03:48:13.279Z, HTTP 200, SHA-256 7a1f83888373db23947898cfc77f87cb66ee0b1c1b3a2b5d8c00efe17d65f739
+Private snapshot SHA-256 (uncompressed): 6783341538350da5221a3b712bc7fb2db1ed543a9ea7541a15ffe90e4253ae94
