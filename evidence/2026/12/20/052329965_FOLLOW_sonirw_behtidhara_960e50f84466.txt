@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 052329965_FOLLOW_sonirw_behtidhara_960e50f84466
+Change: FOLLOW (inferred from account IDs)
+Source: @sonirw (ID 25446204) https://x.com/sonirw
+Target: @behtidhara (ID 1031090450504069121) https://x.com/behtidhara
+X account fields (JSON extract): {"id":"1031090450504069121","name":"शिवमय पहाड़ी 🔱🔱","username":"behtidhara"}
+Observed at (UTC): 2026-12-20T05:23:29.965Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 522
+GET https://api.twitter.com/2/users/25446204/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T21:15:21.566Z to 2026-12-18T21:15:21.931Z, HTTP 200, SHA-256 ec1d2dea1e5b7506380ee44b4b72ba24f05afa7d774b09aba83730870e328a9d
+Private snapshot SHA-256 (uncompressed): 07662bf0835ee1dee3043f0207f3f16deddc2bbb7a995c88b32e9266a13a5c45
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 523
+GET https://api.twitter.com/2/users/25446204/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T05:23:29.665Z to 2026-12-20T05:23:29.965Z, HTTP 200, SHA-256 9d57071dded0aca30eacbbbf55d38d614b92dfff1dfead59cee5bed87d4cf7fd
+Private snapshot SHA-256 (uncompressed): 8b342d31c09cf4ef152fcbee990b6c8f7f12b1d0d0d1fce2ccd8375319e91ff8
