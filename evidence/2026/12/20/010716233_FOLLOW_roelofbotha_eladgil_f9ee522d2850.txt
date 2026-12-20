@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 010716233_FOLLOW_roelofbotha_eladgil_f9ee522d2850
+Change: FOLLOW (inferred from account IDs)
+Source: @roelofbotha (ID 1190051) https://x.com/roelofbotha
+Target: @eladgil (ID 6535212) https://x.com/eladgil
+X account fields (JSON extract): {"id":"6535212","name":"Elad Gil","username":"eladgil"}
+Observed at (UTC): 2026-12-20T01:07:16.233Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 412
+GET https://api.twitter.com/2/users/1190051/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T14:57:39.025Z to 2026-12-19T14:57:39.365Z, HTTP 200, SHA-256 193f7535f2a1c4904913a8722de1e6f39d824a89b230f2cf97f3378fbf2fb501
+Private snapshot SHA-256 (uncompressed): f99c7c08985b0930721be9fdf14a99bee8c36203e5ba987362562f9d6236f131
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 413
+GET https://api.twitter.com/2/users/1190051/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T01:07:15.930Z to 2026-12-20T01:07:16.233Z, HTTP 200, SHA-256 1f9eaccd94e7bc7c84221d17c906bf7aacf69669cd6fa8f087448845a1c8bb41
+Private snapshot SHA-256 (uncompressed): 04b12a17c73854a9e2907500d4cc0aee57461dd2f313714a00ff4abd9445d081
