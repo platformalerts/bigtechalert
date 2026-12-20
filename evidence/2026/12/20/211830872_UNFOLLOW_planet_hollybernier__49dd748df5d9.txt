@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 211830872_UNFOLLOW_planet_hollybernier__49dd748df5d9
+Change: UNFOLLOW (inferred from account IDs)
+Source: @planet (ID 17663776) https://x.com/planet
+Target: @hollybernier_ (ID 2439023078) https://x.com/hollybernier_
+X account fields (JSON extract): {"id":"2439023078","name":"Holly Bernier","username":"hollybernier_"}
+Observed at (UTC): 2026-12-20T21:18:30.872Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4026
+GET https://api.twitter.com/2/users/17663776/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-20T14:20:31.747Z to 2026-12-20T14:20:32.149Z, HTTP 200, SHA-256 9cd33b76472b13ddf26db6331c56b2fd11ca951cd9a7099a38a16eaac8fc5a1d
+Page 2: 2026-12-20T14:20:32.154Z to 2026-12-20T14:20:32.599Z, HTTP 200, SHA-256 0dd85e4dfd4c9bde84a92fdfd633dea2f0f2f4dc66bae1834ef4364af5eed6a8
+Page 3: 2026-12-20T14:20:32.601Z to 2026-12-20T14:20:33.004Z, HTTP 200, SHA-256 89e15287001e9a51dc2aa5f74a99133904d8f6706ab5903eb8399f09c502026f
+Page 4: 2026-12-20T14:20:33.008Z to 2026-12-20T14:20:33.417Z, HTTP 200, SHA-256 d4bcf2b439abbec13e9ec02938a90fa415afb5fdee063e467d7a30ef7f3315c6
+Page 5: 2026-12-20T14:20:33.423Z to 2026-12-20T14:20:33.647Z, HTTP 200, SHA-256 10b1ce3b4e2dcb549f1534f033068378b3a3a06540fd7ac64286aca291e9c9fc
+Private snapshot SHA-256 (uncompressed): 8537968a7ed76e2971956bc96cd53e6b1f11cb9730c831ad743759fe41cc800b
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4025
+GET https://api.twitter.com/2/users/17663776/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-20T21:18:29.057Z to 2026-12-20T21:18:29.422Z, HTTP 200, SHA-256 06f5496b11d164abb6f51a06ca737f513ce2cafca21d5d5a1b109b7bc48eaab2
+Page 2: 2026-12-20T21:18:29.424Z to 2026-12-20T21:18:29.823Z, HTTP 200, SHA-256 cbc85c5b4c16790be497dd49444a0a4c9d9e46d36166791ad5006b98811f55c4
+Page 3: 2026-12-20T21:18:29.827Z to 2026-12-20T21:18:30.218Z, HTTP 200, SHA-256 fb3b72acccca7b1e171e080ea597ec7dd5dcf5acc35e5e7e8b47c37b94bbf3fc
+Page 4: 2026-12-20T21:18:30.225Z to 2026-12-20T21:18:30.650Z, HTTP 200, SHA-256 198dd92cbcd19672532a74fffa7828c4e22ad5586d5f69a7847ff97f7d7ef2d9
+Page 5: 2026-12-20T21:18:30.654Z to 2026-12-20T21:18:30.872Z, HTTP 200, SHA-256 022145d6caabdd73f505fa751aef09a8f8b0a8e9dc32075c66f4e5dcd49e532c
+Private snapshot SHA-256 (uncompressed): 4a01f5c5bf412b7da8baf54231c5bca4b810e38aebadfa97bde420d83f84404c
