@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 043526862_FOLLOW_kate_rouch_marksoares_7c514583a41b.txt
+Original SHA-256: d7bd86cd60630f07aa9490f25878c870c718ea673dde6a1a2141466162db4420
+Change: FOLLOW @kate_rouch (ID 2462442644) -> @marksoares (ID 1243365604201041920)
+Original observation (UTC): 2026-12-20T04:35:26.862Z
+Verified at (UTC): 2026-12-20T05:05:36.178Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T04:35:39.296Z
+Profile response SHA-256: 9de1bbef3c365b095172403407d41b41c3a895f27e159ca842fefac14feb47b0
+Latest visible post (UTC): 2026-12-20T03:59:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2946
+GET https://api.twitter.com/2/users/2462442644/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T05:05:34.850Z to 2026-12-20T05:05:35.349Z, HTTP 200, SHA-256 c33fd24fa848a36894a3281166d2bffac996e6fdd0922436c5646f1de4dc2fa0
+Page 2: 2026-12-20T05:05:35.354Z to 2026-12-20T05:05:35.689Z, HTTP 200, SHA-256 3ab2f34d89eb2cedf69a830b65f0f4ea6ca898c3540fea7cbfd52de1fc5b81a6
+Page 3: 2026-12-20T05:05:35.696Z to 2026-12-20T05:05:36.178Z, HTTP 200, SHA-256 f110f9d682c8f1a6bb14392645e70a0e68c40905c580c294d15b5ec9d238895a
+Private snapshot SHA-256 (uncompressed): e94f502ca6fff0ba03d7a9a71d3b33c20623545bbd4f3d3002d26716315b16f0
