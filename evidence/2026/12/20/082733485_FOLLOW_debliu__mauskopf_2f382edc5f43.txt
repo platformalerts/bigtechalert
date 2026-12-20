@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 082733485_FOLLOW_debliu__mauskopf_2f382edc5f43
+Change: FOLLOW (inferred from account IDs)
+Source: @debliu_ (ID 1486435330676989960) https://x.com/debliu_
+Target: @mauskopf (ID 7624042) https://x.com/mauskopf
+X account fields (JSON extract): {"id":"7624042","name":"Eric Mauskopf","username":"mauskopf"}
+Observed at (UTC): 2026-12-20T08:27:33.485Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 308
+GET https://api.twitter.com/2/users/1486435330676989960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T03:48:13.015Z to 2026-12-20T03:48:13.279Z, HTTP 200, SHA-256 7a1f83888373db23947898cfc77f87cb66ee0b1c1b3a2b5d8c00efe17d65f739
+Private snapshot SHA-256 (uncompressed): 6783341538350da5221a3b712bc7fb2db1ed543a9ea7541a15ffe90e4253ae94
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 309
+GET https://api.twitter.com/2/users/1486435330676989960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T08:27:33.104Z to 2026-12-20T08:27:33.485Z, HTTP 200, SHA-256 379300c9ada0f5185a088f248e19f47440ed9b338b4061f7fc339a8433485b0e
+Private snapshot SHA-256 (uncompressed): 4380cb37d15dc5e8a6846f4086d09fee46803b18cbba1313cccbe3c2714767f9
