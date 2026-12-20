@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 033505167_FOLLOW_karpathy_gavinlweinberg_90fcf44965ba
+Change: FOLLOW (inferred from account IDs)
+Source: @karpathy (ID 33836629) https://x.com/karpathy
+Target: @gavinlweinberg (ID 1162400631556104192) https://x.com/gavinlweinberg
+X account fields (JSON extract): {"id":"1162400631556104192","name":"Gavin Weinberg","username":"gavinlweinberg"}
+Observed at (UTC): 2026-12-20T03:35:05.167Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1153
+GET https://api.twitter.com/2/users/33836629/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T23:55:21.855Z to 2026-12-19T23:55:22.282Z, HTTP 200, SHA-256 8150873e0079701f4467b8f4755ba6c6cebb315cecf76b54afbb853548cedee0
+Page 2: 2026-12-19T23:55:22.285Z to 2026-12-19T23:55:22.521Z, HTTP 200, SHA-256 ae1894b433bdc0d96dd2763c03e337d3cad9200a56a4eac24706065925e34458
+Private snapshot SHA-256 (uncompressed): 63e6a2453f7877c2fc2c909a7a9aff38ff0467b022d73b0c97c98b42f349c7c8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1154
+GET https://api.twitter.com/2/users/33836629/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T03:35:04.518Z to 2026-12-20T03:35:04.916Z, HTTP 200, SHA-256 13bc1d3dfbf9744499a7f4833660997791d8feb6958abd320bf8b975f571b246
+Page 2: 2026-12-20T03:35:04.920Z to 2026-12-20T03:35:05.167Z, HTTP 200, SHA-256 c806300780e3547e2b934ef0f2e814fc073fdd4d4abe237cae092cbcbd9e17a0
+Private snapshot SHA-256 (uncompressed): 31b83307746fffadbee80ffd484ba0c23f8f88d54a22e4d63b7f4dd9896cffe8
