@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 195016720_FOLLOW_dtrinh_poteto_cb7665d61965
+Change: FOLLOW (inferred from account IDs)
+Source: @dtrinh (ID 2146141) https://x.com/dtrinh
+Target: @poteto (ID 2832427459) https://x.com/poteto
+X account fields (JSON extract): {"id":"2832427459","name":"lauren","username":"poteto"}
+Observed at (UTC): 2026-12-20T19:50:16.720Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3298
+GET https://api.twitter.com/2/users/2146141/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-20T08:50:11.290Z to 2026-12-20T08:50:11.653Z, HTTP 200, SHA-256 9298fe2a8d5e40440b2f87fac052fbd524a1f2b016ce1b5c073712a67a6710af
+Page 2: 2026-12-20T08:50:11.659Z to 2026-12-20T08:50:12.051Z, HTTP 200, SHA-256 f065cabd54f626942884195fe66973d2344f0df94051b5c4d485e64bbd877872
+Page 3: 2026-12-20T08:50:12.057Z to 2026-12-20T08:50:12.507Z, HTTP 200, SHA-256 03b53dd724e51b5a2bd93e8006b48ad980828bbb1099807b1443d446685e3a52
+Page 4: 2026-12-20T08:50:12.512Z to 2026-12-20T08:50:12.903Z, HTTP 200, SHA-256 e5143875d54fb8ecda8f4a35767561b2b8bdee1eb78e2d872bd72799ebd90868
+Private snapshot SHA-256 (uncompressed): 6efad4d8ab26e1b889e97326a7461ce54f97d04e508cd42f2758a73c90cf60be
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3299
+GET https://api.twitter.com/2/users/2146141/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-20T19:50:15.078Z to 2026-12-20T19:50:15.488Z, HTTP 200, SHA-256 a9b83520ea28211c83510b79f0e2c3fd6dc91f2032dd90b46b51411b741aaf43
+Page 2: 2026-12-20T19:50:15.492Z to 2026-12-20T19:50:15.946Z, HTTP 200, SHA-256 72cf950b068e0b422aa7c3945d51f6d523588881ccb9606a4e5941b3b0d6269e
+Page 3: 2026-12-20T19:50:15.950Z to 2026-12-20T19:50:16.416Z, HTTP 200, SHA-256 84267c8787050cb909c0a0412f5a3d609410eb40c7da55c7603dfd4747791f59
+Page 4: 2026-12-20T19:50:16.420Z to 2026-12-20T19:50:16.720Z, HTTP 200, SHA-256 6b4f8791aaa90953b779bf0ee6079ff39eb19ae146143d1b23f93a2d0c8585b3
+Private snapshot SHA-256 (uncompressed): 066a89b052fb5c0d346c93ae6671d42dd97b77f610cab7b0af8a2cad895e8fe4
