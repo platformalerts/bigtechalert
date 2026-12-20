@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 222207034_FOLLOW_brian_armstrong_akshaybd_0eb5ddaf85fa.txt
+Original SHA-256: f3ec34d14c2d3829eb18ddbebae24c1a975a28d7703fe6390f9c6f14bafabc30
+Change: FOLLOW @brian_armstrong (ID 14379660) -> @akshaybd (ID 1860855170)
+Original observation (UTC): 2026-12-20T22:22:07.034Z
+Verified at (UTC): 2026-12-20T22:52:11.211Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T22:22:09.077Z
+Profile response SHA-256: 425b85bf7c9e9f9c40d4008efca9fe1f2aa3ab28f071eeacef99433b4e0b926f
+Latest visible post (UTC): 2026-12-20T18:03:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 847
+GET https://api.twitter.com/2/users/14379660/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T22:52:10.866Z to 2026-12-20T22:52:11.211Z, HTTP 200, SHA-256 be7da65ee6898f3c6c67a2da30471c2add7a7db4bd8d62aa41cd78927c52bff5
+Private snapshot SHA-256 (uncompressed): ddd268680b88a97a32b823721196c683971843bbbd7a1fa89dfd286d00a3fb5c
