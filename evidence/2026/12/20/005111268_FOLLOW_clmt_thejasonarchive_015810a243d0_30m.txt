@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 005111268_FOLLOW_clmt_thejasonarchive_015810a243d0.txt
+Original SHA-256: 800dadd8a196c58699d5fd0217dfaba2f2cb1c4c561f46724b499592eb25a800
+Change: FOLLOW @clmt (ID 98073161) -> @thejasonarchive (ID 2102151281733500928)
+Original observation (UTC): 2026-12-20T00:51:11.268Z
+Verified at (UTC): 2026-12-20T01:21:16.063Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T00:51:19.523Z
+Profile response SHA-256: 6fdae8dbedb15c77ea6162c9e331582edf32c1648cb49b94322e2e0bf0580cbc
+Latest visible post (UTC): 2026-12-19T23:05:44Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2411
+GET https://api.twitter.com/2/users/98073161/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T01:21:14.946Z to 2026-12-20T01:21:15.393Z, HTTP 200, SHA-256 58d2535784f11c7ae082d181796cbf2a303e9375519b8624ac467bb73c25d589
+Page 2: 2026-12-20T01:21:15.396Z to 2026-12-20T01:21:15.778Z, HTTP 200, SHA-256 1962c23676a713f3f759334296a5c2cbb77f114f0fcd6c6f10adb1c1d486b0b2
+Page 3: 2026-12-20T01:21:15.783Z to 2026-12-20T01:21:16.063Z, HTTP 200, SHA-256 e8ab0d455c01917df87d8f88564780d10c245a1ab7d9921d988cccfb7a0aea9d
+Private snapshot SHA-256 (uncompressed): b3f172e736a013769ddea65de582939ac38993c8f7ea07bfcba4edcde5a65180
