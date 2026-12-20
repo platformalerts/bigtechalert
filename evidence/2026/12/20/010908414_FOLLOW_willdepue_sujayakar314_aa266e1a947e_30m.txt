@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 010908414_FOLLOW_willdepue_sujayakar314_aa266e1a947e.txt
+Original SHA-256: 4453cd48803a0fad66b523ad915648287d66d49390c0818c3f36e16e824bec3c
+Change: FOLLOW @willdepue (ID 998575387067142144) -> @sujayakar314 (ID 16641887)
+Original observation (UTC): 2026-12-20T01:09:08.414Z
+Verified at (UTC): 2026-12-20T01:39:11.907Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T01:09:12.611Z
+Profile response SHA-256: fd7c6419cffb7cfc76392f274d8928a990ca6d1bc3c2dd68fa5b4ebcb715a17b
+Latest visible post (UTC): 2026-12-20T01:06:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2886
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T01:39:10.836Z to 2026-12-20T01:39:11.185Z, HTTP 200, SHA-256 18cb543508bbd51e193bbd1176b6641e57275b6ccc0748a50fd4edf8d9966cb8
+Page 2: 2026-12-20T01:39:11.189Z to 2026-12-20T01:39:11.497Z, HTTP 200, SHA-256 ef137b5fdac3941d71c203815f0e007238d4290390a0969eff29e206635ca298
+Page 3: 2026-12-20T01:39:11.506Z to 2026-12-20T01:39:11.907Z, HTTP 200, SHA-256 b8dea026fe4344db0f99bd970e10788e90b841d8b7dd011a94ea942b0130f115
+Private snapshot SHA-256 (uncompressed): 1c4c701fcb5e3f7715ea0e712761703ef33a6ea1fffdd9c3add35498ba90203c
