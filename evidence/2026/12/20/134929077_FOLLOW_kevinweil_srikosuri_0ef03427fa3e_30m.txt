@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 134929077_FOLLOW_kevinweil_srikosuri_0ef03427fa3e.txt
+Original SHA-256: c99307843d29909e85d6759193b14b2a84a03e35d9c886e527d7d4eece835293
+Change: FOLLOW @kevinweil (ID 3452911) -> @srikosuri (ID 47014253)
+Original observation (UTC): 2026-12-20T13:49:29.077Z
+Verified at (UTC): 2026-12-20T14:19:39.758Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T13:49:33.577Z
+Profile response SHA-256: 99f78e777de21fc2b6d5fc0447e4b3e82c1427bc4aa32ab9d40a415a58047cd0
+Latest visible post (UTC): 2026-12-19T21:50:30Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2769
+GET https://api.twitter.com/2/users/3452911/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T14:19:38.496Z to 2026-12-20T14:19:38.923Z, HTTP 200, SHA-256 b9c2d3b42bdf3546e22baa72e9d85152d69f862f4d63c649493112b793d922fc
+Page 2: 2026-12-20T14:19:38.926Z to 2026-12-20T14:19:39.282Z, HTTP 200, SHA-256 0585f1b8bd40c18251fdbf840634e54ef3cb380f754c1a446034ee67806eb7e4
+Page 3: 2026-12-20T14:19:39.288Z to 2026-12-20T14:19:39.758Z, HTTP 200, SHA-256 b1d57e21d4f2065b8b3c8c16a7af31bde20c91c9fcc0a033f79dd4c0374fae4b
+Private snapshot SHA-256 (uncompressed): 85d577017223564f3d12c17f8bd11ab9733e49ed885f9a83078231aeda769bcd
