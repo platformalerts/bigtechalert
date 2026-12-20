@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 194720315_FOLLOW_paoloardoino_marksoares_1850c348d023
+Change: FOLLOW (inferred from account IDs)
+Source: @paoloardoino (ID 109404961) https://x.com/paoloardoino
+Target: @marksoares (ID 1243365604201041920) https://x.com/marksoares
+X account fields (JSON extract): {"id":"1243365604201041920","name":"Mark Soares","username":"marksoares"}
+Observed at (UTC): 2026-12-20T19:47:20.315Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 908
+GET https://api.twitter.com/2/users/109404961/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T12:04:14.429Z to 2026-12-20T12:04:14.847Z, HTTP 200, SHA-256 f40191ddde205875cbfeb830b41239cc4760bb9adba6f48351b3dfb8c95d770f
+Private snapshot SHA-256 (uncompressed): fc12f3522002b3d48257fbde8f2865c44746d3913231afa46f138a957b8bf5a4
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 909
+GET https://api.twitter.com/2/users/109404961/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T19:47:19.969Z to 2026-12-20T19:47:20.315Z, HTTP 200, SHA-256 010aedef89178d55a45f26141578690ce953a5350fc97772f3753ae54cdf5a60
+Private snapshot SHA-256 (uncompressed): 881502ad9012f6815421474e7f6efdfc72160f1abae9b2aa11b5892203b94aed
