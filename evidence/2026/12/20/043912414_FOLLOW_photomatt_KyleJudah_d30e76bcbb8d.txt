@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 043912414_FOLLOW_photomatt_KyleJudah_d30e76bcbb8d
+Change: FOLLOW (inferred from account IDs)
+Source: @photomatt (ID 13479) https://x.com/photomatt
+Target: @KyleJudah (ID 34838259) https://x.com/KyleJudah
+X account fields (JSON extract): {"id":"34838259","name":"Kyle Judah","username":"KyleJudah"}
+Observed at (UTC): 2026-12-20T04:39:12.414Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4762
+GET https://api.twitter.com/2/users/13479/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T23:25:11.310Z to 2026-12-19T23:25:11.720Z, HTTP 200, SHA-256 19b12edb7d3f083a15df75e8359f3ac6982179a6fe21c08e95714dc726bd4ff6
+Page 2: 2026-12-19T23:25:11.723Z to 2026-12-19T23:25:12.151Z, HTTP 200, SHA-256 b3b3ca77d31034b4978fead98343a6662829beb0b92fb56842d3d95052c4ccd4
+Page 3: 2026-12-19T23:25:12.155Z to 2026-12-19T23:25:12.480Z, HTTP 200, SHA-256 cfc446ed9cf67fbf9d1caab6668b967ef47ac69e0da10b0a6aec67853acd3f63
+Page 4: 2026-12-19T23:25:12.486Z to 2026-12-19T23:25:12.830Z, HTTP 200, SHA-256 5d9c8bc253c147c0a0be930dc7f42f1bf48bdc3cc17a67ce30bff9905c699354
+Page 5: 2026-12-19T23:25:12.835Z to 2026-12-19T23:25:13.154Z, HTTP 200, SHA-256 11885d79acb36691317edcb91c52b3a54b4574b5766cd0ce7f11025690aa6628
+Private snapshot SHA-256 (uncompressed): 5d559bd26ebbe7c754dc984b2ba768f2c976e2343ec053339d60107ffb0753d2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4764
+GET https://api.twitter.com/2/users/13479/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-20T04:39:10.093Z to 2026-12-20T04:39:10.496Z, HTTP 200, SHA-256 46f1e23c67e27fae4f800174f267e1cc3d6a92209861493f810200d7860ddd10
+Page 2: 2026-12-20T04:39:10.499Z to 2026-12-20T04:39:10.969Z, HTTP 200, SHA-256 c63019031134967ef2120189d4e46dca00d96e21c59b373a769a37bf1f2e15d8
+Page 3: 2026-12-20T04:39:10.981Z to 2026-12-20T04:39:11.511Z, HTTP 200, SHA-256 a004956fa9094b624b0a5f360782ec0ff8efea3e78742a23c7bdfc052a8e84dc
+Page 4: 2026-12-20T04:39:11.513Z to 2026-12-20T04:39:12.033Z, HTTP 200, SHA-256 6ea742c38dc8214c64cbc848c032f85e392f757425653a09b8d29eaf2a43be25
+Page 5: 2026-12-20T04:39:12.038Z to 2026-12-20T04:39:12.414Z, HTTP 200, SHA-256 c5643529c90bbbd8c08c541ac28551c06154f31d513d3e9cf03be1abdffbd241
+Private snapshot SHA-256 (uncompressed): 544a86b6f6107b6316b2a5edf81a01ad914b3a07f5a4e21fc8fe1a3315cf07de
