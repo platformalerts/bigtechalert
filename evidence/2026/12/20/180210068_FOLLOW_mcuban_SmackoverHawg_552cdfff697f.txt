@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 180210068_FOLLOW_mcuban_SmackoverHawg_552cdfff697f
+Change: FOLLOW (inferred from account IDs)
+Source: @mcuban (ID 16228398) https://x.com/mcuban
+Target: @SmackoverHawg (ID 1823137996075565056) https://x.com/SmackoverHawg
+X account fields (JSON extract): {"id":"1823137996075565056","name":"Smackover Hawg","username":"SmackoverHawg"}
+Observed at (UTC): 2026-12-20T18:02:10.068Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1808
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T01:50:46.976Z to 2026-12-20T01:50:47.416Z, HTTP 200, SHA-256 6edd893aecd98d89c5396dbcfa9a7baa01289189e3d4d52d3e7164e8a9b1fcb9
+Page 2: 2026-12-20T01:50:47.420Z to 2026-12-20T01:50:47.743Z, HTTP 200, SHA-256 e6c5dd43461a1c4382ee66e0570b0c9426a35709a2b6edc75c36e189a8653952
+Private snapshot SHA-256 (uncompressed): 22eab13da9adc36cc95c18f3e2f5a1bc637b1d90b17a0a3f2417825150db5e61
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1810
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T18:02:09.173Z to 2026-12-20T18:02:09.702Z, HTTP 200, SHA-256 468b59fd9b22ce1230fcbea867c07579b521c8515aabc0338715377332cbcf32
+Page 2: 2026-12-20T18:02:09.708Z to 2026-12-20T18:02:10.068Z, HTTP 200, SHA-256 165b7078b592d8cbb1f6329b96b57903996287bed4c09b454eea913601a35853
+Private snapshot SHA-256 (uncompressed): 95ab7fc425f61f8b6e0e11fc6eb31c99681905785f5f9bdd5b4389c437063d96
