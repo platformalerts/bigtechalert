@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004511985_UNFOLLOW_yacinemtb_billionsmustliv_2eb9d36f19b1.txt
+Original SHA-256: 12d033bb6f331d0e87f42e994bd613da654883cac88d4ff6d0a6d83299c0d367
+Change: UNFOLLOW @yacinemtb (ID 1173552893003255808) -> @billionsmustliv (ID 1667126148470575105)
+Original observation (UTC): 2026-12-20T00:45:11.985Z
+Verified at (UTC): 2026-12-20T01:15:20.652Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-20T00:45:20.074Z
+Profile response SHA-256: 6957285f78b07548b74ef04236985b5819fae99c5e079bc988257cfe1383d6b8
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6603
+GET https://api.twitter.com/2/users/1173552893003255808/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-20T01:15:17.857Z to 2026-12-20T01:15:18.251Z, HTTP 200, SHA-256 d9f241767a81ac8e7366f817256e9e8fd996c4956ab3734adf89dd897e7cde37
+Page 2: 2026-12-20T01:15:18.256Z to 2026-12-20T01:15:18.680Z, HTTP 200, SHA-256 991e4423286d000d91d5a822f90cbbc301cf98c6fabc12ecb3d12f4553732ad2
+Page 3: 2026-12-20T01:15:18.686Z to 2026-12-20T01:15:19.051Z, HTTP 200, SHA-256 3861cfd2a5ff09467f1f36e52c4e87475ea7905350ad802109da945db38fa3f7
+Page 4: 2026-12-20T01:15:19.060Z to 2026-12-20T01:15:19.537Z, HTTP 200, SHA-256 f6829bc05d4d40dbf2d4440acba7c647aad3f3a8f3d59790b4caba1f3ebbc74b
+Page 5: 2026-12-20T01:15:19.551Z to 2026-12-20T01:15:19.874Z, HTTP 200, SHA-256 1beddf505a094aff0794f95e7d5f7f41d60b8439011de60ab4d0f01ee0607912
+Page 6: 2026-12-20T01:15:19.884Z to 2026-12-20T01:15:20.267Z, HTTP 200, SHA-256 4c4dd957f0190f98411cd045bea4c0f74fe085de0863e53f629727a0621741ac
+Page 7: 2026-12-20T01:15:20.273Z to 2026-12-20T01:15:20.652Z, HTTP 200, SHA-256 512df78ef8acca5b9255036768005eb25409ab18a0919a4426f7b80a07551d23
+Private snapshot SHA-256 (uncompressed): 66fbc0476b46baaaf3abfde1f0e731a1f16364c34824075a2fd90278e13c72dc
