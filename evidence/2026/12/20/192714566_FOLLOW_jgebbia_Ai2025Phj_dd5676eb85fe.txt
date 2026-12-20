@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 192714566_FOLLOW_jgebbia_Ai2025Phj_dd5676eb85fe
+Change: FOLLOW (inferred from account IDs)
+Source: @jgebbia (ID 11417802) https://x.com/jgebbia
+Target: @Ai2025Phj (ID 1710148838433136640) https://x.com/Ai2025Phj
+X account fields (JSON extract): {"id":"1710148838433136640","name":"Echoes of the Past","username":"Ai2025Phj"}
+Observed at (UTC): 2026-12-20T19:27:14.566Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1497
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T09:43:08.377Z to 2026-12-20T09:43:08.758Z, HTTP 200, SHA-256 76c0a990bc35388256074368300d85222877cf4640e6029943b6f2057fadd70c
+Page 2: 2026-12-20T09:43:08.761Z to 2026-12-20T09:43:09.065Z, HTTP 200, SHA-256 481257620013c7dc06c8dd7666de8604df0aab2cdea0a534bb37173bc35287eb
+Private snapshot SHA-256 (uncompressed): 607a179e6f33a2383d9322ed96a4dc79ca60b387ff6b95ba6ff0dbdba6f09aa8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1498
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T19:27:13.895Z to 2026-12-20T19:27:14.267Z, HTTP 200, SHA-256 5b1652553660058a75a82739cff806379feec0526169c39812b3b69e334fc3ab
+Page 2: 2026-12-20T19:27:14.272Z to 2026-12-20T19:27:14.566Z, HTTP 200, SHA-256 95c54c90a9af05cab9f29c8ef3aa4883b64fb510aedbeef26b6d28809f825718
+Private snapshot SHA-256 (uncompressed): eb881ce843751e050d2cd1f6e68a2b6ef5ae6f99e98a66f74dc74ad161112151
