@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 233829941_FOLLOW_ericmigi_Michaelskywal_0c9a3e80a4c1.txt
+Original SHA-256: e3769c91abcd6d27baea6f8dc05138c847788f476989ddbc50f9c107ed30966c
+Change: FOLLOW @ericmigi (ID 12286362) -> @Michaelskywal (ID 1454157237648166914)
+Original observation (UTC): 2026-12-19T23:38:29.941Z
+Verified at (UTC): 2026-12-20T00:08:37.519Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T23:38:32.042Z
+Profile response SHA-256: 9912ff5b93e942256b0ef29b2d67b3835587117d6cb96ef0ccb51dbbb94f34a9
+Latest visible post (UTC): 2026-12-19T19:49:49Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1632
+GET https://api.twitter.com/2/users/12286362/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T00:08:36.853Z to 2026-12-20T00:08:37.182Z, HTTP 200, SHA-256 47c185b0ead91cfa1c7e5da14c1adfd61625e040f1b596114db5456be71a81bc
+Page 2: 2026-12-20T00:08:37.185Z to 2026-12-20T00:08:37.519Z, HTTP 200, SHA-256 a33ba1d2c9b00270c5c2ff88e733b9aeae5904b2ebcd14ba7cd45e6eadb8a112
+Private snapshot SHA-256 (uncompressed): bf82c67bece8d46fc1ff65fb3a15b0708ef903981c4f537b95ecf6f81d67689e
