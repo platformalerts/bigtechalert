@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 222008367_FOLLOW_alexolegimas_lorenz_system_c1dbb5c07353.txt
+Original SHA-256: b084d244fa4a99432f1d882edf5bdb5cc0cdba69819a374e77b99985ad377ac9
+Change: FOLLOW @alexolegimas (ID 1761533439566639105) -> @lorenz_system (ID 1011118111301537794)
+Original observation (UTC): 2026-12-20T22:20:08.367Z
+Verified at (UTC): 2026-12-20T22:50:13.850Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T22:20:09.059Z
+Profile response SHA-256: 5477dbb00a2c9d33c57c7e0d1f00936ceaf95617eb5c1512f3a2cbf59dc43097
+Latest visible post (UTC): 2026-12-20T18:47:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2187
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T22:50:12.843Z to 2026-12-20T22:50:13.232Z, HTTP 200, SHA-256 eadaf231c3068e0544b8cd4f39a87040fa194b8b3a12819c15b4bd3b88d45797
+Page 2: 2026-12-20T22:50:13.236Z to 2026-12-20T22:50:13.598Z, HTTP 200, SHA-256 c7834c50c3547a125072242a90eb53c00edaecfd325a95c2cca84e6bf96bd321
+Page 3: 2026-12-20T22:50:13.602Z to 2026-12-20T22:50:13.850Z, HTTP 200, SHA-256 27f2e07c2ad5f2798926adb893c563c0906992ef1338964be9628f0356e23120
+Private snapshot SHA-256 (uncompressed): 65c91952810818c82b90ddf0c8019819a798d7761c300bdd91c58446b90cb53d
