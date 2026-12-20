@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 214618241_FOLLOW_kate_rouch_poteto_b69e8880f56c.txt
+Original SHA-256: aed9fe8cec27b1663c0de0bc7285de3827e5332859543524ac563fb877f44ef8
+Change: FOLLOW @kate_rouch (ID 2462442644) -> @poteto (ID 2832427459)
+Original observation (UTC): 2026-12-20T21:46:18.241Z
+Verified at (UTC): 2026-12-20T22:16:27.176Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T21:46:24.481Z
+Profile response SHA-256: d81beb9ef4cc0de0750e7e96bd55ccb58fadce5d409f898ebea90b087cf7869a
+Latest visible post (UTC): 2026-12-20T19:32:49Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2948
+GET https://api.twitter.com/2/users/2462442644/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T22:16:25.873Z to 2026-12-20T22:16:26.299Z, HTTP 200, SHA-256 764ad6bb7fbb8c48833c37893f058107ccac897aa0faadad4f56f59da662c9c8
+Page 2: 2026-12-20T22:16:26.303Z to 2026-12-20T22:16:26.726Z, HTTP 200, SHA-256 cd9dac2234d3b530e927373a2f5f4d3f808cf68e495d2cbcdacc1088cf6abbb3
+Page 3: 2026-12-20T22:16:26.730Z to 2026-12-20T22:16:27.176Z, HTTP 200, SHA-256 9dcf6258e5c94c5f7f3f0778eef204198b58e76fdf326171086db22a58963fef
+Private snapshot SHA-256 (uncompressed): 78fe8054b749c7ff6f9b612b9b48699779087474034aadf5785eaf90ca006495
