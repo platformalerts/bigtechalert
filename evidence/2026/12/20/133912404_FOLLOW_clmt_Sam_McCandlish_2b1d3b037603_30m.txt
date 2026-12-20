@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 133912404_FOLLOW_clmt_Sam_McCandlish_2b1d3b037603.txt
+Original SHA-256: 997720e5bdbae4a17cd1a32b326ef967d4f2e2c63f387a2ef6a8987bf2be4da7
+Change: FOLLOW @clmt (ID 98073161) -> @Sam_McCandlish (ID 2118413905093607424)
+Original observation (UTC): 2026-12-20T13:39:12.404Z
+Verified at (UTC): 2026-12-20T14:09:21.911Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T13:39:18.309Z
+Profile response SHA-256: d64b7d5475b7f2c94a01d679de508b093c669d2f5503c1110753d9c82b380d2a
+Latest visible post (UTC): 2026-12-20T03:34:28Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2411
+GET https://api.twitter.com/2/users/98073161/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T14:09:20.853Z to 2026-12-20T14:09:21.250Z, HTTP 200, SHA-256 9ed9e8dcb94793524be95d6b8761d31457c05296f8332e5b5be88b71710e9d7c
+Page 2: 2026-12-20T14:09:21.253Z to 2026-12-20T14:09:21.605Z, HTTP 200, SHA-256 75f4faf9434dfd3c61187de7ce91be3f41d8a35b605a31a4c38d3691254e20c0
+Page 3: 2026-12-20T14:09:21.610Z to 2026-12-20T14:09:21.911Z, HTTP 200, SHA-256 e8ab0d455c01917df87d8f88564780d10c245a1ab7d9921d988cccfb7a0aea9d
+Private snapshot SHA-256 (uncompressed): 0a432e3722da539a03a3e7c68d7378526d5e37740b4d458432222e74cea5e837
