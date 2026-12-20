@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 010716233_FOLLOW_roelofbotha_eladgil_f9ee522d2850.txt
+Original SHA-256: 68ba30b9a2c8d3219642a558ef7065af1f6a69b67ca8ddab13490bc071c41636
+Change: FOLLOW @roelofbotha (ID 1190051) -> @eladgil (ID 6535212)
+Original observation (UTC): 2026-12-20T01:07:16.233Z
+Verified at (UTC): 2026-12-20T01:37:22.107Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T01:07:20.207Z
+Profile response SHA-256: 0b4e148b6394a310d341bb233592e656db0ed6eedc9779d72b4b021656d08f32
+Latest visible post (UTC): 2026-12-19T18:10:19Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 413
+GET https://api.twitter.com/2/users/1190051/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T01:37:21.854Z to 2026-12-20T01:37:22.107Z, HTTP 200, SHA-256 1f9eaccd94e7bc7c84221d17c906bf7aacf69669cd6fa8f087448845a1c8bb41
+Private snapshot SHA-256 (uncompressed): bd56393958ac8a3c341f6c4333c863e0c11c59d76c8c4f33b661f08a1d02424c
