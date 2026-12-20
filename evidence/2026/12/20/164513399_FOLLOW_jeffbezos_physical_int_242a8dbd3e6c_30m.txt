@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 164513399_FOLLOW_jeffbezos_physical_int_242a8dbd3e6c.txt
+Original SHA-256: ae1541b0e291a6775a682b90e0c27b2175d39158919d6a5da22ab09f9484edbe
+Change: FOLLOW @jeffbezos (ID 15506669) -> @physical_int (ID 1767285662087348224)
+Original observation (UTC): 2026-12-20T16:45:13.399Z
+Verified at (UTC): 2026-12-20T17:15:17.226Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T16:45:23.697Z
+Profile response SHA-256: e6b8cdeb823df918da450dc511f764c638d3ac2bc696f42b4473923617e0f761
+Latest visible post (UTC): 2026-12-19T03:18:53Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 649
+GET https://api.twitter.com/2/users/15506669/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T17:15:16.883Z to 2026-12-20T17:15:17.226Z, HTTP 200, SHA-256 7e024fac7918daeaf2857dc4596540b498e8b0363c62b5e459da09996677cbd6
+Private snapshot SHA-256 (uncompressed): 5a9af7ba43066f445656926880c8ab64b627f38f3d0c443d6e3101839a34e314
