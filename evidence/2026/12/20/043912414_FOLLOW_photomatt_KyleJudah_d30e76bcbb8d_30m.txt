@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 043912414_FOLLOW_photomatt_KyleJudah_d30e76bcbb8d.txt
+Original SHA-256: 1adc08708ceff1dd4fcb263a0badbf43da9e814a91ae2a3a06b4c5bd76235b7e
+Change: FOLLOW @photomatt (ID 13479) -> @KyleJudah (ID 34838259)
+Original observation (UTC): 2026-12-20T04:39:12.414Z
+Verified at (UTC): 2026-12-20T05:09:24.701Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T04:39:15.159Z
+Profile response SHA-256: 12bf70681ceeb8cfb8b6f9bc44a02f7a379a58c1d6a3a5673b83b68d689bc330
+Latest visible post (UTC): 2026-12-20T00:53:42Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4764
+GET https://api.twitter.com/2/users/13479/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-20T05:09:22.850Z to 2026-12-20T05:09:23.249Z, HTTP 200, SHA-256 46f1e23c67e27fae4f800174f267e1cc3d6a92209861493f810200d7860ddd10
+Page 2: 2026-12-20T05:09:23.252Z to 2026-12-20T05:09:23.626Z, HTTP 200, SHA-256 c63019031134967ef2120189d4e46dca00d96e21c59b373a769a37bf1f2e15d8
+Page 3: 2026-12-20T05:09:23.634Z to 2026-12-20T05:09:24.004Z, HTTP 200, SHA-256 a004956fa9094b624b0a5f360782ec0ff8efea3e78742a23c7bdfc052a8e84dc
+Page 4: 2026-12-20T05:09:24.008Z to 2026-12-20T05:09:24.396Z, HTTP 200, SHA-256 6ea742c38dc8214c64cbc848c032f85e392f757425653a09b8d29eaf2a43be25
+Page 5: 2026-12-20T05:09:24.401Z to 2026-12-20T05:09:24.701Z, HTTP 200, SHA-256 c5643529c90bbbd8c08c541ac28551c06154f31d513d3e9cf03be1abdffbd241
+Private snapshot SHA-256 (uncompressed): d47c05ca9c93947b8c93e29cbb6629bf2dbc7bde91ed829a6ec76a4b3368180e
