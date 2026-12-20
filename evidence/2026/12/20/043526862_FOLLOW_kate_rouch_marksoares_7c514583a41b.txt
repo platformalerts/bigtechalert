@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 043526862_FOLLOW_kate_rouch_marksoares_7c514583a41b
+Change: FOLLOW (inferred from account IDs)
+Source: @kate_rouch (ID 2462442644) https://x.com/kate_rouch
+Target: @marksoares (ID 1243365604201041920) https://x.com/marksoares
+X account fields (JSON extract): {"id":"1243365604201041920","name":"Mark Soares","username":"marksoares"}
+Observed at (UTC): 2026-12-20T04:35:26.862Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2946
+GET https://api.twitter.com/2/users/2462442644/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T05:49:17.003Z to 2026-12-19T05:49:17.559Z, HTTP 200, SHA-256 6134342d6b244d6a3e6a0562aa34df16ce2954688d3c862d254b209647ed1441
+Page 2: 2026-12-19T05:49:17.562Z to 2026-12-19T05:49:17.931Z, HTTP 200, SHA-256 4a31cb22ea650e1bd0ec0f1ff39c76c8d845250e0588897bdd01792240fe59ad
+Page 3: 2026-12-19T05:49:17.935Z to 2026-12-19T05:49:18.244Z, HTTP 200, SHA-256 f110f9d682c8f1a6bb14392645e70a0e68c40905c580c294d15b5ec9d238895a
+Private snapshot SHA-256 (uncompressed): cf6b551345a5e51b9ea6220094d2f52c877c8a5cf75616680983d3d0eeb9d4af
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2946
+GET https://api.twitter.com/2/users/2462442644/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T04:35:25.619Z to 2026-12-20T04:35:26.074Z, HTTP 200, SHA-256 c33fd24fa848a36894a3281166d2bffac996e6fdd0922436c5646f1de4dc2fa0
+Page 2: 2026-12-20T04:35:26.077Z to 2026-12-20T04:35:26.456Z, HTTP 200, SHA-256 3ab2f34d89eb2cedf69a830b65f0f4ea6ca898c3540fea7cbfd52de1fc5b81a6
+Page 3: 2026-12-20T04:35:26.462Z to 2026-12-20T04:35:26.862Z, HTTP 200, SHA-256 f110f9d682c8f1a6bb14392645e70a0e68c40905c580c294d15b5ec9d238895a
+Private snapshot SHA-256 (uncompressed): b7383e2e56d1d14fc32e929332b13603d452a67c38f7184c77452f98bb242301
