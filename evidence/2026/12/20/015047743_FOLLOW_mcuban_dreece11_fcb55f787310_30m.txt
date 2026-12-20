@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 015047743_FOLLOW_mcuban_dreece11_fcb55f787310.txt
+Original SHA-256: d646292521cc606bdb07e26188a2c1d20b56ea7c0aef1a4a89fcf6b1dd9eee93
+Change: FOLLOW @mcuban (ID 16228398) -> @dreece11 (ID 121892427)
+Original observation (UTC): 2026-12-20T01:50:47.743Z
+Verified at (UTC): 2026-12-20T02:20:51.625Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T01:50:59.508Z
+Profile response SHA-256: d2476e8486b29cb8bda059c96e621338e0d55ee955945866450556af1ad13f07
+Latest visible post (UTC): 2026-12-19T22:30:39Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1808
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T02:20:50.844Z to 2026-12-20T02:20:51.230Z, HTTP 200, SHA-256 6edd893aecd98d89c5396dbcfa9a7baa01289189e3d4d52d3e7164e8a9b1fcb9
+Page 2: 2026-12-20T02:20:51.234Z to 2026-12-20T02:20:51.625Z, HTTP 200, SHA-256 e6c5dd43461a1c4382ee66e0570b0c9426a35709a2b6edc75c36e189a8653952
+Private snapshot SHA-256 (uncompressed): 08f0229741a9de27d8244200eef450b7d959d99356249eaaf1afbb94ec170317
