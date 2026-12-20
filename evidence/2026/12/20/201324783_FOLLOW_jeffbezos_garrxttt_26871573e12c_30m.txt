@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 201324783_FOLLOW_jeffbezos_garrxttt_26871573e12c.txt
+Original SHA-256: 1b607b4cda1004b4673fa31f2b5c276725bce4e2659ee997255b42f6b1fcc1f3
+Change: FOLLOW @jeffbezos (ID 15506669) -> @garrxttt (ID 1947387069292285953)
+Original observation (UTC): 2026-12-20T20:13:24.783Z
+Verified at (UTC): 2026-12-20T20:43:31.193Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T20:13:29.083Z
+Profile response SHA-256: 9817a8517e69d46a143376f957383ccbc71619a94d5169e99625f40ed1f73b16
+Latest visible post (UTC): 2026-12-20T16:25:11Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 649
+GET https://api.twitter.com/2/users/15506669/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T20:43:30.856Z to 2026-12-20T20:43:31.193Z, HTTP 200, SHA-256 ff97eae8346bcdcfe40cfff9071a6021aa707341cfd2690464b2e0b15cb9784e
+Private snapshot SHA-256 (uncompressed): 31333dd49ec250ea5cd1ba82ef0b68e604c928f70e4c42fbc8ce4b6e13aede8b
