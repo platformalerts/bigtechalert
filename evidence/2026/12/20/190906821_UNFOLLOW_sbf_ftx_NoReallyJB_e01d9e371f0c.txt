@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 190906821_UNFOLLOW_sbf_ftx_NoReallyJB_e01d9e371f0c
+Change: UNFOLLOW (inferred from account IDs)
+Source: @sbf_ftx (ID 1110877798820777986) https://x.com/sbf_ftx
+Target: @NoReallyJB (ID 1095181474884546560) https://x.com/NoReallyJB
+X account fields (JSON extract): {"id":"1095181474884546560","name":"JB","username":"NoReallyJB"}
+Observed at (UTC): 2026-12-20T19:09:06.821Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3413
+GET https://api.twitter.com/2/users/1110877798820777986/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-20T14:34:22.896Z to 2026-12-20T14:34:23.330Z, HTTP 200, SHA-256 96586f09e0ccc8830224bb7d1690a99286a3f3f7f27cd523a93e14746e57c307
+Page 2: 2026-12-20T14:34:23.337Z to 2026-12-20T14:34:23.708Z, HTTP 200, SHA-256 0142857d2531c2864243a296e85ebfa294e3951b34feba62f41d98d9fdd984e6
+Page 3: 2026-12-20T14:34:23.713Z to 2026-12-20T14:34:24.158Z, HTTP 200, SHA-256 687bb7e7a752efa7142247fc4a8deb71e28f6d919ebaa0cbc39007a3af9bc5d1
+Page 4: 2026-12-20T14:34:24.169Z to 2026-12-20T14:34:24.470Z, HTTP 200, SHA-256 5db02da87c21f114eecb719bd351d6610dc3e9f6eefa2bf26082a82d7e2c36be
+Private snapshot SHA-256 (uncompressed): be71d204f65f74275f76d20b792ba7bbaa9896650bd708216468220545c9cfa4
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3412
+GET https://api.twitter.com/2/users/1110877798820777986/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-20T19:09:05.184Z to 2026-12-20T19:09:05.651Z, HTTP 200, SHA-256 2099a3ced20c97c189b9ec2d3b5288645544b2d3ed980c1b470fe9228c4233e0
+Page 2: 2026-12-20T19:09:05.658Z to 2026-12-20T19:09:06.092Z, HTTP 200, SHA-256 4765485c51908c6fa6da10f1d5721613bafc74d17f4c4384b2b72168f76e56db
+Page 3: 2026-12-20T19:09:06.100Z to 2026-12-20T19:09:06.457Z, HTTP 200, SHA-256 747b66ac5c04bae1cbd8197efcb8fe674bdc01a8d2474d5823f3eaff3b57ffd7
+Page 4: 2026-12-20T19:09:06.463Z to 2026-12-20T19:09:06.821Z, HTTP 200, SHA-256 b3000910a1f151a729f972915056372aec7b7f5db83ef9b604bf1fd0e4deb098
+Private snapshot SHA-256 (uncompressed): 52833d859ae95060ddb51c152340ff8df2b5ce23021266b8289fc2d122d4cd73
