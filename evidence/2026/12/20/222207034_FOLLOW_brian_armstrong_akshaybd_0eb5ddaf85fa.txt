@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 222207034_FOLLOW_brian_armstrong_akshaybd_0eb5ddaf85fa
+Change: FOLLOW (inferred from account IDs)
+Source: @brian_armstrong (ID 14379660) https://x.com/brian_armstrong
+Target: @akshaybd (ID 1860855170) https://x.com/akshaybd
+X account fields (JSON extract): {"id":"1860855170","name":"Akshay BD","username":"akshaybd"}
+Observed at (UTC): 2026-12-20T22:22:07.034Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 846
+GET https://api.twitter.com/2/users/14379660/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T09:06:17.423Z to 2026-12-20T09:06:17.790Z, HTTP 200, SHA-256 ab49ab2fc309810d44053aae5c2ef80babab21b26a8e9524d3e7ee7790d3de8d
+Private snapshot SHA-256 (uncompressed): 8230b0344ceb758ad5d2e85c306bc4f0f6957d27ec9f5a5f869beeb7853ae5d8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 847
+GET https://api.twitter.com/2/users/14379660/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T22:22:06.622Z to 2026-12-20T22:22:07.034Z, HTTP 200, SHA-256 be7da65ee6898f3c6c67a2da30471c2add7a7db4bd8d62aa41cd78927c52bff5
+Private snapshot SHA-256 (uncompressed): 3e90d1d77930026ad7f658dd2b7a858012aae91e9326300ca638b243c7ff9a63
