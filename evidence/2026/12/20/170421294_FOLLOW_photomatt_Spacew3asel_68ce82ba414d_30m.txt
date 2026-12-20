@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 170421294_FOLLOW_photomatt_Spacew3asel_68ce82ba414d.txt
+Original SHA-256: d53d96854d75c72258e99e92ef2e7c8fec8394dff5ab30f83bbcbadaf53da939
+Change: FOLLOW @photomatt (ID 13479) -> @Spacew3asel (ID 1757452173514780672)
+Original observation (UTC): 2026-12-20T17:04:21.294Z
+Verified at (UTC): 2026-12-20T17:34:23.790Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T17:04:30.286Z
+Profile response SHA-256: 847db568da19668269c9e1c2f9fe37858d3456f6dfe8a1f7099379ae49c58253
+Latest visible post (UTC): 2026-12-20T16:46:48Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4767
+GET https://api.twitter.com/2/users/13479/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-20T17:34:21.857Z to 2026-12-20T17:34:22.307Z, HTTP 200, SHA-256 938476d8e42e0ec28f27e048e0647660cc407ddcf123e6ed0648f98c68729551
+Page 2: 2026-12-20T17:34:22.311Z to 2026-12-20T17:34:22.693Z, HTTP 200, SHA-256 4b2ad2572b9bd6634aee479d2b46114d2318747d30523f95400b9daaf5aa93ef
+Page 3: 2026-12-20T17:34:22.697Z to 2026-12-20T17:34:23.050Z, HTTP 200, SHA-256 15111e91e684e2eb31bc53a04c129aa3483eba839a85e502237fadd1d3dd264c
+Page 4: 2026-12-20T17:34:23.056Z to 2026-12-20T17:34:23.442Z, HTTP 200, SHA-256 8279614a8c487d47ed6204742c2c947a5d29b62e2f48b9f2d3e8c8dcd8b527b0
+Page 5: 2026-12-20T17:34:23.447Z to 2026-12-20T17:34:23.790Z, HTTP 200, SHA-256 26799ee587e9edb8d11f48ff7de3b007ec257d66a6b512e2510465a3adf04451
+Private snapshot SHA-256 (uncompressed): 23f05bf661477eaf8bc0efea3a09b9a0da20e9ac5d59e02068977e9af286150c
