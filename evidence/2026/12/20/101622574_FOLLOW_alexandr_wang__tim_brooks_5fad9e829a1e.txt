@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 101622574_FOLLOW_alexandr_wang__tim_brooks_5fad9e829a1e
+Change: FOLLOW (inferred from account IDs)
+Source: @alexandr_wang (ID 615818451) https://x.com/alexandr_wang
+Target: @_tim_brooks (ID 1572277146261032966) https://x.com/_tim_brooks
+X account fields (JSON extract): {"id":"1572277146261032966","name":"Tim Brooks","username":"_tim_brooks"}
+Observed at (UTC): 2026-12-20T10:16:22.574Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 932
+GET https://api.twitter.com/2/users/615818451/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T23:27:25.136Z to 2026-12-19T23:27:25.453Z, HTTP 200, SHA-256 31d38378f9e0390819e7ea48277a0a981060dbec4b099f717bd05323def0b3f4
+Private snapshot SHA-256 (uncompressed): 97d28fd1e2f75341fbc3f5975df036e3cd60a3b035dd1643e5291c69c57e9a11
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 933
+GET https://api.twitter.com/2/users/615818451/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T10:16:22.155Z to 2026-12-20T10:16:22.574Z, HTTP 200, SHA-256 2b4899964aea95f26245bff2a7d3a666584241eff2163afdb67094550cdcd477
+Private snapshot SHA-256 (uncompressed): c2a8c26fb5e5f932c570b6639fe3364b02aa9eea6a50fdba43e63c73626ecfc2
