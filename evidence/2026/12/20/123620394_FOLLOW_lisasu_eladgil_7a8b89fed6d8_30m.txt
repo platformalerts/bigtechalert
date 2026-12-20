@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 123620394_FOLLOW_lisasu_eladgil_7a8b89fed6d8.txt
+Original SHA-256: 0fc008d03b5262aec29a7969e221bcb10f34ce8c8ee35e0cb868d49706981c89
+Change: FOLLOW @lisasu (ID 836224570013138944) -> @eladgil (ID 6535212)
+Original observation (UTC): 2026-12-20T12:36:20.394Z
+Verified at (UTC): 2026-12-20T13:06:28.343Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T12:36:26.129Z
+Profile response SHA-256: 4b3ef0a5ba2ece1f77862f40be9d654e4729e380e2046b6d984165337415cad3
+Latest visible post (UTC): 2026-12-20T11:12:32Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 490
+GET https://api.twitter.com/2/users/836224570013138944/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T13:06:28.035Z to 2026-12-20T13:06:28.343Z, HTTP 200, SHA-256 d10bf07fe3e0f1b2293f6ceb97860f9abf87af4ca84126dffdbf08200b0f3630
+Private snapshot SHA-256 (uncompressed): c9af8b6f167e451ce0f346713dfbcf9f212e97cdddecdd37bf18a56485044e8c
