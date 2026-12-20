@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 005111268_FOLLOW_clmt_ju_ast_interp_54efa7fb6bd4
+Change: FOLLOW (inferred from account IDs)
+Source: @clmt (ID 98073161) https://x.com/clmt
+Target: @ju_ast_interp (ID 1582501052007464961) https://x.com/ju_ast_interp
+X account fields (JSON extract): {"id":"1582501052007464961","name":"Juliette Ast","username":"ju_ast_interp"}
+Observed at (UTC): 2026-12-20T00:51:11.268Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2408
+GET https://api.twitter.com/2/users/98073161/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T18:07:20.338Z to 2026-12-19T18:07:20.738Z, HTTP 200, SHA-256 a5e391db4b7b99161f7aa7d694b8df938d874d640022fd705976abb929fd8958
+Page 2: 2026-12-19T18:07:20.743Z to 2026-12-19T18:07:21.226Z, HTTP 200, SHA-256 1b3cf88b0b0f9b1391e8a43ffc39062c8d62dda731b3aef2c4fb0394d6c57e58
+Page 3: 2026-12-19T18:07:21.230Z to 2026-12-19T18:07:21.604Z, HTTP 200, SHA-256 5734232ab67fcc01e8ccd25e3030bb78c2488863032acda47a265ed5d3e60624
+Private snapshot SHA-256 (uncompressed): 85668953cbc5a1f2f466d93852c6dc9e5834c7bcc67fa3ab86900920178c0d6f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2410
+GET https://api.twitter.com/2/users/98073161/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T00:51:10.168Z to 2026-12-20T00:51:10.629Z, HTTP 200, SHA-256 8af927c4aa08bd1cfe672ec6ba7e1565c249b8a49e73d3ba386c6121e3b9b9ce
+Page 2: 2026-12-20T00:51:10.631Z to 2026-12-20T00:51:11.016Z, HTTP 200, SHA-256 ce45ada8589aa89550ae4faf386189ba91d6a68931056ddde10ed95c9064121e
+Page 3: 2026-12-20T00:51:11.019Z to 2026-12-20T00:51:11.268Z, HTTP 200, SHA-256 99d64b5ee46184819dcc306b0b0685a90a2d143e891c6dd0ee44c202282d59c7
+Private snapshot SHA-256 (uncompressed): cc0a354736cce7073f75e68538c8e642066b25a918bb8b392e056fde3cc963db
