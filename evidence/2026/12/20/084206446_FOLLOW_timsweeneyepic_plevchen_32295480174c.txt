@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 084206446_FOLLOW_timsweeneyepic_plevchen_32295480174c
+Change: FOLLOW (inferred from account IDs)
+Source: @timsweeneyepic (ID 1686323288) https://x.com/timsweeneyepic
+Target: @plevchen (ID 905411904218292226) https://x.com/plevchen
+X account fields (JSON extract): {"id":"905411904218292226","name":"PL","username":"plevchen"}
+Observed at (UTC): 2026-12-20T08:42:06.446Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1272
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T22:17:30.547Z to 2026-12-19T22:17:30.921Z, HTTP 200, SHA-256 471bdadb641eb0dd65e20ae12b7355b90de471fd230c7f68b208852059f3703d
+Page 2: 2026-12-19T22:17:30.926Z to 2026-12-19T22:17:31.203Z, HTTP 200, SHA-256 6d7ae6916e9eee989ff10c626396059543ba50550da491d2a946dde4e5a56059
+Private snapshot SHA-256 (uncompressed): 21df89696ffefeea489d5b5f5dba299e4a2c9c7fe80613280e76a2d3f3522cd9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1273
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T08:42:05.708Z to 2026-12-20T08:42:06.156Z, HTTP 200, SHA-256 8cc78e21ee735b89222f903ad8fbcb67126abd868487d6ad69e00b9db0f36bc7
+Page 2: 2026-12-20T08:42:06.161Z to 2026-12-20T08:42:06.446Z, HTTP 200, SHA-256 21ff9cf13ad41a39b64a41194c5b30406e5178fcc2640fb4f87e47e62e69bbf4
+Private snapshot SHA-256 (uncompressed): 1a27facc9db579427e77a8ed1e919edc613d0833587175485b5cd2c70a3bf710
