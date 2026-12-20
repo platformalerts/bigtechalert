@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 224509402_FOLLOW_nikitabier_brookeleblanc_2b80c6b4a000.txt
+Original SHA-256: 4d6f15e3fe2b57b342db4bad6bc7b16e9645e351930a17070148e4f84a63a4e7
+Change: FOLLOW @nikitabier (ID 636513296) -> @brookeleblanc (ID 331382754)
+Original observation (UTC): 2026-12-20T22:45:09.402Z
+Verified at (UTC): 2026-12-20T23:15:19.927Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T22:45:20.046Z
+Profile response SHA-256: 215b4b0261889af2744630658f23b07ac9c0a3c7fbfb518b70277ea5ef0871af
+Latest visible post (UTC): 2026-10-29T22:58:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2070
+GET https://api.twitter.com/2/users/636513296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T23:15:18.854Z to 2026-12-20T23:15:19.203Z, HTTP 200, SHA-256 3354d21ffbc5bd4de0ebe96776e720e0f944e6d8cdb8b706dda41960d6cb8768
+Page 2: 2026-12-20T23:15:19.206Z to 2026-12-20T23:15:19.681Z, HTTP 200, SHA-256 4a07b7dffa11a1408dcab53b05996cbc77d1deb7181c95f5e4db6fdc1c0563ed
+Page 3: 2026-12-20T23:15:19.684Z to 2026-12-20T23:15:19.927Z, HTTP 200, SHA-256 7a33cb32f392ecbc9ddef820ec6409e610fcc89dc898d097b72ace009523c5a2
+Private snapshot SHA-256 (uncompressed): eee58f4fd581caaccc20bee4d01c6f7928e1825de3f12ab949287c7874e02ea6
