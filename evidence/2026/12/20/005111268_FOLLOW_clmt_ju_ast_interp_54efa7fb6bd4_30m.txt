@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 005111268_FOLLOW_clmt_ju_ast_interp_54efa7fb6bd4.txt
+Original SHA-256: 6d8fdb3f46adad377068c64d255373b486aeed0b07b358da550edc9a9f683ffd
+Change: FOLLOW @clmt (ID 98073161) -> @ju_ast_interp (ID 1582501052007464961)
+Original observation (UTC): 2026-12-20T00:51:11.268Z
+Verified at (UTC): 2026-12-20T01:21:16.063Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T00:51:19.317Z
+Profile response SHA-256: a4c0db56c19d7b1e1ed2adb565ffca5cacfb6ffd2afb50423375ed58ceb65274
+Latest visible post (UTC): 2026-12-19T17:54:54Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2411
+GET https://api.twitter.com/2/users/98073161/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T01:21:14.946Z to 2026-12-20T01:21:15.393Z, HTTP 200, SHA-256 58d2535784f11c7ae082d181796cbf2a303e9375519b8624ac467bb73c25d589
+Page 2: 2026-12-20T01:21:15.396Z to 2026-12-20T01:21:15.778Z, HTTP 200, SHA-256 1962c23676a713f3f759334296a5c2cbb77f114f0fcd6c6f10adb1c1d486b0b2
+Page 3: 2026-12-20T01:21:15.783Z to 2026-12-20T01:21:16.063Z, HTTP 200, SHA-256 e8ab0d455c01917df87d8f88564780d10c245a1ab7d9921d988cccfb7a0aea9d
+Private snapshot SHA-256 (uncompressed): b3f172e736a013769ddea65de582939ac38993c8f7ea07bfcba4edcde5a65180
