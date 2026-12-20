@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 123620394_FOLLOW_lisasu_eladgil_7a8b89fed6d8
+Change: FOLLOW (inferred from account IDs)
+Source: @lisasu (ID 836224570013138944) https://x.com/lisasu
+Target: @eladgil (ID 6535212) https://x.com/eladgil
+X account fields (JSON extract): {"id":"6535212","name":"Elad Gil","username":"eladgil"}
+Observed at (UTC): 2026-12-20T12:36:20.394Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 489
+GET https://api.twitter.com/2/users/836224570013138944/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T09:59:07.577Z to 2026-12-20T09:59:07.893Z, HTTP 200, SHA-256 2450901b3406ffefab2f0cc33ab701bb16b6a7941eb86d806cb2ded7c9a2f33e
+Private snapshot SHA-256 (uncompressed): 24f7f80a25463fd3b9eba4bc106aff0faea832b4e6785e11a015d3a8518924c6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 490
+GET https://api.twitter.com/2/users/836224570013138944/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T12:36:19.965Z to 2026-12-20T12:36:20.394Z, HTTP 200, SHA-256 d10bf07fe3e0f1b2293f6ceb97860f9abf87af4ca84126dffdbf08200b0f3630
+Private snapshot SHA-256 (uncompressed): f8611523633bcc9a9109d21c6b39d6663030a6e18ebb7fd5cf8b4916f91fd467
