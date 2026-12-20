@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 195016720_FOLLOW_dtrinh_poteto_cb7665d61965.txt
+Original SHA-256: a54fa9caa06c8f82551a1bcacf451938e0836b4ea1b8607c9b78013d00da3725
+Change: FOLLOW @dtrinh (ID 2146141) -> @poteto (ID 2832427459)
+Original observation (UTC): 2026-12-20T19:50:16.720Z
+Verified at (UTC): 2026-12-20T20:20:20.374Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T19:50:25.030Z
+Profile response SHA-256: d81beb9ef4cc0de0750e7e96bd55ccb58fadce5d409f898ebea90b087cf7869a
+Latest visible post (UTC): 2026-12-20T19:32:49Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3299
+GET https://api.twitter.com/2/users/2146141/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-20T20:20:18.860Z to 2026-12-20T20:20:19.242Z, HTTP 200, SHA-256 a9b83520ea28211c83510b79f0e2c3fd6dc91f2032dd90b46b51411b741aaf43
+Page 2: 2026-12-20T20:20:19.246Z to 2026-12-20T20:20:19.651Z, HTTP 200, SHA-256 72cf950b068e0b422aa7c3945d51f6d523588881ccb9606a4e5941b3b0d6269e
+Page 3: 2026-12-20T20:20:19.657Z to 2026-12-20T20:20:20.086Z, HTTP 200, SHA-256 84267c8787050cb909c0a0412f5a3d609410eb40c7da55c7603dfd4747791f59
+Page 4: 2026-12-20T20:20:20.089Z to 2026-12-20T20:20:20.374Z, HTTP 200, SHA-256 6b4f8791aaa90953b779bf0ee6079ff39eb19ae146143d1b23f93a2d0c8585b3
+Private snapshot SHA-256 (uncompressed): d8fe4f34f68cec6b8da4fcda6d37a2cf406b633f0b7ff834b6c2c5699a39a92a
