@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 102318000_UNFOLLOW_suhail_hojonathanho_6e3a96ece358.txt
+Original SHA-256: 14997834e3d3e1dcee84deee977cdd5ec0f8a34a3f7d0971cec4b6e35a45192b
+Change: UNFOLLOW @suhail (ID 793023) -> @hojonathanho (ID 1476702158)
+Original observation (UTC): 2026-12-20T10:23:18.000Z
+Verified at (UTC): 2026-12-20T10:53:25.222Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-20T10:23:28.226Z
+Profile response SHA-256: c1066c431a1630e6473e6c6cd92a25e4aabbccff3e1027b50da82c7226e83808
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 736
+GET https://api.twitter.com/2/users/793023/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T10:53:24.880Z to 2026-12-20T10:53:25.222Z, HTTP 200, SHA-256 abe2e107346aecefa7e07050d6642bcd59c6d34149272e7c76453a55b3e5afb8
+Private snapshot SHA-256 (uncompressed): 7149884fb2852e0bd01970c7857b240707e8a43ef582df0bd3413e7559705dde
