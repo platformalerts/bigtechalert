@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 044816604_FOLLOW_elizabethholmes_SarcasticCupcak_5f53bd984b74
+Change: FOLLOW (inferred from account IDs)
+Source: @elizabethholmes (ID 1629336979) https://x.com/elizabethholmes
+Target: @SarcasticCupcak (ID 1290880988420042753) https://x.com/SarcasticCupcak
+X account fields (JSON extract): {"id":"1290880988420042753","name":"Sarcastic Cupcake","username":"SarcasticCupcak"}
+Observed at (UTC): 2026-12-20T04:48:16.604Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 272
+GET https://api.twitter.com/2/users/1629336979/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T19:47:13.377Z to 2026-12-19T19:47:13.649Z, HTTP 200, SHA-256 769efdd183f27d05da64258a6d6b9cbb911156a1ac58322892f70354cb5a7b51
+Private snapshot SHA-256 (uncompressed): 56aac36ffb68d61ac9e13ee6371dd648b8224c076ac4395057a4f890c4ed3bf8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 273
+GET https://api.twitter.com/2/users/1629336979/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T04:48:16.335Z to 2026-12-20T04:48:16.604Z, HTTP 200, SHA-256 7bf5964d8dd27aa6252224f76a46509c814238765f777f3cd235ab3296466b20
+Private snapshot SHA-256 (uncompressed): 506ea232c3d0c0c387156a5b18c9d07652a1aa69fa7957062a76a8f7ebcfbe09
