@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 033505167_FOLLOW_karpathy_gavinlweinberg_90fcf44965ba.txt
+Original SHA-256: e0749a09253dfa07de0fdcdc302e40602cbf281f0828664a3137839d61f79aed
+Change: FOLLOW @karpathy (ID 33836629) -> @gavinlweinberg (ID 1162400631556104192)
+Original observation (UTC): 2026-12-20T03:35:05.167Z
+Verified at (UTC): 2026-12-20T04:05:06.526Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T03:35:07.837Z
+Profile response SHA-256: 05a91135dc76d28fe25821728d6db8cb184219e8c22c10f04ee066362cb2cf30
+Latest visible post (UTC): 2026-12-20T00:16:15Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1154
+GET https://api.twitter.com/2/users/33836629/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T04:05:05.947Z to 2026-12-20T04:05:06.304Z, HTTP 200, SHA-256 13bc1d3dfbf9744499a7f4833660997791d8feb6958abd320bf8b975f571b246
+Page 2: 2026-12-20T04:05:06.306Z to 2026-12-20T04:05:06.526Z, HTTP 200, SHA-256 c806300780e3547e2b934ef0f2e814fc073fdd4d4abe237cae092cbcbd9e17a0
+Private snapshot SHA-256 (uncompressed): d806b17fa03ebc39f09d6731e247e90f786cdf7d2158fe045be5f562bc6ca60f
