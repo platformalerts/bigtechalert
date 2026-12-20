@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 035800656_UNFOLLOW_jeffdean_hojonathanho_e3ad9bc6adc0.txt
+Original SHA-256: 7e7345eecab94a1ff92d959180f912f040737a135a00b3b2b692e5ba6ac3043b
+Change: UNFOLLOW @jeffdean (ID 911297187664949248) -> @hojonathanho (ID 1476702158)
+Original observation (UTC): 2026-12-20T03:58:00.656Z
+Verified at (UTC): 2026-12-20T04:28:08.674Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-20T03:58:12.049Z
+Profile response SHA-256: c1066c431a1630e6473e6c6cd92a25e4aabbccff3e1027b50da82c7226e83808
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6458
+GET https://api.twitter.com/2/users/911297187664949248/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-20T04:28:05.867Z to 2026-12-20T04:28:06.221Z, HTTP 200, SHA-256 cd70c219e98708e8287ec0d3326255052d12f742ad315accfad81d38134c6392
+Page 2: 2026-12-20T04:28:06.226Z to 2026-12-20T04:28:06.610Z, HTTP 200, SHA-256 4bb604e57cac70078a2a9e22feff0cd6e663995a1271f9742075c842db3a97f9
+Page 3: 2026-12-20T04:28:06.617Z to 2026-12-20T04:28:07.040Z, HTTP 200, SHA-256 e22efcfdcc7b50950f44629cc353269056d635ba9a06efe271ed926ee97abee7
+Page 4: 2026-12-20T04:28:07.043Z to 2026-12-20T04:28:07.423Z, HTTP 200, SHA-256 a9eaf7877e1172e7a3c2fa34a0304ef649f6ab665698d9365a24b7405eab5476
+Page 5: 2026-12-20T04:28:07.429Z to 2026-12-20T04:28:07.906Z, HTTP 200, SHA-256 d943f166920e8c3ae57f6d60ad3cbed96574fdbf7e403004a4b42b3999bdb332
+Page 6: 2026-12-20T04:28:07.911Z to 2026-12-20T04:28:08.346Z, HTTP 200, SHA-256 63967d86d088a465b1c1d5466270188223475464e3d77345567a0e282d4772a8
+Page 7: 2026-12-20T04:28:08.348Z to 2026-12-20T04:28:08.674Z, HTTP 200, SHA-256 e1e426dc697d69022ff7cd8e0c39485c89d0ce2e51cb8304683080bff2d08df8
+Private snapshot SHA-256 (uncompressed): d53a2db53fec8591932a075d7e7db9761ae65d46e54fea5eda9cb9599e294e03
