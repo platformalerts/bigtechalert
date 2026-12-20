@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 064911762_FOLLOW_kalshi_pmarca_b5ba7a9be5b3
+Change: FOLLOW (inferred from account IDs)
+Source: @kalshi (ID 1071484733543079936) https://x.com/kalshi
+Target: @pmarca (ID 5943622) https://x.com/pmarca
+X account fields (JSON extract): {"id":"5943622","name":"Marc Andreessen 🇺🇸","username":"pmarca"}
+Observed at (UTC): 2026-12-20T06:49:11.762Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1983
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T23:30:08.560Z to 2026-12-19T23:30:08.984Z, HTTP 200, SHA-256 fcf2c6fed83cd09f13a7f9f91dcb457183b127b3c2c214e1c3e42b2ea805933a
+Page 2: 2026-12-19T23:30:08.990Z to 2026-12-19T23:30:09.493Z, HTTP 200, SHA-256 1e68c8b9804d3147fedc62d20631ae76d03f71bcf944f5a3ac8606a8bdbe4b81
+Private snapshot SHA-256 (uncompressed): 7fe39163496d759d8a4bccea8a1516acdbf5a2235543677141a7adf989369a10
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1984
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T06:49:10.852Z to 2026-12-20T06:49:11.366Z, HTTP 200, SHA-256 55e678bcd0c153eb0075e0a814339e2f258c85e53b5a5765b4042bd89ffc9044
+Page 2: 2026-12-20T06:49:11.372Z to 2026-12-20T06:49:11.762Z, HTTP 200, SHA-256 705246ac65f7e28e931543ded805c4700a3f0f36948bce546763cab26cb5abbf
+Private snapshot SHA-256 (uncompressed): 52b0749037336b840c411d49bd583f356e6bbba361444a41ed86dbb217bf6ecb
