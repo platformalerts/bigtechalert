@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 172014954_FOLLOW_poteto_eliza_huang_d780d1fa9021
+Change: FOLLOW (inferred from account IDs)
+Source: @poteto (ID 2832427459) https://x.com/poteto
+Target: @eliza_huang (ID 948371906796969984) https://x.com/eliza_huang
+X account fields (JSON extract): {"id":"948371906796969984","name":"Eliza Huang","username":"eliza_huang"}
+Observed at (UTC): 2026-12-20T17:20:14.954Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 910
+GET https://api.twitter.com/2/users/2832427459/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T03:26:50.600Z to 2026-12-20T03:26:50.985Z, HTTP 200, SHA-256 673a7ccf361a90b9452a9b67df171fbc140ae2110561c9ed578601a4233f09ba
+Private snapshot SHA-256 (uncompressed): 84e802656f70694d8d8210da220682a1a527de7da5ffe8a2c461380410ba9a45
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 911
+GET https://api.twitter.com/2/users/2832427459/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T17:20:14.605Z to 2026-12-20T17:20:14.954Z, HTTP 200, SHA-256 51af39bb943148a130605dc1be73a1f466ed5c57cff0c0a7b9b59d02bfa17658
+Private snapshot SHA-256 (uncompressed): 502d8a6efc7d47acf07a2ff653c922a189c1b0617bcfc1bf4c701b324fa8ace6
