@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 055805877_FOLLOW_jgebbia_Exhibit9Films_55a63bb71306.txt
+Original SHA-256: 10561bbd9533ef52b29461795344e897a80be7b0d83cf166079bd137e21552af
+Change: FOLLOW @jgebbia (ID 11417802) -> @Exhibit9Films (ID 2037619355551199232)
+Original observation (UTC): 2026-12-20T05:58:05.877Z
+Verified at (UTC): 2026-12-20T06:28:09.653Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T05:58:16.124Z
+Profile response SHA-256: 3c2e81daef85b31ecb53a24ab06d32d9d21b4cddf9e0d128546aceb3615cd147
+Latest visible post (UTC): 2026-12-19T15:31:26Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1497
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T06:28:08.853Z to 2026-12-20T06:28:09.331Z, HTTP 200, SHA-256 76c0a990bc35388256074368300d85222877cf4640e6029943b6f2057fadd70c
+Page 2: 2026-12-20T06:28:09.336Z to 2026-12-20T06:28:09.653Z, HTTP 200, SHA-256 481257620013c7dc06c8dd7666de8604df0aab2cdea0a534bb37173bc35287eb
+Private snapshot SHA-256 (uncompressed): db66053f672f14279a49202fac0befec8bfbd755b8ff938ded20c02de12e3bd1
