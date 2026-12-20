@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 105623211_UNFOLLOW_brendaneich_themesandsuch__d78114ae237a.txt
+Original SHA-256: ae742a538c69119f481a151e20f3763367d64388eb42af4c3a9940d14cb6f440
+Change: UNFOLLOW @brendaneich (ID 9533042) -> @themesandsuch_ (ID 1151290619287019521)
+Original observation (UTC): 2026-12-20T10:56:23.211Z
+Verified at (UTC): 2026-12-20T11:26:26.288Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-20T10:56:29.037Z
+Profile response SHA-256: be3fdca10ac8bd0e5ac5b18d5426ad906a28c73b288ad5b2bb49403a67ef3944
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1861
+GET https://api.twitter.com/2/users/9533042/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T11:26:25.514Z to 2026-12-20T11:26:25.881Z, HTTP 200, SHA-256 be7619e1ec3b92576bfa4a5888a47772c031c447d4aecb7728d3d666fad94706
+Page 2: 2026-12-20T11:26:25.885Z to 2026-12-20T11:26:26.288Z, HTTP 200, SHA-256 ffa34d45f2db235a94a4ff30a86437935e2bb71f2881128c093c428233b99cf6
+Private snapshot SHA-256 (uncompressed): bdea0d62ecfd3aaf089f94cc8dceefc23e40445db3c2ff761e3e432b0b6c7343
