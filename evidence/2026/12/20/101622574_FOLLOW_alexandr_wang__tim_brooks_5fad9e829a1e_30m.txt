@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 101622574_FOLLOW_alexandr_wang__tim_brooks_5fad9e829a1e.txt
+Original SHA-256: dcb2a25bccd9afe2f591c92f0182b85cb7cd4a82a732f47dbfd0e474dd0d9231
+Change: FOLLOW @alexandr_wang (ID 615818451) -> @_tim_brooks (ID 1572277146261032966)
+Original observation (UTC): 2026-12-20T10:16:22.574Z
+Verified at (UTC): 2026-12-20T10:46:23.293Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T10:16:26.049Z
+Profile response SHA-256: 6d2ef4152f685cdd89e6a115ed479e9df00c5599dc086360a60263725da2e72d
+Latest visible post (UTC): 2026-12-18T20:19:55Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 933
+GET https://api.twitter.com/2/users/615818451/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T10:46:22.860Z to 2026-12-20T10:46:23.293Z, HTTP 200, SHA-256 2b4899964aea95f26245bff2a7d3a666584241eff2163afdb67094550cdcd477
+Private snapshot SHA-256 (uncompressed): 28ecbf6e99ad57aeabb5911d12f1b4c81ea15b3d0dd41cafd464d5272294abb2
