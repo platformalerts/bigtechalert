@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 171538656_FOLLOW_toly_Leo_Elory_7e4ee60c9fb3.txt
+Original SHA-256: f0478acbeb40fdd0a25230560d7968cf3f6ac0d6f6ad68f6502524e8f771d9ce
+Change: FOLLOW @toly (ID 2327407569) -> @Leo_Elory (ID 2127535197897801728)
+Original observation (UTC): 2026-12-20T17:15:38.656Z
+Verified at (UTC): 2026-12-20T17:45:42.201Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T17:15:48.583Z
+Profile response SHA-256: 354a5c86e5f904084745d2210c4a9f343448a3e237528544d3c325c36e5b2f27
+Latest visible post (UTC): 2026-12-20T07:36:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 7512
+GET https://api.twitter.com/2/users/2327407569/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-20T17:45:38.927Z to 2026-12-20T17:45:39.330Z, HTTP 200, SHA-256 e42ed0e741fe4135893b9fa6d7ccbaa364c9ca0ff3ddfc134af3edb2153a5dac
+Page 2: 2026-12-20T17:45:39.335Z to 2026-12-20T17:45:39.749Z, HTTP 200, SHA-256 f9922d4eab9c315c03f9ab1fc08f73538a6ac7862a2a0487f41fef3f5b9217d1
+Page 3: 2026-12-20T17:45:39.764Z to 2026-12-20T17:45:40.236Z, HTTP 200, SHA-256 2d9eaa56fd36d3345e9d23725daf83dfafe4a423e5467be243db59a34538c22c
+Page 4: 2026-12-20T17:45:40.248Z to 2026-12-20T17:45:40.629Z, HTTP 200, SHA-256 f109ce706f4d0ce886b9a2cc98e4869074a39d1a823d95dfb2de65d9703cb2b5
+Page 5: 2026-12-20T17:45:40.645Z to 2026-12-20T17:45:41.060Z, HTTP 200, SHA-256 a51260382ced4fd4624579a75ead1f21c638d19b3b7424a9dfb039eb17d4133f
+Page 6: 2026-12-20T17:45:41.072Z to 2026-12-20T17:45:41.438Z, HTTP 200, SHA-256 f2e5f76aea2280d5691f78cd26260b4caf8264cae6856959f582140b080a8eae
+Page 7: 2026-12-20T17:45:41.447Z to 2026-12-20T17:45:41.871Z, HTTP 200, SHA-256 3ff9477ba1606dd0fce8378aeeaf941f1c5c7e55124d876e130bddcf98eb6872
+Page 8: 2026-12-20T17:45:41.883Z to 2026-12-20T17:45:42.201Z, HTTP 200, SHA-256 4551491d116bbfb05d3b64e3477b55e3ed1c9518fc174dddac7e38defe08e9f2
+Private snapshot SHA-256 (uncompressed): 4425a2e78760a041b06c13c26dee328bb0ab4f070868abee78b79706b5e6a18b
