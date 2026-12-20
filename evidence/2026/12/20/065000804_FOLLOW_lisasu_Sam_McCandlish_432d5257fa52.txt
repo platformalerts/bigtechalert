@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 065000804_FOLLOW_lisasu_Sam_McCandlish_432d5257fa52
+Change: FOLLOW (inferred from account IDs)
+Source: @lisasu (ID 836224570013138944) https://x.com/lisasu
+Target: @Sam_McCandlish (ID 2118413905093607424) https://x.com/Sam_McCandlish
+X account fields (JSON extract): {"id":"2118413905093607424","name":"Sam McCandlish","username":"Sam_McCandlish"}
+Observed at (UTC): 2026-12-20T06:50:00.804Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 488
+GET https://api.twitter.com/2/users/836224570013138944/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T04:02:04.899Z to 2026-12-20T04:02:05.237Z, HTTP 200, SHA-256 31a96af641b2d6c5a03d7ab268d99d847154c18baa3b64ddf0e92861801120b9
+Private snapshot SHA-256 (uncompressed): a38cbb7e586c1af86fbce876108a36f31d27e3f8b9371df7cb7577c5cb4565be
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 489
+GET https://api.twitter.com/2/users/836224570013138944/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T06:50:00.538Z to 2026-12-20T06:50:00.804Z, HTTP 200, SHA-256 2450901b3406ffefab2f0cc33ab701bb16b6a7941eb86d806cb2ded7c9a2f33e
+Private snapshot SHA-256 (uncompressed): 730f39177832da11ebe995130f5a88dee0cad00e089c88f7ae8fa78fa710a6e5
