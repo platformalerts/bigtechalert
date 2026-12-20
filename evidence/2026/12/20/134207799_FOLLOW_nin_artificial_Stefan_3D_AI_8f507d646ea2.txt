@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 134207799_FOLLOW_nin_artificial_Stefan_3D_AI_8f507d646ea2
+Change: FOLLOW (inferred from account IDs)
+Source: @nin_artificial (ID 1494431362568364037) https://x.com/nin_artificial
+Target: @Stefan_3D_AI (ID 1381936011488411648) https://x.com/Stefan_3D_AI
+X account fields (JSON extract): {"id":"1381936011488411648","name":"Stefan 3D AI","username":"Stefan_3D_AI"}
+Observed at (UTC): 2026-12-20T13:42:07.799Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 812
+GET https://api.twitter.com/2/users/1494431362568364037/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T20:54:10.164Z to 2026-12-19T20:54:10.503Z, HTTP 200, SHA-256 8f7a0bccb6ff2ee58a8ec177562200302fb20893bea1ecb61a79eaf9137f06aa
+Private snapshot SHA-256 (uncompressed): c419b3290349834563316f4875c2e1fb49f3d0c327ff54130b545318ac18c531
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 812
+GET https://api.twitter.com/2/users/1494431362568364037/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T13:42:07.446Z to 2026-12-20T13:42:07.799Z, HTTP 200, SHA-256 a5437cd9d349f890742371d8854cb7bdffff4a09a7b3b7abd9e7c0e8e5fd1dc8
+Private snapshot SHA-256 (uncompressed): a3f65f856f7b1ab97941cdc9499d588746bed91842ba069ec03841dd72f73798
