@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 014807975_UNFOLLOW_instagram_FousheeLive_efdeac64f8ef.txt
+Original SHA-256: f3dc3cadf5bf9f22324f69590a9b533a3dec879fb062ee94d40d853853d8a4e9
+Change: UNFOLLOW @instagram (ID 180505807) -> @FousheeLive (ID 223244146)
+Original observation (UTC): 2026-12-20T01:48:07.975Z
+Verified at (UTC): 2026-12-20T02:18:10.873Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T01:48:17.038Z
+Profile response SHA-256: 634a2a2f31aa6a2d6a815281475d49be0c83e5a843ef9ce9d6983cd66d50e452
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 223
+GET https://api.twitter.com/2/users/180505807/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T02:18:10.605Z to 2026-12-20T02:18:10.873Z, HTTP 200, SHA-256 03420c5bca0248c80ca5c898d632a40e5859a6ae3908915fd52428c9f5a9d449
+Private snapshot SHA-256 (uncompressed): 28d26e860770ef4b8125398235aeb6903b1acdef3cf7ff46202f818f2c2e9a45
