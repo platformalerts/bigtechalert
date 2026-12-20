@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 084206446_FOLLOW_timsweeneyepic_plevchen_32295480174c.txt
+Original SHA-256: b5cd5dc9dd5ab57de4a2dfda8eba0a274c284b511d437cd72326afd0f629914e
+Change: FOLLOW @timsweeneyepic (ID 1686323288) -> @plevchen (ID 905411904218292226)
+Original observation (UTC): 2026-12-20T08:42:06.446Z
+Verified at (UTC): 2026-12-20T09:12:11.598Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T08:42:08.232Z
+Profile response SHA-256: a547a8a9f63d0c04614b84c601be402057bdf6d7e9f3e3d97d3bfc010ba282c7
+Latest visible post (UTC): 2026-12-19T15:54:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1273
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T09:12:10.959Z to 2026-12-20T09:12:11.315Z, HTTP 200, SHA-256 8cc78e21ee735b89222f903ad8fbcb67126abd868487d6ad69e00b9db0f36bc7
+Page 2: 2026-12-20T09:12:11.319Z to 2026-12-20T09:12:11.598Z, HTTP 200, SHA-256 21ff9cf13ad41a39b64a41194c5b30406e5178fcc2640fb4f87e47e62e69bbf4
+Private snapshot SHA-256 (uncompressed): 03b86777257261db6b05906bb6db3f345d786f32684c68a461f09ea3e98c2fe9
