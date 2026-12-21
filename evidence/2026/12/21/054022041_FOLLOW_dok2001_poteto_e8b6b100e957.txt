@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 054022041_FOLLOW_dok2001_poteto_e8b6b100e957
+Change: FOLLOW (inferred from account IDs)
+Source: @dok2001 (ID 34799361) https://x.com/dok2001
+Target: @poteto (ID 2832427459) https://x.com/poteto
+X account fields (JSON extract): {"id":"2832427459","name":"lauren","username":"poteto"}
+Observed at (UTC): 2026-12-21T05:40:22.041Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2285
+GET https://api.twitter.com/2/users/34799361/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T11:15:41.085Z to 2026-12-20T11:15:41.439Z, HTTP 200, SHA-256 fef0738a3cf98e78a58979abc22490ccc1ec393ebc8e23160eb57a287b1fc4f3
+Page 2: 2026-12-20T11:15:41.441Z to 2026-12-20T11:15:41.804Z, HTTP 200, SHA-256 64fe98b041dcea35327800cfd8b510fd42189def5d5f0f4ff11177e6305e2ee1
+Page 3: 2026-12-20T11:15:41.812Z to 2026-12-20T11:15:42.085Z, HTTP 200, SHA-256 36f669ff0aca10e79ccedeb45b9800e0c441ff9eb68ca96f047b687f721888ff
+Private snapshot SHA-256 (uncompressed): 5f50ec279e9e3156dbaabf756e9c38b0a39f4b4ecf617f9343c27f2e8b9db8c1
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2287
+GET https://api.twitter.com/2/users/34799361/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T05:40:20.996Z to 2026-12-21T05:40:21.355Z, HTTP 200, SHA-256 c988227df8208f4fef88f1b13c794aa5d27996ab13f43e5b50fc487e18286359
+Page 2: 2026-12-21T05:40:21.357Z to 2026-12-21T05:40:21.781Z, HTTP 200, SHA-256 41c865452121331ecedd0b3c8e5f7cf284624281dd8a1cdd7c9b90ab51615a11
+Page 3: 2026-12-21T05:40:21.785Z to 2026-12-21T05:40:22.041Z, HTTP 200, SHA-256 3f385a300c64485fd9a984ef9c85bc9abd8cb053dae71bbaf9c049129595ba9d
+Private snapshot SHA-256 (uncompressed): 81c6fa7c59a6aa326e1a48745885341a43b4700ab10fb4894acaa3997fde6031
