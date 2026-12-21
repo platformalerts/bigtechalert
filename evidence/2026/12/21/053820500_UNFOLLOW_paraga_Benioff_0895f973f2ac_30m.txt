@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 053820500_UNFOLLOW_paraga_Benioff_0895f973f2ac.txt
+Original SHA-256: 77984e5fd5858a9fe0dc260426904d2e6a9c5c84e7b6f6bffe38146cbce0d7d3
+Change: UNFOLLOW @paraga (ID 14486697) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-21T05:38:20.500Z
+Verified at (UTC): 2026-12-21T06:08:31.513Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T05:38:26.795Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1520
+GET https://api.twitter.com/2/users/14486697/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T06:08:30.854Z to 2026-12-21T06:08:31.230Z, HTTP 200, SHA-256 4419a5b4776aeec525117893250118d5290d89e9eced9a150d5400351f39516c
+Page 2: 2026-12-21T06:08:31.233Z to 2026-12-21T06:08:31.513Z, HTTP 200, SHA-256 44506d0b77afe5942cb16ec691d880b71773e08808e2b1903f6f70c9938b610e
+Private snapshot SHA-256 (uncompressed): 857479524e7c5c2599a31202e488b2291f0051cc7670c23ee5429c77dcbc7d7f
