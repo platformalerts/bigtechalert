@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 234610815_FOLLOW_mikeyk_NotTomBrown_2c462c7701ad
+Change: FOLLOW (inferred from account IDs)
+Source: @mikeyk (ID 12831) https://x.com/mikeyk
+Target: @NotTomBrown (ID 51590414) https://x.com/NotTomBrown
+X account fields (JSON extract): {"id":"51590414","name":"Tom Brown","username":"NotTomBrown"}
+Observed at (UTC): 2026-12-21T23:46:10.815Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 273
+GET https://api.twitter.com/2/users/12831/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T19:16:16.989Z to 2026-12-21T19:16:17.275Z, HTTP 200, SHA-256 fa8ac6b499be9601fe817a503ca58d936c8a580d444e45b71d005aab53119efc
+Private snapshot SHA-256 (uncompressed): 65f860e8da7724ec9c194f714c7969d416b632cbf5500898ada53f019ca8c3fa
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 274
+GET https://api.twitter.com/2/users/12831/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T23:46:10.532Z to 2026-12-21T23:46:10.815Z, HTTP 200, SHA-256 95c0a636d287d2226f2b07de9836dd02c5b2db9f722d1b92d7471e7445ee761d
+Private snapshot SHA-256 (uncompressed): 39a7e08ef7ae6dccee593af477a81958d75f8a87777eee9cee4127188d35de66
