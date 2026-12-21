@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200812680_FOLLOW_poteto_TimSweeneyEpic_d8f3bcd9ef08.txt
+Original SHA-256: 034d21d27f5395d95f43447c3173d7a7ac07ae79927e7d978be5390305c33974
+Change: FOLLOW @poteto (ID 2832427459) -> @TimSweeneyEpic (ID 1686323288)
+Original observation (UTC): 2026-12-21T20:08:12.680Z
+Verified at (UTC): 2026-12-21T20:38:14.836Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T20:08:16.071Z
+Profile response SHA-256: 7a99359f329bf11a48ea36bb698a5525a9f46d6817ea039a7bc6b2650602d31f
+Latest visible post (UTC): 2026-12-21T18:49:49Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 911
+GET https://api.twitter.com/2/users/2832427459/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T20:38:14.441Z to 2026-12-21T20:38:14.836Z, HTTP 200, SHA-256 b2e9b5d6ff15e8206bc4bffc1f674ea28b3ef14308cc41a05aef9a78bd2f8156
+Private snapshot SHA-256 (uncompressed): e32cc01b9d9c4b5e01e75b4cea2c95ecba8e8a44d65ff96587c3eee0eba1b87b
