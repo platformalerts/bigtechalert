@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 034009013_UNFOLLOW_collision_Benioff_24ccb406214e
+Change: UNFOLLOW (inferred from account IDs)
+Source: @collision (ID 5418912) https://x.com/collision
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-21T03:40:09.013Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1441
+GET https://api.twitter.com/2/users/5418912/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T17:16:16.972Z to 2026-12-20T17:16:17.379Z, HTTP 200, SHA-256 9c91c34eca808f738c2b7daec355981057ea857b57dae542dd29df69dc99da5b
+Page 2: 2026-12-20T17:16:17.385Z to 2026-12-20T17:16:17.686Z, HTTP 200, SHA-256 8c85a7d7ab0394d88ad76f54e1cf3ccf4321448bd0a89beb88f5d4d41ebca3e7
+Private snapshot SHA-256 (uncompressed): 5e53cb1c20e32b22741ca3130fdf7397c8a5d61891e2a48e2b3ddbeecc1b43c1
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1440
+GET https://api.twitter.com/2/users/5418912/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T03:40:08.296Z to 2026-12-21T03:40:08.736Z, HTTP 200, SHA-256 c66b0f3511bdd715eeb3521a5866aa5e3d609f149f43dc2259174931a850071b
+Page 2: 2026-12-21T03:40:08.739Z to 2026-12-21T03:40:09.013Z, HTTP 200, SHA-256 04ca96d54f83e07334c38530eca11c5de44d0e5f3c6fe93bf9bdcd0b70a1fbb3
+Private snapshot SHA-256 (uncompressed): 282878305f995267d3ef7ab68fdfe046ec80f838548690da8b1ac281af9428f8
