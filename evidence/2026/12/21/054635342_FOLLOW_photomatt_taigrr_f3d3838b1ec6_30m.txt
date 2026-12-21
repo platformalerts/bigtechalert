@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 054635342_FOLLOW_photomatt_taigrr_f3d3838b1ec6.txt
+Original SHA-256: b89f433ab5d22d2b5abe94cc651bc63fe25e2806a33d7d77fff1772aed5d31e4
+Change: FOLLOW @photomatt (ID 13479) -> @taigrr (ID 2788860991)
+Original observation (UTC): 2026-12-21T05:46:35.342Z
+Verified at (UTC): 2026-12-21T06:16:43.889Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T05:46:42.301Z
+Profile response SHA-256: f1959ff2aa8cbfd4041423b866a80234a648fbf73d630a1da4be264697cda1c8
+Latest visible post (UTC): 2026-12-21T05:10:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4768
+GET https://api.twitter.com/2/users/13479/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T06:16:41.852Z to 2026-12-21T06:16:42.197Z, HTTP 200, SHA-256 04f91a3f2c476635908133c3d0e6aef869cdc6fb26085493d9a11dc3945ee4f7
+Page 2: 2026-12-21T06:16:42.201Z to 2026-12-21T06:16:42.618Z, HTTP 200, SHA-256 bdea573b1e89c62be333d13c0bae1a24320c90ca4e370d6ea29b30b08fce8ad9
+Page 3: 2026-12-21T06:16:42.622Z to 2026-12-21T06:16:43.029Z, HTTP 200, SHA-256 ce9a411b09cae41240e9a3ccb9d51cc81eb6d4c011ef9cedd2ebf53a5a7b2c62
+Page 4: 2026-12-21T06:16:43.034Z to 2026-12-21T06:16:43.503Z, HTTP 200, SHA-256 864d8ea87ac41abf5971a87113e6f18a810bf76c7ecf8f2f6c150006baebfb0f
+Page 5: 2026-12-21T06:16:43.505Z to 2026-12-21T06:16:43.889Z, HTTP 200, SHA-256 d0fb41bde0978bea390f147db5da269cce6808febdd205564140929332cc3d80
+Private snapshot SHA-256 (uncompressed): a336be6e282ffdb1716609c3844f6c4e9dc585f494cf7ac37543dd5723f4b965
