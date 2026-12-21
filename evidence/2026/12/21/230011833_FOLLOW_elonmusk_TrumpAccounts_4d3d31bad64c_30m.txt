@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230011833_FOLLOW_elonmusk_TrumpAccounts_4d3d31bad64c.txt
+Original SHA-256: 14d52e7a9b8591911fd017eeea5073285a68e9f280f96e9df841991a6dd18f41
+Change: FOLLOW @elonmusk (ID 44196397) -> @TrumpAccounts (ID 1992961913656070144)
+Original observation (UTC): 2026-12-21T23:00:11.833Z
+Verified at (UTC): 2026-12-21T23:30:18.764Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T23:00:21.178Z
+Profile response SHA-256: 2b37ddfd01891215f173a9654a86d8d75dec5cd912d032ecd9b2a0e0c3d97245
+Latest visible post (UTC): 2026-12-21T22:32:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1432
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T23:30:18.026Z to 2026-12-21T23:30:18.438Z, HTTP 200, SHA-256 f3086d57fed698e6abaf8948f226a20c8181dc329e0243f452b60d7c525422b7
+Page 2: 2026-12-21T23:30:18.440Z to 2026-12-21T23:30:18.764Z, HTTP 200, SHA-256 9ab38d0cddd89fb5a6dc8a464dde62cd3c17f23dc11e347658b5c8f742460cd7
+Private snapshot SHA-256 (uncompressed): c9beaf019edb2ae44fdaf937697bb6c4f73bfdd159fa05c15028fc3624c3a253
