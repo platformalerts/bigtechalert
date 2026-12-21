@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 142409500_FOLLOW_ibab_victoralazarte_75d95029f3b5
+Change: FOLLOW (inferred from account IDs)
+Source: @ibab (ID 1233216503626924033) https://x.com/ibab
+Target: @victoralazarte (ID 263091339) https://x.com/victoralazarte
+X account fields (JSON extract): {"id":"263091339","name":"victor lazarte","username":"victoralazarte"}
+Observed at (UTC): 2026-12-21T14:24:09.500Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 909
+GET https://api.twitter.com/2/users/1233216503626924033/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T17:55:18.292Z to 2026-12-20T17:55:18.778Z, HTTP 200, SHA-256 44499ce699f833f8706859495f67172fe8552c89a8b77b54af6267c237589362
+Private snapshot SHA-256 (uncompressed): 2e41987c4b3420b6407719477dfef5c04074c856cb999cb2ebee37629e29950f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 910
+GET https://api.twitter.com/2/users/1233216503626924033/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T14:24:09.040Z to 2026-12-21T14:24:09.500Z, HTTP 200, SHA-256 13800a7392cf39c2aeec6f647a4c2d39360b55bf5e58e5efc7f8cb61dc7bcc15
+Private snapshot SHA-256 (uncompressed): 9579cacee5ab2237852b7cce03f861428e1b7908dcecb6997fece088961bd9ef
