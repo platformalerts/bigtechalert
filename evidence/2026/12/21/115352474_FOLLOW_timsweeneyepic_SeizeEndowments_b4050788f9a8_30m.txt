@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 115352474_FOLLOW_timsweeneyepic_SeizeEndowments_b4050788f9a8.txt
+Original SHA-256: 8b3144205c638da9a06fd4f0e8a2f09e83818f7179217e9b83a7d3c3bd88bf40
+Change: FOLLOW @timsweeneyepic (ID 1686323288) -> @SeizeEndowments (ID 1779426928891662336)
+Original observation (UTC): 2026-12-21T11:53:52.474Z
+Verified at (UTC): 2026-12-21T12:23:58.559Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T11:54:01.284Z
+Profile response SHA-256: 0f1683767fbcd67c1d5a9658be0abd1c530873d1da5f4bc4588f80ca4d31bbe8
+Latest visible post (UTC): 2026-12-21T07:51:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1276
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T12:23:57.842Z to 2026-12-21T12:23:58.256Z, HTTP 200, SHA-256 89e935f0a3629c126e517f360dec58f3db9e02f45034317d80233724a98aa8de
+Page 2: 2026-12-21T12:23:58.259Z to 2026-12-21T12:23:58.559Z, HTTP 200, SHA-256 dbfddabbbd05151a5ce73b7143192658f13b898fed9b0f0c7473e425f4978131
+Private snapshot SHA-256 (uncompressed): 743d5cf486fcccad89e5f753804c9ae3757bf0ba0ee0f0c2070c5a40430efac9
