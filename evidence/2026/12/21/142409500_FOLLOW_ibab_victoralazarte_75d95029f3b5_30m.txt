@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 142409500_FOLLOW_ibab_victoralazarte_75d95029f3b5.txt
+Original SHA-256: 7488ac0541a7adf04fc6ff13ae473aa03f25ea1d320c7aea9330d8d569e0e6b4
+Change: FOLLOW @ibab (ID 1233216503626924033) -> @victoralazarte (ID 263091339)
+Original observation (UTC): 2026-12-21T14:24:09.500Z
+Verified at (UTC): 2026-12-21T14:54:14.289Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T14:24:21.135Z
+Profile response SHA-256: 30ec3215d33871f018040d2acff34fd2f5633701ed59643daf9f618cd3691149
+Latest visible post (UTC): 2026-12-19T05:45:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 910
+GET https://api.twitter.com/2/users/1233216503626924033/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T14:54:13.863Z to 2026-12-21T14:54:14.289Z, HTTP 200, SHA-256 13800a7392cf39c2aeec6f647a4c2d39360b55bf5e58e5efc7f8cb61dc7bcc15
+Private snapshot SHA-256 (uncompressed): ef282a99ecd968cce2ce75cc214ff5f3302471fd2dbeba23e59312cd46efe639
