@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 000407865_FOLLOW_jackclarksf_ann_manov_af083c588b92.txt
+Original SHA-256: ad9f27d0fc55ece1f988b922e68a5e4ac1230698e2a7853ab99d91848a3aefa2
+Change: FOLLOW @jackclarksf (ID 86351835) -> @ann_manov (ID 1367991180768772096)
+Original observation (UTC): 2026-12-21T00:04:07.865Z
+Verified at (UTC): 2026-12-21T00:34:12.745Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T00:04:12.408Z
+Profile response SHA-256: 7ed16279fa589f18c5d8d5c7f75a2f1c8f83d64f163e51e9b94b6c9fae2b809d
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4613
+GET https://api.twitter.com/2/users/86351835/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T00:34:10.840Z to 2026-12-21T00:34:11.163Z, HTTP 200, SHA-256 388c0ba8afe2277b5373f732b9fb4958f2349246ea58966e2a2028ee108bbf1e
+Page 2: 2026-12-21T00:34:11.165Z to 2026-12-21T00:34:11.569Z, HTTP 200, SHA-256 3aec8e429bfc762b14705b0e826414dcf8d498be8d41cf5f2c7c60075747d464
+Page 3: 2026-12-21T00:34:11.576Z to 2026-12-21T00:34:12.024Z, HTTP 200, SHA-256 5534f825478105979d8ed8133a67e5f2b2190a796699c8481de07f61dab10b7c
+Page 4: 2026-12-21T00:34:12.029Z to 2026-12-21T00:34:12.412Z, HTTP 200, SHA-256 08ee3455cc9aa175b2234b437eefaf3c2b5286c153dc214bcb265c137f34ddc3
+Page 5: 2026-12-21T00:34:12.416Z to 2026-12-21T00:34:12.745Z, HTTP 200, SHA-256 10d53ecd1950675c9ef4707f450a635a728f02741bd04a080928fdebd6a7e79b
+Private snapshot SHA-256 (uncompressed): ec7473fff8c42d3fb4b7da4bb44b8085e44dae61f94270ae679477c63393e2bb
