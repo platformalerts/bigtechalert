@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 060928589_FOLLOW_reedhastings_Sam_McCandlish_1187b7b5d70a
+Change: FOLLOW (inferred from account IDs)
+Source: @reedhastings (ID 15241557) https://x.com/reedhastings
+Target: @Sam_McCandlish (ID 2118413905093607424) https://x.com/Sam_McCandlish
+X account fields (JSON extract): {"id":"2118413905093607424","name":"Sam McCandlish","username":"Sam_McCandlish"}
+Observed at (UTC): 2026-12-21T06:09:28.589Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 254
+GET https://api.twitter.com/2/users/15241557/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T14:01:15.094Z to 2026-12-20T14:01:15.359Z, HTTP 200, SHA-256 ad71ac4fb0374d106088ee18d62a1d64ea372cd01d14991bfd7f3c28a6cc5f66
+Private snapshot SHA-256 (uncompressed): 1cea171dd67a65be200fe039c1a598cae326220bbc3313394d8857998549331b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 255
+GET https://api.twitter.com/2/users/15241557/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T06:09:28.332Z to 2026-12-21T06:09:28.589Z, HTTP 200, SHA-256 79d281baba7c791ad01560bdb176d3a6a72b60f72657e00bd57c24044fdd2067
+Private snapshot SHA-256 (uncompressed): 20752b189d166a3f33a384a29411cd939433867a9514c51b6cb948e4acc255e5
