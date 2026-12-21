@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 114809073_FOLLOW_maxhodak__Reimagine_SF_1635890a9170
+Change: FOLLOW (inferred from account IDs)
+Source: @maxhodak_ (ID 25863330) https://x.com/maxhodak_
+Target: @Reimagine_SF (ID 1715124553033158656) https://x.com/Reimagine_SF
+X account fields (JSON extract): {"id":"1715124553033158656","name":"Reimagine SF","username":"Reimagine_SF"}
+Observed at (UTC): 2026-12-21T11:48:09.073Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 833
+GET https://api.twitter.com/2/users/25863330/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T16:11:20.047Z to 2026-12-20T16:11:20.396Z, HTTP 200, SHA-256 121c0a3fa87c00debbf42facc698971560f4a2c927f4516d17748e9b56d09dcc
+Private snapshot SHA-256 (uncompressed): 7e73f22c8c40002f0c206658abe16218f9f4d38464c1a31f7ee4f7b2bf672075
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 834
+GET https://api.twitter.com/2/users/25863330/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T11:48:08.656Z to 2026-12-21T11:48:09.073Z, HTTP 200, SHA-256 83575c429799d10a385d9470b2e9c9df589b85e11b3e0457b5d5f10511037982
+Private snapshot SHA-256 (uncompressed): 871ae49d4a5aa09e2e34cd16542e578507570dd82c6b4201c22084c295f5ed32
