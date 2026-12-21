@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 200617719_FOLLOW_jareddk_sprice354__9464aeb1147e
+Change: FOLLOW (inferred from account IDs)
+Source: @jareddk (ID 18786500) https://x.com/jareddk
+Target: @sprice354_ (ID 1540389281356623872) https://x.com/sprice354_
+X account fields (JSON extract): {"id":"1540389281356623872","name":"Sara Price","username":"sprice354_"}
+Observed at (UTC): 2026-12-21T20:06:17.719Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 9
+GET https://api.twitter.com/2/users/18786500/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T11:56:11.849Z to 2026-12-21T11:56:12.079Z, HTTP 200, SHA-256 274402344393b3994a56c041fbf142ae4a09e675e388eb97ab19ae08180bac7a
+Private snapshot SHA-256 (uncompressed): a7a5d39b60bfc443ef5416556cf773069e876cf2caccb0ac87811ec152635b90
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 10
+GET https://api.twitter.com/2/users/18786500/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T20:06:17.514Z to 2026-12-21T20:06:17.719Z, HTTP 200, SHA-256 3970b11b9dfb45b9b0ec8d2e2401f7a5c1344a3a8debe5bc73ec43df66698224
+Private snapshot SHA-256 (uncompressed): 7ea4bf272c64b2b00dc83128d61c4abec3583385a56da2d8bb28d097e100c6fa
