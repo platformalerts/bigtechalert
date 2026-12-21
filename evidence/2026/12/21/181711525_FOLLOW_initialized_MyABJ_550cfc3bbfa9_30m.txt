@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 181711525_FOLLOW_initialized_MyABJ_550cfc3bbfa9.txt
+Original SHA-256: 9b01e0b5d5cad612056b748d9ced536cab7c607408caa1a5ab943ab89680d464
+Change: FOLLOW @initialized (ID 738803172991373312) -> @MyABJ (ID 24037404)
+Original observation (UTC): 2026-12-21T18:17:11.525Z
+Verified at (UTC): 2026-12-21T18:47:17.496Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T18:17:16.418Z
+Profile response SHA-256: 0bbbfb7f9e600e9775bcc9d8c4e0164fe5a0271c8c6be408763431def6b051de
+Latest visible post (UTC): 2026-12-21T17:45:06Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1212
+GET https://api.twitter.com/2/users/738803172991373312/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T18:47:16.852Z to 2026-12-21T18:47:17.227Z, HTTP 200, SHA-256 ea30b0827b9444cac510d3e89df3982396aaf008e8c59cbf0a3511169cca827e
+Page 2: 2026-12-21T18:47:17.230Z to 2026-12-21T18:47:17.496Z, HTTP 200, SHA-256 e2d90526a776b9194605ffa1c4eb46d731c3886e8a02067453b29879a7e24dac
+Private snapshot SHA-256 (uncompressed): f30eccd30dd495c03846a0b787531b5c79ca490eddd7c2f4df71fe16619445ae
