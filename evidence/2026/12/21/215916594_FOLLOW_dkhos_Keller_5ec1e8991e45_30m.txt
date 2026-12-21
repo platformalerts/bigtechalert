@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 215916594_FOLLOW_dkhos_Keller_5ec1e8991e45.txt
+Original SHA-256: 25ac33fdacf0972c92fdc16b0041f873737a61633142b040b3989eac981dd1a3
+Change: FOLLOW @dkhos (ID 41642329) -> @Keller (ID 128968036)
+Original observation (UTC): 2026-12-21T21:59:16.594Z
+Verified at (UTC): 2026-12-21T22:29:24.236Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T21:59:20.059Z
+Profile response SHA-256: ff223408ee3de2f3aa44802b2e11d8379fcbea3f96e93dfa293f0ed4279aeab2
+Latest visible post (UTC): 2026-12-20T03:19:04Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 776
+GET https://api.twitter.com/2/users/41642329/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T22:29:23.875Z to 2026-12-21T22:29:24.236Z, HTTP 200, SHA-256 000343755bd562060831e2441a62ff8ce5291f60db3df26e474fe90a789ff1c5
+Private snapshot SHA-256 (uncompressed): 6249df536336a57103d7cff3b55bdc16c0b68c2060e0ec009afd2580e835c324
