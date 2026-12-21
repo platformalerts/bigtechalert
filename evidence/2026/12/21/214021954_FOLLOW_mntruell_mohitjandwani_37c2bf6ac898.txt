@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 214021954_FOLLOW_mntruell_mohitjandwani_37c2bf6ac898
+Change: FOLLOW (inferred from account IDs)
+Source: @mntruell (ID 2755860644) https://x.com/mntruell
+Target: @mohitjandwani (ID 225303111) https://x.com/mohitjandwani
+X account fields (JSON extract): {"id":"225303111","name":"MJ","username":"mohitjandwani"}
+Observed at (UTC): 2026-12-21T21:40:21.954Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 968
+GET https://api.twitter.com/2/users/2755860644/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T13:13:24.285Z to 2026-12-21T13:13:24.651Z, HTTP 200, SHA-256 50a3ec16275e61945a357c7021ee5987b4f970032185f010fd69441f2f72a150
+Private snapshot SHA-256 (uncompressed): 6b8d730c1023736f37f329f16ecb33aabcff81f3091844973b118f3af8070174
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 969
+GET https://api.twitter.com/2/users/2755860644/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T21:40:21.601Z to 2026-12-21T21:40:21.954Z, HTTP 200, SHA-256 3ebef2b66fa48b8bf611c9f3e4a151c7413459b1771e0030a7c251c0afd87509
+Private snapshot SHA-256 (uncompressed): 3c6426753783f62b9ea2379ed1a80f2d27e6ab5928eb4a15d9de62a10d5198fa
