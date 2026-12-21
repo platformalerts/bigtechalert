@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 040019485_FOLLOW_mcuban_HeyMaxJustice_50e8d5f8d9b2
+Change: FOLLOW (inferred from account IDs)
+Source: @mcuban (ID 16228398) https://x.com/mcuban
+Target: @HeyMaxJustice (ID 2107160877845655552) https://x.com/HeyMaxJustice
+X account fields (JSON extract): {"id":"2107160877845655552","name":"Max Justice","username":"HeyMaxJustice"}
+Observed at (UTC): 2026-12-21T04:00:19.485Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1810
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T18:02:09.173Z to 2026-12-20T18:02:09.702Z, HTTP 200, SHA-256 468b59fd9b22ce1230fcbea867c07579b521c8515aabc0338715377332cbcf32
+Page 2: 2026-12-20T18:02:09.708Z to 2026-12-20T18:02:10.068Z, HTTP 200, SHA-256 165b7078b592d8cbb1f6329b96b57903996287bed4c09b454eea913601a35853
+Private snapshot SHA-256 (uncompressed): 95ab7fc425f61f8b6e0e11fc6eb31c99681905785f5f9bdd5b4389c437063d96
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1814
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T04:00:18.601Z to 2026-12-21T04:00:18.998Z, HTTP 200, SHA-256 22c8830d1accb5979c4e02c409f174997f3f16c41406f621df1361026d660c7d
+Page 2: 2026-12-21T04:00:19.002Z to 2026-12-21T04:00:19.485Z, HTTP 200, SHA-256 93f0b52b110cfd3b4d872b33e579d857e17b0aefc2d93a92b907a2aacf62776d
+Private snapshot SHA-256 (uncompressed): 82ca72edb9c57cd68b63027ae068804145e2cd80f046ddf119132c9895be7771
