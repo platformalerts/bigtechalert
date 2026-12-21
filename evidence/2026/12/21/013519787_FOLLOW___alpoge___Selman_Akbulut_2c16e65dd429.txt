@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 013519787_FOLLOW___alpoge___Selman_Akbulut_2c16e65dd429
+Change: FOLLOW (inferred from account IDs)
+Source: @__alpoge__ (ID 1824947668763992064) https://x.com/__alpoge__
+Target: @Selman_Akbulut (ID 1654127934) https://x.com/Selman_Akbulut
+X account fields (JSON extract): {"id":"1654127934","name":"Selman Akbulut","username":"Selman_Akbulut"}
+Observed at (UTC): 2026-12-21T01:35:19.787Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 260
+GET https://api.twitter.com/2/users/1824947668763992064/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T15:12:27.290Z to 2026-12-20T15:12:27.565Z, HTTP 200, SHA-256 00c1641ff5b4c98f109d621a9fd93e4b68411cb05828750258e082436b6c29a3
+Private snapshot SHA-256 (uncompressed): 9482ee8a6e6445894ea80905218166e29137f3581bfd8d4ac21733307643eaf7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 261
+GET https://api.twitter.com/2/users/1824947668763992064/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T01:35:19.539Z to 2026-12-21T01:35:19.787Z, HTTP 200, SHA-256 73f3a9dc10332a0933fcbea469607d4e0d73db4497b63302abcbc2656985d95b
+Private snapshot SHA-256 (uncompressed): 77884543ef12c677872867f6a3e46e32e9539e5aaccfcc1e74bcab31ac256a04
