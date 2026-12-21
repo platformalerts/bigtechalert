@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 190519743_UNFOLLOW_paoloardoino_M_Solidus_84512cc1c411
+Change: UNFOLLOW (inferred from account IDs)
+Source: @paoloardoino (ID 109404961) https://x.com/paoloardoino
+Target: @M_Solidus (ID 1597561125129932801) https://x.com/M_Solidus
+X account fields (JSON extract): {"id":"1597561125129932801","name":"Marconius Solidus #FreeSamourai","username":"M_Solidus"}
+Observed at (UTC): 2026-12-21T19:05:19.743Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 909
+GET https://api.twitter.com/2/users/109404961/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T17:55:26.410Z to 2026-12-21T17:55:26.777Z, HTTP 200, SHA-256 2ca3ad5c7cc8b39864ab08db4286bf1a96c94d5a250662486d838b0e17b12ede
+Private snapshot SHA-256 (uncompressed): 315a3aa4b146e552ca4ed9996cca3c513aeda3df9be680e7680d768db7e773a1
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 908
+GET https://api.twitter.com/2/users/109404961/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T19:05:19.292Z to 2026-12-21T19:05:19.743Z, HTTP 200, SHA-256 2b3d9769f2b43dec4b0397cabf137474876998bba5cee56eb9f9175890f5c1de
+Private snapshot SHA-256 (uncompressed): 79c07b4a5c3e952a1fea8685462cd7d984d7278031d48344e6c4c6ffe5905711
