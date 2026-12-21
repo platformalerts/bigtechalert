@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 133111480_FOLLOW_pter_berkeley_ai_e798f82d2ec5.txt
+Original SHA-256: 1260ec827bb92b05606f0298a72a8476182149a77dfae15f66d8db366db8f34a
+Change: FOLLOW @pter (ID 14472428) -> @berkeley_ai (ID 891077171673931776)
+Original observation (UTC): 2026-12-21T13:31:11.480Z
+Verified at (UTC): 2026-12-21T14:01:17.763Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T13:31:21.318Z
+Profile response SHA-256: 427f791fe3592b3fc678fdbea0129f488fc80b2b4029cdb84d208365fb6382a6
+Latest visible post (UTC): 2026-12-19T01:39:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 832
+GET https://api.twitter.com/2/users/14472428/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T14:01:17.278Z to 2026-12-21T14:01:17.763Z, HTTP 200, SHA-256 a7e5e4e85c3095a2dafcc57258affaa67b6942c13d8d61fb7e86975ab87f03b7
+Private snapshot SHA-256 (uncompressed): 61549b05ffec725b2f81bcded66668dd44036489a678e15ea067358aafbca922
