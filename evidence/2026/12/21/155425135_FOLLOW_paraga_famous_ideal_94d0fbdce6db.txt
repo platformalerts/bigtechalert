@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 155425135_FOLLOW_paraga_famous_ideal_94d0fbdce6db
+Change: FOLLOW (inferred from account IDs)
+Source: @paraga (ID 14486697) https://x.com/paraga
+Target: @famous_ideal (ID 1186162058565435392) https://x.com/famous_ideal
+X account fields (JSON extract): {"id":"1186162058565435392","name":"John Nash Institute","username":"famous_ideal"}
+Observed at (UTC): 2026-12-21T15:54:25.135Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1520
+GET https://api.twitter.com/2/users/14486697/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T09:06:08.528Z to 2026-12-21T09:06:09.012Z, HTTP 200, SHA-256 4419a5b4776aeec525117893250118d5290d89e9eced9a150d5400351f39516c
+Page 2: 2026-12-21T09:06:09.016Z to 2026-12-21T09:06:09.347Z, HTTP 200, SHA-256 44506d0b77afe5942cb16ec691d880b71773e08808e2b1903f6f70c9938b610e
+Private snapshot SHA-256 (uncompressed): 0496fc32a3a65edc4df2dd571d0c1789139a4736f0044abb5dbee7256d30bd9f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1521
+GET https://api.twitter.com/2/users/14486697/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T15:54:24.232Z to 2026-12-21T15:54:24.810Z, HTTP 200, SHA-256 25482f79abe44cf59e32d266a90696a86604b36fa51caede187eb67dc46c4398
+Page 2: 2026-12-21T15:54:24.813Z to 2026-12-21T15:54:25.135Z, HTTP 200, SHA-256 4a586a46029ff64946747e1edc0bcf2502ec49a82c9e695d5e20b71650cb5daa
+Private snapshot SHA-256 (uncompressed): 6c9074f0f5a25d7e81e2c5f54a9c396fa742909f4f6c69fcfbd77306a0c872ad
