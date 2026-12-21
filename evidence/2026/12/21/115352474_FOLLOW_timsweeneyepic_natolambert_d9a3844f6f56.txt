@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 115352474_FOLLOW_timsweeneyepic_natolambert_d9a3844f6f56
+Change: FOLLOW (inferred from account IDs)
+Source: @timsweeneyepic (ID 1686323288) https://x.com/timsweeneyepic
+Target: @natolambert (ID 2939913921) https://x.com/natolambert
+X account fields (JSON extract): {"id":"2939913921","name":"Nathan Lambert","username":"natolambert"}
+Observed at (UTC): 2026-12-21T11:53:52.474Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1273
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T22:07:17.459Z to 2026-12-20T22:07:17.812Z, HTTP 200, SHA-256 b68020ece593ba0609564e3a5da3c9011483566fc18ac928718309a40c4c03c0
+Page 2: 2026-12-20T22:07:17.817Z to 2026-12-20T22:07:18.065Z, HTTP 200, SHA-256 526f6d39e9f2ec64dcca370ab05c439efaf00caa18d5d28ae5faaafca9614930
+Private snapshot SHA-256 (uncompressed): 4b4c04e7c4e684e24ab0bccb49a50d28af81ce88cc8b2e5e38ad868a58afb7a6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1276
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T11:53:51.744Z to 2026-12-21T11:53:52.197Z, HTTP 200, SHA-256 89e935f0a3629c126e517f360dec58f3db9e02f45034317d80233724a98aa8de
+Page 2: 2026-12-21T11:53:52.201Z to 2026-12-21T11:53:52.474Z, HTTP 200, SHA-256 dbfddabbbd05151a5ce73b7143192658f13b898fed9b0f0c7473e425f4978131
+Private snapshot SHA-256 (uncompressed): 8db23a21000e265090f62aa0fb3cca6b095ff633a4030c34ee58cd1cee72408d
