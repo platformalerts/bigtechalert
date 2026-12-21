@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190822640_UNFOLLOW_twitch_MiladyConfetti_eaa2f21c4f34.txt
+Original SHA-256: c6cb1104b1720a74a6aeae156ab507065861edaceff704bd99b232790250f40a
+Change: UNFOLLOW @twitch (ID 309366491) -> @MiladyConfetti (ID 2425661340)
+Original observation (UTC): 2026-12-21T19:08:22.640Z
+Verified at (UTC): 2026-12-21T19:38:23.541Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-21T19:08:26.054Z
+Profile response SHA-256: 50f5afacf762d9c42d029a2456284ebf5d24f1975557cd51d55e614e8df6ac86
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1138
+GET https://api.twitter.com/2/users/309366491/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T19:38:22.872Z to 2026-12-21T19:38:23.279Z, HTTP 200, SHA-256 683fe4fec1afd273b41fb3f8fc8bbcb9f268226d696127431c2756d7358b1124
+Page 2: 2026-12-21T19:38:23.281Z to 2026-12-21T19:38:23.541Z, HTTP 200, SHA-256 3254e377a7e15f7e5ea436143a6808ce513eb419a3402272465636b11b7481f0
+Private snapshot SHA-256 (uncompressed): 0ea4a78469163dbbe572a3e8b0a4a00cba07ba7350b48f598df208e423f5ab79
