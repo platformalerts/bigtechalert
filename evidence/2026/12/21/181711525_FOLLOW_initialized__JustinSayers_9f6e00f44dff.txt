@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 181711525_FOLLOW_initialized__JustinSayers_9f6e00f44dff
+Change: FOLLOW (inferred from account IDs)
+Source: @initialized (ID 738803172991373312) https://x.com/initialized
+Target: @_JustinSayers (ID 622316204) https://x.com/_JustinSayers
+X account fields (JSON extract): {"id":"622316204","name":"Justin Sayers","username":"_JustinSayers"}
+Observed at (UTC): 2026-12-21T18:17:11.525Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1210
+GET https://api.twitter.com/2/users/738803172991373312/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T16:41:10.141Z to 2026-12-21T16:41:10.512Z, HTTP 200, SHA-256 eead5c888474c4afb9bcab83309a7f3f326bc13e85efa0c8858d41942a2e08c8
+Page 2: 2026-12-21T16:41:10.515Z to 2026-12-21T16:41:10.792Z, HTTP 200, SHA-256 af3242a1faad032e7d2aa40cec478d2e249c02b4a6db2465276e9d5ff0c2d9a9
+Private snapshot SHA-256 (uncompressed): 5d10bddafee9db5dd97ef7cde60a8bf8d5ba0be56082adb385830a3d1914450d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1212
+GET https://api.twitter.com/2/users/738803172991373312/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T18:17:10.854Z to 2026-12-21T18:17:11.262Z, HTTP 200, SHA-256 ea30b0827b9444cac510d3e89df3982396aaf008e8c59cbf0a3511169cca827e
+Page 2: 2026-12-21T18:17:11.264Z to 2026-12-21T18:17:11.525Z, HTTP 200, SHA-256 e2d90526a776b9194605ffa1c4eb46d731c3886e8a02067453b29879a7e24dac
+Private snapshot SHA-256 (uncompressed): 366e962c1285fc8dbfbf9abaac9f3e8220f38418ba900fc9d945fb90b250a662
