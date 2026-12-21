@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 051926298_FOLLOW_jeffbezos_amypretzel_95228f6ab976
+Change: FOLLOW (inferred from account IDs)
+Source: @jeffbezos (ID 15506669) https://x.com/jeffbezos
+Target: @amypretzel (ID 1594610234) https://x.com/amypretzel
+X account fields (JSON extract): {"id":"1594610234","name":"amy","username":"amypretzel"}
+Observed at (UTC): 2026-12-21T05:19:26.298Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 649
+GET https://api.twitter.com/2/users/15506669/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T20:13:24.461Z to 2026-12-20T20:13:24.783Z, HTTP 200, SHA-256 ff97eae8346bcdcfe40cfff9071a6021aa707341cfd2690464b2e0b15cb9784e
+Private snapshot SHA-256 (uncompressed): 9f2463702c487f068e8af58638396a30e836a8f55c7d7a22711c106254a0119c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 650
+GET https://api.twitter.com/2/users/15506669/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T05:19:25.972Z to 2026-12-21T05:19:26.298Z, HTTP 200, SHA-256 8e7d45e92255e102e4be302e5f8ed4a5d750e1055fc1bf23eaabffbfb50ade74
+Private snapshot SHA-256 (uncompressed): 81ff335b38e293bd94eb6eb7efd0ead413edca1dae4dbb6a3718206cc7bd6fe9
