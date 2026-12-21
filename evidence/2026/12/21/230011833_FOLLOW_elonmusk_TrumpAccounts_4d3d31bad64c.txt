@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 230011833_FOLLOW_elonmusk_TrumpAccounts_4d3d31bad64c
+Change: FOLLOW (inferred from account IDs)
+Source: @elonmusk (ID 44196397) https://x.com/elonmusk
+Target: @TrumpAccounts (ID 1992961913656070144) https://x.com/TrumpAccounts
+X account fields (JSON extract): {"id":"1992961913656070144","name":"Trump Accounts","username":"TrumpAccounts"}
+Observed at (UTC): 2026-12-21T23:00:11.833Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1431
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T22:55:07.767Z to 2026-12-21T22:55:08.412Z, HTTP 200, SHA-256 eae6399eb5a93c9593c3d94e668ee21b66a52255a22aec970fb29daafa247201
+Page 2: 2026-12-21T22:55:08.415Z to 2026-12-21T22:55:08.687Z, HTTP 200, SHA-256 7396a92cb366ef1121424d0b9cd30560c40c1af7f4ba52774c2631cdaf105585
+Private snapshot SHA-256 (uncompressed): 2bceaed1d77c755cfb6a812c4703414a3a73bf8ff4f6193192c8418776b57ed2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1432
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T23:00:11.074Z to 2026-12-21T23:00:11.539Z, HTTP 200, SHA-256 f3086d57fed698e6abaf8948f226a20c8181dc329e0243f452b60d7c525422b7
+Page 2: 2026-12-21T23:00:11.546Z to 2026-12-21T23:00:11.833Z, HTTP 200, SHA-256 9ab38d0cddd89fb5a6dc8a464dde62cd3c17f23dc11e347658b5c8f742460cd7
+Private snapshot SHA-256 (uncompressed): f11da2b2c4af3ffa24edde2d12268e2055c38047a3b9ef9ef8b74ddc385acaff
