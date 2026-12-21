@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 172529273_FOLLOW_instagram_FousheeLive_9d49d0ceb831.txt
+Original SHA-256: a7f3a7cb22ece015a739e75810a3973b569087ff69b4eb05da43586a46c4a812
+Change: FOLLOW @instagram (ID 180505807) -> @FousheeLive (ID 223244146)
+Original observation (UTC): 2026-12-21T17:25:29.273Z
+Verified at (UTC): 2026-12-21T17:55:39.960Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T17:25:35.590Z
+Profile response SHA-256: 65930c85f8ddec3fc43e8805902bd080b6c312ba1a5a3ae8065bb7dfb532a7da
+Latest visible post (UTC): 2026-12-12T04:20:32Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 224
+GET https://api.twitter.com/2/users/180505807/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T17:55:39.700Z to 2026-12-21T17:55:39.960Z, HTTP 200, SHA-256 254c021a044dc6ffddec92c9ab43d0f59fe412bbbb0914eac96350204759aeb4
+Private snapshot SHA-256 (uncompressed): fe7cc9ad9e6c44ed78ca4ae146de678ea8a7bd62f1cdc764bf9ee8a968c66dab
