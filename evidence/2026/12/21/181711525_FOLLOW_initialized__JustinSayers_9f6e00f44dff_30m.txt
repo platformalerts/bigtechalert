@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 181711525_FOLLOW_initialized__JustinSayers_9f6e00f44dff.txt
+Original SHA-256: 21cf0be3b8b0b8549bd576b33f10e32169b005975725aec3c92abe853b367e6a
+Change: FOLLOW @initialized (ID 738803172991373312) -> @_JustinSayers (ID 622316204)
+Original observation (UTC): 2026-12-21T18:17:11.525Z
+Verified at (UTC): 2026-12-21T18:47:17.496Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T18:17:16.703Z
+Profile response SHA-256: 862c79b8600195318fbdf08611a57d97d634e850d0c70c8243cd6c17319e49ba
+Latest visible post (UTC): 2026-12-21T17:46:44Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1212
+GET https://api.twitter.com/2/users/738803172991373312/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T18:47:16.852Z to 2026-12-21T18:47:17.227Z, HTTP 200, SHA-256 ea30b0827b9444cac510d3e89df3982396aaf008e8c59cbf0a3511169cca827e
+Page 2: 2026-12-21T18:47:17.230Z to 2026-12-21T18:47:17.496Z, HTTP 200, SHA-256 e2d90526a776b9194605ffa1c4eb46d731c3886e8a02067453b29879a7e24dac
+Private snapshot SHA-256 (uncompressed): f30eccd30dd495c03846a0b787531b5c79ca490eddd7c2f4df71fe16619445ae
