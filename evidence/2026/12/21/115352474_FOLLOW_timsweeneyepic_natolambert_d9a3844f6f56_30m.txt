@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 115352474_FOLLOW_timsweeneyepic_natolambert_d9a3844f6f56.txt
+Original SHA-256: e485d5d5d1438ef0b71ac7938e89c31f942f79e0eb66aa6826be3b644d3183dd
+Change: FOLLOW @timsweeneyepic (ID 1686323288) -> @natolambert (ID 2939913921)
+Original observation (UTC): 2026-12-21T11:53:52.474Z
+Verified at (UTC): 2026-12-21T12:23:58.559Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T11:54:01.506Z
+Profile response SHA-256: da06dd1746cd65c12c791e6f0e58e9df481fb5dc84c47efbafc1a5395f080467
+Latest visible post (UTC): 2026-12-21T00:48:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1276
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T12:23:57.842Z to 2026-12-21T12:23:58.256Z, HTTP 200, SHA-256 89e935f0a3629c126e517f360dec58f3db9e02f45034317d80233724a98aa8de
+Page 2: 2026-12-21T12:23:58.259Z to 2026-12-21T12:23:58.559Z, HTTP 200, SHA-256 dbfddabbbd05151a5ce73b7143192658f13b898fed9b0f0c7473e425f4978131
+Private snapshot SHA-256 (uncompressed): 743d5cf486fcccad89e5f753804c9ae3757bf0ba0ee0f0c2070c5a40430efac9
