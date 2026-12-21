@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 095618208_FOLLOW_lisasu_MicahCarroll_1c648fd81148
+Change: FOLLOW (inferred from account IDs)
+Source: @lisasu (ID 836224570013138944) https://x.com/lisasu
+Target: @MicahCarroll (ID 356711942) https://x.com/MicahCarroll
+X account fields (JSON extract): {"id":"356711942","name":"Micah Carroll","username":"MicahCarroll"}
+Observed at (UTC): 2026-12-21T09:56:18.208Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 490
+GET https://api.twitter.com/2/users/836224570013138944/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T00:58:09.554Z to 2026-12-21T00:58:09.890Z, HTTP 200, SHA-256 d10bf07fe3e0f1b2293f6ceb97860f9abf87af4ca84126dffdbf08200b0f3630
+Private snapshot SHA-256 (uncompressed): 3bd7e4ea42f3759d676cba1219261629bf230398b7ae9b89e363d9241e19d7cc
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 491
+GET https://api.twitter.com/2/users/836224570013138944/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T09:56:17.892Z to 2026-12-21T09:56:18.208Z, HTTP 200, SHA-256 71a8fe3c79ba26a957875757f9abb088bb800aa1b8a765d450c67bea84a2466b
+Private snapshot SHA-256 (uncompressed): fa255ccf033604f3a390b0d1fc746f740d254c3ec9714109e6961831f07f2aa7
