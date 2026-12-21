@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 170319305_FOLLOW_sama_SQMah_38e981643465
+Change: FOLLOW (inferred from account IDs)
+Source: @sama (ID 1605) https://x.com/sama
+Target: @SQMah (ID 602772437) https://x.com/SQMah
+X account fields (JSON extract): {"id":"602772437","name":"SQ Mah","username":"SQMah"}
+Observed at (UTC): 2026-12-21T17:03:19.305Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1036
+GET https://api.twitter.com/2/users/1605/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T01:17:59.058Z to 2026-12-21T01:17:59.414Z, HTTP 200, SHA-256 7ae781cfafca26f62884c5c6bef20689c893be90f20170d7142ffe3f3f90100e
+Page 2: 2026-12-21T01:17:59.417Z to 2026-12-21T01:17:59.628Z, HTTP 200, SHA-256 4c2a56494a978e29f220e1fa8cdc7e3256c537b52f4b75fb57877bd5de67d331
+Private snapshot SHA-256 (uncompressed): 515bb6c56816ed1b1b51d95aa2781cb95b144113379208855b493811392a71fd
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1037
+GET https://api.twitter.com/2/users/1605/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T17:03:18.666Z to 2026-12-21T17:03:19.029Z, HTTP 200, SHA-256 4989432bf34ffe8995db0a736c4d863238a9433ae7334fbeca603ac3dcc0d6a8
+Page 2: 2026-12-21T17:03:19.032Z to 2026-12-21T17:03:19.305Z, HTTP 200, SHA-256 f20c8aab0ca3c91bfb64f7a9b993108fd047f8cbefa9095f47596239b51250bd
+Private snapshot SHA-256 (uncompressed): f06f4f58a47c5fc16de56ba814548efc9f3b11249d7759c0a7ae06b90f2bf828
