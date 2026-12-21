@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 133111480_FOLLOW_pter_berkeley_ai_e798f82d2ec5
+Change: FOLLOW (inferred from account IDs)
+Source: @pter (ID 14472428) https://x.com/pter
+Target: @berkeley_ai (ID 891077171673931776) https://x.com/berkeley_ai
+X account fields (JSON extract): {"id":"891077171673931776","name":"Berkeley AI Research","username":"berkeley_ai"}
+Observed at (UTC): 2026-12-21T13:31:11.480Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 830
+GET https://api.twitter.com/2/users/14472428/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T19:37:21.118Z to 2026-12-20T19:37:21.475Z, HTTP 200, SHA-256 819a2fd8fc375e494422452fbecadffc2026d49c81913cead2187e49806206de
+Private snapshot SHA-256 (uncompressed): ad62b823c4402517c1ce09c8264722d15c4141b7ce1e2664351bc5b3245fab01
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 832
+GET https://api.twitter.com/2/users/14472428/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T13:31:11.072Z to 2026-12-21T13:31:11.480Z, HTTP 200, SHA-256 a7e5e4e85c3095a2dafcc57258affaa67b6942c13d8d61fb7e86975ab87f03b7
+Private snapshot SHA-256 (uncompressed): 257422e021ad3e77e57c90415f3fb660a3cb3d8c6fcd82cd0b088ba1e5405a3e
