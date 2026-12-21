@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 203819274_FOLLOW_yacinemtb_SQMah_624f4f7671e2.txt
+Original SHA-256: 1596346bb52bb087739531c4ce82645917dc6ee9242242c1bb04d18c35a9f3f4
+Change: FOLLOW @yacinemtb (ID 1173552893003255808) -> @SQMah (ID 602772437)
+Original observation (UTC): 2026-12-21T20:38:19.274Z
+Verified at (UTC): 2026-12-21T21:08:32.661Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T20:38:25.779Z
+Profile response SHA-256: a79fab1ec18f917305ccc45fa3995b2e45a1008c8b9c45844934507e3f276f67
+Latest visible post (UTC): 2026-12-11T21:28:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6605
+GET https://api.twitter.com/2/users/1173552893003255808/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-21T21:08:29.877Z to 2026-12-21T21:08:30.283Z, HTTP 200, SHA-256 3512ae9789d99de17e6f7add24899f64daae906e239e79e4907dfeb77040646e
+Page 2: 2026-12-21T21:08:30.288Z to 2026-12-21T21:08:30.760Z, HTTP 200, SHA-256 229c46cf27a6c7df37270b0731f3df8d03070325ed5c787498572fc3a9fc00fe
+Page 3: 2026-12-21T21:08:30.769Z to 2026-12-21T21:08:31.165Z, HTTP 200, SHA-256 9b6993367eabaa419c7e606ea2f583071a42bd8c09b6966a7ae92a4148b836ed
+Page 4: 2026-12-21T21:08:31.174Z to 2026-12-21T21:08:31.566Z, HTTP 200, SHA-256 856ccc67c42281161b4ec3b692aeaa1ff05eb5f793d152a0291067fc535d43dd
+Page 5: 2026-12-21T21:08:31.572Z to 2026-12-21T21:08:31.983Z, HTTP 200, SHA-256 9d91541b5efe57fb788eb33530d290602fc3c960b2849163670e33524ffa4b37
+Page 6: 2026-12-21T21:08:31.986Z to 2026-12-21T21:08:32.365Z, HTTP 200, SHA-256 bd6c51eb5d870111ae7241ad8f01fdfe666f38d0559926aace9431b26ab25194
+Page 7: 2026-12-21T21:08:32.370Z to 2026-12-21T21:08:32.661Z, HTTP 200, SHA-256 0621a344f377efd672a8a2320beed5bd5193015d9eb4a5d1e241f0d45f942afd
+Private snapshot SHA-256 (uncompressed): 5e0937765c02093b2aa4b0fd4367c2920700c9be5beb559eaaeacff8059383bc
