@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 190822640_UNFOLLOW_twitch_MiladyConfetti_eaa2f21c4f34
+Change: UNFOLLOW (inferred from account IDs)
+Source: @twitch (ID 309366491) https://x.com/twitch
+Target: @MiladyConfetti (ID 2425661340) https://x.com/MiladyConfetti
+X account fields (JSON extract): {"id":"2425661340","name":"Confetti","username":"MiladyConfetti"}
+Observed at (UTC): 2026-12-21T19:08:22.640Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1139
+GET https://api.twitter.com/2/users/309366491/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T14:04:16.717Z to 2026-12-21T14:04:17.127Z, HTTP 200, SHA-256 31bdc7aa0e392531c69998eab335496bda0a6a39179fab2279df5364586cb738
+Page 2: 2026-12-21T14:04:17.132Z to 2026-12-21T14:04:17.399Z, HTTP 200, SHA-256 d3fe66c643e11a718342d5d2c47b22a25c66fa83511559ea0463e40495123f0e
+Private snapshot SHA-256 (uncompressed): c98136434254b2e09abb838b7bca7d7f6cf826a1ddeddd1ccadb5941b1b1ae8d
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1138
+GET https://api.twitter.com/2/users/309366491/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T19:08:22.025Z to 2026-12-21T19:08:22.395Z, HTTP 200, SHA-256 683fe4fec1afd273b41fb3f8fc8bbcb9f268226d696127431c2756d7358b1124
+Page 2: 2026-12-21T19:08:22.399Z to 2026-12-21T19:08:22.640Z, HTTP 200, SHA-256 3254e377a7e15f7e5ea436143a6808ce513eb419a3402272465636b11b7481f0
+Private snapshot SHA-256 (uncompressed): 6c1f01acd8db7aae59e020de07521951fdbdba548e6afc768fdc7d0fa76dc36a
