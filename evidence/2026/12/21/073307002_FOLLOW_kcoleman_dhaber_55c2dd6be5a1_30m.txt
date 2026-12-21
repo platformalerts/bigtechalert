@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 073307002_FOLLOW_kcoleman_dhaber_55c2dd6be5a1.txt
+Original SHA-256: 574dca6e12f61ebbd235be59c15c64efa5867e344b946b75999b7a14f1e625c0
+Change: FOLLOW @kcoleman (ID 1076061) -> @dhaber (ID 11216662)
+Original observation (UTC): 2026-12-21T07:33:07.002Z
+Verified at (UTC): 2026-12-21T08:03:15.440Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T07:33:13.813Z
+Profile response SHA-256: 1d145af1cce6d1e558ef8bccc90046833604f31f0760cdccde19f41bbf4bee6f
+Latest visible post (UTC): 2026-12-20T19:45:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 942
+GET https://api.twitter.com/2/users/1076061/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T08:03:15.101Z to 2026-12-21T08:03:15.440Z, HTTP 200, SHA-256 b6357f2ae9ed92148318a8d198ebe3193e32fb1320c66950f351014ffbd9315a
+Private snapshot SHA-256 (uncompressed): f4a152be09ae03845f2e22f9d2bd0a1ada9d000d52e3c02c572944ae25e0be81
