@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 072702137_FOLLOW_kaizng_blabberingHQ_93fd4540ae50
+Change: FOLLOW (inferred from account IDs)
+Source: @kaizng (ID 794226160863318017) https://x.com/kaizng
+Target: @blabberingHQ (ID 1693729829609238528) https://x.com/blabberingHQ
+X account fields (JSON extract): {"id":"1693729829609238528","name":"Blabberman","username":"blabberingHQ"}
+Observed at (UTC): 2026-12-21T07:27:02.137Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 391
+GET https://api.twitter.com/2/users/794226160863318017/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T11:12:45.198Z to 2026-12-20T11:12:45.534Z, HTTP 200, SHA-256 cd282c9486786acabb3531db3e37389239c7b6fc630d222f8726217646252783
+Private snapshot SHA-256 (uncompressed): ec4e2f4ee96b0ffe5de3c905267eebf32a92df1c800fc8b1a1e22f0a0a638489
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 392
+GET https://api.twitter.com/2/users/794226160863318017/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T07:27:01.818Z to 2026-12-21T07:27:02.137Z, HTTP 200, SHA-256 68b2e7a2124058e724617ebf743d4021168110822876aba80553451fb7e54046
+Private snapshot SHA-256 (uncompressed): 6ba7fef2f0abf5ebd9bcf4f394bcda5c08811185c9101aa74fe7b1e76f7bda7d
