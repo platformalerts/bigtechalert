@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 170319305_FOLLOW_sama_SQMah_38e981643465.txt
+Original SHA-256: 77c887eb2550f7a92c546354c0de423a38e909c051ccf49b93dfcee94cd98742
+Change: FOLLOW @sama (ID 1605) -> @SQMah (ID 602772437)
+Original observation (UTC): 2026-12-21T17:03:19.305Z
+Verified at (UTC): 2026-12-21T17:33:22.521Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T17:03:19.596Z
+Profile response SHA-256: a79fab1ec18f917305ccc45fa3995b2e45a1008c8b9c45844934507e3f276f67
+Latest visible post (UTC): 2026-12-11T21:28:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1037
+GET https://api.twitter.com/2/users/1605/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T17:33:21.851Z to 2026-12-21T17:33:22.300Z, HTTP 200, SHA-256 b6cd0341dcef16eb98e73c9bf8c1a13b1b44be88b1fd41b9a42bf58bdc4a6d38
+Page 2: 2026-12-21T17:33:22.305Z to 2026-12-21T17:33:22.521Z, HTTP 200, SHA-256 f20c8aab0ca3c91bfb64f7a9b993108fd047f8cbefa9095f47596239b51250bd
+Private snapshot SHA-256 (uncompressed): 92df831f7c31cbeab6cf80d3f70c48de68f63cfca23be50d9a8ac41a36ae8372
