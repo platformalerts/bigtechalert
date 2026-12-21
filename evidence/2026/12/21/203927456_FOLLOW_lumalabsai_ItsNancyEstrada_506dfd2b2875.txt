@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 203927456_FOLLOW_lumalabsai_ItsNancyEstrada_506dfd2b2875
+Change: FOLLOW (inferred from account IDs)
+Source: @lumalabsai (ID 1449572891956166657) https://x.com/lumalabsai
+Target: @ItsNancyEstrada (ID 2276724979) https://x.com/ItsNancyEstrada
+X account fields (JSON extract): {"id":"2276724979","name":"Nancy Estrada","username":"ItsNancyEstrada"}
+Observed at (UTC): 2026-12-21T20:39:27.456Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 58
+GET https://api.twitter.com/2/users/1449572891956166657/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T13:13:05.168Z to 2026-12-21T13:13:05.414Z, HTTP 200, SHA-256 551f4d4b6fdc36243fed6ad17dd12646c2c5fa88e7c8717fb6ee135c6249f840
+Private snapshot SHA-256 (uncompressed): 91e2a0fcbb04a75252845684b8e56907d28b73851e37f7b7943231e617128458
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 60
+GET https://api.twitter.com/2/users/1449572891956166657/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T20:39:27.213Z to 2026-12-21T20:39:27.456Z, HTTP 200, SHA-256 2d90b44344f63770f835bf9ece0a820f52a2486016f11a455fa4e73286137a75
+Private snapshot SHA-256 (uncompressed): 7ee09c732c4526d4b78a057411a4c719dec3c2cecbe4cc082871d91a1bd46d35
