@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 184506338_FOLLOW_mcuban_HarryBuchman_76cea14e0dbf.txt
+Original SHA-256: 069ecbf3fe9d42dc2dc639cc4433b3317d132f688031bce4b7d84fef0578c6cc
+Change: FOLLOW @mcuban (ID 16228398) -> @HarryBuchman (ID 1442325470)
+Original observation (UTC): 2026-12-21T18:45:06.338Z
+Verified at (UTC): 2026-12-21T19:15:08.551Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T18:45:16.250Z
+Profile response SHA-256: 14d5b39dad9a7834edf447499e54231985ea31318f7114e11a9dfd3c4e350bb6
+Latest visible post (UTC): 2026-12-21T17:56:28Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1814
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T19:15:07.887Z to 2026-12-21T19:15:08.237Z, HTTP 200, SHA-256 c3ee87127fd8d6ff179c0193bd543693ff645180aecad57bc44af6994e66c1ca
+Page 2: 2026-12-21T19:15:08.240Z to 2026-12-21T19:15:08.551Z, HTTP 200, SHA-256 93f0b52b110cfd3b4d872b33e579d857e17b0aefc2d93a92b907a2aacf62776d
+Private snapshot SHA-256 (uncompressed): 9f25c58d8fffa894fad4b33bda92e27a2ecfee3003bb5226401d73f355338caa
