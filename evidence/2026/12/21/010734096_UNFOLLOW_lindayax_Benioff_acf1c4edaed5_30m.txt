@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 010734096_UNFOLLOW_lindayax_Benioff_acf1c4edaed5.txt
+Original SHA-256: eae55b0f8dc291aa1a7233af6728daf4b5cbe5ff7c79021b3dd39ef9275bf6aa
+Change: UNFOLLOW @lindayax (ID 548263294) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-21T01:07:34.096Z
+Verified at (UTC): 2026-12-21T01:37:45.554Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T01:07:37.027Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1666
+GET https://api.twitter.com/2/users/548263294/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T01:37:44.839Z to 2026-12-21T01:37:45.231Z, HTTP 200, SHA-256 67ba601cebdd27085a3aa24e9a5a623a96ff28b05b3c4c2d8077c7ffd974c2df
+Page 2: 2026-12-21T01:37:45.234Z to 2026-12-21T01:37:45.554Z, HTTP 200, SHA-256 3f73972bb6ffd8c15b6c7f22abd11ce10c35278aa7dde4d608dbcf4cfc96625d
+Private snapshot SHA-256 (uncompressed): 46e2977bcd8f676dd325d6ab59601ac37580017fb14974a327c7f46ba077041d
