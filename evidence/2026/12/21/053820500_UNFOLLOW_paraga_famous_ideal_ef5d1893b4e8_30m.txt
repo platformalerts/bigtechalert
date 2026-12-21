@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 053820500_UNFOLLOW_paraga_famous_ideal_ef5d1893b4e8.txt
+Original SHA-256: 1e6d516a60b850e4b9c7e0bba714765c36addd3e590f134f599cde8a77d3054e
+Change: UNFOLLOW @paraga (ID 14486697) -> @famous_ideal (ID 1186162058565435392)
+Original observation (UTC): 2026-12-21T05:38:20.500Z
+Verified at (UTC): 2026-12-21T06:08:31.513Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-21T05:38:27.122Z
+Profile response SHA-256: 5b47c8d484a4ab177afd96f72b66d68837f7d063c1825a0e5def3a77761ddd50
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1520
+GET https://api.twitter.com/2/users/14486697/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T06:08:30.854Z to 2026-12-21T06:08:31.230Z, HTTP 200, SHA-256 4419a5b4776aeec525117893250118d5290d89e9eced9a150d5400351f39516c
+Page 2: 2026-12-21T06:08:31.233Z to 2026-12-21T06:08:31.513Z, HTTP 200, SHA-256 44506d0b77afe5942cb16ec691d880b71773e08808e2b1903f6f70c9938b610e
+Private snapshot SHA-256 (uncompressed): 857479524e7c5c2599a31202e488b2291f0051cc7670c23ee5429c77dcbc7d7f
