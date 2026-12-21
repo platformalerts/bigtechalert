@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 215916594_FOLLOW_dkhos_mansourtarek__8b9fcf8d6a99
+Change: FOLLOW (inferred from account IDs)
+Source: @dkhos (ID 41642329) https://x.com/dkhos
+Target: @mansourtarek_ (ID 1362103982089531392) https://x.com/mansourtarek_
+X account fields (JSON extract): {"id":"1362103982089531392","name":"Tarek Mansour","username":"mansourtarek_"}
+Observed at (UTC): 2026-12-21T21:59:16.594Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 773
+GET https://api.twitter.com/2/users/41642329/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T19:31:24.717Z to 2026-12-21T19:31:25.042Z, HTTP 200, SHA-256 9e68c548307619d9fc4feb56dd3bfd41166b72d402e2d1f66ed1c89294a5ed0e
+Private snapshot SHA-256 (uncompressed): f5c0513531934a4b8e783bb56ff655d8b956f6f08dccf9b864671a0ddab66c59
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 776
+GET https://api.twitter.com/2/users/41642329/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T21:59:16.278Z to 2026-12-21T21:59:16.594Z, HTTP 200, SHA-256 000343755bd562060831e2441a62ff8ce5291f60db3df26e474fe90a789ff1c5
+Private snapshot SHA-256 (uncompressed): e3762cf385061220997600930ec0491838f36eec411e26b0750224ffec582782
