@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202110700_FOLLOW_garrytan_suneliot_f766698457cb.txt
+Original SHA-256: adc6e0d966a8daf666d11d4308b02b9a160d4843d0221099360d862f07034aee
+Change: FOLLOW @garrytan (ID 11768582) -> @suneliot (ID 25196157)
+Original observation (UTC): 2026-12-21T20:21:10.700Z
+Verified at (UTC): 2026-12-21T20:51:22.498Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-21T20:21:16.051Z
+Profile response SHA-256: 86c1b73a4a93883052ca0dbb9f6d09e4f8b9ae7dbc563871614b23c7a82cf75f
+Latest visible post (UTC): 2019-10-02T18:10:55Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5730
+GET https://api.twitter.com/2/users/11768582/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-21T20:51:19.856Z to 2026-12-21T20:51:20.352Z, HTTP 200, SHA-256 27afc12e6b288d44c94c1496c62d0b20dfd1e52125d89d8c9bb3b284ad70874a
+Page 2: 2026-12-21T20:51:20.356Z to 2026-12-21T20:51:20.770Z, HTTP 200, SHA-256 510873f6740057b541538c3bbd2f5bed451c7d1aa18bdcfa9cbaa24fc6e4c67a
+Page 3: 2026-12-21T20:51:20.776Z to 2026-12-21T20:51:21.255Z, HTTP 200, SHA-256 ea17b08558a0dab0ebdcb00f198b4fdb9430c6f7806b835350feb430128e7f68
+Page 4: 2026-12-21T20:51:21.260Z to 2026-12-21T20:51:21.769Z, HTTP 200, SHA-256 6ac809196af3c3af9cd4cebdc5596027af0fd0800e1946b55929b10a4f6da360
+Page 5: 2026-12-21T20:51:21.772Z to 2026-12-21T20:51:22.161Z, HTTP 200, SHA-256 13e002aa5de89084ac022b3dfa6d3e3027138eb4790a95594e9911619fac1921
+Page 6: 2026-12-21T20:51:22.164Z to 2026-12-21T20:51:22.498Z, HTTP 200, SHA-256 cd0cd07b70c31e8c96ef9c2b6dd9f5ccf3a20e1038504fe83045c851d466f3cd
+Private snapshot SHA-256 (uncompressed): b37dc94825a98efe3b85faa3fa92292ce61846ee6ebd2bd57246f63dcb8b15c7
