@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 150823490_FOLLOW_stephengillett_FiraxisGames_98a613f006b6
+Change: FOLLOW (inferred from account IDs)
+Source: @stephengillett (ID 16847211) https://x.com/stephengillett
+Target: @FiraxisGames (ID 2190619628) https://x.com/FiraxisGames
+X account fields (JSON extract): {"id":"2190619628","name":"Firaxis Games","username":"FiraxisGames"}
+Observed at (UTC): 2026-12-21T15:08:23.490Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 958
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T05:22:17.195Z to 2026-12-20T05:22:17.621Z, HTTP 200, SHA-256 52948efe9fe44a4f4b798d37633f2344e20378e38d8b22b83222330787a85198
+Private snapshot SHA-256 (uncompressed): 1a1df009f088d571baec2f580af713a16b44572b470a3bb8d0acd59e144f79f5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 959
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T15:08:23.115Z to 2026-12-21T15:08:23.490Z, HTTP 200, SHA-256 b7b9f274e0c646e1fa091d669b4e41addb980ee67552a73d96784a0cf315f9c9
+Private snapshot SHA-256 (uncompressed): fb0e7ecb6558c185ff40836360dfaad3f5f3356235d91f4f9cacb5df1d5d1173
