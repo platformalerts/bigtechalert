@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 012926178_FOLLOW_eladgil_katelyn_lesse_fc512c682b4a.txt
+Original SHA-256: 63d237cd57152442dba07d278b02ab3b55750e490ea6932e6a17a37289158b0a
+Change: FOLLOW @eladgil (ID 6535212) -> @katelyn_lesse (ID 499018916)
+Original observation (UTC): 2026-12-21T01:29:26.178Z
+Verified at (UTC): 2026-12-21T01:59:27.624Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T01:29:33.875Z
+Profile response SHA-256: 97f9dc41d9ae094ac856d53036c3e8c259ea017e2b99f6bf685af1db3068f72d
+Latest visible post (UTC): 2026-12-20T23:52:30Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1876
+GET https://api.twitter.com/2/users/6535212/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T01:59:26.847Z to 2026-12-21T01:59:27.257Z, HTTP 200, SHA-256 4d5ce3845de74ef4273a67a1919b5e0a7e9c4703d5c317f64576290f339b6be9
+Page 2: 2026-12-21T01:59:27.260Z to 2026-12-21T01:59:27.624Z, HTTP 200, SHA-256 cd439418c60e5dc4c001d54c5d503e850aad92fbb253e5bbf9450e3d8615ea0f
+Private snapshot SHA-256 (uncompressed): 5784115dc1ecb183b19b3f07caa01de6da0a794faf3bb94289f407132f8e2456
