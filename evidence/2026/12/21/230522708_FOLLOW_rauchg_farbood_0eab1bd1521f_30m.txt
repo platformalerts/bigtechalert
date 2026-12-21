@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230522708_FOLLOW_rauchg_farbood_0eab1bd1521f.txt
+Original SHA-256: 0bc48d77ce8c1d1cd8606e68ea2099100a3d6337729128535d7c0e539cf1ab2f
+Change: FOLLOW @rauchg (ID 15540222) -> @farbood (ID 16756160)
+Original observation (UTC): 2026-12-21T23:05:22.708Z
+Verified at (UTC): 2026-12-21T23:35:28.180Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T23:05:24.080Z
+Profile response SHA-256: edb096c25ae5801b988d1652eebb314d6c7199364a1a67f349753d57469f8beb
+Latest visible post (UTC): 2026-12-21T22:35:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 663
+GET https://api.twitter.com/2/users/15540222/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T23:35:27.861Z to 2026-12-21T23:35:28.180Z, HTTP 200, SHA-256 c7dbc5bb35cdc8d8987ae4b0cdd399a3c838d1796d16372238fa8bbc1bb560d6
+Private snapshot SHA-256 (uncompressed): 6546abd0a70693092290bdcab9d50bbbd869aa4b50cb21a2aaba7c408183744f
