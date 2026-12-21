@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 051326732_FOLLOW_drewhouston_AaronLayton_67708f89d79d
+Change: FOLLOW (inferred from account IDs)
+Source: @drewhouston (ID 14225267) https://x.com/drewhouston
+Target: @AaronLayton (ID 43607441) https://x.com/AaronLayton
+X account fields (JSON extract): {"id":"43607441","name":"Aaron Layton","username":"AaronLayton"}
+Observed at (UTC): 2026-12-21T05:13:26.732Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1482
+GET https://api.twitter.com/2/users/14225267/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T00:57:13.619Z to 2026-12-21T00:57:13.985Z, HTTP 200, SHA-256 cd5efdec99f68e1ed2896fdd2cdd5c9acb2798933bbcda715fc1921d09710081
+Page 2: 2026-12-21T00:57:13.989Z to 2026-12-21T00:57:14.291Z, HTTP 200, SHA-256 30a04e108f162035772acae2c8e4c9196b402e5b04c961400e97a22cb713c5bc
+Private snapshot SHA-256 (uncompressed): 058c8f8d2067f64f00fde446e94406456a7b90128e1c49984e0d9d95ff0d5c65
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1484
+GET https://api.twitter.com/2/users/14225267/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T05:13:26.044Z to 2026-12-21T05:13:26.413Z, HTTP 200, SHA-256 091052d754d6e75b72458183c2de17c6a711a47adefe02d580ddebc64dea2d88
+Page 2: 2026-12-21T05:13:26.418Z to 2026-12-21T05:13:26.732Z, HTTP 200, SHA-256 a72ac67c742f9bcf41e4126c8a2b4966e0ad792a8e073ef1e18028894580324c
+Private snapshot SHA-256 (uncompressed): f4381e5546d737f78cf4eb38d2072223fb543b795a5d58780b269b068d40c54d
