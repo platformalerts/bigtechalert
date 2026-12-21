@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 170930997_FOLLOW_toly_Pumpdotrun_ef96bf726657.txt
+Original SHA-256: 3f215e63b68b43a8898f7cadfdae6ba68b7c79f132348bc5b75bf304e8ed8d32
+Change: FOLLOW @toly (ID 2327407569) -> @Pumpdotrun (ID 1851386840047329280)
+Original observation (UTC): 2026-12-21T17:09:30.997Z
+Verified at (UTC): 2026-12-21T17:39:36.758Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T17:09:34.040Z
+Profile response SHA-256: a80a4f953dfbabf53f09664e01468e9de368555068bd4272b392c3aca32ee8cc
+Latest visible post (UTC): 2026-12-21T17:06:06Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 7516
+GET https://api.twitter.com/2/users/2327407569/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-21T17:39:33.574Z to 2026-12-21T17:39:33.917Z, HTTP 200, SHA-256 31c90a6a16c739fee06a2c491c6c8853b091fd5ae3c2364da7f61d88f6efaa6e
+Page 2: 2026-12-21T17:39:33.921Z to 2026-12-21T17:39:34.334Z, HTTP 200, SHA-256 4dddb75a4736925824906daf9ff47d81a97e9f7e470fa2648b0bf78f2a64a969
+Page 3: 2026-12-21T17:39:34.340Z to 2026-12-21T17:39:34.728Z, HTTP 200, SHA-256 6d63853d5e1a7d0c53d847078957b8bcacfeddc23159b2c32f5074752c6a678a
+Page 4: 2026-12-21T17:39:34.738Z to 2026-12-21T17:39:35.227Z, HTTP 200, SHA-256 e876cf6298c72ba295176c7da90dfa50d9ace6a1bb5655dbc4444a38328f9b2b
+Page 5: 2026-12-21T17:39:35.243Z to 2026-12-21T17:39:35.692Z, HTTP 200, SHA-256 0cee30fc6515ebe9309c8cfefacad15d3479dbce59b6afde76691b3ebb261599
+Page 6: 2026-12-21T17:39:35.703Z to 2026-12-21T17:39:36.092Z, HTTP 200, SHA-256 cfebee14c7d2eb4d212d84b2a51c05762e8d373e702e8875809c09265f2e1de1
+Page 7: 2026-12-21T17:39:36.096Z to 2026-12-21T17:39:36.416Z, HTTP 200, SHA-256 2a65289325a940e5f1e5c9d7a471ba1f444c2a9c42c8bb74b50fdce009e33c5d
+Page 8: 2026-12-21T17:39:36.429Z to 2026-12-21T17:39:36.758Z, HTTP 200, SHA-256 b572322f94fcf80959938acfce0acc2ea3b0c41b82c72b78112ffa9445eac177
+Private snapshot SHA-256 (uncompressed): dd9c9ffef73fc77ee5548de8bbfa0fb2aad408d2df5ff7f876dcd6e5d5af9eaa
