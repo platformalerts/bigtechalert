@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 184715144_FOLLOW_tenstorrent_LottoLabs_5b236f07cf71
+Change: FOLLOW (inferred from account IDs)
+Source: @tenstorrent (ID 828640486751600645) https://x.com/tenstorrent
+Target: @LottoLabs (ID 1133860444437770240) https://x.com/LottoLabs
+X account fields (JSON extract): {"id":"1133860444437770240","name":"Lotto","username":"LottoLabs"}
+Observed at (UTC): 2026-12-21T18:47:15.144Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 187
+GET https://api.twitter.com/2/users/828640486751600645/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T05:39:57.574Z to 2026-12-21T05:39:57.826Z, HTTP 200, SHA-256 6c29160776b5b07ffdbbad835b166fabf2d99e133b3147282dbf6e20730030e5
+Private snapshot SHA-256 (uncompressed): 18a8a32d2215aeb13e8239003a5af8c6eba9b7b5b4228c3e48c827c9c9119f5e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 188
+GET https://api.twitter.com/2/users/828640486751600645/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T18:47:14.860Z to 2026-12-21T18:47:15.144Z, HTTP 200, SHA-256 ea80280b6d33454cf2e1604e469957d3e349e902d78df7971d41deff39d55af7
+Private snapshot SHA-256 (uncompressed): 07f6083226173bf67c29add55b9ef391d3fbc1a29b9293a85f76da2adbcfd350
