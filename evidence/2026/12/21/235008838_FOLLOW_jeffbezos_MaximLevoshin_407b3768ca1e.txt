@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 235008838_FOLLOW_jeffbezos_MaximLevoshin_407b3768ca1e
+Change: FOLLOW (inferred from account IDs)
+Source: @jeffbezos (ID 15506669) https://x.com/jeffbezos
+Target: @MaximLevoshin (ID 1553503975) https://x.com/MaximLevoshin
+X account fields (JSON extract): {"id":"1553503975","name":"Max | The Chart Guy","username":"MaximLevoshin"}
+Observed at (UTC): 2026-12-21T23:50:08.838Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 650
+GET https://api.twitter.com/2/users/15506669/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T19:26:20.998Z to 2026-12-21T19:26:21.329Z, HTTP 200, SHA-256 8e7d45e92255e102e4be302e5f8ed4a5d750e1055fc1bf23eaabffbfb50ade74
+Private snapshot SHA-256 (uncompressed): b3d89702a12d5cf74be4bd72671b62b989a69aa4c072e442af8d6938f7cb6d36
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 651
+GET https://api.twitter.com/2/users/15506669/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T23:50:08.496Z to 2026-12-21T23:50:08.838Z, HTTP 200, SHA-256 c856416dd700eac6ca77f0533839cc7351da95460cd2760e3f419a8202b6165d
+Private snapshot SHA-256 (uncompressed): afa74c2ac54f58201257d9bbf5c831842b359c8e2654b64ad3b69ede277ea186
