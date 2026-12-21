@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 215421880_FOLLOW_id_aa_carmack_ShibhanshD_870d4c252121.txt
+Original SHA-256: 8442c035514f4fe3c228e2b9a5eacaf3504cbe7577ad19735039f8dd33a5e9fe
+Change: FOLLOW @id_aa_carmack (ID 175624200) -> @ShibhanshD (ID 1950327085903585280)
+Original observation (UTC): 2026-12-21T21:54:21.880Z
+Verified at (UTC): 2026-12-21T22:24:23.142Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T21:54:25.079Z
+Profile response SHA-256: 30492a4072244dd74a6781c81c48f6adb4d1f21b31b2e5344ff6c0c11a9778fd
+Latest visible post (UTC): 2026-06-25T18:41:22Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 299
+GET https://api.twitter.com/2/users/175624200/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T22:24:22.861Z to 2026-12-21T22:24:23.142Z, HTTP 200, SHA-256 5f1594e62f239e7c158d2c2dfeec66240e8eff5688a92b45169a8e8c9cb43f14
+Private snapshot SHA-256 (uncompressed): 1e29c71a7f105c7b0c18c12bfd779396ef86eed406f39f820f8cac0cad34eb6e
