@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 140022983_FOLLOW_brendaneich_themesandsuch__c36e7f8ae7f6.txt
+Original SHA-256: 65349a13917c6633ec02802439c0491c4416713e0f47400732e7d72e56fe05e2
+Change: FOLLOW @brendaneich (ID 9533042) -> @themesandsuch_ (ID 1151290619287019521)
+Original observation (UTC): 2026-12-21T14:00:22.983Z
+Verified at (UTC): 2026-12-21T14:30:31.581Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T14:00:24.099Z
+Profile response SHA-256: 60c076408f49f552f6bf276fcbfa597b74749131b69fb91dea379fa480991ad2
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1862
+GET https://api.twitter.com/2/users/9533042/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T14:30:30.746Z to 2026-12-21T14:30:31.220Z, HTTP 200, SHA-256 1391f0d3fff1878e9bc60fb20e0052c4f314e3df41e2fbcd68811c712fb684f3
+Page 2: 2026-12-21T14:30:31.225Z to 2026-12-21T14:30:31.581Z, HTTP 200, SHA-256 0a7807f77fc1d9e527b4dc02a69817189eb70864027d5e466f424f5b9002328b
+Private snapshot SHA-256 (uncompressed): 900406b90cd6f0d9f86112ce926f18e6a8c118cc823bf05e7d6336d7e74183d8
