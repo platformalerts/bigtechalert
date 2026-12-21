@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 184506338_FOLLOW_mcuban_HarryBuchman_76cea14e0dbf
+Change: FOLLOW (inferred from account IDs)
+Source: @mcuban (ID 16228398) https://x.com/mcuban
+Target: @HarryBuchman (ID 1442325470) https://x.com/HarryBuchman
+X account fields (JSON extract): {"id":"1442325470","name":"Harry Buchman","username":"HarryBuchman"}
+Observed at (UTC): 2026-12-21T18:45:06.338Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1813
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T14:42:28.574Z to 2026-12-21T14:42:28.929Z, HTTP 200, SHA-256 1356cb4551e1591bcc6c8aec17ef0e14e19416378113f0d13f64ec9624b59af0
+Page 2: 2026-12-21T14:42:28.937Z to 2026-12-21T14:42:29.292Z, HTTP 200, SHA-256 6e8e652ead176862f79fb91f2097dc52e1f0cd22b9da5a188c48b4cf3c032f38
+Private snapshot SHA-256 (uncompressed): 138334e223f13d08e98e67c2d354cde3a53f2f2e69eb15baf766c2cd50663c55
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1814
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T18:45:05.622Z to 2026-12-21T18:45:05.992Z, HTTP 200, SHA-256 c3ee87127fd8d6ff179c0193bd543693ff645180aecad57bc44af6994e66c1ca
+Page 2: 2026-12-21T18:45:05.996Z to 2026-12-21T18:45:06.338Z, HTTP 200, SHA-256 93f0b52b110cfd3b4d872b33e579d857e17b0aefc2d93a92b907a2aacf62776d
+Private snapshot SHA-256 (uncompressed): 98ee6bd6406bb412cbc0bc136c410346193c5d87542dc144f2124fd33c723471
