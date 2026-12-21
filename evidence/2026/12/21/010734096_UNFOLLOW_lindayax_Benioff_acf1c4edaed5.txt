@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 010734096_UNFOLLOW_lindayax_Benioff_acf1c4edaed5
+Change: UNFOLLOW (inferred from account IDs)
+Source: @lindayax (ID 548263294) https://x.com/lindayax
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-21T01:07:34.096Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1667
+GET https://api.twitter.com/2/users/548263294/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T19:30:13.561Z to 2026-12-20T19:30:13.998Z, HTTP 200, SHA-256 60aab5d636749882d73d6ed274619335d78ce862382f4125eda80c0db4d240b3
+Page 2: 2026-12-20T19:30:14.002Z to 2026-12-20T19:30:14.322Z, HTTP 200, SHA-256 c7e144f4690500a04f7ee25c4cb648212eef48d73adea29359d13a3a464f6b0e
+Private snapshot SHA-256 (uncompressed): ce9198257b77ffe3bfc48113df4f87c477d1a69147d76d7b978d14dbdf29ff12
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1666
+GET https://api.twitter.com/2/users/548263294/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T01:07:33.288Z to 2026-12-21T01:07:33.740Z, HTTP 200, SHA-256 67ba601cebdd27085a3aa24e9a5a623a96ff28b05b3c4c2d8077c7ffd974c2df
+Page 2: 2026-12-21T01:07:33.744Z to 2026-12-21T01:07:34.096Z, HTTP 200, SHA-256 3f73972bb6ffd8c15b6c7f22abd11ce10c35278aa7dde4d608dbcf4cfc96625d
+Private snapshot SHA-256 (uncompressed): a9a9f49ddf1499f4aa2e5f3d4731836f36254cb0b33d8bc33655774af0e51553
