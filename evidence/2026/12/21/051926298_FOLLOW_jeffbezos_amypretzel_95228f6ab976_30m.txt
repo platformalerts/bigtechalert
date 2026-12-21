@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 051926298_FOLLOW_jeffbezos_amypretzel_95228f6ab976.txt
+Original SHA-256: 0e0895089b56915ec5a530c4283f7b4bdefc61d3218f1054362f2241e24070cf
+Change: FOLLOW @jeffbezos (ID 15506669) -> @amypretzel (ID 1594610234)
+Original observation (UTC): 2026-12-21T05:19:26.298Z
+Verified at (UTC): 2026-12-21T05:49:37.131Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T05:19:37.424Z
+Profile response SHA-256: 8a90bed27fbf9b8e9600d9db365f294ae1b2f237bd30fd66f5017bdf91299379
+Latest visible post (UTC): 2026-12-21T05:04:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 650
+GET https://api.twitter.com/2/users/15506669/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T05:49:36.825Z to 2026-12-21T05:49:37.131Z, HTTP 200, SHA-256 8e7d45e92255e102e4be302e5f8ed4a5d750e1055fc1bf23eaabffbfb50ade74
+Private snapshot SHA-256 (uncompressed): 002752312371a5491bd68d5d1e39c5de01583f7fbca11544ac1b7f782b8fda80
