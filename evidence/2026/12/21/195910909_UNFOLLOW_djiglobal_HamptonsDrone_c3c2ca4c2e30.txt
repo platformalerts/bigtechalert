@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 195910909_UNFOLLOW_djiglobal_HamptonsDrone_c3c2ca4c2e30
+Change: UNFOLLOW (inferred from account IDs)
+Source: @djiglobal (ID 1227920058) https://x.com/djiglobal
+Target: @HamptonsDrone (ID 853970573537443841) https://x.com/HamptonsDrone
+X account fields (JSON extract): {"id":"853970573537443841","name":"Joanna L Steidle","username":"HamptonsDrone"}
+Observed at (UTC): 2026-12-21T19:59:10.909Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 833
+GET https://api.twitter.com/2/users/1227920058/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T04:25:17.264Z to 2026-12-21T04:25:17.644Z, HTTP 200, SHA-256 4eb0a716b65b003f4289262304001ecece125f97c91aa39af62d32894e6de36e
+Private snapshot SHA-256 (uncompressed): c2b7b44a8956790c80a653d6ae36d9804a74123ecedace4b3eb143ff60c99669
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 832
+GET https://api.twitter.com/2/users/1227920058/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T19:59:10.594Z to 2026-12-21T19:59:10.909Z, HTTP 200, SHA-256 798dfc73c6d15a0238ba22b5d984bd296b1b6f0ae1fe63c84c0181c8ac0c8413
+Private snapshot SHA-256 (uncompressed): 362ef98f0f6456d8ac6a9004e8244531a73103a13603e774a4646f76388d5db1
