@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 040019485_FOLLOW_mcuban_conomarz_76b17f96bc61.txt
+Original SHA-256: 91d403443c51123e6dec07c120616c0c64c5e28f34f80b0ab9eb78f4f1fc3eba
+Change: FOLLOW @mcuban (ID 16228398) -> @conomarz (ID 1238204499602427904)
+Original observation (UTC): 2026-12-21T04:00:19.485Z
+Verified at (UTC): 2026-12-21T04:30:25.525Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T04:00:24.264Z
+Profile response SHA-256: 58fc60fd6dc6a1da4faa4ef8bddd1878d040b68cd60a75bf76f21bb57257c99d
+Latest visible post (UTC): 2026-12-21T02:53:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1814
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T04:30:24.851Z to 2026-12-21T04:30:25.233Z, HTTP 200, SHA-256 22c8830d1accb5979c4e02c409f174997f3f16c41406f621df1361026d660c7d
+Page 2: 2026-12-21T04:30:25.240Z to 2026-12-21T04:30:25.525Z, HTTP 200, SHA-256 93f0b52b110cfd3b4d872b33e579d857e17b0aefc2d93a92b907a2aacf62776d
+Private snapshot SHA-256 (uncompressed): 310c971596a075c04d90168cc8dc57465ef2c6baf15341618598f0f0b5452722
