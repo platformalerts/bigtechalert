@@ -1,0 +1,32 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 123416506_FOLLOW_thom_wolf_amypretzel_e4697e23fc5f.txt
+Original SHA-256: 8b7e608bdeb5499b383d724eca8bfbaec8b13c3299e7ba3207d13f091e7acf70
+Change: FOLLOW @thom_wolf (ID 246939962) -> @amypretzel (ID 1594610234)
+Original observation (UTC): 2026-12-21T12:34:16.506Z
+Verified at (UTC): 2026-12-21T13:04:21.267Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T12:34:22.312Z
+Profile response SHA-256: 8a90bed27fbf9b8e9600d9db365f294ae1b2f237bd30fd66f5017bdf91299379
+Latest visible post (UTC): 2026-12-21T05:04:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 8318
+GET https://api.twitter.com/2/users/246939962/following?max_results=1000
+Pages: 9 (no further token)
+Page 1: 2026-12-21T13:04:17.861Z to 2026-12-21T13:04:18.199Z, HTTP 200, SHA-256 4d4ed665f76504f7f72bb1f8760115d7eea3adf2c559b8951a8ea605fb21252e
+Page 2: 2026-12-21T13:04:18.202Z to 2026-12-21T13:04:18.561Z, HTTP 200, SHA-256 899c214cf0724be6eddc1b8d129e80acb65073160cedfb5dad1b4b863c8eedf5
+Page 3: 2026-12-21T13:04:18.574Z to 2026-12-21T13:04:18.924Z, HTTP 200, SHA-256 ba8009c1f0407bcc757fddaf85610b3a9e2ba31680a735e74717a100ff3a70b8
+Page 4: 2026-12-21T13:04:18.934Z to 2026-12-21T13:04:19.310Z, HTTP 200, SHA-256 57a02d9a676d258321452a32df3bda9bd9cccdd197a64ec87b2df1bb728e71ad
+Page 5: 2026-12-21T13:04:19.320Z to 2026-12-21T13:04:19.736Z, HTTP 200, SHA-256 aa122e4a3fd97a2fec1ba54f0bb0a96845d7873422d0e68a80d74a85278379ef
+Page 6: 2026-12-21T13:04:19.746Z to 2026-12-21T13:04:20.109Z, HTTP 200, SHA-256 8c99e1e26db80d68881c48fd60b3db7015e303e595bebefe33ef3cfc652cc09f
+Page 7: 2026-12-21T13:04:20.121Z to 2026-12-21T13:04:20.550Z, HTTP 200, SHA-256 9c8e242ac2ba84c32eb1e37e9c16023cafd39556fa167a56622a2550f779d572
+Page 8: 2026-12-21T13:04:20.556Z to 2026-12-21T13:04:20.972Z, HTTP 200, SHA-256 a42b1bd68184409b7dacceafe7fdf9be98e702cc29e0186ea24b31bce0dfe4c0
+Page 9: 2026-12-21T13:04:20.977Z to 2026-12-21T13:04:21.267Z, HTTP 200, SHA-256 6e23923a7d9c4b1fae8deb9bd4e650103b737b86c61a1430e1318ef701b1534f
+Private snapshot SHA-256 (uncompressed): d34d953b2e4c8492aa8a8b28b77e5e25ea98ca183aaa9b527c77df1028df651b
