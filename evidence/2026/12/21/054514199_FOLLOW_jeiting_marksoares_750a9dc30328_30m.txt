@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 054514199_FOLLOW_jeiting_marksoares_750a9dc30328.txt
+Original SHA-256: 7f2cd54e52582c0a5f3fc0bb0051b8dafad3e09d1db8ac8feb3db37a4b025b68
+Change: FOLLOW @jeiting (ID 2381521) -> @marksoares (ID 1243365604201041920)
+Original observation (UTC): 2026-12-21T05:45:14.199Z
+Verified at (UTC): 2026-12-21T06:15:25.016Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T05:45:17.033Z
+Profile response SHA-256: afba9c9bd52fdf53394dd25b41ee485fee954eec6da3a92ac3ea3db709a945ba
+Latest visible post (UTC): 2026-12-21T00:47:53Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5077
+GET https://api.twitter.com/2/users/2381521/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-21T06:15:22.887Z to 2026-12-21T06:15:23.230Z, HTTP 200, SHA-256 0a45fd2702be759414c33350a9f5cd33610424f4ae78952656e6663884468c97
+Page 2: 2026-12-21T06:15:23.235Z to 2026-12-21T06:15:23.641Z, HTTP 200, SHA-256 2a8ca55327d20f374bbd96496fcfbbf14776bee9ab04f59f9b9cbd10522f5c6f
+Page 3: 2026-12-21T06:15:23.645Z to 2026-12-21T06:15:23.945Z, HTTP 200, SHA-256 a271e09018bce8c7b7d237fbdfa2015a6e5f0ab46e1cedb5e6248578be5dc2f8
+Page 4: 2026-12-21T06:15:23.951Z to 2026-12-21T06:15:24.340Z, HTTP 200, SHA-256 7d1546ecd76d75c90c0d1e49aebb2dd791cf073a5aa52c550fd18e8d85c06593
+Page 5: 2026-12-21T06:15:24.343Z to 2026-12-21T06:15:24.783Z, HTTP 200, SHA-256 a1a2ad00e9a3a9bc736a7c105fb178b3a6ff826a4c48ede76d8520e4d4fcaacd
+Page 6: 2026-12-21T06:15:24.785Z to 2026-12-21T06:15:25.016Z, HTTP 200, SHA-256 43864f4f479f5497f21ea2e70de66a6a0eb6ea95794e176c45eca0664845d6ad
+Private snapshot SHA-256 (uncompressed): df85975c752ff403e84941699bb90ef96eaf13dec96661483f79c7b2a8c4a8c8
