@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200812680_UNFOLLOW_poteto_i_am_romina_c6defdfd8c48.txt
+Original SHA-256: 16ddb1e4b60d6af24a2d59b0eca3aa0d59b1c37e53297f471a5f0ee19d55e87f
+Change: UNFOLLOW @poteto (ID 2832427459) -> @i_am_romina (ID 2699127254)
+Original observation (UTC): 2026-12-21T20:08:12.680Z
+Verified at (UTC): 2026-12-21T20:38:14.836Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T20:08:16.290Z
+Profile response SHA-256: aac8504b1aaa14c9bfb659e914e92158104e0daf78c270169100da2dcda7f363
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 911
+GET https://api.twitter.com/2/users/2832427459/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T20:38:14.441Z to 2026-12-21T20:38:14.836Z, HTTP 200, SHA-256 b2e9b5d6ff15e8206bc4bffc1f674ea28b3ef14308cc41a05aef9a78bd2f8156
+Private snapshot SHA-256 (uncompressed): e32cc01b9d9c4b5e01e75b4cea2c95ecba8e8a44d65ff96587c3eee0eba1b87b
