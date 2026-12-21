@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 195013445_UNFOLLOW_jackclarksf_pfau_14e2c3b65d64.txt
+Original SHA-256: 21e91bbd6908cffebe79584d5c0b10fa3cf5d6400f904f44b9c71d802e8ae3b7
+Change: UNFOLLOW @jackclarksf (ID 86351835) -> @pfau (ID 14450509)
+Original observation (UTC): 2026-12-21T19:50:13.445Z
+Verified at (UTC): 2026-12-21T20:20:21.814Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T19:50:18.053Z
+Profile response SHA-256: 6007de0ddd9181e6021b17a8b1618738263a72c9bc9c15dbd6359ebe2d102f12
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4612
+GET https://api.twitter.com/2/users/86351835/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T20:20:19.847Z to 2026-12-21T20:20:20.234Z, HTTP 200, SHA-256 ab46adca5940adbf8fe3384471a0eed6a4e34abcadefd7df02b94065c61e59b6
+Page 2: 2026-12-21T20:20:20.238Z to 2026-12-21T20:20:20.648Z, HTTP 200, SHA-256 3aec8e429bfc762b14705b0e826414dcf8d498be8d41cf5f2c7c60075747d464
+Page 3: 2026-12-21T20:20:20.654Z to 2026-12-21T20:20:21.079Z, HTTP 200, SHA-256 99d42a59221201951b0a05d4c38d3dfd6256fdc71f0edc860be4687178674829
+Page 4: 2026-12-21T20:20:21.088Z to 2026-12-21T20:20:21.530Z, HTTP 200, SHA-256 6aa2f30f7c219472e2c4c7a65a4e39e9d5c679e37ac2f67a7f9f0d5f012e35b0
+Page 5: 2026-12-21T20:20:21.531Z to 2026-12-21T20:20:21.814Z, HTTP 200, SHA-256 61008b5127562fe990a1b149eb234161c44b6865110d363bda12eb65fc269fe4
+Private snapshot SHA-256 (uncompressed): 82bcdf2e13c722bcfce7dba4f458bf21ad3bfc453fb4a21a0fa5d7660817604a
