@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 215421880_FOLLOW_id_aa_carmack_ShibhanshD_870d4c252121
+Change: FOLLOW (inferred from account IDs)
+Source: @id_aa_carmack (ID 175624200) https://x.com/id_aa_carmack
+Target: @ShibhanshD (ID 1950327085903585280) https://x.com/ShibhanshD
+X account fields (JSON extract): {"id":"1950327085903585280","name":"Shibhansh Dohare","username":"ShibhanshD"}
+Observed at (UTC): 2026-12-21T21:54:21.880Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 298
+GET https://api.twitter.com/2/users/175624200/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T14:00:04.949Z to 2026-12-20T14:00:05.360Z, HTTP 200, SHA-256 4b4672e73ecf55def7815aa9bcf7a3936ecf4d53da8f63d3589dd89af79f9d9e
+Private snapshot SHA-256 (uncompressed): 5f6be5adb2e71b8df4cb9ac7378315b2b003938eb95af84e7d9355f591e0278d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 299
+GET https://api.twitter.com/2/users/175624200/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T21:54:21.625Z to 2026-12-21T21:54:21.880Z, HTTP 200, SHA-256 5f1594e62f239e7c158d2c2dfeec66240e8eff5688a92b45169a8e8c9cb43f14
+Private snapshot SHA-256 (uncompressed): 6b14fca14ae07802be9b235695e151871de0c5bc0d39c1238a21dc668314fb09
