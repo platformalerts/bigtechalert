@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 172529273_FOLLOW_instagram_FousheeLive_9d49d0ceb831
+Change: FOLLOW (inferred from account IDs)
+Source: @instagram (ID 180505807) https://x.com/instagram
+Target: @FousheeLive (ID 223244146) https://x.com/FousheeLive
+X account fields (JSON extract): {"id":"223244146","name":"Fousheé","username":"FousheeLive"}
+Observed at (UTC): 2026-12-21T17:25:29.273Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 223
+GET https://api.twitter.com/2/users/180505807/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T06:36:10.194Z to 2026-12-21T06:36:10.447Z, HTTP 200, SHA-256 03420c5bca0248c80ca5c898d632a40e5859a6ae3908915fd52428c9f5a9d449
+Private snapshot SHA-256 (uncompressed): 927709237832229741656ea50828518c94ea02de1f232c27b713655dc227a89b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 224
+GET https://api.twitter.com/2/users/180505807/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T17:25:29.006Z to 2026-12-21T17:25:29.273Z, HTTP 200, SHA-256 254c021a044dc6ffddec92c9ab43d0f59fe412bbbb0914eac96350204759aeb4
+Private snapshot SHA-256 (uncompressed): 5f9353ed95da0903fca6544045f7b4a46cc6da735ad599e949d2f4eb5f293036
