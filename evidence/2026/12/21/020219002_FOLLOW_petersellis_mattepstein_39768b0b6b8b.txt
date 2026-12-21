@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 020219002_FOLLOW_petersellis_mattepstein_39768b0b6b8b
+Change: FOLLOW (inferred from account IDs)
+Source: @petersellis (ID 15093118) https://x.com/petersellis
+Target: @mattepstein (ID 1484203630056017921) https://x.com/mattepstein
+X account fields (JSON extract): {"id":"1484203630056017921","name":"Matt Epstein","username":"mattepstein"}
+Observed at (UTC): 2026-12-21T02:02:19.002Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1252
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T16:53:08.979Z to 2026-12-20T16:53:09.483Z, HTTP 200, SHA-256 62e5d52c6c26b158c7e601845fe440a1e88d9367e8fe5fa8d48f516c40aefdbb
+Page 2: 2026-12-20T16:53:09.489Z to 2026-12-20T16:53:09.773Z, HTTP 200, SHA-256 50c4d688355b5c407b7327f3fac94221388e64c8095cfbc5fa7ba6a136a0c2c8
+Private snapshot SHA-256 (uncompressed): 9a4a9e882243a494deae9d5659c6190a5ed1003f2e8a960aa678243385b7ecc7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1253
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T02:02:18.426Z to 2026-12-21T02:02:18.746Z, HTTP 200, SHA-256 8b21c93be798aef70d5128780329f4c745dec946700fb54e0bef91aa5493fa37
+Page 2: 2026-12-21T02:02:18.753Z to 2026-12-21T02:02:19.002Z, HTTP 200, SHA-256 c195ae88896ddb2888b50034aa6e7e12a5cd8cbb036b289918ac380687f14e23
+Private snapshot SHA-256 (uncompressed): ef0811ccdfdc78aa4e051dd178ec417ae852511049cac8260b91a42e65021c79
