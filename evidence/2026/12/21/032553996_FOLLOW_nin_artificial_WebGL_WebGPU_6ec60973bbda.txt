@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 032553996_FOLLOW_nin_artificial_WebGL_WebGPU_6ec60973bbda
+Change: FOLLOW (inferred from account IDs)
+Source: @nin_artificial (ID 1494431362568364037) https://x.com/nin_artificial
+Target: @WebGL_WebGPU (ID 1979403698603483136) https://x.com/WebGL_WebGPU
+X account fields (JSON extract): {"id":"1979403698603483136","name":"WebGL \/ WebGPU","username":"WebGL_WebGPU"}
+Observed at (UTC): 2026-12-21T03:25:53.996Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 812
+GET https://api.twitter.com/2/users/1494431362568364037/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T18:28:13.864Z to 2026-12-20T18:28:14.295Z, HTTP 200, SHA-256 626e8a79f574e60202e4245ef0ad5dba4c2d318e71bf501deccf552d39ea978e
+Private snapshot SHA-256 (uncompressed): 592db1df51d75a36083cb6c9ce913b34d7ceb8fdd72a0db8157bd53b4e5ca122
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 814
+GET https://api.twitter.com/2/users/1494431362568364037/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T03:25:53.651Z to 2026-12-21T03:25:53.996Z, HTTP 200, SHA-256 8717bf0e82a0fcb4af887ef05dd09a229b6cddef99fcb4aeda19f4c21e539b0c
+Private snapshot SHA-256 (uncompressed): df51d8d2ddda0d0f0508dacb583644adac338dd9bceb00c6191c0d7f58c800cc
