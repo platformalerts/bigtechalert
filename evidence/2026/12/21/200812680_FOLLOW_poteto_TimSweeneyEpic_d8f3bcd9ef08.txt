@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 200812680_FOLLOW_poteto_TimSweeneyEpic_d8f3bcd9ef08
+Change: FOLLOW (inferred from account IDs)
+Source: @poteto (ID 2832427459) https://x.com/poteto
+Target: @TimSweeneyEpic (ID 1686323288) https://x.com/TimSweeneyEpic
+X account fields (JSON extract): {"id":"1686323288","name":"Tim Sweeney","username":"TimSweeneyEpic"}
+Observed at (UTC): 2026-12-21T20:08:12.680Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 911
+GET https://api.twitter.com/2/users/2832427459/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T07:48:35.002Z to 2026-12-21T07:48:35.340Z, HTTP 200, SHA-256 3b7722b4dd6d47535d0fee6447f764987cac01dab87102d9f07b0918961e64f2
+Private snapshot SHA-256 (uncompressed): 255ce67d93c97db54214e4258cdf3212725f7fed11c033b17a21df8c76c69701
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 911
+GET https://api.twitter.com/2/users/2832427459/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T20:08:12.349Z to 2026-12-21T20:08:12.680Z, HTTP 200, SHA-256 b2e9b5d6ff15e8206bc4bffc1f674ea28b3ef14308cc41a05aef9a78bd2f8156
+Private snapshot SHA-256 (uncompressed): 7a50846e67bb51b8ce1e9b3843549ca659af38dc4a6ac05b04970b0fea6ac912
