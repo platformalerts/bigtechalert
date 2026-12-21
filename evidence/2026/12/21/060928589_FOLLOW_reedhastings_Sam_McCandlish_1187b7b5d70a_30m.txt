@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 060928589_FOLLOW_reedhastings_Sam_McCandlish_1187b7b5d70a.txt
+Original SHA-256: bdbdef768c0111677858c10bfb9815883f7736ed5afb00f0e1d46d31ab8895ea
+Change: FOLLOW @reedhastings (ID 15241557) -> @Sam_McCandlish (ID 2118413905093607424)
+Original observation (UTC): 2026-12-21T06:09:28.589Z
+Verified at (UTC): 2026-12-21T06:39:35.097Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T06:09:34.828Z
+Profile response SHA-256: d64b7d5475b7f2c94a01d679de508b093c669d2f5503c1110753d9c82b380d2a
+Latest visible post (UTC): 2026-12-20T03:34:28Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 255
+GET https://api.twitter.com/2/users/15241557/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T06:39:34.850Z to 2026-12-21T06:39:35.097Z, HTTP 200, SHA-256 79d281baba7c791ad01560bdb176d3a6a72b60f72657e00bd57c24044fdd2067
+Private snapshot SHA-256 (uncompressed): 740959978d6dabf79dae327135057844d3813d9d47bbdc1021f889507690d0d3
