@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 051326732_FOLLOW_drewhouston_cloneofsimo_7b9da3351e97.txt
+Original SHA-256: f56084c20607da17991c1e2b961b37493879b7e96d7815fae0736fc88caf7c28
+Change: FOLLOW @drewhouston (ID 14225267) -> @cloneofsimo (ID 1529156127006392320)
+Original observation (UTC): 2026-12-21T05:13:26.732Z
+Verified at (UTC): 2026-12-21T05:43:29.444Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T05:13:35.053Z
+Profile response SHA-256: 557b040d541d570c31d3fd898109adff98517441968c34c6e243bc69e753d205
+Latest visible post (UTC): 2026-12-20T19:09:19Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1484
+GET https://api.twitter.com/2/users/14225267/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T05:43:28.852Z to 2026-12-21T05:43:29.170Z, HTTP 200, SHA-256 091052d754d6e75b72458183c2de17c6a711a47adefe02d580ddebc64dea2d88
+Page 2: 2026-12-21T05:43:29.173Z to 2026-12-21T05:43:29.444Z, HTTP 200, SHA-256 a72ac67c742f9bcf41e4126c8a2b4966e0ad792a8e073ef1e18028894580324c
+Private snapshot SHA-256 (uncompressed): ec110bdc06e79ba76d6644a7fece573d99df5d769973814a9d501b210530c05f
