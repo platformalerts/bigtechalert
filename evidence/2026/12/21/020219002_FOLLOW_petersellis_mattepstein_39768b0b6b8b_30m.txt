@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 020219002_FOLLOW_petersellis_mattepstein_39768b0b6b8b.txt
+Original SHA-256: 276069cbffa9e60ee5ea247994c1da2602164852e1837ec37d473d0cbdf28521
+Change: FOLLOW @petersellis (ID 15093118) -> @mattepstein (ID 1484203630056017921)
+Original observation (UTC): 2026-12-21T02:02:19.002Z
+Verified at (UTC): 2026-12-21T02:32:23.654Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T02:02:30.155Z
+Profile response SHA-256: ef5579fd9208b9b48e95ccff36d45f182dbbdabbd015f1ce4b28237ed3f45223
+Latest visible post (UTC): 2026-12-20T20:49:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1253
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T02:32:22.856Z to 2026-12-21T02:32:23.385Z, HTTP 200, SHA-256 8b21c93be798aef70d5128780329f4c745dec946700fb54e0bef91aa5493fa37
+Page 2: 2026-12-21T02:32:23.388Z to 2026-12-21T02:32:23.654Z, HTTP 200, SHA-256 c195ae88896ddb2888b50034aa6e7e12a5cd8cbb036b289918ac380687f14e23
+Private snapshot SHA-256 (uncompressed): 84b29979472d087c4f447eb6498ded2cb8cfc3a6b1c66617dfb1461aa98df816
