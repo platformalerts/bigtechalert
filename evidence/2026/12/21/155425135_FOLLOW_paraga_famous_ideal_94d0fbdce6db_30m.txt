@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 155425135_FOLLOW_paraga_famous_ideal_94d0fbdce6db.txt
+Original SHA-256: 8aa70ff8242bc4d7c4568ec19983e03c3b535bd4a632445c78d4ae3250f961bf
+Change: FOLLOW @paraga (ID 14486697) -> @famous_ideal (ID 1186162058565435392)
+Original observation (UTC): 2026-12-21T15:54:25.135Z
+Verified at (UTC): 2026-12-21T16:24:29.546Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T15:54:29.839Z
+Profile response SHA-256: 3d2aa5af12316871b5ef05b4403145ab2d3e6777618c5db6d84e894f534151ac
+Latest visible post (UTC): 2026-12-21T13:50:08Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1521
+GET https://api.twitter.com/2/users/14486697/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T16:24:28.849Z to 2026-12-21T16:24:29.186Z, HTTP 200, SHA-256 25482f79abe44cf59e32d266a90696a86604b36fa51caede187eb67dc46c4398
+Page 2: 2026-12-21T16:24:29.189Z to 2026-12-21T16:24:29.546Z, HTTP 200, SHA-256 4a586a46029ff64946747e1edc0bcf2502ec49a82c9e695d5e20b71650cb5daa
+Private snapshot SHA-256 (uncompressed): 0b4ee49968a012e14307eeca40ac04c9a7c27342bb2b0f65b254eba7056d144e
