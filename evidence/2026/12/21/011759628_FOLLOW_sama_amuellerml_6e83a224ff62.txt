@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 011759628_FOLLOW_sama_amuellerml_6e83a224ff62
+Change: FOLLOW (inferred from account IDs)
+Source: @sama (ID 1605) https://x.com/sama
+Target: @amuellerml (ID 471550563) https://x.com/amuellerml
+X account fields (JSON extract): {"id":"471550563","name":"Andreas Mueller","username":"amuellerml"}
+Observed at (UTC): 2026-12-21T01:17:59.628Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1034
+GET https://api.twitter.com/2/users/1605/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T18:59:11.782Z to 2026-12-19T18:59:12.178Z, HTTP 200, SHA-256 a91c2b17d724c58c075dae6b32e306acc86bc1a649cd02f45514a345fdec0891
+Page 2: 2026-12-19T18:59:12.182Z to 2026-12-19T18:59:12.401Z, HTTP 200, SHA-256 ba807a988a4e4e75ac201a3aacee0c177c9ddbbf3c58b6c987f4b75b07d37c09
+Private snapshot SHA-256 (uncompressed): be9aaa91ea385cf236ac9d33e2405d9101c6123d3432b81d81abc2821beaec11
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1036
+GET https://api.twitter.com/2/users/1605/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T01:17:59.058Z to 2026-12-21T01:17:59.414Z, HTTP 200, SHA-256 7ae781cfafca26f62884c5c6bef20689c893be90f20170d7142ffe3f3f90100e
+Page 2: 2026-12-21T01:17:59.417Z to 2026-12-21T01:17:59.628Z, HTTP 200, SHA-256 4c2a56494a978e29f220e1fa8cdc7e3256c537b52f4b75fb57877bd5de67d331
+Private snapshot SHA-256 (uncompressed): 515bb6c56816ed1b1b51d95aa2781cb95b144113379208855b493811392a71fd
