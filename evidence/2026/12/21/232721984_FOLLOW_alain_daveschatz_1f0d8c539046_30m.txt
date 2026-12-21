@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 232721984_FOLLOW_alain_daveschatz_1f0d8c539046.txt
+Original SHA-256: 89f293a5296b5ad164c2171a145cc81e66ac60f50b781460f45096172061d79d
+Change: FOLLOW @alain (ID 15388626) -> @daveschatz (ID 17468331)
+Original observation (UTC): 2026-12-21T23:27:21.984Z
+Verified at (UTC): 2026-12-21T23:57:33.187Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T23:27:24.052Z
+Profile response SHA-256: ecab8643f7b4490f919cbd84d1cd2cbb0c343badf50a5ce913e2c5ceb754f6bd
+Latest visible post (UTC): 2026-12-21T19:26:24Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 444
+GET https://api.twitter.com/2/users/15388626/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T23:57:32.846Z to 2026-12-21T23:57:33.187Z, HTTP 200, SHA-256 3700ac5769a5d47543ad340b53042dd226f4ac971e807dc06f9877ac92acc15f
+Private snapshot SHA-256 (uncompressed): 650a62d94c3f726b9b2c8fa5d3be0527ece6f7752ed76ba910ac5c4e166ebc36
