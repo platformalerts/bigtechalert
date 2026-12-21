@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 012926178_FOLLOW_eladgil_brookeleblanc_e27146006f6b.txt
+Original SHA-256: 72ba7cc510e64f41a09d097e9469edeb941c65c11e52ec2542ef1c721f6be027
+Change: FOLLOW @eladgil (ID 6535212) -> @brookeleblanc (ID 331382754)
+Original observation (UTC): 2026-12-21T01:29:26.178Z
+Verified at (UTC): 2026-12-21T01:59:27.624Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T01:29:33.648Z
+Profile response SHA-256: 215b4b0261889af2744630658f23b07ac9c0a3c7fbfb518b70277ea5ef0871af
+Latest visible post (UTC): 2026-10-29T22:58:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1876
+GET https://api.twitter.com/2/users/6535212/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T01:59:26.847Z to 2026-12-21T01:59:27.257Z, HTTP 200, SHA-256 4d5ce3845de74ef4273a67a1919b5e0a7e9c4703d5c317f64576290f339b6be9
+Page 2: 2026-12-21T01:59:27.260Z to 2026-12-21T01:59:27.624Z, HTTP 200, SHA-256 cd439418c60e5dc4c001d54c5d503e850aad92fbb253e5bbf9450e3d8615ea0f
+Private snapshot SHA-256 (uncompressed): 5784115dc1ecb183b19b3f07caa01de6da0a794faf3bb94289f407132f8e2456
