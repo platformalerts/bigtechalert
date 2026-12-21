@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 195910909_UNFOLLOW_djiglobal_HamptonsDrone_c3c2ca4c2e30.txt
+Original SHA-256: 5f646b518b4e3fc4d9d1995e527bd8925f49b34f93ab6a9dd1cdf9c9f2e14ef5
+Change: UNFOLLOW @djiglobal (ID 1227920058) -> @HamptonsDrone (ID 853970573537443841)
+Original observation (UTC): 2026-12-21T19:59:10.909Z
+Verified at (UTC): 2026-12-21T20:29:13.302Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-21T19:59:17.098Z
+Profile response SHA-256: 7b9b777273bd5251637d2875b29b5cb613e3bc8f63f7aa66da76aa1132c4adbb
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 832
+GET https://api.twitter.com/2/users/1227920058/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T20:29:12.851Z to 2026-12-21T20:29:13.302Z, HTTP 200, SHA-256 798dfc73c6d15a0238ba22b5d984bd296b1b6f0ae1fe63c84c0181c8ac0c8413
+Private snapshot SHA-256 (uncompressed): 941c340d41c16ae139365f647bbe290d6ea51e034cd83720c1f958a4c77adb6b
