@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 140022983_FOLLOW_brendaneich_themesandsuch__c36e7f8ae7f6
+Change: FOLLOW (inferred from account IDs)
+Source: @brendaneich (ID 9533042) https://x.com/brendaneich
+Target: @themesandsuch_ (ID 1151290619287019521) https://x.com/themesandsuch_
+X account fields (JSON extract): {"id":"1151290619287019521","name":"Kei","username":"themesandsuch_"}
+Observed at (UTC): 2026-12-21T14:00:22.983Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1861
+GET https://api.twitter.com/2/users/9533042/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T10:56:22.459Z to 2026-12-20T10:56:22.809Z, HTTP 200, SHA-256 be7619e1ec3b92576bfa4a5888a47772c031c447d4aecb7728d3d666fad94706
+Page 2: 2026-12-20T10:56:22.814Z to 2026-12-20T10:56:23.211Z, HTTP 200, SHA-256 ffa34d45f2db235a94a4ff30a86437935e2bb71f2881128c093c428233b99cf6
+Private snapshot SHA-256 (uncompressed): dcd0f77f4f8c708b300b5a623a970ccab2d34fb65c57c9b7940338e105a10d83
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1862
+GET https://api.twitter.com/2/users/9533042/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T14:00:22.103Z to 2026-12-21T14:00:22.608Z, HTTP 200, SHA-256 1391f0d3fff1878e9bc60fb20e0052c4f314e3df41e2fbcd68811c712fb684f3
+Page 2: 2026-12-21T14:00:22.613Z to 2026-12-21T14:00:22.983Z, HTTP 200, SHA-256 0a7807f77fc1d9e527b4dc02a69817189eb70864027d5e466f424f5b9002328b
+Private snapshot SHA-256 (uncompressed): 05f434cc98c81205bb8e7b0496f73afcc7f88ca4978a29d5c03a0535f3fbc099
