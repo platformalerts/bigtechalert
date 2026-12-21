@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 034009013_UNFOLLOW_collision_Benioff_24ccb406214e.txt
+Original SHA-256: bdaf9b869510beab8cef16a5b5866d521de00c5e3b24a85f41814792ca18ede7
+Change: UNFOLLOW @collision (ID 5418912) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-21T03:40:09.013Z
+Verified at (UTC): 2026-12-21T04:10:19.820Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T03:40:11.277Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1440
+GET https://api.twitter.com/2/users/5418912/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T04:10:18.840Z to 2026-12-21T04:10:19.519Z, HTTP 200, SHA-256 c66b0f3511bdd715eeb3521a5866aa5e3d609f149f43dc2259174931a850071b
+Page 2: 2026-12-21T04:10:19.523Z to 2026-12-21T04:10:19.820Z, HTTP 200, SHA-256 04ca96d54f83e07334c38530eca11c5de44d0e5f3c6fe93bf9bdcd0b70a1fbb3
+Private snapshot SHA-256 (uncompressed): dfc20de503c0901a99df8eccff6db9c1a30c3cc82ba025ba156826a39d36a9d3
