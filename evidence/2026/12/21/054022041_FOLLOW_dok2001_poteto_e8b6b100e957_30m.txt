@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 054022041_FOLLOW_dok2001_poteto_e8b6b100e957.txt
+Original SHA-256: 09bb389e383c6a4937b40f303b4ac11d9a6acb1a082627b908b290ef31dfe055
+Change: FOLLOW @dok2001 (ID 34799361) -> @poteto (ID 2832427459)
+Original observation (UTC): 2026-12-21T05:40:22.041Z
+Verified at (UTC): 2026-12-21T06:10:32.178Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T05:40:24.741Z
+Profile response SHA-256: 16e7aa2b63db7147633b6b2c4d3b8f932e7577c19350d6ebef9b0d267b464060
+Latest visible post (UTC): 2026-12-21T05:37:40Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2287
+GET https://api.twitter.com/2/users/34799361/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T06:10:30.866Z to 2026-12-21T06:10:31.497Z, HTTP 200, SHA-256 c988227df8208f4fef88f1b13c794aa5d27996ab13f43e5b50fc487e18286359
+Page 2: 2026-12-21T06:10:31.503Z to 2026-12-21T06:10:31.900Z, HTTP 200, SHA-256 41c865452121331ecedd0b3c8e5f7cf284624281dd8a1cdd7c9b90ab51615a11
+Page 3: 2026-12-21T06:10:31.902Z to 2026-12-21T06:10:32.178Z, HTTP 200, SHA-256 3f385a300c64485fd9a984ef9c85bc9abd8cb053dae71bbaf9c049129595ba9d
+Private snapshot SHA-256 (uncompressed): 2c03ab08f7d34b73763f0f86600c33dacf16a9b01fff6e017c7dafce733fd008
