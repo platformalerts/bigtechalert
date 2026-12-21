@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 073307002_FOLLOW_kcoleman_dhaber_55c2dd6be5a1
+Change: FOLLOW (inferred from account IDs)
+Source: @kcoleman (ID 1076061) https://x.com/kcoleman
+Target: @dhaber (ID 11216662) https://x.com/dhaber
+X account fields (JSON extract): {"id":"11216662","name":"David Haber","username":"dhaber"}
+Observed at (UTC): 2026-12-21T07:33:07.002Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 941
+GET https://api.twitter.com/2/users/1076061/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T15:23:07.300Z to 2026-12-20T15:23:07.628Z, HTTP 200, SHA-256 6770617b960d745e440af9b8b04419d37b21b80f6f91e26aec64733e376e2eda
+Private snapshot SHA-256 (uncompressed): 8525af65f4e6a6d9f73734f8b26248de911063c318d89014af0fa82ca27f3379
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 942
+GET https://api.twitter.com/2/users/1076061/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T07:33:06.628Z to 2026-12-21T07:33:07.002Z, HTTP 200, SHA-256 b6357f2ae9ed92148318a8d198ebe3193e32fb1320c66950f351014ffbd9315a
+Private snapshot SHA-256 (uncompressed): 3800651779624cb0e424578082858e77945ec27827b9cf9b0f860217862e360d
