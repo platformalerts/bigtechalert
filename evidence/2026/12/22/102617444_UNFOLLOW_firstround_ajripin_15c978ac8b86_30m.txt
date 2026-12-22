@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 102617444_UNFOLLOW_firstround_ajripin_15c978ac8b86.txt
+Original SHA-256: 3d9f4b35142c97892dfc28640fad293051885f5693c595c01b13b51315b93036
+Change: UNFOLLOW @firstround (ID 15307727) -> @ajripin (ID 17132452)
+Original observation (UTC): 2026-12-22T10:26:17.444Z
+Verified at (UTC): 2026-12-22T10:56:20.743Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-22T10:26:19.146Z
+Profile response SHA-256: cb918799784096f251665715b1fd96861d2d2c4a144f41d76c227e61d071154a
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1865
+GET https://api.twitter.com/2/users/15307727/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T10:56:19.850Z to 2026-12-22T10:56:20.351Z, HTTP 200, SHA-256 c33cf0a65d27a66b8bb2265dc6a0479c1f9c004a58d9ac5332ae448242ec83ca
+Page 2: 2026-12-22T10:56:20.353Z to 2026-12-22T10:56:20.743Z, HTTP 200, SHA-256 a63af704632e109c0f2f5c39c9bdd9aa934cc14f565b0855b2c9e96043628b22
+Private snapshot SHA-256 (uncompressed): b9da52189584bdaa8deb354ee30fcf2e6eea58319f7de0b2b6954718e87b9e7c
