@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202911409_FOLLOW_karpathy_Sam_McCandlish_6ce3d22661e7.txt
+Original SHA-256: c32e784fc7ed4d9a5c11d55b7360fdabbd7b358c74f9188d0d9d84c282228cf1
+Change: FOLLOW @karpathy (ID 33836629) -> @Sam_McCandlish (ID 2118413905093607424)
+Original observation (UTC): 2026-12-22T20:29:11.409Z
+Verified at (UTC): 2026-12-22T20:59:13.602Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T20:29:13.654Z
+Profile response SHA-256: ac4ba0981506ec69181a80be81b95c52db456cfc5b88bbcf218aa1b282a558fe
+Latest visible post (UTC): 2026-12-22T19:17:05Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1155
+GET https://api.twitter.com/2/users/33836629/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T20:59:12.814Z to 2026-12-22T20:59:13.348Z, HTTP 200, SHA-256 0fdce25c71dc3daa7e5da3c96970f3a5419640651f6f3663c562fa139bee36e5
+Page 2: 2026-12-22T20:59:13.350Z to 2026-12-22T20:59:13.602Z, HTTP 200, SHA-256 21b3ddc8c83c8264470a6e96cec904ce991bf9bda1e7e10de607718116e62268
+Private snapshot SHA-256 (uncompressed): fcee7371f63d145ad0cec332e3a7409751cbbe0319ee16e8132b5470c3c696a8
