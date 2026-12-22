@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 235008838_FOLLOW_jeffbezos_MaximLevoshin_407b3768ca1e.txt
+Original SHA-256: 0767b2c0177633da8e06cd82a6989b6a72950fa25cb9bef0e335a15b09094ad7
+Change: FOLLOW @jeffbezos (ID 15506669) -> @MaximLevoshin (ID 1553503975)
+Original observation (UTC): 2026-12-21T23:50:08.838Z
+Verified at (UTC): 2026-12-22T00:20:20.205Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T23:50:10.257Z
+Profile response SHA-256: 2d0bb4f9dc832a91e1dcf01dc7b213647c83cb6b99e9b7973bb8163d1d167aa4
+Latest visible post (UTC): 2026-12-21T23:47:25Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 651
+GET https://api.twitter.com/2/users/15506669/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T00:20:19.875Z to 2026-12-22T00:20:20.205Z, HTTP 200, SHA-256 c856416dd700eac6ca77f0533839cc7351da95460cd2760e3f419a8202b6165d
+Private snapshot SHA-256 (uncompressed): c4d6b80b132284e2ecffe748b9be72aa72d9bb4cbf30dae3ce50edf6d8eb8e93
