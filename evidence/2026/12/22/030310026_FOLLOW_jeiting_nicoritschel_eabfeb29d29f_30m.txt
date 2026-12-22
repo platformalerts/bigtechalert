@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 030310026_FOLLOW_jeiting_nicoritschel_eabfeb29d29f.txt
+Original SHA-256: a6b3eff011d404c1aaec2fd6482dde453f28c4927a0aee43180e3e74014622b6
+Change: FOLLOW @jeiting (ID 2381521) -> @nicoritschel (ID 162208766)
+Original observation (UTC): 2026-12-22T03:03:10.026Z
+Verified at (UTC): 2026-12-22T03:33:17.323Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T03:03:18.871Z
+Profile response SHA-256: b25abcedcda28fecbc35cfc498b760b1f1e39f2610de23b32b0c3ec06e0df40e
+Latest visible post (UTC): 2026-12-22T03:01:54Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5091
+GET https://api.twitter.com/2/users/2381521/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-22T03:33:15.030Z to 2026-12-22T03:33:15.427Z, HTTP 200, SHA-256 2928ad113b49179807143e39404f66a86f562b3359fd8db6c6503009dc2be459
+Page 2: 2026-12-22T03:33:15.433Z to 2026-12-22T03:33:15.829Z, HTTP 200, SHA-256 4c271dbad633028c6f2c562cc66a0f81433407110406ffab42c86ec5d3dc438f
+Page 3: 2026-12-22T03:33:15.838Z to 2026-12-22T03:33:16.182Z, HTTP 200, SHA-256 714819b987b02f0acc62aa09a772f92618bc6896cd57d958faaedb21d4c236d7
+Page 4: 2026-12-22T03:33:16.185Z to 2026-12-22T03:33:16.567Z, HTTP 200, SHA-256 a97b50c28e8af376b6e064c9468ea40f3c315463c0781e24912e0c8e475d2c2d
+Page 5: 2026-12-22T03:33:16.573Z to 2026-12-22T03:33:17.087Z, HTTP 200, SHA-256 8849b45aeddd15077c76f78c9ce6197f478ccda98c9c598addc4da9a663e5146
+Page 6: 2026-12-22T03:33:17.092Z to 2026-12-22T03:33:17.323Z, HTTP 200, SHA-256 62f344465ce4880453d49a1312c15b4a3ea7c6156fa48c4f56a36cf1c7df056d
+Private snapshot SHA-256 (uncompressed): 3d60bde14f7434268dfdcc55b025fbc880975ba2524ef9b7229d982e68c08ef9
