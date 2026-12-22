@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 135316221_UNFOLLOW_boomsupersonic_imaterialise_c4095d034991
+Change: UNFOLLOW (inferred from account IDs)
+Source: @boomsupersonic (ID 702688843934277632) https://x.com/boomsupersonic
+Target: @imaterialise (ID 35696826) https://x.com/imaterialise
+X account fields (JSON extract): {"id":"35696826","name":"i.materialise","username":"imaterialise"}
+Observed at (UTC): 2026-12-22T13:53:16.221Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1720
+GET https://api.twitter.com/2/users/702688843934277632/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T04:05:07.350Z to 2026-12-21T04:05:07.840Z, HTTP 200, SHA-256 58dc85c736960d8a970e21d815120ebb71fe71cbb5a293bef12affcc0217ae7c
+Page 2: 2026-12-21T04:05:07.843Z to 2026-12-21T04:05:08.167Z, HTTP 200, SHA-256 e45abab5ea53d3e7f98a6c8911cb8c931922698bb2c5981f1532dc0c04dc5da8
+Private snapshot SHA-256 (uncompressed): bf25c9927504ab9fbe2cc2ec93d18e5926dc9d90c380abf37c39534bddb45a46
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1719
+GET https://api.twitter.com/2/users/702688843934277632/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T13:53:15.427Z to 2026-12-22T13:53:15.784Z, HTTP 200, SHA-256 b5e4274d1adbc295770c86117c2d9ebcfbe3d6b43fef137f47662af0549ccfaa
+Page 2: 2026-12-22T13:53:15.786Z to 2026-12-22T13:53:16.221Z, HTTP 200, SHA-256 18cb88acc15a12d9dcbe9569039b11c85b0c31d35c30ee11652ab349aa3a56c5
+Private snapshot SHA-256 (uncompressed): 52f937830b961d8db852d8609b0e8fa899f706fbc77c6ffd6e1402069d5847c1
