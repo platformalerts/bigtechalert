@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 072118053_FOLLOW_mcuban_dpscanlon1968_00064e5f853f.txt
+Original SHA-256: 0750070c9656830b871f9729fea45c5954437d0a06657b57435e4ab7a1adc1ab
+Change: FOLLOW @mcuban (ID 16228398) -> @dpscanlon1968 (ID 337507395)
+Original observation (UTC): 2026-12-22T07:21:18.053Z
+Verified at (UTC): 2026-12-22T07:51:21.607Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T07:21:27.287Z
+Profile response SHA-256: 88fc5c110598dbc806b0e6c6508f588801b290e17d3762c7fc15093280bd3eb1
+Latest visible post (UTC): 2026-12-22T03:28:16Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1816
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T07:51:20.862Z to 2026-12-22T07:51:21.175Z, HTTP 200, SHA-256 85ce1701374b4f6db5d914ff214b9af394fc7e8df5d574b2c2dae325d404f109
+Page 2: 2026-12-22T07:51:21.178Z to 2026-12-22T07:51:21.607Z, HTTP 200, SHA-256 d6f029bce67a025e1a042f73e17cc95609939625ef8e72d8345f6f89879129d3
+Private snapshot SHA-256 (uncompressed): 2a9fe990703a3cfaefb75e9ccd26bc0c601a1f1bc6ac4f604d20589903106a2a
