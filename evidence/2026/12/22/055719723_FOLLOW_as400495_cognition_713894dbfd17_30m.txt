@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 055719723_FOLLOW_as400495_cognition_713894dbfd17.txt
+Original SHA-256: 9e35c56f48a2a8c7dc270d9a29846ccc35a2be5f5a8f70c15b2aabe71d8e7caf
+Change: FOLLOW @as400495 (ID 1455993364529262601) -> @cognition (ID 1751810001751183361)
+Original observation (UTC): 2026-12-22T05:57:19.723Z
+Verified at (UTC): 2026-12-22T06:27:24.666Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T05:57:24.783Z
+Profile response SHA-256: ced8ee5a3674689b09f17cc784b6c5770654b8654f67d0e3f1acfa1541e1cd47
+Latest visible post (UTC): 2026-12-21T19:44:43Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 326
+GET https://api.twitter.com/2/users/1455993364529262601/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T06:27:24.403Z to 2026-12-22T06:27:24.666Z, HTTP 200, SHA-256 493b4871ac8736f197e5b29be79f7a1a428c73a0019c94c6b38c3768b9b4e20a
+Private snapshot SHA-256 (uncompressed): 8dbedccb1b61c94a87961168142afb77275f7d8decfa59d571c092640c47fd01
