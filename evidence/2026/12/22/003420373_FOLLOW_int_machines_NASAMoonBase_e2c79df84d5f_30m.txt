@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 003420373_FOLLOW_int_machines_NASAMoonBase_e2c79df84d5f.txt
+Original SHA-256: 7a4d21c03e424ef5cd5aab7d84188b752b09e7e084979c5163d75dca4a5270eb
+Change: FOLLOW @int_machines (ID 1617987241) -> @NASAMoonBase (ID 2031457713868386305)
+Original observation (UTC): 2026-12-22T00:34:20.373Z
+Verified at (UTC): 2026-12-22T01:04:21.891Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T00:34:27.089Z
+Profile response SHA-256: 6810089e8081b40d870daa576bf1c3def3831e588fb383dc347bdc57e6617a45
+Latest visible post (UTC): 2026-12-21T23:26:55Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 423
+GET https://api.twitter.com/2/users/1617987241/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T01:04:21.616Z to 2026-12-22T01:04:21.891Z, HTTP 200, SHA-256 dc3def609b21d7610e3761427bf82fdf0017de06ea1ade2f67bb4c14e229d4db
+Private snapshot SHA-256 (uncompressed): 4db57f93f1450eec7a9695e3272caf61711d47d2c21d475bc62fde7f2d3f4184
