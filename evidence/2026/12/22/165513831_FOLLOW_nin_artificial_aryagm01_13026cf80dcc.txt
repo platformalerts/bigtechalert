@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 165513831_FOLLOW_nin_artificial_aryagm01_13026cf80dcc
+Change: FOLLOW (inferred from account IDs)
+Source: @nin_artificial (ID 1494431362568364037) https://x.com/nin_artificial
+Target: @aryagm01 (ID 1587248839932665858) https://x.com/aryagm01
+X account fields (JSON extract): {"id":"1587248839932665858","name":"Arya Manjaramkar","username":"aryagm01"}
+Observed at (UTC): 2026-12-22T16:55:13.831Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 814
+GET https://api.twitter.com/2/users/1494431362568364037/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T07:12:31.799Z to 2026-12-21T07:12:32.262Z, HTTP 200, SHA-256 8717bf0e82a0fcb4af887ef05dd09a229b6cddef99fcb4aeda19f4c21e539b0c
+Private snapshot SHA-256 (uncompressed): e51afc8cc5ccd6f225830b5aa7a012c3cc32a1cdf0dfc3b4baf437dfe44c25dc
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 815
+GET https://api.twitter.com/2/users/1494431362568364037/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T16:55:13.538Z to 2026-12-22T16:55:13.831Z, HTTP 200, SHA-256 acb0893a2b8261458a68640461104cd9cc72c14968ebf65dbadfbfb2b0566daf
+Private snapshot SHA-256 (uncompressed): d798c1a93b66169c0747b395a5600f2e354b87993953143b3fd1a4294cd68cae
