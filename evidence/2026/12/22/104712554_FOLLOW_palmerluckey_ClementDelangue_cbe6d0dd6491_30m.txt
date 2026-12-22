@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 104712554_FOLLOW_palmerluckey_ClementDelangue_cbe6d0dd6491.txt
+Original SHA-256: f906131fa249a046985428973408257bbfcc2eb6fe19fd82e4c70cd169c929bf
+Change: FOLLOW @palmerluckey (ID 294306372) -> @ClementDelangue (ID 186420551)
+Original observation (UTC): 2026-12-22T10:47:12.554Z
+Verified at (UTC): 2026-12-22T11:17:20.870Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T10:47:16.139Z
+Profile response SHA-256: bd3ac055e5374921f556a7f3070ba2feb068ef3956cb90b9bf3d52d23bb2b697
+Latest visible post (UTC): 2026-12-22T03:30:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2339
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T11:17:19.861Z to 2026-12-22T11:17:20.235Z, HTTP 200, SHA-256 073e084f32739d1c28fba36751cb03e9f35007a501be58b105fef3fdcb9413dd
+Page 2: 2026-12-22T11:17:20.238Z to 2026-12-22T11:17:20.596Z, HTTP 200, SHA-256 2208c1e6feff6bc809bee04c09461a858152ab16ace0441f9a8a56abb5669d2a
+Page 3: 2026-12-22T11:17:20.598Z to 2026-12-22T11:17:20.870Z, HTTP 200, SHA-256 53a7467d2e9048acc6bb4294ee039344c2eeb11a6a61be7f66129f1eea1292cf
+Private snapshot SHA-256 (uncompressed): c8381a8bab9e9cb22fd1e7b579ebd44287e7e84c2bfc0b48abc0badf54758028
