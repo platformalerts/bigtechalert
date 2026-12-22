@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 220422641_FOLLOW_grayscale_YulianMateoo_b27860e88f75
+Change: FOLLOW (inferred from account IDs)
+Source: @grayscale (ID 2800345565) https://x.com/grayscale
+Target: @YulianMateoo (ID 1180333104055164928) https://x.com/YulianMateoo
+X account fields (JSON extract): {"id":"1180333104055164928","name":"Yulian Mateo","username":"YulianMateoo"}
+Observed at (UTC): 2026-12-22T22:04:22.641Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 528
+GET https://api.twitter.com/2/users/2800345565/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T14:48:20.243Z to 2026-12-22T14:48:20.743Z, HTTP 200, SHA-256 e1b7b9e80190347e91ba9870a44f30d17b4d5bf57f97880122e5c0fc50c8d236
+Private snapshot SHA-256 (uncompressed): a209fb357888eb6c1e389050685ba9c0366cecdb4505852bd41ab35f66e73c48
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 529
+GET https://api.twitter.com/2/users/2800345565/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T22:04:22.303Z to 2026-12-22T22:04:22.641Z, HTTP 200, SHA-256 0ad1f328b668b82bcce869f1fe9e7697a7f563f0e49e25838007b398002148ed
+Private snapshot SHA-256 (uncompressed): 9bddfdf05e1b5dff6df76d5e4f2cde254a8565e28749b8cf4ba36aab9acc9d06
