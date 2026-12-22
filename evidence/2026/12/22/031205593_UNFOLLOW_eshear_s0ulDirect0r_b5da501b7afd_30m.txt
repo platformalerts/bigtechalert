@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 031205593_UNFOLLOW_eshear_s0ulDirect0r_b5da501b7afd.txt
+Original SHA-256: c354fc12c1ace18e22f7693fe4173b9635a5a2ea8700a3a3eb38ce557bb2c143
+Change: UNFOLLOW @eshear (ID 905201) -> @s0ulDirect0r (ID 854829210510262273)
+Original observation (UTC): 2026-12-22T03:12:05.593Z
+Verified at (UTC): 2026-12-22T03:42:11.540Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-22T03:12:13.903Z
+Profile response SHA-256: d24db0b325416b5d063946e47397387d59a433bf747dbe7e11f5e65196418e90
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1279
+GET https://api.twitter.com/2/users/905201/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T03:42:10.863Z to 2026-12-22T03:42:11.259Z, HTTP 200, SHA-256 be1020e25dad828a24d3acd5b7b3c5153370dbd5912d17e3011af73dda93e5f0
+Page 2: 2026-12-22T03:42:11.263Z to 2026-12-22T03:42:11.540Z, HTTP 200, SHA-256 b5c0c5dda0ed657e7294d1f453c32c7f7d5e9dacb27141ff7c477188157576d4
+Private snapshot SHA-256 (uncompressed): 85f150c39ffc5cb5289de9a6fefb9c5f5d7b0d601b813d02dea5b4d5f15e3945
