@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 003420373_FOLLOW_int_machines_NASAMoonBase_e2c79df84d5f
+Change: FOLLOW (inferred from account IDs)
+Source: @int_machines (ID 1617987241) https://x.com/int_machines
+Target: @NASAMoonBase (ID 2031457713868386305) https://x.com/NASAMoonBase
+X account fields (JSON extract): {"id":"2031457713868386305","name":"NASA Moon Base","username":"NASAMoonBase"}
+Observed at (UTC): 2026-12-22T00:34:20.373Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 422
+GET https://api.twitter.com/2/users/1617987241/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T13:47:04.362Z to 2026-12-21T13:47:04.696Z, HTTP 200, SHA-256 fa6ed9af14d7778d72abe2c78e3afedf375c7f2a92a2a75e88e616d82ffff7a7
+Private snapshot SHA-256 (uncompressed): a3ed0fc36e397ebcc118b935d998e0c71e63bfbbe2166b3e49df8c66c09fc901
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 423
+GET https://api.twitter.com/2/users/1617987241/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T00:34:20.049Z to 2026-12-22T00:34:20.373Z, HTTP 200, SHA-256 dc3def609b21d7610e3761427bf82fdf0017de06ea1ade2f67bb4c14e229d4db
+Private snapshot SHA-256 (uncompressed): 4fbd5841b99eb15c062a0cecf2b4cb41103c07e71e5e08a29c6bf6dcf7e70261
