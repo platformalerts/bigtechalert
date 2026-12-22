@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 085713281_FOLLOW_shivon_NotTomBrown_8ea0c73f4542.txt
+Original SHA-256: 7cacb40eb57b6d09dfd31c0db1808de223d1c95ce07c403dd0465cc5f632bdb4
+Change: FOLLOW @shivon (ID 446719282) -> @NotTomBrown (ID 51590414)
+Original observation (UTC): 2026-12-22T08:57:13.281Z
+Verified at (UTC): 2026-12-22T09:27:23.228Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T08:57:19.471Z
+Profile response SHA-256: 6cb8a241a6a60124075c2bd5e04cae9d5594239700b0a4ff0cd3cb91f4f28e76
+Latest visible post (UTC): 2026-12-22T02:02:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1744
+GET https://api.twitter.com/2/users/446719282/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T09:27:22.371Z to 2026-12-22T09:27:22.909Z, HTTP 200, SHA-256 a1aa808a3d734013f7fec3149c121f66dd12278f490873906105a033373ec27f
+Page 2: 2026-12-22T09:27:22.912Z to 2026-12-22T09:27:23.228Z, HTTP 200, SHA-256 180c53b5c60fb97b2fb583a986c6f6228c1954e04ee34513b3066031f9cc9939
+Private snapshot SHA-256 (uncompressed): 3c8ca9a9e2fe052d5a7fd1d7916c6ee63b588bcb8fcfd21dc48e9583bac00b62
