@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 072118053_FOLLOW_mcuban_ladydatadoc_e73ce418e794.txt
+Original SHA-256: 6923d122dffd900aff3f7e172d4aa5cce13dc9985798dc0cccf7c9d96031d0bf
+Change: FOLLOW @mcuban (ID 16228398) -> @ladydatadoc (ID 82232366)
+Original observation (UTC): 2026-12-22T07:21:18.053Z
+Verified at (UTC): 2026-12-22T07:51:21.607Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T07:21:28.078Z
+Profile response SHA-256: 179ea88e2283ea964ca33ba87a81d77271fa68725044c335b2e39acb568d257d
+Latest visible post (UTC): 2026-12-21T22:18:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1816
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T07:51:20.862Z to 2026-12-22T07:51:21.175Z, HTTP 200, SHA-256 85ce1701374b4f6db5d914ff214b9af394fc7e8df5d574b2c2dae325d404f109
+Page 2: 2026-12-22T07:51:21.178Z to 2026-12-22T07:51:21.607Z, HTTP 200, SHA-256 d6f029bce67a025e1a042f73e17cc95609939625ef8e72d8345f6f89879129d3
+Private snapshot SHA-256 (uncompressed): 2a9fe990703a3cfaefb75e9ccd26bc0c601a1f1bc6ac4f604d20589903106a2a
