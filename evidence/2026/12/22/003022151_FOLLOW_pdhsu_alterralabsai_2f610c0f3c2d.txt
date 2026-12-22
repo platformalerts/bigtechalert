@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 003022151_FOLLOW_pdhsu_alterralabsai_2f610c0f3c2d
+Change: FOLLOW (inferred from account IDs)
+Source: @pdhsu (ID 24828810) https://x.com/pdhsu
+Target: @alterralabsai (ID 2108326941140848640) https://x.com/alterralabsai
+X account fields (JSON extract): {"id":"2108326941140848640","name":"Alterra Labs","username":"alterralabsai"}
+Observed at (UTC): 2026-12-22T00:30:22.151Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3332
+GET https://api.twitter.com/2/users/24828810/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-19T22:42:04.827Z to 2026-12-19T22:42:05.262Z, HTTP 200, SHA-256 401be6010ccc1dd1a79cfc071ef77d1f8a4672675e654612a350404adf60d66a
+Page 2: 2026-12-19T22:42:05.265Z to 2026-12-19T22:42:05.969Z, HTTP 200, SHA-256 a683510455c5dd8b75bc081a9349fa028b357d91af1d6d5ef9d59dd3b71e5552
+Page 3: 2026-12-19T22:42:05.973Z to 2026-12-19T22:42:06.373Z, HTTP 200, SHA-256 b497f85e2e85e015d99e5b4a69a1557bbfc1171c0948ab6f4102751fb76d1e95
+Page 4: 2026-12-19T22:42:06.377Z to 2026-12-19T22:42:06.696Z, HTTP 200, SHA-256 d5fb024369793c6f57e259c6a1c33c222119639321a97628a9199c0ecace09f1
+Private snapshot SHA-256 (uncompressed): e2b5e97a5b077f727515257ed199298d6de5dcd6dfab46af7f3308faf2fefc82
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3333
+GET https://api.twitter.com/2/users/24828810/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T00:30:20.653Z to 2026-12-22T00:30:21.049Z, HTTP 200, SHA-256 96ac15f4a1211c4f5783d8dba82cfed2f0244687f4057e4769cce4a24b24b44c
+Page 2: 2026-12-22T00:30:21.057Z to 2026-12-22T00:30:21.477Z, HTTP 200, SHA-256 ed0a6a7a2c7e39c49c41befecbdcf4776aef0b364f31a92f6333d1d07fa7526c
+Page 3: 2026-12-22T00:30:21.485Z to 2026-12-22T00:30:21.859Z, HTTP 200, SHA-256 74b4be7187e83a1cb923765d9586b8f0a8f5ff2b2864859fc5b70323797fa915
+Page 4: 2026-12-22T00:30:21.863Z to 2026-12-22T00:30:22.151Z, HTTP 200, SHA-256 a80cf338cac199becceab75d958b719764cb328352eb5d2216d4dcb31b489d30
+Private snapshot SHA-256 (uncompressed): 7f85151c78b4c28c4511f98523af6f552d5dc378fbe35fc9a8a5fd65e6995442
