@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 191707740_UNFOLLOW_dtrinh_noimwill_970848c66ec6
+Change: UNFOLLOW (inferred from account IDs)
+Source: @dtrinh (ID 2146141) https://x.com/dtrinh
+Target: @noimwill (ID 1553415744) https://x.com/noimwill
+X account fields (JSON extract): {"id":"1553415744","name":"Will","username":"noimwill"}
+Observed at (UTC): 2026-12-22T19:17:07.740Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3299
+GET https://api.twitter.com/2/users/2146141/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T14:44:23.688Z to 2026-12-22T14:44:24.390Z, HTTP 200, SHA-256 2037d2b2ceb9cc7a1c39e01edaf3cfd69edb895fc15e53f7030d436aceb6ebed
+Page 2: 2026-12-22T14:44:24.391Z to 2026-12-22T14:44:24.810Z, HTTP 200, SHA-256 72cf950b068e0b422aa7c3945d51f6d523588881ccb9606a4e5941b3b0d6269e
+Page 3: 2026-12-22T14:44:24.813Z to 2026-12-22T14:44:25.244Z, HTTP 200, SHA-256 84267c8787050cb909c0a0412f5a3d609410eb40c7da55c7603dfd4747791f59
+Page 4: 2026-12-22T14:44:25.248Z to 2026-12-22T14:44:25.516Z, HTTP 200, SHA-256 6b4f8791aaa90953b779bf0ee6079ff39eb19ae146143d1b23f93a2d0c8585b3
+Private snapshot SHA-256 (uncompressed): f46d88ee04460004647b7dbe3edda68d824d5b2c2a7d2d8b7166cce9b4a3c515
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3298
+GET https://api.twitter.com/2/users/2146141/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T19:17:06.204Z to 2026-12-22T19:17:06.658Z, HTTP 200, SHA-256 2037d2b2ceb9cc7a1c39e01edaf3cfd69edb895fc15e53f7030d436aceb6ebed
+Page 2: 2026-12-22T19:17:06.660Z to 2026-12-22T19:17:07.079Z, HTTP 200, SHA-256 4dfae65fa440b7c7f938d06d738490b5fb44e053a9d8ba8c005208a4ea9262a1
+Page 3: 2026-12-22T19:17:07.083Z to 2026-12-22T19:17:07.436Z, HTTP 200, SHA-256 03b53dd724e51b5a2bd93e8006b48ad980828bbb1099807b1443d446685e3a52
+Page 4: 2026-12-22T19:17:07.444Z to 2026-12-22T19:17:07.740Z, HTTP 200, SHA-256 e5143875d54fb8ecda8f4a35767561b2b8bdee1eb78e2d872bd72799ebd90868
+Private snapshot SHA-256 (uncompressed): 6733fa558029f33d5b2612f413e912e6323bbd954b867f000626f815abec77d6
