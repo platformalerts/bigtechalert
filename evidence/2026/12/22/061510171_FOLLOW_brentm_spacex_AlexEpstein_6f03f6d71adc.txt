@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 061510171_FOLLOW_brentm_spacex_AlexEpstein_6f03f6d71adc
+Change: FOLLOW (inferred from account IDs)
+Source: @brentm_spacex (ID 1505635897810821120) https://x.com/brentm_spacex
+Target: @AlexEpstein (ID 32913997) https://x.com/AlexEpstein
+X account fields (JSON extract): {"id":"32913997","name":"Alex Epstein","username":"AlexEpstein"}
+Observed at (UTC): 2026-12-22T06:15:10.171Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 207
+GET https://api.twitter.com/2/users/1505635897810821120/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T03:15:07.074Z to 2026-12-22T03:15:07.364Z, HTTP 200, SHA-256 72dc844b362b982b143687492ae385bb047e1aac81d0e7016670645662ce2dc8
+Private snapshot SHA-256 (uncompressed): 345852ad73bd64883d9c55cbf520826f75e0d95788938537be09f8aaf058b797
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 208
+GET https://api.twitter.com/2/users/1505635897810821120/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T06:15:09.931Z to 2026-12-22T06:15:10.171Z, HTTP 200, SHA-256 8db6af60e29cf6f079e378975cb20b6f0ebec385da41ad23136c12881de3bdb5
+Private snapshot SHA-256 (uncompressed): 75eb970b3d539b2bd7081a54f9ecd6aa4f0d1b216a640a9b80d8b3dc0445955b
