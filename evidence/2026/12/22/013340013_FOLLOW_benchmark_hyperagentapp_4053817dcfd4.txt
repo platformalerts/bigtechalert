@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 013340013_FOLLOW_benchmark_hyperagentapp_4053817dcfd4
+Change: FOLLOW (inferred from account IDs)
+Source: @benchmark (ID 43976252) https://x.com/benchmark
+Target: @hyperagentapp (ID 2029683383505391616) https://x.com/hyperagentapp
+X account fields (JSON extract): {"id":"2029683383505391616","name":"Hyperagent","username":"hyperagentapp"}
+Observed at (UTC): 2026-12-22T01:33:40.013Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 513
+GET https://api.twitter.com/2/users/43976252/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T05:06:51.207Z to 2026-12-21T05:06:51.624Z, HTTP 200, SHA-256 7b6295b0efc956545b0e8a25cdbf44b619e6b82cfa26e5263b240fe3021d937d
+Private snapshot SHA-256 (uncompressed): 5296374b09fbf2e7ea42a4ffbef3cbbc5298573bf93f5a7e1d82b8b09b38945c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 514
+GET https://api.twitter.com/2/users/43976252/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T01:33:39.621Z to 2026-12-22T01:33:40.013Z, HTTP 200, SHA-256 477f6b22f25fb301d3418f36141251e562960b957082de5fd3b0d695a5dd7191
+Private snapshot SHA-256 (uncompressed): 120a6d928f565bec93b9bebcdf5fbf288d1d93a7ee9f155d6386c511bd61c260
