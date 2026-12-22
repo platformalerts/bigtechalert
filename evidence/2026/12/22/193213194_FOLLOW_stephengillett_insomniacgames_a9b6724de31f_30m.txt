@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 193213194_FOLLOW_stephengillett_insomniacgames_a9b6724de31f.txt
+Original SHA-256: 226faf0aaeee47c0b5ebbf7573d4e0bfe2a8bb4312b4e098d2b0b672ed6a52e6
+Change: FOLLOW @stephengillett (ID 16847211) -> @insomniacgames (ID 22841103)
+Original observation (UTC): 2026-12-22T19:32:13.194Z
+Verified at (UTC): 2026-12-22T20:02:14.377Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T19:32:21.515Z
+Profile response SHA-256: 1dc8f86cc162aa09286f3b4aaae6f964613664f4f400b904920370d49fb7f8ce
+Latest visible post (UTC): 2026-12-21T16:00:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 961
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T20:02:13.863Z to 2026-12-22T20:02:14.377Z, HTTP 200, SHA-256 fe726cc0c8fc0ba751e74a04148aac881ab7deb835d1dbbadc915a240c73ff3f
+Private snapshot SHA-256 (uncompressed): ffd6864cb75c15f74447325bacaa9d48dac7dfb62b14dc59dd5e3a40a61205be
