@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 010024027_UNFOLLOW_aphysicist_BGPaul_7561599c4575.txt
+Original SHA-256: 1ef8ce3efd2d1acce7a59c8baa13d6c2544140ff9cc0e9f39977cc440e366c29
+Change: UNFOLLOW @aphysicist (ID 24197908) -> @BGPaul (ID 15091552)
+Original observation (UTC): 2026-12-22T01:00:24.027Z
+Verified at (UTC): 2026-12-22T01:30:27.676Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-22T01:00:36.840Z
+Profile response SHA-256: 50dd9546ea348ccc585e432e87a1a32313a6814843760d8d7b2e91084a45fcc6
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5052
+GET https://api.twitter.com/2/users/24197908/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-22T01:30:25.226Z to 2026-12-22T01:30:25.606Z, HTTP 200, SHA-256 ed5bd6967c2beabdc6cda27e9d1be0c39f10978877ff482918389abde008b1fa
+Page 2: 2026-12-22T01:30:25.611Z to 2026-12-22T01:30:25.971Z, HTTP 200, SHA-256 d2a984913970aa12433d1f16889f10e41ffe6d2915e1400dd422bee59cf9de32
+Page 3: 2026-12-22T01:30:25.981Z to 2026-12-22T01:30:26.492Z, HTTP 200, SHA-256 5cc050a3b80cd7a243200c24334a04b8bb7e7ce5298ad4a2b42df715fa2aabfa
+Page 4: 2026-12-22T01:30:26.497Z to 2026-12-22T01:30:26.949Z, HTTP 200, SHA-256 d00017d95fb1cb3c5a4569ec0b2858c9aa87e5b57a56fcd847cc899c864ac878
+Page 5: 2026-12-22T01:30:26.957Z to 2026-12-22T01:30:27.430Z, HTTP 200, SHA-256 01fa0ec186b8ca68465764162b15671b0c68dc5436c55837770de6dfcf696017
+Page 6: 2026-12-22T01:30:27.433Z to 2026-12-22T01:30:27.676Z, HTTP 200, SHA-256 cea080cf7993cb892ff36979ee8dd0cde333065eff08570571506a1f87b19292
+Private snapshot SHA-256 (uncompressed): 0f4be59ff945789afc0ab75699a8d95812dbee480b39da3051ca5e2990c8e8a3
