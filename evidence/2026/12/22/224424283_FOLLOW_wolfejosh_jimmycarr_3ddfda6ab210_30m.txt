@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 224424283_FOLLOW_wolfejosh_jimmycarr_3ddfda6ab210.txt
+Original SHA-256: 071661080c852d216e4c78f7c3f1599e5b4f1569ae9058bf3afe336870f5becd
+Change: FOLLOW @wolfejosh (ID 15370019) -> @jimmycarr (ID 17020962)
+Original observation (UTC): 2026-12-22T22:44:24.283Z
+Verified at (UTC): 2026-12-22T23:14:31.310Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T22:44:25.208Z
+Profile response SHA-256: 30338d009f7a38623995c8236a8030ce3ae2376e5ae084e03a552010d9efe2b9
+Latest visible post (UTC): 2026-12-22T22:00:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 7979
+GET https://api.twitter.com/2/users/15370019/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-22T23:14:27.973Z to 2026-12-22T23:14:28.393Z, HTTP 200, SHA-256 f11b13fa4813c7f2af952e6a57b2bf89f5aae754de7486aa421a44b96673d477
+Page 2: 2026-12-22T23:14:28.396Z to 2026-12-22T23:14:28.935Z, HTTP 200, SHA-256 46ddb5292a9a284ddda131d8d6e790b92f424fc7a432d9c74ab7e485a08a91d9
+Page 3: 2026-12-22T23:14:28.943Z to 2026-12-22T23:14:29.368Z, HTTP 200, SHA-256 47c149cce3849738ea86b06283839f46b7101d23b29e3549931546ee40e1cb5c
+Page 4: 2026-12-22T23:14:29.375Z to 2026-12-22T23:14:29.734Z, HTTP 200, SHA-256 863e677799826ed0303702219cedb721875499bd1b1510402a3d3debf190971e
+Page 5: 2026-12-22T23:14:29.737Z to 2026-12-22T23:14:30.216Z, HTTP 200, SHA-256 367f4bb04f3e1ea4f00ecd504fa8694c1d5f050623939a5d1201634460427d72
+Page 6: 2026-12-22T23:14:30.218Z to 2026-12-22T23:14:30.651Z, HTTP 200, SHA-256 ffd47dc9d4e3116eaa4abdb2d39bd14d29476a72e68fcb322278be5f9ea5fba3
+Page 7: 2026-12-22T23:14:30.655Z to 2026-12-22T23:14:30.983Z, HTTP 200, SHA-256 170c2298b8c56cc4dd8ef60f9c1320a3ba9afa2cdddaab9d68de9da6a6999eba
+Page 8: 2026-12-22T23:14:30.985Z to 2026-12-22T23:14:31.310Z, HTTP 200, SHA-256 8fba6b89091819634f78b078139f7280580ef48938bc8d6888c95e6827d3f816
+Private snapshot SHA-256 (uncompressed): 75f9717b3fc60b64df2344908fca23a4db3fa586e8a2cbb6fb5f4c0e7d394286
