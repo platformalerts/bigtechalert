@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 103124388_FOLLOW_ylecun_babgi_028a6adf77c4.txt
+Original SHA-256: 1874e61c73524a7d2bd81db450b1e9800e0a6c9815d78dc8aa457341876eb3fa
+Change: FOLLOW @ylecun (ID 48008938) -> @babgi (ID 6887882)
+Original observation (UTC): 2026-12-22T10:31:24.388Z
+Verified at (UTC): 2026-12-22T11:01:25.220Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T10:31:35.308Z
+Profile response SHA-256: 32ea9313726f82af238e42abf2df415e38b65fa3b31e1c44e4e5c4a5ca6c38f5
+Latest visible post (UTC): 2026-12-22T10:07:26Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 814
+GET https://api.twitter.com/2/users/48008938/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T11:01:24.854Z to 2026-12-22T11:01:25.220Z, HTTP 200, SHA-256 1b747a09f9be11dc6bc40f4cdfc8dba345db77be9fe3bcac3e7e0f7df002160b
+Private snapshot SHA-256 (uncompressed): 9297507b870513a8f744594b8927e5643697224b28cd6810659b80e3af7e0a01
