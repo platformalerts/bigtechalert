@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 220025603_FOLLOW_alexolegimas_harris_p10_1fe6672a7feb.txt
+Original SHA-256: db11dca8f4d016102df33c2ad067a87aaf25c7dca405caaa2009cb8273ff749a
+Change: FOLLOW @alexolegimas (ID 1761533439566639105) -> @harris_p10 (ID 551703357)
+Original observation (UTC): 2026-12-22T22:00:25.603Z
+Verified at (UTC): 2026-12-22T22:30:35.525Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T22:00:36.106Z
+Profile response SHA-256: caeaf42df8c88099726664efe3bed604b3e2ad15b0d4fb63ea5775fcf27cd395
+Latest visible post (UTC): 2026-12-22T21:26:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2188
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T22:30:34.384Z to 2026-12-22T22:30:34.741Z, HTTP 200, SHA-256 e5ec0cb46d8b2cd46d5557ccf7da3a4d56344da9bba5f718ca856378d6bf60b6
+Page 2: 2026-12-22T22:30:34.744Z to 2026-12-22T22:30:35.101Z, HTTP 200, SHA-256 52dadb1dadfbcc82ed5ee8f31e28da9ea8bd66be679c877c4a9324130703e846
+Page 3: 2026-12-22T22:30:35.109Z to 2026-12-22T22:30:35.525Z, HTTP 200, SHA-256 66f67e31318dde5430fae171c1cf7f6bd7872209f818e18882702882fd6e9ac0
+Private snapshot SHA-256 (uncompressed): 78ba1acef87c324fd084999dd28da262dae66965e4d2a51fa470aea08283fa8b
