@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 043605957_FOLLOW_jgebbia_johnarnold_458ed4981f9f.txt
+Original SHA-256: e50c488f84e86a1acf159a75ab28fb91dbaaa922a1496d02e1f0e176046da6c8
+Change: FOLLOW @jgebbia (ID 11417802) -> @johnarnold (ID 1967275506)
+Original observation (UTC): 2026-12-22T04:36:05.957Z
+Verified at (UTC): 2026-12-22T05:06:11.539Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T04:36:16.252Z
+Profile response SHA-256: 8cbd61950c96bfaf751287f155345843fae1aed6fa7d98957a3ab89c526976d9
+Latest visible post (UTC): 2026-12-21T23:47:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1501
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T05:06:10.864Z to 2026-12-22T05:06:11.230Z, HTTP 200, SHA-256 e104c5806324760588e1a5f9ead55e8241e0bc0b06e8aefacd89316e384fe8e3
+Page 2: 2026-12-22T05:06:11.233Z to 2026-12-22T05:06:11.539Z, HTTP 200, SHA-256 5974a35e422e918b0f826a0e330ba92c56591000f35497d8abd2bd7cac1410bf
+Private snapshot SHA-256 (uncompressed): 1260b201bb310dc1ef9eb48dc45c26bd0d8223978e345a097d38523884cea826
