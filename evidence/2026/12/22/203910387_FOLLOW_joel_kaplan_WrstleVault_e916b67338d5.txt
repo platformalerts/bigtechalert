@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 203910387_FOLLOW_joel_kaplan_WrstleVault_e916b67338d5
+Change: FOLLOW (inferred from account IDs)
+Source: @joel_kaplan (ID 341468490) https://x.com/joel_kaplan
+Target: @WrstleVault (ID 1932557128830455808) https://x.com/WrstleVault
+X account fields (JSON extract): {"id":"1932557128830455808","name":"VAULT☘️","username":"WrstleVault"}
+Observed at (UTC): 2026-12-22T20:39:10.387Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 151
+GET https://api.twitter.com/2/users/341468490/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T12:55:27.797Z to 2026-12-22T12:55:28.067Z, HTTP 200, SHA-256 efb7729b26c26eef9e32e5e4ced18564798c37d992ad0d0d992c6dded0b69400
+Private snapshot SHA-256 (uncompressed): f624f21837e4c71143674ffd44244972dd8b7e55eab51b5b274c65632a1aa761
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 152
+GET https://api.twitter.com/2/users/341468490/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T20:39:10.121Z to 2026-12-22T20:39:10.387Z, HTTP 200, SHA-256 68152e3f497d7a89f16b333086044e57de877910ccdf1a263cb3dae4671aebbd
+Private snapshot SHA-256 (uncompressed): 94163c47b8ccde97c1e8ba9fedf72ee65f753cd0981e867929bc854366b95a15
