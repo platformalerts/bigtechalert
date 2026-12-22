@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 202911409_FOLLOW_karpathy_Sam_McCandlish_6ce3d22661e7
+Change: FOLLOW (inferred from account IDs)
+Source: @karpathy (ID 33836629) https://x.com/karpathy
+Target: @Sam_McCandlish (ID 2118413905093607424) https://x.com/Sam_McCandlish
+X account fields (JSON extract): {"id":"2118413905093607424","name":"Sam McCandlish","username":"Sam_McCandlish"}
+Observed at (UTC): 2026-12-22T20:29:11.409Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1154
+GET https://api.twitter.com/2/users/33836629/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T19:41:14.297Z to 2026-12-22T19:41:14.790Z, HTTP 200, SHA-256 72d1d0535391aceb52be6074a1de50f775c7167d586f6383b694741d8ba9aa5c
+Page 2: 2026-12-22T19:41:14.794Z to 2026-12-22T19:41:15.046Z, HTTP 200, SHA-256 c806300780e3547e2b934ef0f2e814fc073fdd4d4abe237cae092cbcbd9e17a0
+Private snapshot SHA-256 (uncompressed): 51fd46fbbd6367937883fa0b4fe833175d8bfa81ab83fab1f88d2316a36daa27
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1155
+GET https://api.twitter.com/2/users/33836629/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T20:29:10.754Z to 2026-12-22T20:29:11.137Z, HTTP 200, SHA-256 0fdce25c71dc3daa7e5da3c96970f3a5419640651f6f3663c562fa139bee36e5
+Page 2: 2026-12-22T20:29:11.140Z to 2026-12-22T20:29:11.409Z, HTTP 200, SHA-256 21b3ddc8c83c8264470a6e96cec904ce991bf9bda1e7e10de607718116e62268
+Private snapshot SHA-256 (uncompressed): a3325eb9ac866d9830c730f41ff0c1265927ba5b0145e004d6f1a42dd3d5e23e
