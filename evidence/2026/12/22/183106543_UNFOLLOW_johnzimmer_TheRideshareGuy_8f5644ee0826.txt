@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 183106543_UNFOLLOW_johnzimmer_TheRideshareGuy_8f5644ee0826
+Change: UNFOLLOW (inferred from account IDs)
+Source: @johnzimmer (ID 17930811) https://x.com/johnzimmer
+Target: @TheRideshareGuy (ID 2488639729) https://x.com/TheRideshareGuy
+X account fields (JSON extract): {"id":"2488639729","name":"Harry Campbell 🇺🇸","username":"TheRideshareGuy"}
+Observed at (UTC): 2026-12-22T18:31:06.543Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 391
+GET https://api.twitter.com/2/users/17930811/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T14:52:07.757Z to 2026-12-22T14:52:08.115Z, HTTP 200, SHA-256 6133ee31f2a8e5a2bb98de0813ffd8db54b8065f70ed2b3d201665180f7197ee
+Private snapshot SHA-256 (uncompressed): e019164f3516cb4c0786d9289be34f6d214efd4293b92b1d2a79e3b52625a17b
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 386
+GET https://api.twitter.com/2/users/17930811/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T18:31:06.218Z to 2026-12-22T18:31:06.543Z, HTTP 200, SHA-256 de24589ebbf0c4681e9cc1abb3ac2396cc449162566d96fe878e023e8f0b6197
+Private snapshot SHA-256 (uncompressed): 621e8575638cb31bdd087dbe7f819016be6304c4e0d6c1c0c2f697ca2f3b41c2
