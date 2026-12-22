@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 194624267_FOLLOW_sparker_framesbysalman_a7a938878a59.txt
+Original SHA-256: b19500af8d26c2cad1f5266d3d6a2ded227e1ce5d007bb62e417f593dde749f9
+Change: FOLLOW @sparker (ID 378223565) -> @framesbysalman (ID 2041220097096785920)
+Original observation (UTC): 2026-12-22T19:46:24.267Z
+Verified at (UTC): 2026-12-22T20:16:31.790Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T19:46:33.064Z
+Profile response SHA-256: cd9285e6b9773255cd78834433fe9657c0a6e57b210ae68fb5612ab11ae71b22
+Latest visible post (UTC): 2026-12-22T08:46:28Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 663
+GET https://api.twitter.com/2/users/378223565/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T20:16:31.490Z to 2026-12-22T20:16:31.790Z, HTTP 200, SHA-256 6cba5b7e01889624c04495dda93a369659172fc3d8f48f3fbc583c2a0b1903e1
+Private snapshot SHA-256 (uncompressed): 2742a3d65e548e3e1a70684fcf4b6bcaa4fb8fc7d6c5093a1e405385a4b21c81
