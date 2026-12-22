@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 005212552_FOLLOW_chrispark_gakonst_9bd62fa77563.txt
+Original SHA-256: 3339f8f887a82d0c40c3a49590d13348a08965dbe60fa0f606127dfab45790ef
+Change: FOLLOW @chrispark (ID 2533341854) -> @gakonst (ID 804029200315334656)
+Original observation (UTC): 2026-12-22T00:52:12.552Z
+Verified at (UTC): 2026-12-22T01:22:17.830Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T00:52:18.165Z
+Profile response SHA-256: 778e21b3b72d8fe73bcca455bd2615de1da7e451ddb9f6f1889c47793229718f
+Latest visible post (UTC): 2026-12-21T17:29:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1997
+GET https://api.twitter.com/2/users/2533341854/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T01:22:16.880Z to 2026-12-22T01:22:17.433Z, HTTP 200, SHA-256 384dafcca8d084c835c81306167345c21a560c3b2e3baac96f20bbb06120ae2b
+Page 2: 2026-12-22T01:22:17.437Z to 2026-12-22T01:22:17.830Z, HTTP 200, SHA-256 8ddfb9804be3cae9c985277b9db0b380f72e9c08944abd33a14d2669973e9b8d
+Private snapshot SHA-256 (uncompressed): f27bb5d561befa2c3aa12d61abc30688ccd4b52af3d4fa843bc601bc64643e5f
