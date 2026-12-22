@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 165007157_FOLLOW_jimkxa_ninaroyal77_ff8877ef70ea
+Change: FOLLOW (inferred from account IDs)
+Source: @jimkxa (ID 2596655520) https://x.com/jimkxa
+Target: @ninaroyal77 (ID 1652250191720841217) https://x.com/ninaroyal77
+X account fields (JSON extract): {"id":"1652250191720841217","name":"Nina Royal 🇯🇵\/🇺🇸","username":"ninaroyal77"}
+Observed at (UTC): 2026-12-22T16:50:07.157Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 174
+GET https://api.twitter.com/2/users/2596655520/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T12:13:13.196Z to 2026-12-21T12:13:13.450Z, HTTP 200, SHA-256 ae6c0b748a6f3cd9324cd05ba2042894da65f5ee1cd55e26cc76c9286c173f2c
+Private snapshot SHA-256 (uncompressed): f8344c8420979e4c26906e34459bc92026432bdd3aa1cd82dca7a73f42389858
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 175
+GET https://api.twitter.com/2/users/2596655520/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T16:50:06.878Z to 2026-12-22T16:50:07.157Z, HTTP 200, SHA-256 a9f596497a5737926729db28ceff7a982702693c39358b83a99292e7f536726e
+Private snapshot SHA-256 (uncompressed): 289a22dfb93c7c91ace9bce3d29c26a74719dc7d1df3dfb888728f404c4126fc
