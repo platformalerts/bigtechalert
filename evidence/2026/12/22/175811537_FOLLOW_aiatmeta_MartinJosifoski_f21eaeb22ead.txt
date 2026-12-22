@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 175811537_FOLLOW_aiatmeta_MartinJosifoski_f21eaeb22ead
+Change: FOLLOW (inferred from account IDs)
+Source: @aiatmeta (ID 1034844617261248512) https://x.com/aiatmeta
+Target: @MartinJosifoski (ID 1116066136766996482) https://x.com/MartinJosifoski
+X account fields (JSON extract): {"id":"1116066136766996482","name":"Martin Josifoski","username":"MartinJosifoski"}
+Observed at (UTC): 2026-12-22T17:58:11.537Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 375
+GET https://api.twitter.com/2/users/1034844617261248512/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T23:07:19.819Z to 2026-12-21T23:07:20.156Z, HTTP 200, SHA-256 1c47da11a0b1515892880fe5b0447956d9dae8d9f6352db44edb32d1f42ce492
+Private snapshot SHA-256 (uncompressed): c20ccc02abbf3b8dc2883527588071092af2dde78f4b18ae761f18b9632370ce
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 376
+GET https://api.twitter.com/2/users/1034844617261248512/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T17:58:11.264Z to 2026-12-22T17:58:11.537Z, HTTP 200, SHA-256 802a8f059730f800f1d484e0970f990e7d038e0f0b5ef5ffdc274ba07ab7732b
+Private snapshot SHA-256 (uncompressed): 3c27c65b12dc9cf321bc8f86c84faea73af142b09a8ec8a3cc7b2c2dab219102
