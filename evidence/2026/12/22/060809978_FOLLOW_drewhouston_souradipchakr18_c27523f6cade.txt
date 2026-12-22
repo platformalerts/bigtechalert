@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 060809978_FOLLOW_drewhouston_souradipchakr18_c27523f6cade
+Change: FOLLOW (inferred from account IDs)
+Source: @drewhouston (ID 14225267) https://x.com/drewhouston
+Target: @souradipchakr18 (ID 1135038999297314817) https://x.com/souradipchakr18
+X account fields (JSON extract): {"id":"1135038999297314817","name":"Souradip Chakraborty","username":"souradipchakr18"}
+Observed at (UTC): 2026-12-22T06:08:09.978Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1484
+GET https://api.twitter.com/2/users/14225267/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T22:21:09.321Z to 2026-12-21T22:21:09.680Z, HTTP 200, SHA-256 6162d64b07ecfa729620e353575f8e1b2d675741b34c905df422b3bcdcc3d017
+Page 2: 2026-12-21T22:21:09.683Z to 2026-12-21T22:21:09.994Z, HTTP 200, SHA-256 a72ac67c742f9bcf41e4126c8a2b4966e0ad792a8e073ef1e18028894580324c
+Private snapshot SHA-256 (uncompressed): a985a5c1c43e5b7ada9cdeeeff997af3ec44fb09cdf6092de1dc05a97e57ab2a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1485
+GET https://api.twitter.com/2/users/14225267/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T06:08:09.248Z to 2026-12-22T06:08:09.637Z, HTTP 200, SHA-256 64bac5d0c493058b0288fc028450980352c947c53542eac4a4224f25187d665b
+Page 2: 2026-12-22T06:08:09.642Z to 2026-12-22T06:08:09.978Z, HTTP 200, SHA-256 4c767cb72f8fd87bc2ee9dc52cf81454981aa7eccfed5186ce01db114d45e20d
+Private snapshot SHA-256 (uncompressed): 246ac327391ed1e875effa5b85db0431f3a0771ea8415c7126d149583be33273
