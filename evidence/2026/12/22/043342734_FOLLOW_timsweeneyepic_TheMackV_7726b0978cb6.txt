@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 043342734_FOLLOW_timsweeneyepic_TheMackV_7726b0978cb6
+Change: FOLLOW (inferred from account IDs)
+Source: @timsweeneyepic (ID 1686323288) https://x.com/timsweeneyepic
+Target: @TheMackV (ID 1485857287247904774) https://x.com/TheMackV
+X account fields (JSON extract): {"id":"1485857287247904774","name":"Mack V. 실험ᵥᵢᵢᵢ 🟡⚙️ VTuber","username":"TheMackV"}
+Observed at (UTC): 2026-12-22T04:33:42.734Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1276
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T18:18:04.554Z to 2026-12-21T18:18:04.934Z, HTTP 200, SHA-256 89e935f0a3629c126e517f360dec58f3db9e02f45034317d80233724a98aa8de
+Page 2: 2026-12-21T18:18:04.939Z to 2026-12-21T18:18:05.294Z, HTTP 200, SHA-256 dbfddabbbd05151a5ce73b7143192658f13b898fed9b0f0c7473e425f4978131
+Private snapshot SHA-256 (uncompressed): 8766f574bdff544741626fc462e7836a11e9a4dd8da82311d92c06b4bb3bbe4b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1277
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T04:33:42.094Z to 2026-12-22T04:33:42.480Z, HTTP 200, SHA-256 9f1e62a05bd54636cd9d6ce85e6462b3dfa8217d38f32e6a32e2d5137e249d93
+Page 2: 2026-12-22T04:33:42.485Z to 2026-12-22T04:33:42.734Z, HTTP 200, SHA-256 02bd86fdd7b21445068a21deb64a54b1f9f6201398f1c65c6ff29ba3cafb13f6
+Private snapshot SHA-256 (uncompressed): a0110f2467406eef66964b3b5272c4f7de65076eae4e17746b27fabf9b4a0073
