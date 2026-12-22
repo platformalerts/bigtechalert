@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 020556674_UNFOLLOW_justinsuntron_Benioff_dc59d4f3f1c6.txt
+Original SHA-256: f54bf389011e5b7ccc37abd5f2675881256cfa3ed6285100dae997629097b46f
+Change: UNFOLLOW @justinsuntron (ID 902839045356744704) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-22T02:05:56.674Z
+Verified at (UTC): 2026-12-22T02:36:05.506Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T02:06:02.334Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3995
+GET https://api.twitter.com/2/users/902839045356744704/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T02:36:03.840Z to 2026-12-22T02:36:04.279Z, HTTP 200, SHA-256 6b2a51cf4bf71e1aafdc337c0b0045699ca078b453ae9fc8173bb7e7548908b4
+Page 2: 2026-12-22T02:36:04.282Z to 2026-12-22T02:36:04.685Z, HTTP 200, SHA-256 aef16736626f1feb1aeabad114641683b46954414779592c3d9bf4c2506c400c
+Page 3: 2026-12-22T02:36:04.698Z to 2026-12-22T02:36:05.092Z, HTTP 200, SHA-256 c04f666fbb65da302fef86aa7e3a7692b694230be97bc3c82f4d2461813d7370
+Page 4: 2026-12-22T02:36:05.100Z to 2026-12-22T02:36:05.506Z, HTTP 200, SHA-256 c116f9847edb94a360c92c8546e7ac141d18bfae224cb2ec702e8dae878f2890
+Private snapshot SHA-256 (uncompressed): 4907ce8241c76fe6d0bf4c115e873706c00a65693297308af702ca15f1fd4d00
