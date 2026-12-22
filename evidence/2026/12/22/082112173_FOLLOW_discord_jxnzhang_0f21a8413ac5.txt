@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 082112173_FOLLOW_discord_jxnzhang_0f21a8413ac5
+Change: FOLLOW (inferred from account IDs)
+Source: @discord (ID 3065618342) https://x.com/discord
+Target: @jxnzhang (ID 2068122971575906304) https://x.com/jxnzhang
+X account fields (JSON extract): {"id":"2068122971575906304","name":"Jingxuan Zhang","username":"jxnzhang"}
+Observed at (UTC): 2026-12-22T08:21:12.173Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 999
+GET https://api.twitter.com/2/users/3065618342/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T19:06:21.526Z to 2026-12-21T19:06:21.932Z, HTTP 200, SHA-256 36b62c8d016bd26ce807cd45b199bc231183adf7d2f5da325c48d151abe87c53
+Private snapshot SHA-256 (uncompressed): 641dc2512f77f713bff15025ef7458f0572f6af3b47fb632fca6a455f76906da
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 999
+GET https://api.twitter.com/2/users/3065618342/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T08:21:11.754Z to 2026-12-22T08:21:12.173Z, HTTP 200, SHA-256 da2c98c6a7c15bf962c6f7df623ebe9299a1091269d7954a0ece20fc408d0960
+Private snapshot SHA-256 (uncompressed): 53a3fb833b542bbd46be705bfc3f69905dbfdf7a429a7c7aa010e6e11ad1ddc6
