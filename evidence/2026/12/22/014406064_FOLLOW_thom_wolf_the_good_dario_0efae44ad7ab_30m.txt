@@ -1,0 +1,32 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 014406064_FOLLOW_thom_wolf_the_good_dario_0efae44ad7ab.txt
+Original SHA-256: 0e71e88af7db25c5558a262f9c216dedb1dc763c55ce01db6e363d17507e7414
+Change: FOLLOW @thom_wolf (ID 246939962) -> @the_good_dario (ID 1947419936)
+Original observation (UTC): 2026-12-22T01:44:06.064Z
+Verified at (UTC): 2026-12-22T02:14:14.582Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T01:44:13.304Z
+Profile response SHA-256: b6547dec81b98a41aed8b4cf39e495f340e71a43e1c7104e42b5b029175f2764
+Latest visible post (UTC): 2026-12-21T19:02:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 8319
+GET https://api.twitter.com/2/users/246939962/following?max_results=1000
+Pages: 9 (no further token)
+Page 1: 2026-12-22T02:14:10.848Z to 2026-12-22T02:14:11.342Z, HTTP 200, SHA-256 821cf95b8c7244c7d63a8c188835fb334a534d0c4f0be56d26adf9675c2b2db8
+Page 2: 2026-12-22T02:14:11.345Z to 2026-12-22T02:14:11.733Z, HTTP 200, SHA-256 924b1c81b509f88ca98fa23a50233fdf10fb11831386a71ff2272a9581750054
+Page 3: 2026-12-22T02:14:11.743Z to 2026-12-22T02:14:12.145Z, HTTP 200, SHA-256 5342d34a9aaa7c956f9fec4fbd4fd6d5aca0a6f52092b68c545a00e7f96b558e
+Page 4: 2026-12-22T02:14:12.150Z to 2026-12-22T02:14:12.533Z, HTTP 200, SHA-256 e8ad7ff0087b545f822de11c972b40bf8477b9ee15f4890cf72d7ad2322cb4a1
+Page 5: 2026-12-22T02:14:12.551Z to 2026-12-22T02:14:12.966Z, HTTP 200, SHA-256 3b5e69dc5e66119061c5e2e57a115ce80cac62e155c7ae72182309c2257eaefe
+Page 6: 2026-12-22T02:14:12.971Z to 2026-12-22T02:14:13.438Z, HTTP 200, SHA-256 d225a746c1d0b0c3e21c3208a5f93d247ed811e75b068a6f16272a00f9aa3a9a
+Page 7: 2026-12-22T02:14:13.443Z to 2026-12-22T02:14:13.882Z, HTTP 200, SHA-256 4a8d6ece53978719b3e9164a26d6ac14566d2e193ce1125ca85b7dab78e2b874
+Page 8: 2026-12-22T02:14:13.893Z to 2026-12-22T02:14:14.292Z, HTTP 200, SHA-256 f81f0fdbc20744a756efc111fd37863b706332da9f78bd709e9db9c13f2d46a0
+Page 9: 2026-12-22T02:14:14.307Z to 2026-12-22T02:14:14.582Z, HTTP 200, SHA-256 6cd570c11b8603bfa9dcab13b140008183e9f7f8c7e424656b19a57ad6dfeaee
+Private snapshot SHA-256 (uncompressed): 0b10dcd04b1c7e86cbc0bb79e5daff9a24173691b1caa1270d9ba75f2dce864e
