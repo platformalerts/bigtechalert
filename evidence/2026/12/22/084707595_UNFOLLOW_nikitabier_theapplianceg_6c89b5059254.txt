@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 084707595_UNFOLLOW_nikitabier_theapplianceg_6c89b5059254
+Change: UNFOLLOW (inferred from account IDs)
+Source: @nikitabier (ID 636513296) https://x.com/nikitabier
+Target: @theapplianceg (ID 2125942246205804544) https://x.com/theapplianceg
+X account fields (JSON extract): {"id":"2125942246205804544","name":"The Appliance Guy","username":"theapplianceg"}
+Observed at (UTC): 2026-12-22T08:47:07.595Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2069
+GET https://api.twitter.com/2/users/636513296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T03:59:04.556Z to 2026-12-22T03:59:04.923Z, HTTP 200, SHA-256 51141c25307481478afdb83170f3260bda389fee24e4c14476763b6e4a591092
+Page 2: 2026-12-22T03:59:04.925Z to 2026-12-22T03:59:05.377Z, HTTP 200, SHA-256 f43012b5630b6c29f2b015ada32ab0260e7894d48a0a3142323b393a9eb89c95
+Page 3: 2026-12-22T03:59:05.380Z to 2026-12-22T03:59:05.626Z, HTTP 200, SHA-256 455792a04b16594949598027c138ed2f247bda27c65f49b23c7cc09f8d7fb3df
+Private snapshot SHA-256 (uncompressed): acb9c7c7fd240da12cad66365af08d62e38cbb7609c3147b27e139c310ba9d83
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2068
+GET https://api.twitter.com/2/users/636513296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T08:47:06.608Z to 2026-12-22T08:47:06.971Z, HTTP 200, SHA-256 475bf7d7fc934d07ae15f3c7077a3543abfb85b89f9d4c556a5fbec6c49fdf64
+Page 2: 2026-12-22T08:47:06.976Z to 2026-12-22T08:47:07.373Z, HTTP 200, SHA-256 11c69758a84761fcd865d15508aea11aea0428865a2d47ec2fe791aeb5775946
+Page 3: 2026-12-22T08:47:07.378Z to 2026-12-22T08:47:07.595Z, HTTP 200, SHA-256 2ca2e242cee278c5a0a625bb993dfb4e05339652d5093898d8028a4cb7888012
+Private snapshot SHA-256 (uncompressed): 3c507dbb34c4bddbe0a2a019b00b1a4ef9b36e158d0ae5a818b337424c5f38e2
