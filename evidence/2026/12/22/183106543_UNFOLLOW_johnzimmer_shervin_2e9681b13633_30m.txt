@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 183106543_UNFOLLOW_johnzimmer_shervin_2e9681b13633.txt
+Original SHA-256: a5e2511e57fa1c67d10ad6d220e3d74d4027e37ac13cdb5165163528bfc4fffa
+Change: UNFOLLOW @johnzimmer (ID 17930811) -> @shervin (ID 1159251)
+Original observation (UTC): 2026-12-22T18:31:06.543Z
+Verified at (UTC): 2026-12-22T19:01:16.931Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T18:31:08.894Z
+Profile response SHA-256: b46c4010ab9f2a21d4442c514aaf5014cdfcc616aa269ce96fb6de4480aa8e52
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 386
+GET https://api.twitter.com/2/users/17930811/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T19:01:16.661Z to 2026-12-22T19:01:16.931Z, HTTP 200, SHA-256 de24589ebbf0c4681e9cc1abb3ac2396cc449162566d96fe878e023e8f0b6197
+Private snapshot SHA-256 (uncompressed): 3cff982326e69b74e68aece773a89f840f7f2e1d2c2a8696c2cd5a1b00b51594
