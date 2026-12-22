@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 221511429_UNFOLLOW_planet_yarrumk_7148e09e063c
+Change: UNFOLLOW (inferred from account IDs)
+Source: @planet (ID 17663776) https://x.com/planet
+Target: @yarrumk (ID 21433036) https://x.com/yarrumk
+X account fields (JSON extract): {"id":"21433036","name":"Keith ÓMuirí","username":"yarrumk"}
+Observed at (UTC): 2026-12-22T22:15:11.429Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4025
+GET https://api.twitter.com/2/users/17663776/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T05:12:10.009Z to 2026-12-22T05:12:10.378Z, HTTP 200, SHA-256 06f5496b11d164abb6f51a06ca737f513ce2cafca21d5d5a1b109b7bc48eaab2
+Page 2: 2026-12-22T05:12:10.380Z to 2026-12-22T05:12:10.739Z, HTTP 200, SHA-256 cbc85c5b4c16790be497dd49444a0a4c9d9e46d36166791ad5006b98811f55c4
+Page 3: 2026-12-22T05:12:10.748Z to 2026-12-22T05:12:11.159Z, HTTP 200, SHA-256 fb3b72acccca7b1e171e080ea597ec7dd5dcf5acc35e5e7e8b47c37b94bbf3fc
+Page 4: 2026-12-22T05:12:11.161Z to 2026-12-22T05:12:11.627Z, HTTP 200, SHA-256 198dd92cbcd19672532a74fffa7828c4e22ad5586d5f69a7847ff97f7d7ef2d9
+Page 5: 2026-12-22T05:12:11.630Z to 2026-12-22T05:12:11.997Z, HTTP 200, SHA-256 022145d6caabdd73f505fa751aef09a8f8b0a8e9dc32075c66f4e5dcd49e532c
+Private snapshot SHA-256 (uncompressed): 209a01707b9ae722d00e2ef801a6e6d8667794237588711e2b23b43cc51bd48e
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4024
+GET https://api.twitter.com/2/users/17663776/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T22:15:09.514Z to 2026-12-22T22:15:09.841Z, HTTP 200, SHA-256 06f5496b11d164abb6f51a06ca737f513ce2cafca21d5d5a1b109b7bc48eaab2
+Page 2: 2026-12-22T22:15:09.843Z to 2026-12-22T22:15:10.279Z, HTTP 200, SHA-256 cbc85c5b4c16790be497dd49444a0a4c9d9e46d36166791ad5006b98811f55c4
+Page 3: 2026-12-22T22:15:10.281Z to 2026-12-22T22:15:10.813Z, HTTP 200, SHA-256 7b5aa286fe4fe3e428331e22b637d5db4ae4cbbdc57ce05333bf79f485ef75a9
+Page 4: 2026-12-22T22:15:10.819Z to 2026-12-22T22:15:11.188Z, HTTP 200, SHA-256 528d5ad3a82e5322c9e441b8dbabe9be13964c9b09f06a63976c7351c423f3f0
+Page 5: 2026-12-22T22:15:11.191Z to 2026-12-22T22:15:11.429Z, HTTP 200, SHA-256 29a8cec9aef1bf7445e85c568adc109db7d81c0216cbb72fb036a9268a3752f8
+Private snapshot SHA-256 (uncompressed): bcf4aee4f7724c143dc60d235f384072d1ab71c4fc9d855eee2d28e4f065df51
