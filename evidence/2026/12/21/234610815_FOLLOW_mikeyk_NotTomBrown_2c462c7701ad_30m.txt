@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234610815_FOLLOW_mikeyk_NotTomBrown_2c462c7701ad.txt
+Original SHA-256: eeba5e08232706c85b53ed731e0fac5ea6804e72e479e8fd1e21f67b334c81e6
+Change: FOLLOW @mikeyk (ID 12831) -> @NotTomBrown (ID 51590414)
+Original observation (UTC): 2026-12-21T23:46:10.815Z
+Verified at (UTC): 2026-12-22T00:16:18.952Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T23:46:21.721Z
+Profile response SHA-256: faf072e01270a675ccea8563823abe56cb10ddc80adfb99602c77121efcb71f4
+Latest visible post (UTC): 2026-12-21T23:23:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 274
+GET https://api.twitter.com/2/users/12831/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T00:16:18.698Z to 2026-12-22T00:16:18.952Z, HTTP 200, SHA-256 95c0a636d287d2226f2b07de9836dd02c5b2db9f722d1b92d7471e7445ee761d
+Private snapshot SHA-256 (uncompressed): 26499739e2f43099656bdee6eb6fbcf7667a35472e763dc2428b821c9b32e388
