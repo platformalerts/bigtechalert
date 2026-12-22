@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 074010047_FOLLOW_kate_rouch_kloss_xyz_25bc4dd5e06c
+Change: FOLLOW (inferred from account IDs)
+Source: @kate_rouch (ID 2462442644) https://x.com/kate_rouch
+Target: @kloss_xyz (ID 1470503969789251589) https://x.com/kloss_xyz
+X account fields (JSON extract): {"id":"1470503969789251589","name":"klöss","username":"kloss_xyz"}
+Observed at (UTC): 2026-12-22T07:40:10.047Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2947
+GET https://api.twitter.com/2/users/2462442644/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T19:44:20.243Z to 2026-12-21T19:44:20.765Z, HTTP 200, SHA-256 9d12d7b5a94c9d06a420a6009ed18f5673681f3e86cf1c0a141fdf6790b57a5c
+Page 2: 2026-12-21T19:44:20.769Z to 2026-12-21T19:44:21.298Z, HTTP 200, SHA-256 cd9dac2234d3b530e927373a2f5f4d3f808cf68e495d2cbcdacc1088cf6abbb3
+Page 3: 2026-12-21T19:44:21.305Z to 2026-12-21T19:44:21.796Z, HTTP 200, SHA-256 7ff64d39e887d2f8c094abe8995700512156a7fdf42b00eee507664a4fed4ec2
+Private snapshot SHA-256 (uncompressed): 73e4f05ce108fd32274397c1cfea256509769de2e686386cadfda01a9e11f30a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2948
+GET https://api.twitter.com/2/users/2462442644/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T07:40:08.776Z to 2026-12-22T07:40:09.126Z, HTTP 200, SHA-256 4044ec47d7f296acdc06b839e55e12120ed18a03d69c10fa42b203e3db6590b0
+Page 2: 2026-12-22T07:40:09.132Z to 2026-12-22T07:40:09.510Z, HTTP 200, SHA-256 2846199ed2c7e1ad315c0b4875fb0d8d21ea6e32f2d262f0ec3704a9d0ccd0d6
+Page 3: 2026-12-22T07:40:09.517Z to 2026-12-22T07:40:10.047Z, HTTP 200, SHA-256 b83df15c999ec43e6facab2ab322decb561748f9844bffb8edf884c7c222a869
+Private snapshot SHA-256 (uncompressed): 73ac46b8d467dbdf5188b0d91e9c9eb798dd90b9b542c2c74f552ca5f491b676
