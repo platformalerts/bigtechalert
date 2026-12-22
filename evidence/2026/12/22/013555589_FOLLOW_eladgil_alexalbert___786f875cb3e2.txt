@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 013555589_FOLLOW_eladgil_alexalbert___786f875cb3e2
+Change: FOLLOW (inferred from account IDs)
+Source: @eladgil (ID 6535212) https://x.com/eladgil
+Target: @alexalbert__ (ID 1380719534970040322) https://x.com/alexalbert__
+X account fields (JSON extract): {"id":"1380719534970040322","name":"Alex Albert","username":"alexalbert__"}
+Observed at (UTC): 2026-12-22T01:35:55.589Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1875
+GET https://api.twitter.com/2/users/6535212/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T22:09:24.343Z to 2026-12-21T22:09:24.685Z, HTTP 200, SHA-256 d4de9e6c33a2be13a08ca3fc8dde31dd239c6c993e27da02a6ff8bab2b8fed35
+Page 2: 2026-12-21T22:09:24.689Z to 2026-12-21T22:09:25.106Z, HTTP 200, SHA-256 db605dde435477d82bbe516aacd76b035cbfc2c7cd1e13e8a1854efb244e4251
+Private snapshot SHA-256 (uncompressed): 766939d537a80ee75c8c7592fc76bd1c6fe953de18d8b8510ce8a3d6382bf21a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1876
+GET https://api.twitter.com/2/users/6535212/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T01:35:54.715Z to 2026-12-22T01:35:55.086Z, HTTP 200, SHA-256 48a9fcf2c6dda0819d50fb1738cf18518c9577cd8f7fe0e1ed71a31c8d403ac4
+Page 2: 2026-12-22T01:35:55.090Z to 2026-12-22T01:35:55.589Z, HTTP 200, SHA-256 cd439418c60e5dc4c001d54c5d503e850aad92fbb253e5bbf9450e3d8615ea0f
+Private snapshot SHA-256 (uncompressed): fe362bb1216a501e860bd846cd2d383c2d8ca4c67db82d6a1a8d732aca6076d5
