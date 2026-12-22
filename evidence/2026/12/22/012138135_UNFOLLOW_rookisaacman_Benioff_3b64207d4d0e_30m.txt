@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 012138135_UNFOLLOW_rookisaacman_Benioff_3b64207d4d0e.txt
+Original SHA-256: 2ffee99e737466a5b4eb353fc37dd478e423fba9bfb053add935dc67e056e53f
+Change: UNFOLLOW @rookisaacman (ID 1279551125264445448) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-22T01:21:38.135Z
+Verified at (UTC): 2026-12-22T01:51:39.233Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T01:21:44.258Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 456
+GET https://api.twitter.com/2/users/1279551125264445448/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T01:51:38.934Z to 2026-12-22T01:51:39.233Z, HTTP 200, SHA-256 d2e04bdcf603d6489c6abe3e353d83a63b8f99e00c5cac3e94ffbac0af3edf6f
+Private snapshot SHA-256 (uncompressed): a8b67153c414d0c3a4c2473e2d7199e313e671334093075d2008370d1b74512e
