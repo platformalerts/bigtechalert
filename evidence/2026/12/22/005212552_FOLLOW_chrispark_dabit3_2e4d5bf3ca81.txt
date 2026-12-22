@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 005212552_FOLLOW_chrispark_dabit3_2e4d5bf3ca81
+Change: FOLLOW (inferred from account IDs)
+Source: @chrispark (ID 2533341854) https://x.com/chrispark
+Target: @dabit3 (ID 17189394) https://x.com/dabit3
+X account fields (JSON extract): {"id":"17189394","name":"nader dabit","username":"dabit3"}
+Observed at (UTC): 2026-12-22T00:52:12.552Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1994
+GET https://api.twitter.com/2/users/2533341854/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T00:27:18.848Z to 2026-12-21T00:27:19.253Z, HTTP 200, SHA-256 f4f19316513c3c36f35b423cf5fef4abd32f2cbc94d8c679441d4c3c43fe19bd
+Page 2: 2026-12-21T00:27:19.255Z to 2026-12-21T00:27:19.591Z, HTTP 200, SHA-256 4462f156bed29384e007eea36349d2b7c3374edb4e52009d57bdcd1c138f4427
+Private snapshot SHA-256 (uncompressed): c6a886abb40dd57a6e44af2177c5f7f1b40651f4cb0d2c7e0d2a601b1540bdef
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1997
+GET https://api.twitter.com/2/users/2533341854/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T00:52:11.578Z to 2026-12-22T00:52:12.107Z, HTTP 200, SHA-256 384dafcca8d084c835c81306167345c21a560c3b2e3baac96f20bbb06120ae2b
+Page 2: 2026-12-22T00:52:12.113Z to 2026-12-22T00:52:12.552Z, HTTP 200, SHA-256 8ddfb9804be3cae9c985277b9db0b380f72e9c08944abd33a14d2669973e9b8d
+Private snapshot SHA-256 (uncompressed): 1600e2d51d657801551ea8123f7593a0980719b7632fb4a26ad1d259f2479c0a
