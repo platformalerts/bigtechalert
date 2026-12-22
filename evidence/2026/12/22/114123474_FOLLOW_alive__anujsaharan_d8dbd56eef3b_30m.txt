@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 114123474_FOLLOW_alive__anujsaharan_d8dbd56eef3b.txt
+Original SHA-256: 5d674d7deec720031ce13a2a150404ebd6ff44b951bdd0f03d53ff472aa21b58
+Change: FOLLOW @alive_ (ID 14470738) -> @anujsaharan (ID 123181600)
+Original observation (UTC): 2026-12-22T11:41:23.474Z
+Verified at (UTC): 2026-12-22T12:11:26.985Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T11:41:31.549Z
+Profile response SHA-256: 32b44c33b0a0cebf2f24c654bc72c100b1db2c452f6cc178b6efb0bfff7ecdb9
+Latest visible post (UTC): 2026-12-21T19:41:49Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4542
+GET https://api.twitter.com/2/users/14470738/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T12:11:24.857Z to 2026-12-22T12:11:25.329Z, HTTP 200, SHA-256 a1201b8be06df832eb4b0475d7e0c295859cf2584b48d44f6a3a5aa636709bc8
+Page 2: 2026-12-22T12:11:25.332Z to 2026-12-22T12:11:25.780Z, HTTP 200, SHA-256 e085db75ff55af1a80da5a1e8cb21f2540b05fcf0acf386cce61400b0753bf39
+Page 3: 2026-12-22T12:11:25.788Z to 2026-12-22T12:11:26.175Z, HTTP 200, SHA-256 76b97743cffab45f06fc9de1e241d2f64977c25a472d51f28cc19af75db35cb5
+Page 4: 2026-12-22T12:11:26.180Z to 2026-12-22T12:11:26.680Z, HTTP 200, SHA-256 d4f61b90693182cada06cd81ab40818e8ae895309e439e311213fa9f0a59708d
+Page 5: 2026-12-22T12:11:26.688Z to 2026-12-22T12:11:26.985Z, HTTP 200, SHA-256 af60e4352b789325b831fa1b061924a52755e905a20db5ce4c1464052c303e9b
+Private snapshot SHA-256 (uncompressed): ecd99d5ed0840102f0fbec9a0a4d8ea36deb5afd0c3bd51fbc6e15066d37b616
