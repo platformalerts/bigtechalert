@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 114123474_FOLLOW_alive__MicahCarroll_f435770da932
+Change: FOLLOW (inferred from account IDs)
+Source: @alive_ (ID 14470738) https://x.com/alive_
+Target: @MicahCarroll (ID 356711942) https://x.com/MicahCarroll
+X account fields (JSON extract): {"id":"356711942","name":"Micah Carroll","username":"MicahCarroll"}
+Observed at (UTC): 2026-12-22T11:41:23.474Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4540
+GET https://api.twitter.com/2/users/14470738/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T13:54:06.957Z to 2026-12-21T13:54:07.351Z, HTTP 200, SHA-256 72c0ed5e8f17646a5dcfb4b6b8bcc6c99badaa54a1a4460991ea81cd25799283
+Page 2: 2026-12-21T13:54:07.355Z to 2026-12-21T13:54:07.708Z, HTTP 200, SHA-256 35fc65c72e0541facfe6fc9a0ef4a49c83651d82bc86a441d08318cfa47c99b4
+Page 3: 2026-12-21T13:54:07.717Z to 2026-12-21T13:54:08.117Z, HTTP 200, SHA-256 f426766c1aa61b13db0ed712e4328c0200352d944bf256466b1ede4f2840dd68
+Page 4: 2026-12-21T13:54:08.124Z to 2026-12-21T13:54:08.555Z, HTTP 200, SHA-256 da5c8e0b81b864857dce67b4308f82d580d8296270430d2f4cad70d2a0a96812
+Page 5: 2026-12-21T13:54:08.560Z to 2026-12-21T13:54:08.890Z, HTTP 200, SHA-256 68e18c0bc536de3f0c3e0165a26e34b5e2167265d261be21378f8fba5c7d0c68
+Private snapshot SHA-256 (uncompressed): 047db4efc2593274f4df220396cac849253b8c720602b48fe9a06e41cc4d05bd
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4542
+GET https://api.twitter.com/2/users/14470738/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T11:41:21.581Z to 2026-12-22T11:41:22.036Z, HTTP 200, SHA-256 a1201b8be06df832eb4b0475d7e0c295859cf2584b48d44f6a3a5aa636709bc8
+Page 2: 2026-12-22T11:41:22.042Z to 2026-12-22T11:41:22.414Z, HTTP 200, SHA-256 e085db75ff55af1a80da5a1e8cb21f2540b05fcf0acf386cce61400b0753bf39
+Page 3: 2026-12-22T11:41:22.423Z to 2026-12-22T11:41:22.793Z, HTTP 200, SHA-256 76b97743cffab45f06fc9de1e241d2f64977c25a472d51f28cc19af75db35cb5
+Page 4: 2026-12-22T11:41:22.797Z to 2026-12-22T11:41:23.153Z, HTTP 200, SHA-256 d4f61b90693182cada06cd81ab40818e8ae895309e439e311213fa9f0a59708d
+Page 5: 2026-12-22T11:41:23.156Z to 2026-12-22T11:41:23.474Z, HTTP 200, SHA-256 af60e4352b789325b831fa1b061924a52755e905a20db5ce4c1464052c303e9b
+Private snapshot SHA-256 (uncompressed): 916745aa71fa31d5792302cdc1b6dc3c6d703dbc69c3bb732c848c32eeaadc21
