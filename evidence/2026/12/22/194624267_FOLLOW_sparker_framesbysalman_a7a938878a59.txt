@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 194624267_FOLLOW_sparker_framesbysalman_a7a938878a59
+Change: FOLLOW (inferred from account IDs)
+Source: @sparker (ID 378223565) https://x.com/sparker
+Target: @framesbysalman (ID 2041220097096785920) https://x.com/framesbysalman
+X account fields (JSON extract): {"id":"2041220097096785920","name":"Salman Ansari","username":"framesbysalman"}
+Observed at (UTC): 2026-12-22T19:46:24.267Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 662
+GET https://api.twitter.com/2/users/378223565/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T16:58:21.541Z to 2026-12-20T16:58:21.859Z, HTTP 200, SHA-256 9aa210a2f9ff0731b4410d14f7d3d1af51a62f3b744a2d72a4ff6cd1e0ebcc4c
+Private snapshot SHA-256 (uncompressed): 2ecb69e7d7cdb1fcae518cc4c1283518a36b71d1df85d775b37f78c0b4823b22
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 663
+GET https://api.twitter.com/2/users/378223565/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T19:46:23.888Z to 2026-12-22T19:46:24.267Z, HTTP 200, SHA-256 6cba5b7e01889624c04495dda93a369659172fc3d8f48f3fbc583c2a0b1903e1
+Private snapshot SHA-256 (uncompressed): f5ab7c2860e458681e7de9c80a70c1bb3ae6405699fb21d050141c5f390d9a63
