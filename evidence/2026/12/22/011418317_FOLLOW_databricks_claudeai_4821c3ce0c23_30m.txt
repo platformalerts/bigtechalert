@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 011418317_FOLLOW_databricks_claudeai_4821c3ce0c23.txt
+Original SHA-256: b093649967df8afbeb00304b34c2b1d96a0b0560df17fdbf43614073b925b4f7
+Change: FOLLOW @databricks (ID 1562518867) -> @claudeai (ID 1943306828697550848)
+Original observation (UTC): 2026-12-22T01:14:18.317Z
+Verified at (UTC): 2026-12-22T01:44:24.188Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T01:14:24.068Z
+Profile response SHA-256: 84aec4823f267350b14a829f4ffa83d8d6e54b48376f1240154bab27d2bb01a6
+Latest visible post (UTC): 2026-12-21T22:47:42Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1122
+GET https://api.twitter.com/2/users/1562518867/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T01:44:23.586Z to 2026-12-22T01:44:23.954Z, HTTP 200, SHA-256 0e219dd951cfbade1f0be729a9beba5f35b5b5cdc9083b6190037224ce789e9f
+Page 2: 2026-12-22T01:44:23.957Z to 2026-12-22T01:44:24.188Z, HTTP 200, SHA-256 59434e737f09310a2e046b19f543a2becdfd306f3d46a4eb71305c188931185b
+Private snapshot SHA-256 (uncompressed): d3f443850c3a1f001fe1a9d47fca63a7ae0b0c6a6e0b692af9275ec9791c4318
