@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 005212552_FOLLOW_chrispark_brendan_j_ryan_230f0580e710.txt
+Original SHA-256: 15b4de106b6742fbe30664c7aedc6546cc58c35a54e1b35c054dc28b251eb1ce
+Change: FOLLOW @chrispark (ID 2533341854) -> @brendan_j_ryan (ID 779042629)
+Original observation (UTC): 2026-12-22T00:52:12.552Z
+Verified at (UTC): 2026-12-22T01:22:17.830Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T00:52:17.306Z
+Profile response SHA-256: 1f167a1bb93f31514d97dbd2ad319b240e63f8f9e8a1783a64d9566625518768
+Latest visible post (UTC): 2026-12-21T22:57:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1997
+GET https://api.twitter.com/2/users/2533341854/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T01:22:16.880Z to 2026-12-22T01:22:17.433Z, HTTP 200, SHA-256 384dafcca8d084c835c81306167345c21a560c3b2e3baac96f20bbb06120ae2b
+Page 2: 2026-12-22T01:22:17.437Z to 2026-12-22T01:22:17.830Z, HTTP 200, SHA-256 8ddfb9804be3cae9c985277b9db0b380f72e9c08944abd33a14d2669973e9b8d
+Private snapshot SHA-256 (uncompressed): f27bb5d561befa2c3aa12d61abc30688ccd4b52af3d4fa843bc601bc64643e5f
