@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 072118053_FOLLOW_mcuban_dpscanlon1968_00064e5f853f
+Change: FOLLOW (inferred from account IDs)
+Source: @mcuban (ID 16228398) https://x.com/mcuban
+Target: @dpscanlon1968 (ID 337507395) https://x.com/dpscanlon1968
+X account fields (JSON extract): {"id":"337507395","name":"Dennis P Scanlon","username":"dpscanlon1968"}
+Observed at (UTC): 2026-12-22T07:21:18.053Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1814
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T18:45:05.622Z to 2026-12-21T18:45:05.992Z, HTTP 200, SHA-256 c3ee87127fd8d6ff179c0193bd543693ff645180aecad57bc44af6994e66c1ca
+Page 2: 2026-12-21T18:45:05.996Z to 2026-12-21T18:45:06.338Z, HTTP 200, SHA-256 93f0b52b110cfd3b4d872b33e579d857e17b0aefc2d93a92b907a2aacf62776d
+Private snapshot SHA-256 (uncompressed): 98ee6bd6406bb412cbc0bc136c410346193c5d87542dc144f2124fd33c723471
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1816
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T07:21:17.321Z to 2026-12-22T07:21:17.699Z, HTTP 200, SHA-256 85ce1701374b4f6db5d914ff214b9af394fc7e8df5d574b2c2dae325d404f109
+Page 2: 2026-12-22T07:21:17.702Z to 2026-12-22T07:21:18.053Z, HTTP 200, SHA-256 d6f029bce67a025e1a042f73e17cc95609939625ef8e72d8345f6f89879129d3
+Private snapshot SHA-256 (uncompressed): e5cc850fba370b360f29291ecc89630fbaa097cb41d6fe31ebc2ae085a664858
