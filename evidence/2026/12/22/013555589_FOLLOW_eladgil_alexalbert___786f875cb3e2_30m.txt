@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 013555589_FOLLOW_eladgil_alexalbert___786f875cb3e2.txt
+Original SHA-256: e720f4ab09406befc6a5c495e02af4414b0fa042fb35d2e16bf2324ecef9950c
+Change: FOLLOW @eladgil (ID 6535212) -> @alexalbert__ (ID 1380719534970040322)
+Original observation (UTC): 2026-12-22T01:35:55.589Z
+Verified at (UTC): 2026-12-22T02:06:02.057Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T01:36:03.755Z
+Profile response SHA-256: 82eb37ed5bea932d74035ec9b119f7c5cf1893f90f07a698c7fe872a0eb7ca75
+Latest visible post (UTC): 2026-12-21T20:53:39Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1876
+GET https://api.twitter.com/2/users/6535212/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T02:06:01.382Z to 2026-12-22T02:06:01.741Z, HTTP 200, SHA-256 48a9fcf2c6dda0819d50fb1738cf18518c9577cd8f7fe0e1ed71a31c8d403ac4
+Page 2: 2026-12-22T02:06:01.744Z to 2026-12-22T02:06:02.057Z, HTTP 200, SHA-256 cd439418c60e5dc4c001d54c5d503e850aad92fbb253e5bbf9450e3d8615ea0f
+Private snapshot SHA-256 (uncompressed): 771bd7614c13cc033fd2db8a2b2488c0be0d1b302f6ca31a95d6f14263268e3e
