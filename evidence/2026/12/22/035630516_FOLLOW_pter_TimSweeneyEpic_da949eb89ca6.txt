@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 035630516_FOLLOW_pter_TimSweeneyEpic_da949eb89ca6
+Change: FOLLOW (inferred from account IDs)
+Source: @pter (ID 14472428) https://x.com/pter
+Target: @TimSweeneyEpic (ID 1686323288) https://x.com/TimSweeneyEpic
+X account fields (JSON extract): {"id":"1686323288","name":"Tim Sweeney","username":"TimSweeneyEpic"}
+Observed at (UTC): 2026-12-22T03:56:30.516Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 832
+GET https://api.twitter.com/2/users/14472428/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T20:50:23.409Z to 2026-12-21T20:50:23.820Z, HTTP 200, SHA-256 a7e5e4e85c3095a2dafcc57258affaa67b6942c13d8d61fb7e86975ab87f03b7
+Private snapshot SHA-256 (uncompressed): 7099a9885e75000bc61262ec3b701edce7947580315cebb277915386383f60ed
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 833
+GET https://api.twitter.com/2/users/14472428/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T03:56:30.165Z to 2026-12-22T03:56:30.516Z, HTTP 200, SHA-256 0a88bce4dba7998b30cf4da76c92277c0aa0df96216d67d587f52c2dc07f00c8
+Private snapshot SHA-256 (uncompressed): 2606028495f71028fcc736c181a33ee3f0535fdeaf7913cf42119874a1da04ca
