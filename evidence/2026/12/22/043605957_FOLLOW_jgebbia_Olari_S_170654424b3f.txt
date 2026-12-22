@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 043605957_FOLLOW_jgebbia_Olari_S_170654424b3f
+Change: FOLLOW (inferred from account IDs)
+Source: @jgebbia (ID 11417802) https://x.com/jgebbia
+Target: @Olari_S (ID 108050024) https://x.com/Olari_S
+X account fields (JSON extract): {"id":"108050024","name":"TEK","username":"Olari_S"}
+Observed at (UTC): 2026-12-22T04:36:05.957Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1498
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T09:33:14.765Z to 2026-12-21T09:33:15.165Z, HTTP 200, SHA-256 5881089afe846e09c748eded4fea27096aba2d3b755e6d385faa7d7a51203cb4
+Page 2: 2026-12-21T09:33:15.168Z to 2026-12-21T09:33:15.461Z, HTTP 200, SHA-256 95c54c90a9af05cab9f29c8ef3aa4883b64fb510aedbeef26b6d28809f825718
+Private snapshot SHA-256 (uncompressed): 4d9b6c15115ef591b67e304993dbb77f0796e05a9f5eda2397ed50a47afb93dd
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1501
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T04:36:05.299Z to 2026-12-22T04:36:05.675Z, HTTP 200, SHA-256 e104c5806324760588e1a5f9ead55e8241e0bc0b06e8aefacd89316e384fe8e3
+Page 2: 2026-12-22T04:36:05.678Z to 2026-12-22T04:36:05.957Z, HTTP 200, SHA-256 5974a35e422e918b0f826a0e330ba92c56591000f35497d8abd2bd7cac1410bf
+Private snapshot SHA-256 (uncompressed): 15c4a0b7355683652c5ca957629e18a8f97a2b0ef00a0e2afd7ae2e819010c47
