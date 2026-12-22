@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 020556674_UNFOLLOW_justinsuntron_Benioff_dc59d4f3f1c6
+Change: UNFOLLOW (inferred from account IDs)
+Source: @justinsuntron (ID 902839045356744704) https://x.com/justinsuntron
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-22T02:05:56.674Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3996
+GET https://api.twitter.com/2/users/902839045356744704/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-21T14:28:12.501Z to 2026-12-21T14:28:12.936Z, HTTP 200, SHA-256 1951932e225861416215bfd94661e6c7cdc781eaa6df27e98bb558eb8731df8b
+Page 2: 2026-12-21T14:28:12.939Z to 2026-12-21T14:28:13.360Z, HTTP 200, SHA-256 08c76291ae55bea66e9e1b3e65fa6f51f22eae753551155e888cfcd69650b2a3
+Page 3: 2026-12-21T14:28:13.370Z to 2026-12-21T14:28:13.765Z, HTTP 200, SHA-256 13a26c31b409b10e76fbf5adc87a9df870dc6f2300bbf677b374b0e15b19c850
+Page 4: 2026-12-21T14:28:13.770Z to 2026-12-21T14:28:14.413Z, HTTP 200, SHA-256 0f49d5a4d48db0d5a4d97d30c698a53b44dae4422b6765e4720c2304df4ee7b8
+Private snapshot SHA-256 (uncompressed): 0d9b63118628ec4b8f7290c8b1645fc76f5998bfc8d964172418d905fae1af04
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3995
+GET https://api.twitter.com/2/users/902839045356744704/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T02:05:54.868Z to 2026-12-22T02:05:55.398Z, HTTP 200, SHA-256 6b2a51cf4bf71e1aafdc337c0b0045699ca078b453ae9fc8173bb7e7548908b4
+Page 2: 2026-12-22T02:05:55.401Z to 2026-12-22T02:05:55.778Z, HTTP 200, SHA-256 aef16736626f1feb1aeabad114641683b46954414779592c3d9bf4c2506c400c
+Page 3: 2026-12-22T02:05:55.787Z to 2026-12-22T02:05:56.149Z, HTTP 200, SHA-256 c04f666fbb65da302fef86aa7e3a7692b694230be97bc3c82f4d2461813d7370
+Page 4: 2026-12-22T02:05:56.154Z to 2026-12-22T02:05:56.674Z, HTTP 200, SHA-256 c116f9847edb94a360c92c8546e7ac141d18bfae224cb2ec702e8dae878f2890
+Private snapshot SHA-256 (uncompressed): e045d1583815894195b21c4c6b5b926d12658f84f28bbcec364c76ee7d5ec8b4
