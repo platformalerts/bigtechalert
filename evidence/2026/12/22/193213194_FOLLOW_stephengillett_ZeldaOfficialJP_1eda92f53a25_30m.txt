@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 193213194_FOLLOW_stephengillett_ZeldaOfficialJP_1eda92f53a25.txt
+Original SHA-256: 8c8e6826f8f6889e636fec458d99ef7935ff79daa8a7e94ec236a58d195b97cc
+Change: FOLLOW @stephengillett (ID 16847211) -> @ZeldaOfficialJP (ID 2959314218)
+Original observation (UTC): 2026-12-22T19:32:13.194Z
+Verified at (UTC): 2026-12-22T20:02:14.377Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T19:32:21.305Z
+Profile response SHA-256: cabb6eb4f68e4f7f672395207e50ab49ae45100466e1252325ec25b5951766ed
+Latest visible post (UTC): 2026-12-22T15:30:26Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 961
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T20:02:13.863Z to 2026-12-22T20:02:14.377Z, HTTP 200, SHA-256 fe726cc0c8fc0ba751e74a04148aac881ab7deb835d1dbbadc915a240c73ff3f
+Private snapshot SHA-256 (uncompressed): ffd6864cb75c15f74447325bacaa9d48dac7dfb62b14dc59dd5e3a40a61205be
