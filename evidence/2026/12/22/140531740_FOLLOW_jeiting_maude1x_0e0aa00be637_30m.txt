@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 140531740_FOLLOW_jeiting_maude1x_0e0aa00be637.txt
+Original SHA-256: 7183bfd51f49a46ee2b59324a141acfe94526b60569c8a14f43344df929a9ee1
+Change: FOLLOW @jeiting (ID 2381521) -> @maude1x (ID 1940502997978521600)
+Original observation (UTC): 2026-12-22T14:05:31.740Z
+Verified at (UTC): 2026-12-22T14:35:40.612Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T14:05:41.548Z
+Profile response SHA-256: 60d403a340f0e9e2a9f519bdd3c71b2a1e34bf95c93ff30888faf05b3fc20e91
+Latest visible post (UTC): 2026-12-22T13:53:57Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5093
+GET https://api.twitter.com/2/users/2381521/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-22T14:35:37.860Z to 2026-12-22T14:35:38.414Z, HTTP 200, SHA-256 35e5efe41108d3e8daec32890aa4c20c60651b8a0b88d61fd2dd826999b2c241
+Page 2: 2026-12-22T14:35:38.418Z to 2026-12-22T14:35:38.949Z, HTTP 200, SHA-256 6535ff61eef8ff24586da119f26aaece9b0b27479db2bae53a0d5ef1e1325cb9
+Page 3: 2026-12-22T14:35:38.953Z to 2026-12-22T14:35:39.469Z, HTTP 200, SHA-256 13adf2a1b2fddee6e3f4602c216f489ad363eaf09aa4779384c4480952f64def
+Page 4: 2026-12-22T14:35:39.475Z to 2026-12-22T14:35:39.837Z, HTTP 200, SHA-256 69ee8a17c82954f681df7996c69845a45b1d8941b7407107b37737189a150ab6
+Page 5: 2026-12-22T14:35:39.842Z to 2026-12-22T14:35:40.233Z, HTTP 200, SHA-256 b0f8bf004275245ed3b612d9482eeb286dfd2603e6a5dbf60f141e6dc22f4792
+Page 6: 2026-12-22T14:35:40.236Z to 2026-12-22T14:35:40.612Z, HTTP 200, SHA-256 a87e240d287833d60489c89c1a678ee57bde1aa9bf4dabf137f9ad8fbc59a96b
+Private snapshot SHA-256 (uncompressed): ea383ded1ebad376bae218c25403e9500fe7f1259b6840ce354c33e90c561141
