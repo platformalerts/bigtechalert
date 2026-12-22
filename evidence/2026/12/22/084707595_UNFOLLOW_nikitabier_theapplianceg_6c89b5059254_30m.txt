@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 084707595_UNFOLLOW_nikitabier_theapplianceg_6c89b5059254.txt
+Original SHA-256: 68c5f16cafc496bbb5cf80bc4e2e9de7ab6317081ee76846c45cf8f85bddd414
+Change: UNFOLLOW @nikitabier (ID 636513296) -> @theapplianceg (ID 2125942246205804544)
+Original observation (UTC): 2026-12-22T08:47:07.595Z
+Verified at (UTC): 2026-12-22T09:17:10.802Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T08:47:10.129Z
+Profile response SHA-256: c28008e70453efec567020a9bb6c7d98e07c7557bfcef559deb12c3af72c7ea2
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2068
+GET https://api.twitter.com/2/users/636513296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T09:17:09.874Z to 2026-12-22T09:17:10.225Z, HTTP 200, SHA-256 475bf7d7fc934d07ae15f3c7077a3543abfb85b89f9d4c556a5fbec6c49fdf64
+Page 2: 2026-12-22T09:17:10.229Z to 2026-12-22T09:17:10.563Z, HTTP 200, SHA-256 11c69758a84761fcd865d15508aea11aea0428865a2d47ec2fe791aeb5775946
+Page 3: 2026-12-22T09:17:10.566Z to 2026-12-22T09:17:10.802Z, HTTP 200, SHA-256 2ca2e242cee278c5a0a625bb993dfb4e05339652d5093898d8028a4cb7888012
+Private snapshot SHA-256 (uncompressed): 1498bbd585fd7d00ea5419acb55c2db4805ba5ace82dc4d1f4754e9a3f35ec77
