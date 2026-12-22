@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 043605957_FOLLOW_jgebbia_Olari_S_170654424b3f.txt
+Original SHA-256: 3ea951d18656ea7a59720b36494045bdec281b29094ab4d5a15bc224d56ef048
+Change: FOLLOW @jgebbia (ID 11417802) -> @Olari_S (ID 108050024)
+Original observation (UTC): 2026-12-22T04:36:05.957Z
+Verified at (UTC): 2026-12-22T05:06:11.539Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T04:36:15.283Z
+Profile response SHA-256: 7b1e4c51ad9f279def321b2840331e6ebd669fd31362a338b12fb7b991a69419
+Latest visible post (UTC): 2026-12-22T04:31:40Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1501
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T05:06:10.864Z to 2026-12-22T05:06:11.230Z, HTTP 200, SHA-256 e104c5806324760588e1a5f9ead55e8241e0bc0b06e8aefacd89316e384fe8e3
+Page 2: 2026-12-22T05:06:11.233Z to 2026-12-22T05:06:11.539Z, HTTP 200, SHA-256 5974a35e422e918b0f826a0e330ba92c56591000f35497d8abd2bd7cac1410bf
+Private snapshot SHA-256 (uncompressed): 1260b201bb310dc1ef9eb48dc45c26bd0d8223978e345a097d38523884cea826
