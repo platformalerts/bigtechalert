@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 221511429_UNFOLLOW_planet_yarrumk_7148e09e063c.txt
+Original SHA-256: 010f9231f48ef54cb5ceafe3b771be90023eae991b76336a910916c99506859d
+Change: UNFOLLOW @planet (ID 17663776) -> @yarrumk (ID 21433036)
+Original observation (UTC): 2026-12-22T22:15:11.429Z
+Verified at (UTC): 2026-12-22T22:45:21.722Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-22T22:15:13.555Z
+Profile response SHA-256: 3557433086b624a631e5c926495dcbf3033132c4578ea54bdb4451778556459e
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4024
+GET https://api.twitter.com/2/users/17663776/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T22:45:19.866Z to 2026-12-22T22:45:20.231Z, HTTP 200, SHA-256 06f5496b11d164abb6f51a06ca737f513ce2cafca21d5d5a1b109b7bc48eaab2
+Page 2: 2026-12-22T22:45:20.234Z to 2026-12-22T22:45:20.618Z, HTTP 200, SHA-256 cbc85c5b4c16790be497dd49444a0a4c9d9e46d36166791ad5006b98811f55c4
+Page 3: 2026-12-22T22:45:20.621Z to 2026-12-22T22:45:21.012Z, HTTP 200, SHA-256 7b5aa286fe4fe3e428331e22b637d5db4ae4cbbdc57ce05333bf79f485ef75a9
+Page 4: 2026-12-22T22:45:21.018Z to 2026-12-22T22:45:21.449Z, HTTP 200, SHA-256 528d5ad3a82e5322c9e441b8dbabe9be13964c9b09f06a63976c7351c423f3f0
+Page 5: 2026-12-22T22:45:21.450Z to 2026-12-22T22:45:21.722Z, HTTP 200, SHA-256 29a8cec9aef1bf7445e85c568adc109db7d81c0216cbb72fb036a9268a3752f8
+Private snapshot SHA-256 (uncompressed): ed2b9bfdf5d164153187baea4ca9df6e0b75b7d8a328a194010d28119eec720d
