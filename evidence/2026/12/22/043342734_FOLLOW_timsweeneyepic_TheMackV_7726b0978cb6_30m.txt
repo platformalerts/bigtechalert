@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 043342734_FOLLOW_timsweeneyepic_TheMackV_7726b0978cb6.txt
+Original SHA-256: f4895f43dedf7b1c572219832f3062221a25abfd6a48956bb10f0c11f919ccce
+Change: FOLLOW @timsweeneyepic (ID 1686323288) -> @TheMackV (ID 1485857287247904774)
+Original observation (UTC): 2026-12-22T04:33:42.734Z
+Verified at (UTC): 2026-12-22T05:03:48.539Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T04:33:45.057Z
+Profile response SHA-256: 35d56206fd0152f506b3c414c575636f42e554d1f352d6b5e13812ff10e6382c
+Latest visible post (UTC): 2026-12-22T04:21:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1277
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T05:03:47.854Z to 2026-12-22T05:03:48.294Z, HTTP 200, SHA-256 9f1e62a05bd54636cd9d6ce85e6462b3dfa8217d38f32e6a32e2d5137e249d93
+Page 2: 2026-12-22T05:03:48.296Z to 2026-12-22T05:03:48.539Z, HTTP 200, SHA-256 02bd86fdd7b21445068a21deb64a54b1f9f6201398f1c65c6ff29ba3cafb13f6
+Private snapshot SHA-256 (uncompressed): 0ce4b5951f1e7d2691409810af5c1bebb5a4eacd189c1f13152d4348c866e578
