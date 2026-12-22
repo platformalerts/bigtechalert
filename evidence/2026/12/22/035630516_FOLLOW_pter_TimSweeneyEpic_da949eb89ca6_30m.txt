@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 035630516_FOLLOW_pter_TimSweeneyEpic_da949eb89ca6.txt
+Original SHA-256: fab0a7c862f5b238e3a60fa31a844ac143bbe916d869c1bc4482aee103c912e7
+Change: FOLLOW @pter (ID 14472428) -> @TimSweeneyEpic (ID 1686323288)
+Original observation (UTC): 2026-12-22T03:56:30.516Z
+Verified at (UTC): 2026-12-22T04:26:36.310Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T03:56:39.777Z
+Profile response SHA-256: 42699b7ea2fca714e7725fe20146890c904070be5a9b3928c82ca44e4597b042
+Latest visible post (UTC): 2026-12-22T02:21:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 833
+GET https://api.twitter.com/2/users/14472428/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T04:26:35.969Z to 2026-12-22T04:26:36.310Z, HTTP 200, SHA-256 0a88bce4dba7998b30cf4da76c92277c0aa0df96216d67d587f52c2dc07f00c8
+Private snapshot SHA-256 (uncompressed): 2a7b7368ebf60866870540cb27614f27ffc178b792139f9e290da8c5e5664bdf
