@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 193213194_FOLLOW_stephengillett_ZeldaOfficialJP_1eda92f53a25
+Change: FOLLOW (inferred from account IDs)
+Source: @stephengillett (ID 16847211) https://x.com/stephengillett
+Target: @ZeldaOfficialJP (ID 2959314218) https://x.com/ZeldaOfficialJP
+X account fields (JSON extract): {"id":"2959314218","name":"ゼルダの伝説","username":"ZeldaOfficialJP"}
+Observed at (UTC): 2026-12-22T19:32:13.194Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 959
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T09:43:16.858Z to 2026-12-22T09:43:17.232Z, HTTP 200, SHA-256 b7b9f274e0c646e1fa091d669b4e41addb980ee67552a73d96784a0cf315f9c9
+Private snapshot SHA-256 (uncompressed): 22d17378b268e5b011f54b511e33c3f66a797d53049f9a2dc6d50c3b5dc81bb1
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 961
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T19:32:12.803Z to 2026-12-22T19:32:13.194Z, HTTP 200, SHA-256 fe726cc0c8fc0ba751e74a04148aac881ab7deb835d1dbbadc915a240c73ff3f
+Private snapshot SHA-256 (uncompressed): c869a451ce79e6eb826f4252e424a5a505310dd7b1536272137ad70fc01a3a90
