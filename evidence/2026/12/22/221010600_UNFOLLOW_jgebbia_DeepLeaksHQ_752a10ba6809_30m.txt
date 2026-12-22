@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 221010600_UNFOLLOW_jgebbia_DeepLeaksHQ_752a10ba6809.txt
+Original SHA-256: 4ce867317eb681ac1564bdf14fe589f440fec4c1f09ea1217b863e8105fb9a82
+Change: UNFOLLOW @jgebbia (ID 11417802) -> @DeepLeaksHQ (ID 2051621646507884544)
+Original observation (UTC): 2026-12-22T22:10:10.600Z
+Verified at (UTC): 2026-12-22T22:40:13.569Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-22T22:10:21.053Z
+Profile response SHA-256: bca52c5c3a2645c7cfb4f50c862a0c8f1071d882432babff063f0f33b80dbd9d
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1500
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T22:40:12.880Z to 2026-12-22T22:40:13.293Z, HTTP 200, SHA-256 befdbe7d28f56b0bf43a6eb7b0db4c5040ffa3183fdc39a6312d09fae4e51cc7
+Page 2: 2026-12-22T22:40:13.296Z to 2026-12-22T22:40:13.569Z, HTTP 200, SHA-256 272f0a29b3733a272c19af4e8074689d0509710751c566c93e9abe914bce44ea
+Private snapshot SHA-256 (uncompressed): c65d57e55d5d61997d1e1ea837ba71ee8f1b637c08ba5873a1ecf4b845bc9c69
