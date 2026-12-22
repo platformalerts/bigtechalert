@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 232411006_FOLLOW_brendaneich_aftfuture_786d3a8d178e
+Change: FOLLOW (inferred from account IDs)
+Source: @brendaneich (ID 9533042) https://x.com/brendaneich
+Target: @aftfuture (ID 1679862465503297537) https://x.com/aftfuture
+X account fields (JSON extract): {"id":"1679862465503297537","name":"Alliance for the Future","username":"aftfuture"}
+Observed at (UTC): 2026-12-22T23:24:11.006Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1862
+GET https://api.twitter.com/2/users/9533042/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T14:00:22.103Z to 2026-12-21T14:00:22.608Z, HTTP 200, SHA-256 1391f0d3fff1878e9bc60fb20e0052c4f314e3df41e2fbcd68811c712fb684f3
+Page 2: 2026-12-21T14:00:22.613Z to 2026-12-21T14:00:22.983Z, HTTP 200, SHA-256 0a7807f77fc1d9e527b4dc02a69817189eb70864027d5e466f424f5b9002328b
+Private snapshot SHA-256 (uncompressed): 05f434cc98c81205bb8e7b0496f73afcc7f88ca4978a29d5c03a0535f3fbc099
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1864
+GET https://api.twitter.com/2/users/9533042/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T23:24:10.214Z to 2026-12-22T23:24:10.658Z, HTTP 200, SHA-256 52d90977c0fac4cf37b2185e514df307f3144087fc3ebd14ab366fc543d27808
+Page 2: 2026-12-22T23:24:10.664Z to 2026-12-22T23:24:11.006Z, HTTP 200, SHA-256 1dcc0b83c74f9ece43d78949be7c2117ad334bba35a735a6dd5295339d13488e
+Private snapshot SHA-256 (uncompressed): 84ea09d85c2b90e480adc78bee13ed9618616b9002cf688d0278855008c91b4c
