@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 232411006_FOLLOW_brendaneich_macintogdev_0ddab88fbfb7.txt
+Original SHA-256: a3554bf6ade6dc052eb24f52373eedcb19c24c7b59a09fd0f751b6923f8531d5
+Change: FOLLOW @brendaneich (ID 9533042) -> @macintogdev (ID 2037950656149925889)
+Original observation (UTC): 2026-12-22T23:24:11.006Z
+Verified at (UTC): 2026-12-22T23:54:13.698Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T23:24:15.183Z
+Profile response SHA-256: 378349dc676ba0ec3210fef3ea6b496dc88e89f836ef816a28b479e7b6e9ac6d
+Latest visible post (UTC): 2026-12-22T22:37:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1864
+GET https://api.twitter.com/2/users/9533042/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T23:54:12.884Z to 2026-12-22T23:54:13.316Z, HTTP 200, SHA-256 52d90977c0fac4cf37b2185e514df307f3144087fc3ebd14ab366fc543d27808
+Page 2: 2026-12-22T23:54:13.320Z to 2026-12-22T23:54:13.698Z, HTTP 200, SHA-256 1dcc0b83c74f9ece43d78949be7c2117ad334bba35a735a6dd5295339d13488e
+Private snapshot SHA-256 (uncompressed): b9222b08103f67f461c2ca324a0fcb6d06eabf80afb29181ad06c9565a27d3e7
