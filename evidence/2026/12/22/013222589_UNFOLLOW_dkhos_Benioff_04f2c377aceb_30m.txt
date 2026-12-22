@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 013222589_UNFOLLOW_dkhos_Benioff_04f2c377aceb.txt
+Original SHA-256: 0f7919ab84bcb81206b5b9a6c9f683a5b5e848e75dd8bf0b58437f152d226a55
+Change: UNFOLLOW @dkhos (ID 41642329) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-22T01:32:22.589Z
+Verified at (UTC): 2026-12-22T02:02:24.202Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T01:32:27.118Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 775
+GET https://api.twitter.com/2/users/41642329/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T02:02:23.859Z to 2026-12-22T02:02:24.202Z, HTTP 200, SHA-256 fd1f1f714d6ca8c3e2d29438fb8f773494f98e5f4f966710f177defe8e0b2cf7
+Private snapshot SHA-256 (uncompressed): 85fa697a5adbb319cc684b46aa12240456d16fd00a8cc6ae02199b25acd971ee
