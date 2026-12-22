@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 130626890_FOLLOW_garrytan_TokenGremlin_b4ce9854c985.txt
+Original SHA-256: 2edd906738629529ab3871edc99317ebdccebc390c07a9ff21a12a2dcaf62594
+Change: FOLLOW @garrytan (ID 11768582) -> @TokenGremlin (ID 1499460382158725120)
+Original observation (UTC): 2026-12-22T13:06:26.890Z
+Verified at (UTC): 2026-12-22T13:36:38.092Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T13:06:35.333Z
+Profile response SHA-256: fe0047925aade3d4e88b0c00e73f30101d20b76877c9055d7c08c8421ca185ff
+Latest visible post (UTC): 2026-12-22T06:19:54Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5731
+GET https://api.twitter.com/2/users/11768582/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-22T13:36:34.862Z to 2026-12-22T13:36:35.402Z, HTTP 200, SHA-256 ef0af6419e4c1f5fbd08edbeadec5bfc957e91b61bb6435a497d35a0506db049
+Page 2: 2026-12-22T13:36:35.406Z to 2026-12-22T13:36:35.993Z, HTTP 200, SHA-256 e53cb6d96347d8c1c10fd7dc60c827d82303c6840ea0cceca246e5aae260bf00
+Page 3: 2026-12-22T13:36:35.999Z to 2026-12-22T13:36:36.688Z, HTTP 200, SHA-256 7d983d907dc660c61ff389f5678a05f79f93d688c5f9e7309e94207abd577da9
+Page 4: 2026-12-22T13:36:36.691Z to 2026-12-22T13:36:37.194Z, HTTP 200, SHA-256 c5072f442dd8bd9539f0031a3821440db5f4b425225b1a05fbcb5233ffe46272
+Page 5: 2026-12-22T13:36:37.196Z to 2026-12-22T13:36:37.681Z, HTTP 200, SHA-256 1674c403424457150ff05b4ec93be2004a3fdbbd3184f28f69c1654d67ea76e1
+Page 6: 2026-12-22T13:36:37.687Z to 2026-12-22T13:36:38.092Z, HTTP 200, SHA-256 3bb815b4d96d108a863f42484ff01375e94dd1ebfdfe57c20a773dda4d9e66cc
+Private snapshot SHA-256 (uncompressed): 9053eccb714f46800ef09d3927cb4d108642c3afb9052a61960f89f0698ae021
