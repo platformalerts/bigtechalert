@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 003022151_FOLLOW_pdhsu_alterralabsai_2f610c0f3c2d.txt
+Original SHA-256: db63c27773f24508c5331692efec066eb3ba87a431c2516192736d14d5e0e5d1
+Change: FOLLOW @pdhsu (ID 24828810) -> @alterralabsai (ID 2108326941140848640)
+Original observation (UTC): 2026-12-22T00:30:22.151Z
+Verified at (UTC): 2026-12-22T01:00:25.474Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T00:30:26.070Z
+Profile response SHA-256: 2ead2c62bd89926dbc28bed833c72853d60618b89f91b011360cfba0f6dc3bbd
+Latest visible post (UTC): 2026-12-21T06:55:57Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3333
+GET https://api.twitter.com/2/users/24828810/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T01:00:23.904Z to 2026-12-22T01:00:24.420Z, HTTP 200, SHA-256 96ac15f4a1211c4f5783d8dba82cfed2f0244687f4057e4769cce4a24b24b44c
+Page 2: 2026-12-22T01:00:24.424Z to 2026-12-22T01:00:24.790Z, HTTP 200, SHA-256 ed0a6a7a2c7e39c49c41befecbdcf4776aef0b364f31a92f6333d1d07fa7526c
+Page 3: 2026-12-22T01:00:24.799Z to 2026-12-22T01:00:25.204Z, HTTP 200, SHA-256 74b4be7187e83a1cb923765d9586b8f0a8f5ff2b2864859fc5b70323797fa915
+Page 4: 2026-12-22T01:00:25.209Z to 2026-12-22T01:00:25.474Z, HTTP 200, SHA-256 a80cf338cac199becceab75d958b719764cb328352eb5d2216d4dcb31b489d30
+Private snapshot SHA-256 (uncompressed): e343a90881c24b60c8d2fa4e6b7d7217b529c3552d79f6e381f3dfd3d20ffe41
