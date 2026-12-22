@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 074010047_FOLLOW_kate_rouch_kloss_xyz_25bc4dd5e06c.txt
+Original SHA-256: a30098f2756f228e23f6ba75e2c72392734944c2b804eca2c0ec311f44efc6b9
+Change: FOLLOW @kate_rouch (ID 2462442644) -> @kloss_xyz (ID 1470503969789251589)
+Original observation (UTC): 2026-12-22T07:40:10.047Z
+Verified at (UTC): 2026-12-22T08:10:15.965Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T07:40:17.072Z
+Profile response SHA-256: 6370cf6d7bcb04b7205121616684ab5e92776727243023cfa3ef15ac4e6795a0
+Latest visible post (UTC): 2026-12-22T07:18:49Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2948
+GET https://api.twitter.com/2/users/2462442644/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T08:10:14.856Z to 2026-12-22T08:10:15.213Z, HTTP 200, SHA-256 4044ec47d7f296acdc06b839e55e12120ed18a03d69c10fa42b203e3db6590b0
+Page 2: 2026-12-22T08:10:15.216Z to 2026-12-22T08:10:15.611Z, HTTP 200, SHA-256 2846199ed2c7e1ad315c0b4875fb0d8d21ea6e32f2d262f0ec3704a9d0ccd0d6
+Page 3: 2026-12-22T08:10:15.614Z to 2026-12-22T08:10:15.965Z, HTTP 200, SHA-256 b83df15c999ec43e6facab2ab322decb561748f9844bffb8edf884c7c222a869
+Private snapshot SHA-256 (uncompressed): 57f5f359a868b50f0e0a4a2a21141030ea930335276f058252d000266b8b9aae
