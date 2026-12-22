@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202918058_FOLLOW_schingler_wor_c3e28e36e4ee.txt
+Original SHA-256: 1893d061985ade31b4abb025df254907be29a6eba21dfd0b2cf0d99fbe66abdb
+Change: FOLLOW @schingler (ID 5387212) -> @wor (ID 11004662)
+Original observation (UTC): 2026-12-22T20:29:18.058Z
+Verified at (UTC): 2026-12-22T20:59:24.268Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T20:29:24.057Z
+Profile response SHA-256: dec4113754db55cecf090429ca2251482861fde1c40c8a62d0cbe760f285dc28
+Latest visible post (UTC): 2026-12-21T11:55:53Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 743
+GET https://api.twitter.com/2/users/5387212/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T20:59:23.925Z to 2026-12-22T20:59:24.268Z, HTTP 200, SHA-256 8530872cfdbb8c1453e5c1ff10429dc4d78723103e3ae28fe6d73a01773123e5
+Private snapshot SHA-256 (uncompressed): edc44c23a8ae546eba8c0b9e51c59a8ba3fb463ca04e3f9251f84ebc80932709
