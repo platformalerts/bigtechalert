@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 031205593_UNFOLLOW_eshear_s0ulDirect0r_b5da501b7afd
+Change: UNFOLLOW (inferred from account IDs)
+Source: @eshear (ID 905201) https://x.com/eshear
+Target: @s0ulDirect0r (ID 854829210510262273) https://x.com/s0ulDirect0r
+X account fields (JSON extract): {"id":"854829210510262273","name":"anansi 🌞","username":"s0ulDirect0r"}
+Observed at (UTC): 2026-12-22T03:12:05.593Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1280
+GET https://api.twitter.com/2/users/905201/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T11:30:07.507Z to 2026-12-21T11:30:07.885Z, HTTP 200, SHA-256 0ba71d081e43b60c246747a6e06be8a40d9e2ac71d01890951afa913e3208240
+Page 2: 2026-12-21T11:30:07.887Z to 2026-12-21T11:30:08.133Z, HTTP 200, SHA-256 bff91b20486f9f4d74ddb9fd2e732f34c979ca42bb11580214e08d860a2363e2
+Private snapshot SHA-256 (uncompressed): a3ea2541a88f49abc957bb5b44e08482a0ed02886c82d72ea8c990441b97311e
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1279
+GET https://api.twitter.com/2/users/905201/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T03:12:04.865Z to 2026-12-22T03:12:05.315Z, HTTP 200, SHA-256 be1020e25dad828a24d3acd5b7b3c5153370dbd5912d17e3011af73dda93e5f0
+Page 2: 2026-12-22T03:12:05.324Z to 2026-12-22T03:12:05.593Z, HTTP 200, SHA-256 b5c0c5dda0ed657e7294d1f453c32c7f7d5e9dacb27141ff7c477188157576d4
+Private snapshot SHA-256 (uncompressed): 5ea52b3479c57a2a5a7c43d1c12d65659bf17dfa4f7d2c18b76ab3e881317678
