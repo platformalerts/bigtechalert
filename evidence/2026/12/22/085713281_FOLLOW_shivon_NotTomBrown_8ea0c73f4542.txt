@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 085713281_FOLLOW_shivon_NotTomBrown_8ea0c73f4542
+Change: FOLLOW (inferred from account IDs)
+Source: @shivon (ID 446719282) https://x.com/shivon
+Target: @NotTomBrown (ID 51590414) https://x.com/NotTomBrown
+X account fields (JSON extract): {"id":"51590414","name":"Tom Brown","username":"NotTomBrown"}
+Observed at (UTC): 2026-12-22T08:57:13.281Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1743
+GET https://api.twitter.com/2/users/446719282/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T22:00:22.011Z to 2026-12-21T22:00:22.455Z, HTTP 200, SHA-256 16abd1848e1998de821b663199076c4c45568a8bc3f27cd193b69872c5fec5d9
+Page 2: 2026-12-21T22:00:22.457Z to 2026-12-21T22:00:22.844Z, HTTP 200, SHA-256 b7b29f4437e9028e342de7c5acae77590edd514f91b48638c26c5a1fdd9181eb
+Private snapshot SHA-256 (uncompressed): 5f244f4545057a3ae222c4d1769e3d1549326f67e4d493a25686ca2c2b0529d7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1744
+GET https://api.twitter.com/2/users/446719282/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T08:57:12.497Z to 2026-12-22T08:57:12.984Z, HTTP 200, SHA-256 a1aa808a3d734013f7fec3149c121f66dd12278f490873906105a033373ec27f
+Page 2: 2026-12-22T08:57:12.986Z to 2026-12-22T08:57:13.281Z, HTTP 200, SHA-256 180c53b5c60fb97b2fb583a986c6f6228c1954e04ee34513b3066031f9cc9939
+Private snapshot SHA-256 (uncompressed): fc2abe493e8fb4590d94e9cd0b6983c4c77f2a01ae0693d8fc9a214f3c8706be
