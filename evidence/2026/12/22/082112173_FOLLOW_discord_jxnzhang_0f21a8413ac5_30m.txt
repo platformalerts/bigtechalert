@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 082112173_FOLLOW_discord_jxnzhang_0f21a8413ac5.txt
+Original SHA-256: 2837248b6afc40402f5554b5d25b4c4dd9cfd8034760854b433e9ab10b4cfbff
+Change: FOLLOW @discord (ID 3065618342) -> @jxnzhang (ID 2068122971575906304)
+Original observation (UTC): 2026-12-22T08:21:12.173Z
+Verified at (UTC): 2026-12-22T08:51:18.205Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T08:21:15.090Z
+Profile response SHA-256: 1aaa61d872ee64eee093e4766a34c27a2e2886ee7504ba0e9099c7b77cc51052
+Latest visible post (UTC): 2026-12-21T07:46:12Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 999
+GET https://api.twitter.com/2/users/3065618342/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T08:51:17.864Z to 2026-12-22T08:51:18.205Z, HTTP 200, SHA-256 da2c98c6a7c15bf962c6f7df623ebe9299a1091269d7954a0ece20fc408d0960
+Private snapshot SHA-256 (uncompressed): 58414cc4c8ff3b1c41de65c6cf626675704d917b42dbb54eaf4c8e7e78763db5
