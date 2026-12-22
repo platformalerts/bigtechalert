@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 013222589_UNFOLLOW_dkhos_Benioff_04f2c377aceb
+Change: UNFOLLOW (inferred from account IDs)
+Source: @dkhos (ID 41642329) https://x.com/dkhos
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-22T01:32:22.589Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 776
+GET https://api.twitter.com/2/users/41642329/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T21:59:16.278Z to 2026-12-21T21:59:16.594Z, HTTP 200, SHA-256 000343755bd562060831e2441a62ff8ce5291f60db3df26e474fe90a789ff1c5
+Private snapshot SHA-256 (uncompressed): e3762cf385061220997600930ec0491838f36eec411e26b0750224ffec582782
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 775
+GET https://api.twitter.com/2/users/41642329/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T01:32:22.257Z to 2026-12-22T01:32:22.589Z, HTTP 200, SHA-256 fd1f1f714d6ca8c3e2d29438fb8f773494f98e5f4f966710f177defe8e0b2cf7
+Private snapshot SHA-256 (uncompressed): b5a414bb9d8fa00dd82a6c08f60f8be0df387a0bb2c62c1bb4ff5de2b587ec04
