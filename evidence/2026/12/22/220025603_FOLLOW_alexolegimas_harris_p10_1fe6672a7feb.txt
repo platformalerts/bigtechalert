@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 220025603_FOLLOW_alexolegimas_harris_p10_1fe6672a7feb
+Change: FOLLOW (inferred from account IDs)
+Source: @alexolegimas (ID 1761533439566639105) https://x.com/alexolegimas
+Target: @harris_p10 (ID 551703357) https://x.com/harris_p10
+X account fields (JSON extract): {"id":"551703357","name":"Harris","username":"harris_p10"}
+Observed at (UTC): 2026-12-22T22:00:25.603Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2187
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T12:41:09.313Z to 2026-12-22T12:41:09.770Z, HTTP 200, SHA-256 cbb0f884c2cd3d605984398ea77ea2f6473a596425469cdf1c5e88936f3b9981
+Page 2: 2026-12-22T12:41:09.775Z to 2026-12-22T12:41:10.150Z, HTTP 200, SHA-256 c7834c50c3547a125072242a90eb53c00edaecfd325a95c2cca84e6bf96bd321
+Page 3: 2026-12-22T12:41:10.153Z to 2026-12-22T12:41:10.408Z, HTTP 200, SHA-256 27f2e07c2ad5f2798926adb893c563c0906992ef1338964be9628f0356e23120
+Private snapshot SHA-256 (uncompressed): 6b1a162080f1783ce40229340697da476334225b7de813447ee8ca0fc2245e15
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2188
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T22:00:24.593Z to 2026-12-22T22:00:24.970Z, HTTP 200, SHA-256 e5ec0cb46d8b2cd46d5557ccf7da3a4d56344da9bba5f718ca856378d6bf60b6
+Page 2: 2026-12-22T22:00:24.976Z to 2026-12-22T22:00:25.349Z, HTTP 200, SHA-256 52dadb1dadfbcc82ed5ee8f31e28da9ea8bd66be679c877c4a9324130703e846
+Page 3: 2026-12-22T22:00:25.353Z to 2026-12-22T22:00:25.603Z, HTTP 200, SHA-256 66f67e31318dde5430fae171c1cf7f6bd7872209f818e18882702882fd6e9ac0
+Private snapshot SHA-256 (uncompressed): fc262b5f36926052f7bd938ccc9e8d7c4a82af1fbfa12ac9046f6957173575b9
