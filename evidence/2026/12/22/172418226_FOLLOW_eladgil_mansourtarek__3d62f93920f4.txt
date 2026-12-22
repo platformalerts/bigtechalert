@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 172418226_FOLLOW_eladgil_mansourtarek__3d62f93920f4
+Change: FOLLOW (inferred from account IDs)
+Source: @eladgil (ID 6535212) https://x.com/eladgil
+Target: @mansourtarek_ (ID 1362103982089531392) https://x.com/mansourtarek_
+X account fields (JSON extract): {"id":"1362103982089531392","name":"Tarek Mansour","username":"mansourtarek_"}
+Observed at (UTC): 2026-12-22T17:24:18.226Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1876
+GET https://api.twitter.com/2/users/6535212/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T11:51:09.803Z to 2026-12-22T11:51:10.226Z, HTTP 200, SHA-256 48a9fcf2c6dda0819d50fb1738cf18518c9577cd8f7fe0e1ed71a31c8d403ac4
+Page 2: 2026-12-22T11:51:10.228Z to 2026-12-22T11:51:10.585Z, HTTP 200, SHA-256 cd439418c60e5dc4c001d54c5d503e850aad92fbb253e5bbf9450e3d8615ea0f
+Private snapshot SHA-256 (uncompressed): 3e59a87c20c3ea89106547101abc924a14ddfa39223c0df97a8cbf9dd48ff7b8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1877
+GET https://api.twitter.com/2/users/6535212/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T17:24:17.275Z to 2026-12-22T17:24:17.782Z, HTTP 200, SHA-256 6414487040efd60fe5f8be57a1b08251e5d310376ffd73c9b570c8d8add93ba8
+Page 2: 2026-12-22T17:24:17.785Z to 2026-12-22T17:24:18.226Z, HTTP 200, SHA-256 125c27b5217121eba6564a4e60d9de505c7f9072447a4c4f9fba2fbcf1c4e3c7
+Private snapshot SHA-256 (uncompressed): e95ace648227a9098f822edfcd6b20985348f4f17ab5acdda790a2c3c0ba7fcf
