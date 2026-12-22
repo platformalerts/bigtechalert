@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 013340013_FOLLOW_benchmark_hyperagentapp_4053817dcfd4.txt
+Original SHA-256: c794a86e8ab1ca64681402bee0242987a9d350c1c81bf3fb6d375c07b3094785
+Change: FOLLOW @benchmark (ID 43976252) -> @hyperagentapp (ID 2029683383505391616)
+Original observation (UTC): 2026-12-22T01:33:40.013Z
+Verified at (UTC): 2026-12-22T02:03:51.155Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T01:33:43.027Z
+Profile response SHA-256: 2b2129c5438e50d1bad0296ff4156bb1841d85733a2c3970b8626425d7c3d844
+Latest visible post (UTC): 2026-12-21T21:00:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 514
+GET https://api.twitter.com/2/users/43976252/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T02:03:50.883Z to 2026-12-22T02:03:51.155Z, HTTP 200, SHA-256 477f6b22f25fb301d3418f36141251e562960b957082de5fd3b0d695a5dd7191
+Private snapshot SHA-256 (uncompressed): b3e2bffb7d2513e2f58d1ffb7a5d9d0ed1e62e117604be87ad0c28cf7e11e8c5
