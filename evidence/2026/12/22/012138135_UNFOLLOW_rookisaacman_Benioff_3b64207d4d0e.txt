@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 012138135_UNFOLLOW_rookisaacman_Benioff_3b64207d4d0e
+Change: UNFOLLOW (inferred from account IDs)
+Source: @rookisaacman (ID 1279551125264445448) https://x.com/rookisaacman
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-22T01:21:38.135Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 457
+GET https://api.twitter.com/2/users/1279551125264445448/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T19:47:11.703Z to 2026-12-21T19:47:12.017Z, HTTP 200, SHA-256 1e27802d2e5d4a6b2320f63caf5bebbd6f3de2a01478b85e93082b7ac4875ce6
+Private snapshot SHA-256 (uncompressed): fcb6727492606ccdab22e624d562e0d25f79d081ddbe29cc31a5acb2a08621d1
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 456
+GET https://api.twitter.com/2/users/1279551125264445448/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T01:21:37.845Z to 2026-12-22T01:21:38.135Z, HTTP 200, SHA-256 d2e04bdcf603d6489c6abe3e353d83a63b8f99e00c5cac3e94ffbac0af3edf6f
+Private snapshot SHA-256 (uncompressed): b782695d177dc9ddb8ec0879b4989cf402df7252691561636db50e0b606047c5
