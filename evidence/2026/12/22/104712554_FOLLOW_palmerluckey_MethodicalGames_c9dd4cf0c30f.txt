@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 104712554_FOLLOW_palmerluckey_MethodicalGames_c9dd4cf0c30f
+Change: FOLLOW (inferred from account IDs)
+Source: @palmerluckey (ID 294306372) https://x.com/palmerluckey
+Target: @MethodicalGames (ID 572632946) https://x.com/MethodicalGames
+X account fields (JSON extract): {"id":"572632946","name":"Methodical Games","username":"MethodicalGames"}
+Observed at (UTC): 2026-12-22T10:47:12.554Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2337
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T21:37:29.815Z to 2026-12-21T21:37:30.184Z, HTTP 200, SHA-256 c18ee6437d23d5bec6fc05b4cee17b5ede0ee022f888e75c1f719e82bd1ca41f
+Page 2: 2026-12-21T21:37:30.189Z to 2026-12-21T21:37:30.647Z, HTTP 200, SHA-256 c56e6b32aac175052ff90b4eceadfbebea523c3d35da7a05e316e2d61d2c7b68
+Page 3: 2026-12-21T21:37:30.653Z to 2026-12-21T21:37:30.930Z, HTTP 200, SHA-256 27e96ac5896f14438e2d15a121fa70b8e3b286bfe06c50b9123e490987df5b2f
+Private snapshot SHA-256 (uncompressed): c2dc615ccace5e1f9c77c946474445b208f0eb441304c91ee67c237777dcc136
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2339
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T10:47:11.365Z to 2026-12-22T10:47:11.813Z, HTTP 200, SHA-256 073e084f32739d1c28fba36751cb03e9f35007a501be58b105fef3fdcb9413dd
+Page 2: 2026-12-22T10:47:11.820Z to 2026-12-22T10:47:12.262Z, HTTP 200, SHA-256 2208c1e6feff6bc809bee04c09461a858152ab16ace0441f9a8a56abb5669d2a
+Page 3: 2026-12-22T10:47:12.269Z to 2026-12-22T10:47:12.554Z, HTTP 200, SHA-256 53a7467d2e9048acc6bb4294ee039344c2eeb11a6a61be7f66129f1eea1292cf
+Private snapshot SHA-256 (uncompressed): 1a73e9f7e2779d3cd719b60ccb8d540e4e08572e87da88241ebadc4339190260
