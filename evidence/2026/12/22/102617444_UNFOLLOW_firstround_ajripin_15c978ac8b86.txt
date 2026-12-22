@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 102617444_UNFOLLOW_firstround_ajripin_15c978ac8b86
+Change: UNFOLLOW (inferred from account IDs)
+Source: @firstround (ID 15307727) https://x.com/firstround
+Target: @ajripin (ID 17132452) https://x.com/ajripin
+X account fields (JSON extract): {"id":"17132452","name":"A.J. Ripin","username":"ajripin"}
+Observed at (UTC): 2026-12-22T10:26:17.444Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1866
+GET https://api.twitter.com/2/users/15307727/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T19:56:15.919Z to 2026-12-21T19:56:16.245Z, HTTP 200, SHA-256 c33cf0a65d27a66b8bb2265dc6a0479c1f9c004a58d9ac5332ae448242ec83ca
+Page 2: 2026-12-21T19:56:16.248Z to 2026-12-21T19:56:16.645Z, HTTP 200, SHA-256 22bf989196c0f54ff6ae013c68faf10f39b25bebcee6ad7cbe79f9304b63f10e
+Private snapshot SHA-256 (uncompressed): 1b69688c0f0ccdf32e838d2a68b69d0bf4fb72acde41ad0f9263d9948bba05a4
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1865
+GET https://api.twitter.com/2/users/15307727/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T10:26:16.726Z to 2026-12-22T10:26:17.096Z, HTTP 200, SHA-256 c33cf0a65d27a66b8bb2265dc6a0479c1f9c004a58d9ac5332ae448242ec83ca
+Page 2: 2026-12-22T10:26:17.102Z to 2026-12-22T10:26:17.444Z, HTTP 200, SHA-256 a63af704632e109c0f2f5c39c9bdd9aa934cc14f565b0855b2c9e96043628b22
+Private snapshot SHA-256 (uncompressed): d32cb9bec7d010b3bc29e2ce4c188cc522ff5bcce91f99c38a1cd97737c1c11e
