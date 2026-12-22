@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 220422641_FOLLOW_grayscale_YulianMateoo_b27860e88f75.txt
+Original SHA-256: 0fcd87db273aed185b46eb8880ace4b03d96c7474a8076a0da677e60a7a53973
+Change: FOLLOW @grayscale (ID 2800345565) -> @YulianMateoo (ID 1180333104055164928)
+Original observation (UTC): 2026-12-22T22:04:22.641Z
+Verified at (UTC): 2026-12-22T22:34:25.791Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T22:04:24.535Z
+Profile response SHA-256: b0b42ac959a3be6538863504637ef266b542a7119db29e14574f6b49c2855e30
+Latest visible post (UTC): 2026-12-22T19:46:12Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 529
+GET https://api.twitter.com/2/users/2800345565/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T22:34:25.449Z to 2026-12-22T22:34:25.791Z, HTTP 200, SHA-256 0ad1f328b668b82bcce869f1fe9e7697a7f563f0e49e25838007b398002148ed
+Private snapshot SHA-256 (uncompressed): 653df2f4c82c46b30b7896cde28b10301f1a72d639b25ad85b9bf15731ff333d
