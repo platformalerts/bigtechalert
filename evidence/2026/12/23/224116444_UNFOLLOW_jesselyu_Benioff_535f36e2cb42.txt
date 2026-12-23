@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 224116444_UNFOLLOW_jesselyu_Benioff_535f36e2cb42
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jesselyu (ID 1454334880679010309) https://x.com/jesselyu
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-23T22:41:16.444Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 470
+GET https://api.twitter.com/2/users/1454334880679010309/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T02:16:17.346Z to 2026-12-23T02:16:17.619Z, HTTP 200, SHA-256 5f72d22b68b6f00bfd5c8fd5409eee8b044933638bec27a977de8cff46b0aa2c
+Private snapshot SHA-256 (uncompressed): 06147741e5ba4fe35c197c0f513b91382f3d99ee09fb30ee5f2bcde562934a02
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 469
+GET https://api.twitter.com/2/users/1454334880679010309/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T22:41:16.130Z to 2026-12-23T22:41:16.444Z, HTTP 200, SHA-256 c7f9a252f7b6b220663a4f030cf9f9f6c1e2f5a0c8b2e1bc110798d2b5bb9d66
+Private snapshot SHA-256 (uncompressed): ac0004dbfa9b7fdf51fad5bd7e487ad7711ddbb4b90dba54c407794e3fdeb4e3
