@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230319146_FOLLOW_garrytan_EastOaklandDad_b1550ee483a8.txt
+Original SHA-256: 67b429b80cdc6d5d1770182ddc3600187a3e3a8a7e062a484ef07e6105b14b14
+Change: FOLLOW @garrytan (ID 11768582) -> @EastOaklandDad (ID 942437531064213504)
+Original observation (UTC): 2026-12-23T23:03:19.146Z
+Verified at (UTC): 2026-12-23T23:33:22.440Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T23:03:28.524Z
+Profile response SHA-256: 7640d55f5ce8ad3adfc92aa92fb2d4eb7b37a273a36771b8064fbd0478995d9f
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5732
+GET https://api.twitter.com/2/users/11768582/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-23T23:33:19.857Z to 2026-12-23T23:33:20.227Z, HTTP 200, SHA-256 c4321f39ab791e7f217ba6e796d533325d96d7a00f19bc05da4f666535b06dc6
+Page 2: 2026-12-23T23:33:20.231Z to 2026-12-23T23:33:20.571Z, HTTP 200, SHA-256 b9912b9d20ccdd82335f0be0a8f326b9d3dd6d1f70d4dc4d3d8e7180c8b2f180
+Page 3: 2026-12-23T23:33:20.580Z to 2026-12-23T23:33:21.026Z, HTTP 200, SHA-256 31db7efe4953bbe707bf18aa560caa8c55a4c3ee5e7da547170384fe3d5a9402
+Page 4: 2026-12-23T23:33:21.033Z to 2026-12-23T23:33:21.538Z, HTTP 200, SHA-256 e3d21d253b88a4c3aa7d64766fe0ffda9d4d398d8416dddc8da6b0ee6b935025
+Page 5: 2026-12-23T23:33:21.544Z to 2026-12-23T23:33:22.023Z, HTTP 200, SHA-256 b4ddb2276a5d6d94af69e1a85babcea3112ecd6be3ac9bd93ad06623f4ee949a
+Page 6: 2026-12-23T23:33:22.028Z to 2026-12-23T23:33:22.440Z, HTTP 200, SHA-256 9fa2011accdbffed0a3a07c1d6f7eecc51a4bb722a4edeb87958bd7123469970
+Private snapshot SHA-256 (uncompressed): 47000fa50b906f83eb943b593b57b6cea45097fb77bdf84808ea0b1864eba11f
