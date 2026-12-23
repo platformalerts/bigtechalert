@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 061011589_FOLLOW_jackclarksf_no__________end_68764066a72d.txt
+Original SHA-256: e6246875a2684deddb1714aa824325fc0c492a1dcc8eac350fafcf5a7de90e10
+Change: FOLLOW @jackclarksf (ID 86351835) -> @no__________end (ID 193109777)
+Original observation (UTC): 2026-12-23T06:10:11.589Z
+Verified at (UTC): 2026-12-23T06:40:23.550Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T06:10:14.157Z
+Profile response SHA-256: f6c24d6d3e7818e81cd3b522d3953317c39d116d3278fdd3302fe6f224781798
+Latest visible post (UTC): 2026-12-23T02:17:35Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4613
+GET https://api.twitter.com/2/users/86351835/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T06:40:21.184Z to 2026-12-23T06:40:21.598Z, HTTP 200, SHA-256 b8be62df473f850830ea87575fdd86b35aba3aeb3c00a0fbc3965ae07a2cf945
+Page 2: 2026-12-23T06:40:21.602Z to 2026-12-23T06:40:22.067Z, HTTP 200, SHA-256 ab197b52af70def148e666916ca2252e6569db1dd777155de1d520c80bbf2bcf
+Page 3: 2026-12-23T06:40:22.070Z to 2026-12-23T06:40:22.863Z, HTTP 200, SHA-256 a64789968a66645e5533c645acea9abdbe7e5e5b3ec4081c036c3120205ce7cb
+Page 4: 2026-12-23T06:40:22.868Z to 2026-12-23T06:40:23.215Z, HTTP 200, SHA-256 08ee3455cc9aa175b2234b437eefaf3c2b5286c153dc214bcb265c137f34ddc3
+Page 5: 2026-12-23T06:40:23.221Z to 2026-12-23T06:40:23.550Z, HTTP 200, SHA-256 10d53ecd1950675c9ef4707f450a635a728f02741bd04a080928fdebd6a7e79b
+Private snapshot SHA-256 (uncompressed): b42c570c0de21599880d9a4faf0b90d30364cef59d23545c705b5816590f4315
