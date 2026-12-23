@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 095826764_FOLLOW_openrouter_openstandard_e6a261e36a40
+Change: FOLLOW (inferred from account IDs)
+Source: @openrouter (ID 1681349314797240320) https://x.com/openrouter
+Target: @openstandard (ID 1728583320) https://x.com/openstandard
+X account fields (JSON extract): {"id":"1728583320","name":"Open Standard","username":"openstandard"}
+Observed at (UTC): 2026-12-23T09:58:26.764Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 391
+GET https://api.twitter.com/2/users/1681349314797240320/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T01:48:49.736Z to 2026-12-23T01:48:50.071Z, HTTP 200, SHA-256 fffb46865e894ed3f1995e215e5d1532a904fb24e87a6d4249778f54d3f2e2a3
+Private snapshot SHA-256 (uncompressed): ab92761cb7bbfbcbb9f3876612b3c062bb4edc0841f46d15322c7b3c5ab7e14c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 392
+GET https://api.twitter.com/2/users/1681349314797240320/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T09:58:26.481Z to 2026-12-23T09:58:26.764Z, HTTP 200, SHA-256 ba4caf8b68e38fb1899ab1ae87af7cb5e51752cd8b365dc9dd22c664806e7556
+Private snapshot SHA-256 (uncompressed): 263640a9589f6f3705fe4d5a533b3a147caba197c55eae95ff6f5648e3a2ab39
