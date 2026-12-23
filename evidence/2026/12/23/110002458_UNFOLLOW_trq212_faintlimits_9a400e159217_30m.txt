@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 110002458_UNFOLLOW_trq212_faintlimits_9a400e159217.txt
+Original SHA-256: 67fdd4880f9e1b770cb41c7f117ddf2209b854548ff46b4a228478aa92784ccb
+Change: UNFOLLOW @trq212 (ID 352806502) -> @faintlimits (ID 2010862417602101249)
+Original observation (UTC): 2026-12-23T11:00:02.458Z
+Verified at (UTC): 2026-12-23T11:30:06.266Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T11:00:08.576Z
+Profile response SHA-256: 0be921e89d01a9cdd0ac074635a1c609bd086b05575de1276c01234080ba74e5
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2092
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T11:30:04.852Z to 2026-12-23T11:30:05.397Z, HTTP 200, SHA-256 9d4f02025bf9153e2e60e96337e11af8e854c3262a3d3f923dc19f6f587de193
+Page 2: 2026-12-23T11:30:05.401Z to 2026-12-23T11:30:05.988Z, HTTP 200, SHA-256 e6c8e205cb830a5ddd91a4cf7c8e6da95e494070c74c9cea0fedda5a4f40dddb
+Page 3: 2026-12-23T11:30:05.992Z to 2026-12-23T11:30:06.266Z, HTTP 200, SHA-256 eb62757eebe322f5947f24968c514cdb5ea8bc8f293a2aceeb48212992e107d1
+Private snapshot SHA-256 (uncompressed): a75fb1c0d0b9e11df463dbcfb6b545f58d79e06fde143b502924024dcc369f90
