@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 231819341_FOLLOW_jeiting_Ivangrisa_2a7c55193995.txt
+Original SHA-256: e5a14227f1c437c19c66b36cb5ed9740e8888dcadbdd94bd1dace490842506c9
+Change: FOLLOW @jeiting (ID 2381521) -> @Ivangrisa (ID 1657896673)
+Original observation (UTC): 2026-12-23T23:18:19.341Z
+Verified at (UTC): 2026-12-23T23:48:22.960Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T23:18:24.340Z
+Profile response SHA-256: 018180100b573fcf584cb4c5f3514eec588795edae4d8957e2419233caf5cce2
+Latest visible post (UTC): 2026-12-23T20:00:46Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5098
+GET https://api.twitter.com/2/users/2381521/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-23T23:48:20.850Z to 2026-12-23T23:48:21.194Z, HTTP 200, SHA-256 8bbe3884b6443e6c9468b2fc6878ff0b662d8fbe041d75559d845bfcadca8cea
+Page 2: 2026-12-23T23:48:21.197Z to 2026-12-23T23:48:21.563Z, HTTP 200, SHA-256 cec3369c51ad9922075a6d6fe06c0d5447f5ce358dee2c93ff87541fbf0e9c71
+Page 3: 2026-12-23T23:48:21.572Z to 2026-12-23T23:48:22.019Z, HTTP 200, SHA-256 30c52a766e6413569be538c2dcd1953f138de5e26bd9aaec2df4a160c12d95a1
+Page 4: 2026-12-23T23:48:22.025Z to 2026-12-23T23:48:22.378Z, HTTP 200, SHA-256 5ea28c1e18d533dadb7e2a07563bbfc1a8e3ca058f6665ac70e943d4497e5bc9
+Page 5: 2026-12-23T23:48:22.385Z to 2026-12-23T23:48:22.713Z, HTTP 200, SHA-256 dff76b7aae06c8b92729b518c97540cc2823a53df1f8481d9d3a027267f361cf
+Page 6: 2026-12-23T23:48:22.720Z to 2026-12-23T23:48:22.960Z, HTTP 200, SHA-256 92e35ef2adfb7784937b23ceb2880cebd56fb5c445247c9b2893badafae7bc1f
+Private snapshot SHA-256 (uncompressed): c3cb2e4315a746e0cee2377da15a4bdf38b5912b8064679f5cd64feb735e246a
