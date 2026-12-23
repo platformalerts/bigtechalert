@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 151823258_FOLLOW_zizhpan_TensorWorldAI_544b3cff99a3.txt
+Original SHA-256: bd8b308741f520b319f3852b6e0f6354a40acdc15ae2e8198765a8003997d31e
+Change: FOLLOW @zizhpan (ID 1496348031494819842) -> @TensorWorldAI (ID 2115632099814432768)
+Original observation (UTC): 2026-12-23T15:18:23.258Z
+Verified at (UTC): 2026-12-23T15:48:32.323Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T15:18:25.138Z
+Profile response SHA-256: 41482f8d826c48c3e457549c72aa8086f4725a0a517b2fd37f91509e817a299f
+Latest visible post (UTC): 2026-12-22T19:45:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1087
+GET https://api.twitter.com/2/users/1496348031494819842/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T15:48:31.706Z to 2026-12-23T15:48:32.076Z, HTTP 200, SHA-256 89eed1ef10f74f58bc794714b0883ec1ab9fcb6b9424db034086b606078056b5
+Page 2: 2026-12-23T15:48:32.079Z to 2026-12-23T15:48:32.323Z, HTTP 200, SHA-256 7e604c3c677245aef1ceac0995df35c91ff033d485abba01e802613432080a0d
+Private snapshot SHA-256 (uncompressed): 564aa6433accf97dc35b8581edc132508083526fadd1bf6b50749a4accf79a87
