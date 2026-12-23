@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 091806330_FOLLOW_levie_Sam_McCandlish_4922bd049669
+Change: FOLLOW (inferred from account IDs)
+Source: @levie (ID 914061) https://x.com/levie
+Target: @Sam_McCandlish (ID 2118413905093607424) https://x.com/Sam_McCandlish
+X account fields (JSON extract): {"id":"2118413905093607424","name":"Sam McCandlish","username":"Sam_McCandlish"}
+Observed at (UTC): 2026-12-23T09:18:06.330Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 977
+GET https://api.twitter.com/2/users/914061/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T23:17:23.652Z to 2026-12-22T23:17:24.046Z, HTTP 200, SHA-256 55d69f1c289db7cb027b7d1e59c93139b6dffe3d886e3510b4c4b49d5a903de3
+Private snapshot SHA-256 (uncompressed): 69f9fae4a142e2801f00183f61f1e53e58ab0f472ef84359b8fa6c81d3207b2d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 978
+GET https://api.twitter.com/2/users/914061/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T09:18:05.927Z to 2026-12-23T09:18:06.330Z, HTTP 200, SHA-256 07e8a6c5efe8a6daf759bc444d88cd59dbba29e6ae5b6ef8505aea3ba67924a5
+Private snapshot SHA-256 (uncompressed): 337b0cac0f4f16abd27a731b3cf5c86927e9363079b4f104f49ada3b11df902a
