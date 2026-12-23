@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 223720108_FOLLOW_nikitabier_sbm367_070a7cac327f.txt
+Original SHA-256: 03a29086608a39bbd88ff841a2028e9d3ff47029e8fe495588aefd2a4f8162ae
+Change: FOLLOW @nikitabier (ID 636513296) -> @sbm367 (ID 3418202265)
+Original observation (UTC): 2026-12-23T22:37:20.108Z
+Verified at (UTC): 2026-12-23T23:07:27.302Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T22:37:24.055Z
+Profile response SHA-256: 8dcfdf306d115412a9ade3acdfde2d89c3d3f95fd091612e901a59abb942283e
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2068
+GET https://api.twitter.com/2/users/636513296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T23:07:26.369Z to 2026-12-23T23:07:26.702Z, HTTP 200, SHA-256 3d94c649134798cc1089c5112ce51aa7ec387131fe0b35fc2f6aa7c63ebddfb7
+Page 2: 2026-12-23T23:07:26.705Z to 2026-12-23T23:07:27.059Z, HTTP 200, SHA-256 d8927a88389bf6c664cb8cddbbe56d2686769aec186e327190e7cfd09fe6bc64
+Page 3: 2026-12-23T23:07:27.064Z to 2026-12-23T23:07:27.302Z, HTTP 200, SHA-256 2ca2e242cee278c5a0a625bb993dfb4e05339652d5093898d8028a4cb7888012
+Private snapshot SHA-256 (uncompressed): 2ed5b7a6d056006a25cf9cfde7aa78ad9fb285c7dd137ea73e5a5b2949110e23
