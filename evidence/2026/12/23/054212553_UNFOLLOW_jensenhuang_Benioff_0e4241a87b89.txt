@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 054212553_UNFOLLOW_jensenhuang_Benioff_0e4241a87b89
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jensenhuang (ID 2070631956824698880) https://x.com/jensenhuang
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-23T05:42:12.553Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 54
+GET https://api.twitter.com/2/users/2070631956824698880/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T00:42:15.800Z to 2026-12-23T00:42:16.033Z, HTTP 200, SHA-256 a32c63820af389713b5849ce5b7331beaa7a4b85fd86826812b92ed21999981b
+Private snapshot SHA-256 (uncompressed): c2e3e1bfa312492a1674cf419453dd380e5c075711871356ae1f39c25fec83ce
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 53
+GET https://api.twitter.com/2/users/2070631956824698880/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T05:42:12.301Z to 2026-12-23T05:42:12.553Z, HTTP 200, SHA-256 59041b36dd7658068665ac341df95044216786112a37d27b95ca0eb58e09d14b
+Private snapshot SHA-256 (uncompressed): 11a4126ec29b34eeec85a7a61f60bda590f8460fdca6e4a4dfef600f00714886
