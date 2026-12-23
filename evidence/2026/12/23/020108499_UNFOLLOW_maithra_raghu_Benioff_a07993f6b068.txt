@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 020108499_UNFOLLOW_maithra_raghu_Benioff_a07993f6b068
+Change: UNFOLLOW (inferred from account IDs)
+Source: @maithra_raghu (ID 888216099757490176) https://x.com/maithra_raghu
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-23T02:01:08.499Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 541
+GET https://api.twitter.com/2/users/888216099757490176/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T19:38:08.349Z to 2026-12-22T19:38:08.702Z, HTTP 200, SHA-256 61b9aa98424e35f42fa052b3f36cf07c4c5a74db501ee91255c14902dc02ade9
+Private snapshot SHA-256 (uncompressed): ded83c87b514900b89637b1458bfe1a3ba796f2091cb09417c91fd526fd8991c
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 540
+GET https://api.twitter.com/2/users/888216099757490176/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T02:01:08.177Z to 2026-12-23T02:01:08.499Z, HTTP 200, SHA-256 f589e86adeb311f270340eeea0adbf7f76db6cadca22c20d4920918eee3c76a7
+Private snapshot SHA-256 (uncompressed): 8428339ab5542fbb6597a231c218e33c2d88bd6de64bac35babfbcd74b10772e
