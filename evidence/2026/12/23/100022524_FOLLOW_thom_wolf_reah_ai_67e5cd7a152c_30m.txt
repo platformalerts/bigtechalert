@@ -1,0 +1,32 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 100022524_FOLLOW_thom_wolf_reah_ai_67e5cd7a152c.txt
+Original SHA-256: 3407c29cc926b07065beb39688fd7d91af79590d00c902ddb67a2a43c2db34a2
+Change: FOLLOW @thom_wolf (ID 246939962) -> @reah_ai (ID 4857640595)
+Original observation (UTC): 2026-12-23T10:00:22.524Z
+Verified at (UTC): 2026-12-23T10:30:31.495Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T10:00:32.075Z
+Profile response SHA-256: ec15b0040bdee1925db4eacaeb35704410964e2596edbfc9d6ccbc9899a6dea3
+Latest visible post (UTC): 2026-12-19T03:12:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 8322
+GET https://api.twitter.com/2/users/246939962/following?max_results=1000
+Pages: 9 (no further token)
+Page 1: 2026-12-23T10:30:27.846Z to 2026-12-23T10:30:28.179Z, HTTP 200, SHA-256 093a4238e73e8bf5af74d319a1c249dd84c835b1acca8d02b0c8a411c648e9db
+Page 2: 2026-12-23T10:30:28.181Z to 2026-12-23T10:30:28.551Z, HTTP 200, SHA-256 5bdfa5a1de3da1e7f598ace0335c14b693f32d100a144a233a189b63c9de17a8
+Page 3: 2026-12-23T10:30:28.559Z to 2026-12-23T10:30:29.196Z, HTTP 200, SHA-256 69e85ce3bc1c4f33a2c0a60a314ef19b6a550bfb43a41a6372f6c9a2f7caab15
+Page 4: 2026-12-23T10:30:29.199Z to 2026-12-23T10:30:29.645Z, HTTP 200, SHA-256 be23ffd47680d25b760947c284cf09c828a7dc410f81c23e4c1e8c1a3edc4757
+Page 5: 2026-12-23T10:30:29.661Z to 2026-12-23T10:30:30.007Z, HTTP 200, SHA-256 85f6d18424dcafce07b0990032ef71ae67e1189434c4e5e5f8f2b7830c94689e
+Page 6: 2026-12-23T10:30:30.019Z to 2026-12-23T10:30:30.360Z, HTTP 200, SHA-256 263746513f2dfc6fdd08b6ca53c9191f5b5a385096bcdb24c9755bf594ba6ff0
+Page 7: 2026-12-23T10:30:30.364Z to 2026-12-23T10:30:30.733Z, HTTP 200, SHA-256 bc6e8c75d282b25ddbb19e8b2c043b1d95b3ca7c992510365263ae09875d8e18
+Page 8: 2026-12-23T10:30:30.736Z to 2026-12-23T10:30:31.126Z, HTTP 200, SHA-256 01bbabcfdb39c00a8c0b1d028b8afd3708a693aeb8c6350f70fa6edc0f600a31
+Page 9: 2026-12-23T10:30:31.131Z to 2026-12-23T10:30:31.495Z, HTTP 200, SHA-256 cf9f890e13017dbd6dbae30fded84c7d79b5143a79ef512377012aa6e08870dd
+Private snapshot SHA-256 (uncompressed): 7d66c0e62d2cec37e48aaba95e6d824ff60ec0103fe4c890dc7d43c46f1d0e94
