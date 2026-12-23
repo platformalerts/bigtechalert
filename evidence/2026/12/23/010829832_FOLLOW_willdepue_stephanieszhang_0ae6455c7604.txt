@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 010829832_FOLLOW_willdepue_stephanieszhang_0ae6455c7604
+Change: FOLLOW (inferred from account IDs)
+Source: @willdepue (ID 998575387067142144) https://x.com/willdepue
+Target: @stephanieszhang (ID 1296702506924302338) https://x.com/stephanieszhang
+X account fields (JSON extract): {"id":"1296702506924302338","name":"Stephanie Zhang","username":"stephanieszhang"}
+Observed at (UTC): 2026-12-23T01:08:29.832Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2904
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T20:17:10.105Z to 2026-12-22T20:17:10.643Z, HTTP 200, SHA-256 d76da7bbc36b3cd970b1cb837a061a4a77a9214fe9600963942d6fe460736042
+Page 2: 2026-12-22T20:17:10.648Z to 2026-12-22T20:17:11.075Z, HTTP 200, SHA-256 d8c186b83d8bc7678620682c86bbf541a7eb7d99e748a046b63268b67d3d24f7
+Page 3: 2026-12-22T20:17:11.084Z to 2026-12-22T20:17:11.459Z, HTTP 200, SHA-256 25605365cc74bd03e58d552d2d1b77589f3e9af026cec76f519e3ba7523890ea
+Private snapshot SHA-256 (uncompressed): 216b23f0e9c06570468c86d91b04774f38e66d2d5516fe4d8b4b26a9b93b0abe
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2906
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T01:08:28.666Z to 2026-12-23T01:08:29.072Z, HTTP 200, SHA-256 dfea9d1bb62191ee8c6cfe46a6c99f981035a0e85d3d66c9816fc30193fa1d8b
+Page 2: 2026-12-23T01:08:29.074Z to 2026-12-23T01:08:29.463Z, HTTP 200, SHA-256 e089230acb7163a6538cb37300765409c3df5fc035370befead2dc03e96a12c3
+Page 3: 2026-12-23T01:08:29.471Z to 2026-12-23T01:08:29.832Z, HTTP 200, SHA-256 52d4714a5c5d19cb5766845639b26962b3b0de18456e5977b3aad285c4064de4
+Private snapshot SHA-256 (uncompressed): 327920fe7fa327de2bcff64c0ac7291678df5be7d98ff176ec69218f086c9ff1
