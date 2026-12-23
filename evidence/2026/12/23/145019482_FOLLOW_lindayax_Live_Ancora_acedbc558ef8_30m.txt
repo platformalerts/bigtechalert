@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 145019482_FOLLOW_lindayax_Live_Ancora_acedbc558ef8.txt
+Original SHA-256: 4d46a3b7f8b8f308fb8a1f704680accb7c1980f144728f78b6047059c6f3080b
+Change: FOLLOW @lindayax (ID 548263294) -> @Live_Ancora (ID 2029228884437413888)
+Original observation (UTC): 2026-12-23T14:50:19.482Z
+Verified at (UTC): 2026-12-23T15:20:24.706Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T14:50:23.105Z
+Profile response SHA-256: 9fc106f51e60affee7ded64d2c90fcc387f5f8263fcffd0e8b3bff17bc1f6702
+Latest visible post (UTC): 2026-12-03T15:56:49Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1667
+GET https://api.twitter.com/2/users/548263294/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T15:20:23.852Z to 2026-12-23T15:20:24.324Z, HTTP 200, SHA-256 d8a2b15d29abc609837373efbc0daeb727e7b586f50e9407394a3d2365a77142
+Page 2: 2026-12-23T15:20:24.327Z to 2026-12-23T15:20:24.706Z, HTTP 200, SHA-256 8d09fc61933dc171d42cddc0d4351050de3935512f65da81b7efd9d56e963aae
+Private snapshot SHA-256 (uncompressed): 9aad9f2f59e657754a8c3a4a7d334842b10d9089c18cd8fdcfefdd0c62b89287
