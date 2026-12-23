@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022923912_UNFOLLOW_id_aa_carmack_Benioff_30d9813cc33f.txt
+Original SHA-256: a2c33afcc5d59c705fbe7530cee1d3766cfc2874bd0733a3cfe215508b83dcf7
+Change: UNFOLLOW @id_aa_carmack (ID 175624200) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-23T02:29:23.912Z
+Verified at (UTC): 2026-12-23T02:59:35.123Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T02:29:25.044Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 298
+GET https://api.twitter.com/2/users/175624200/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T02:59:34.847Z to 2026-12-23T02:59:35.123Z, HTTP 200, SHA-256 642da77247c084c4b4927aac828a81b4076ee9756a517f9e43e74fb0cf48d559
+Private snapshot SHA-256 (uncompressed): a37bdef1c72c16d632661ecd0408cc3a1ca4c97fea6efc6ebc34acad1193f329
