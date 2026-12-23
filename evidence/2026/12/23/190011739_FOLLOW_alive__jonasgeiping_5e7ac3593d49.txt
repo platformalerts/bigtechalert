@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 190011739_FOLLOW_alive__jonasgeiping_5e7ac3593d49
+Change: FOLLOW (inferred from account IDs)
+Source: @alive_ (ID 14470738) https://x.com/alive_
+Target: @jonasgeiping (ID 1443639893083758598) https://x.com/jonasgeiping
+X account fields (JSON extract): {"id":"1443639893083758598","name":"Jonas Geiping","username":"jonasgeiping"}
+Observed at (UTC): 2026-12-23T19:00:11.739Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4547
+GET https://api.twitter.com/2/users/14470738/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T13:37:51.658Z to 2026-12-23T13:37:52.087Z, HTTP 200, SHA-256 bed39efe7f2a82126a93961d37d15ca3a4d319ed84f6e2dd84923c161d2d0890
+Page 2: 2026-12-23T13:37:52.092Z to 2026-12-23T13:37:52.427Z, HTTP 200, SHA-256 494265de8dbdcfd1ffebbea627338af243c9b9637f827fa0d7432fca5d1f36fb
+Page 3: 2026-12-23T13:37:52.433Z to 2026-12-23T13:37:52.854Z, HTTP 200, SHA-256 ef7692fe7e1152a3115eff2f16821cc823f20f43ae2ec7f2a38dee586a3fbb98
+Page 4: 2026-12-23T13:37:52.861Z to 2026-12-23T13:37:53.291Z, HTTP 200, SHA-256 125fa1480b248d0d3d8250a0017cb11b1d1679cb1caf542689eadc9489c7ec74
+Page 5: 2026-12-23T13:37:53.300Z to 2026-12-23T13:37:53.608Z, HTTP 200, SHA-256 c70f7755fa508978dc41a8610837fe4d1386c4994fccc5d8e4cee5643a0c9276
+Private snapshot SHA-256 (uncompressed): 036357bb6815e0de6424f62adb70929e8c631d648cb0f2776cc8f667f29539ec
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4552
+GET https://api.twitter.com/2/users/14470738/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T19:00:08.998Z to 2026-12-23T19:00:09.624Z, HTTP 200, SHA-256 9d91da6893d95209b2502e79f72474639be2910244f061953f8d9226af809d6d
+Page 2: 2026-12-23T19:00:09.627Z to 2026-12-23T19:00:10.219Z, HTTP 200, SHA-256 0a424fcc114d787e440f9f8796a4b05ee68d98b8c40c909b95754c2526fa55ea
+Page 3: 2026-12-23T19:00:10.224Z to 2026-12-23T19:00:10.847Z, HTTP 200, SHA-256 f680ff76768f1a79aeec1cb2f71344ea06bc4de213ad32a778934d1e6644e970
+Page 4: 2026-12-23T19:00:10.852Z to 2026-12-23T19:00:11.430Z, HTTP 200, SHA-256 e126efdce0e7e8ca70d944c3f5aa1a44b0f7c5e2f7547ac8a0ef462bcc0d6984
+Page 5: 2026-12-23T19:00:11.433Z to 2026-12-23T19:00:11.739Z, HTTP 200, SHA-256 ed795d5a63a01fd83b6f80559f9c5825d75b355d1096b4fdf2cd6b050754bf52
+Private snapshot SHA-256 (uncompressed): 2c319823f57b95add363fd8dc467ded67cc01042c92d80d9808badbe0a8169b5
