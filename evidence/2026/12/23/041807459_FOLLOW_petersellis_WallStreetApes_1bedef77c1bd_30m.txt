@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 041807459_FOLLOW_petersellis_WallStreetApes_1bedef77c1bd.txt
+Original SHA-256: ee9e18282445460ade9e4b8145c50dfda294efaacf5fbfc796b6724f0f7214fa
+Change: FOLLOW @petersellis (ID 15093118) -> @WallStreetApes (ID 1099579684981944320)
+Original observation (UTC): 2026-12-23T04:18:07.459Z
+Verified at (UTC): 2026-12-23T04:48:15.426Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T04:18:18.000Z
+Profile response SHA-256: 30d4a38d90aa46348c2a7fcb3b135d520a0162f48908e7b16777b12195b9560c
+Latest visible post (UTC): 2026-12-23T03:59:39Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1255
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T04:48:14.840Z to 2026-12-23T04:48:15.193Z, HTTP 200, SHA-256 8b2f4ace234249c0528c443844f560d3bbf6313b58abecc3975d9bf620d0ce94
+Page 2: 2026-12-23T04:48:15.195Z to 2026-12-23T04:48:15.426Z, HTTP 200, SHA-256 d42fefe102471277e49a9e679e90b23bbdccc4fa0483d11454a3ad3997fe9ff9
+Private snapshot SHA-256 (uncompressed): b05310475686a0ca644f022bd385d12c37f8ab9f3cb7fcfc7ebce5357dde77dc
