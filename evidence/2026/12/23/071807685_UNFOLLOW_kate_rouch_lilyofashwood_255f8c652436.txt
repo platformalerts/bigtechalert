@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 071807685_UNFOLLOW_kate_rouch_lilyofashwood_255f8c652436
+Change: UNFOLLOW (inferred from account IDs)
+Source: @kate_rouch (ID 2462442644) https://x.com/kate_rouch
+Target: @lilyofashwood (ID 1822803493771431936) https://x.com/lilyofashwood
+X account fields (JSON extract): {"id":"1822803493771431936","name":"mily lily bily","username":"lilyofashwood"}
+Observed at (UTC): 2026-12-23T07:18:07.685Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2950
+GET https://api.twitter.com/2/users/2462442644/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T05:16:28.543Z to 2026-12-23T05:16:29.027Z, HTTP 200, SHA-256 f705bd9824a3eafd2265bd97465608bc02b754ab5e502c1cf654238744038163
+Page 2: 2026-12-23T05:16:29.031Z to 2026-12-23T05:16:29.443Z, HTTP 200, SHA-256 ef9b3e6ad491f433a6a44383b72821eef75ba5dce1fae34586075175ea2c198b
+Page 3: 2026-12-23T05:16:29.450Z to 2026-12-23T05:16:29.777Z, HTTP 200, SHA-256 7acd6c9c61721a39c58e97de1990ca692c83be3714a481e04f14613f690eca8c
+Private snapshot SHA-256 (uncompressed): a01f5ed22f6b4e93fde06bd9d0734ccab5a09e8603f74b6179632b253300db86
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2949
+GET https://api.twitter.com/2/users/2462442644/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T07:18:06.420Z to 2026-12-23T07:18:06.838Z, HTTP 200, SHA-256 f705bd9824a3eafd2265bd97465608bc02b754ab5e502c1cf654238744038163
+Page 2: 2026-12-23T07:18:06.840Z to 2026-12-23T07:18:07.179Z, HTTP 200, SHA-256 0c4c32057b694b8d41cc3d605df7fa8f29e9680aeda6d3e3f141af4dba7e5c2f
+Page 3: 2026-12-23T07:18:07.188Z to 2026-12-23T07:18:07.685Z, HTTP 200, SHA-256 21fc75dbdc10ce6e4dd402f581631afb39a8d307b895375634b9f93285a7526d
+Private snapshot SHA-256 (uncompressed): d482fad90b8b1e42198976f15e7b251f14e79ae15532bd1e05438231a37db4c6
