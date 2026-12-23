@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 071511474_FOLLOW_elonmusk_spacegerst_8821b84b339c.txt
+Original SHA-256: e8214d9aa08faf8324614302380f8a4ae124109fe9e60c25da96d8b43b31e335
+Change: FOLLOW @elonmusk (ID 44196397) -> @spacegerst (ID 336228272)
+Original observation (UTC): 2026-12-23T07:15:11.474Z
+Verified at (UTC): 2026-12-23T07:45:12.469Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T07:15:14.305Z
+Profile response SHA-256: afac4f4d53b1b187f172cbf0ebe910a210889e8e5b94628c537daf9f4219f01a
+Latest visible post (UTC): 2026-12-22T23:07:48Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1433
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T07:45:11.846Z to 2026-12-23T07:45:12.194Z, HTTP 200, SHA-256 8aac38d1408e4c36bda970c1857056d45f90a1535eb9116ca2829208819b72b9
+Page 2: 2026-12-23T07:45:12.199Z to 2026-12-23T07:45:12.469Z, HTTP 200, SHA-256 c6c96fef81c0e363acad92636a5c908e6e49c621d789b7fd2a32c557a7f77438
+Private snapshot SHA-256 (uncompressed): 46d1b3b596d50de78a899d46f750caea97c35524d15bbd9824aa942a66538e42
