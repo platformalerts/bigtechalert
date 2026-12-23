@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 054212553_UNFOLLOW_jensenhuang_Benioff_0e4241a87b89.txt
+Original SHA-256: 523c67e00e5262cc47f772f6295d5e2948914337042237adf408f64592513e6f
+Change: UNFOLLOW @jensenhuang (ID 2070631956824698880) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-23T05:42:12.553Z
+Verified at (UTC): 2026-12-23T06:12:14.082Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T05:42:23.063Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 53
+GET https://api.twitter.com/2/users/2070631956824698880/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T06:12:13.850Z to 2026-12-23T06:12:14.082Z, HTTP 200, SHA-256 59041b36dd7658068665ac341df95044216786112a37d27b95ca0eb58e09d14b
+Private snapshot SHA-256 (uncompressed): fe700d23cea1d3485f87af6a3d9a9620ff39451369a93185c4edd5b593efa219
