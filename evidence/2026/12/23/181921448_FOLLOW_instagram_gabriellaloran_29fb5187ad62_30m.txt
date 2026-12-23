@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 181921448_FOLLOW_instagram_gabriellaloran_29fb5187ad62.txt
+Original SHA-256: 31d99a1f4d9824fac9aaca71a1939c770724eaa63dba5067c9a129d5fd94c732
+Change: FOLLOW @instagram (ID 180505807) -> @gabriellaloran (ID 130963155)
+Original observation (UTC): 2026-12-23T18:19:21.448Z
+Verified at (UTC): 2026-12-23T18:49:30.334Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T18:19:27.072Z
+Profile response SHA-256: b901aaf928fe4532b7445eebac6d828a1709578be0005d6ec005bc791e6d8406
+Latest visible post (UTC): 2026-11-25T20:49:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 225
+GET https://api.twitter.com/2/users/180505807/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T18:49:30.093Z to 2026-12-23T18:49:30.334Z, HTTP 200, SHA-256 387d6f258cbdc5baf8bf5e7596fe1988d78a7d8c12b4aedef2b846188a9af5a6
+Private snapshot SHA-256 (uncompressed): 618a11f799e7889bb86b30a61fa829af67150962166d26f249746ed3340425e9
