@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 181921448_FOLLOW_instagram_gabriellaloran_29fb5187ad62
+Change: FOLLOW (inferred from account IDs)
+Source: @instagram (ID 180505807) https://x.com/instagram
+Target: @gabriellaloran (ID 130963155) https://x.com/gabriellaloran
+X account fields (JSON extract): {"id":"130963155","name":"off","username":"gabriellaloran"}
+Observed at (UTC): 2026-12-23T18:19:21.448Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 224
+GET https://api.twitter.com/2/users/180505807/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T16:36:24.727Z to 2026-12-23T16:36:24.998Z, HTTP 200, SHA-256 254c021a044dc6ffddec92c9ab43d0f59fe412bbbb0914eac96350204759aeb4
+Private snapshot SHA-256 (uncompressed): ca7b5e6673265e4bcdfedf70588bc51318f09ab42cbbb971ffbcba5171dbf05a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 225
+GET https://api.twitter.com/2/users/180505807/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T18:19:21.184Z to 2026-12-23T18:19:21.448Z, HTTP 200, SHA-256 387d6f258cbdc5baf8bf5e7596fe1988d78a7d8c12b4aedef2b846188a9af5a6
+Private snapshot SHA-256 (uncompressed): 55e6fae92046f648eb7bb234f9235b094f1fca5e4db2c8c0ca7850bd9d31a30a
