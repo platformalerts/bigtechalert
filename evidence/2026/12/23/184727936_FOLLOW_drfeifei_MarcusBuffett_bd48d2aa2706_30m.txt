@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 184727936_FOLLOW_drfeifei_MarcusBuffett_bd48d2aa2706.txt
+Original SHA-256: 35f261b60fd37f1a453add43122713fcc66dd0ff456504a02c895c9a88725c1b
+Change: FOLLOW @drfeifei (ID 130745589) -> @MarcusBuffett (ID 823743974)
+Original observation (UTC): 2026-12-23T18:47:27.936Z
+Verified at (UTC): 2026-12-23T19:17:38.623Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T18:47:32.059Z
+Profile response SHA-256: c402de266e90b8f489c4bb927fb40823dee3a67b60a4a4c3c6f6929f142a6275
+Latest visible post (UTC): 2026-12-21T19:42:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1215
+GET https://api.twitter.com/2/users/130745589/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T19:17:37.934Z to 2026-12-23T19:17:38.340Z, HTTP 200, SHA-256 54f936a4113aaeea6454f19fb8adef154ff58576f4cda404ca93bdc42c1821c9
+Page 2: 2026-12-23T19:17:38.343Z to 2026-12-23T19:17:38.623Z, HTTP 200, SHA-256 a9f4fd5f1bbda326ee8f447fdf7090e76ffb6576a747a749285ec699626ca4ae
+Private snapshot SHA-256 (uncompressed): 77d71fedf79d56d716135f4b1cf1ae099084b64116a4b63e641eb23a78a669e7
