@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 173216951_FOLLOW_aelluswamy_travisk_a7c29127826d
+Change: FOLLOW (inferred from account IDs)
+Source: @aelluswamy (ID 87657877) https://x.com/aelluswamy
+Target: @travisk (ID 9729502) https://x.com/travisk
+X account fields (JSON extract): {"id":"9729502","name":"travis kalanick","username":"travisk"}
+Observed at (UTC): 2026-12-23T17:32:16.951Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 616
+GET https://api.twitter.com/2/users/87657877/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T23:53:06.095Z to 2026-12-22T23:53:06.488Z, HTTP 200, SHA-256 528a652101d837f1bbfda643d1c789d935b798fefc09cf2a5b7ec90115a0fafe
+Private snapshot SHA-256 (uncompressed): ed826bc5657418d8036da5434e0a9f4c84b92191b4642e6461e9762123c4c2ab
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 617
+GET https://api.twitter.com/2/users/87657877/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T17:32:16.604Z to 2026-12-23T17:32:16.951Z, HTTP 200, SHA-256 68a011e5824cb09339fad62b2471dca5917a60038beac389af3fd1c559cb6a0c
+Private snapshot SHA-256 (uncompressed): 78e3d29a60c008710e3741fddb930abd0e9014ddbad20b428e508a3b2a59dfa8
