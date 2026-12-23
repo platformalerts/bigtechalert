@@ -1,0 +1,60 @@
+{
+    "schema_version": 1,
+    "capture_id": "2135586527577284997-20261223T040511Z-8c6f479d3893",
+    "tweet_id": "2135586527577284997",
+    "username": "photomatt",
+    "source_url": "https://x.com/photomatt/status/2135586527577284997",
+    "post_published_at_utc": "2026-12-23T04:01:20Z",
+    "capture_requested_at_utc": "2026-12-23T04:05:03Z",
+    "local_archive_completed_at_utc": "2026-12-23T04:05:11Z",
+    "record_prepared_at_utc": "2026-12-23T04:06:01Z",
+    "provider_rendered_at_utc": null,
+    "provider_cache_status": "unknown",
+    "provider": "shot-scraper",
+    "microlink_asset_url": null,
+    "local_asset_url": "https://barredo.work/alerts/tweet_screenshots/2135586527577284997.png",
+    "render_url": "https://platform.twitter.com/embed/Tweet.html?id=2135586527577284997&lang=en&theme=light",
+    "capture_method": "official_x_embed",
+    "request_parameters": {
+        "tool": "shot-scraper",
+        "version": "1.12",
+        "render_url": "https://platform.twitter.com/embed/Tweet.html?id=2135586527577284997&lang=en&theme=light",
+        "viewport": {
+            "width": 1000,
+            "height": 1200,
+            "device_scale_factor": 2
+        },
+        "layout": "adaptive_x_widget_v2",
+        "frame": {
+            "width": 1080,
+            "height": 3313,
+            "padding": 24
+        },
+        "widget": {
+            "width": 1100,
+            "height": 3480,
+            "sha256": "e611021bdb64c7f1f878d0699088f9e056fe993ae84049bbb90b72e28cce56b7"
+        },
+        "content_validation": "post_permalink_and_collected_text_v2",
+        "rendered_post": {
+            "requested_id": "2135586527577284997",
+            "id": "2135505059924656192",
+            "url": "https://x.com/saprmarks/status/2135505059924656192",
+            "relation": "retweet"
+        },
+        "authenticated": false
+    },
+    "capture_configuration_source": "saved_request_parameters",
+    "image": {
+        "filename": "screenshot.png",
+        "media_type": "image/png",
+        "bytes": 2145582,
+        "width": 1080,
+        "height": 3313,
+        "sha256": "8c6f479d38931fd35680779085c14a40296d4623f54f541a705f78efcb3008f4"
+    },
+    "archive_repositories": [
+        "platformalerts/bigtechalert"
+    ],
+    "github_path": "captures/2026/12/23/photomatt-2135586527577284997/20261223T040511Z-8c6f479d3893"
+}
