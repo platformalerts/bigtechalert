@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 043007464_FOLLOW_kalshi_EmlynThompsonNY_3b2d4d47a402
+Change: FOLLOW (inferred from account IDs)
+Source: @kalshi (ID 1071484733543079936) https://x.com/kalshi
+Target: @EmlynThompsonNY (ID 1919538120586100737) https://x.com/EmlynThompsonNY
+X account fields (JSON extract): {"id":"1919538120586100737","name":"Emlyn Thompson","username":"EmlynThompsonNY"}
+Observed at (UTC): 2026-12-23T04:30:07.464Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1984
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T14:10:10.024Z to 2026-12-22T14:10:14.476Z, HTTP 200, SHA-256 4fa1a77ddb240d3d2c741612dff439a047a985897758b42ed14bc6da97b24690
+Page 2: 2026-12-22T14:10:14.479Z to 2026-12-22T14:10:14.865Z, HTTP 200, SHA-256 7e1f781858230d5db2026bf79c020f5570b9cb409de1bc11057779d6fa3c7240
+Private snapshot SHA-256 (uncompressed): e2b8bb0ea6e62cc6ca18f82d1fb76ccb5c5687f43e2a52ab91f7fcc590314439
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1985
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T04:30:06.711Z to 2026-12-23T04:30:07.105Z, HTTP 200, SHA-256 afbc533de37438c8f819de5285fbd73e7a8ada3b4c1a45a5ebff075a5b7e9cfa
+Page 2: 2026-12-23T04:30:07.110Z to 2026-12-23T04:30:07.464Z, HTTP 200, SHA-256 7a6a9bef4d29549eefbe0dea5a7471844f7a3b82671187143c3f17ff523f4616
+Private snapshot SHA-256 (uncompressed): 394f2f2f17d07a0e0324439390b552c2500d39e02c7900878df1b6e8e7d94a3a
