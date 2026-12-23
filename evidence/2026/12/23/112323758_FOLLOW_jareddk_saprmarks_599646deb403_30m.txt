@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 112323758_FOLLOW_jareddk_saprmarks_599646deb403.txt
+Original SHA-256: f782e3dba583e0db9568aa7ad830de58fc42d2634fb80f22d2fa8771cd74854f
+Change: FOLLOW @jareddk (ID 18786500) -> @saprmarks (ID 1712234210109587456)
+Original observation (UTC): 2026-12-23T11:23:23.758Z
+Verified at (UTC): 2026-12-23T11:53:33.069Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T11:23:34.158Z
+Profile response SHA-256: cf644322d17032c6f86daab9adc3066b5e76685f740a10302332b7dd922723c5
+Latest visible post (UTC): 2026-12-23T07:49:19Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 11
+GET https://api.twitter.com/2/users/18786500/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T11:53:32.869Z to 2026-12-23T11:53:33.069Z, HTTP 200, SHA-256 6cf97b8d8028f6948ba26ca6b6e4079b779409afaaa8415d17907b894c8e6bea
+Private snapshot SHA-256 (uncompressed): a26f269d71b7fe2c10be6b39e15b705f3c9036df8c208779448e6d9284f26973
