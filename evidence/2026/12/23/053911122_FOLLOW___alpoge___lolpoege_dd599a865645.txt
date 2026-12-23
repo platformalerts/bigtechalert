@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 053911122_FOLLOW___alpoge___lolpoege_dd599a865645
+Change: FOLLOW (inferred from account IDs)
+Source: @__alpoge__ (ID 1824947668763992064) https://x.com/__alpoge__
+Target: @lolpoege (ID 2118591197136465920) https://x.com/lolpoege
+X account fields (JSON extract): {"id":"2118591197136465920","name":"lol","username":"lolpoege"}
+Observed at (UTC): 2026-12-23T05:39:11.122Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 261
+GET https://api.twitter.com/2/users/1824947668763992064/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T11:03:08.473Z to 2026-12-22T11:03:08.789Z, HTTP 200, SHA-256 b81f4cdb5176775dd015f5e9903117fa3ff981425f94e27f22a048bfc0a839e3
+Private snapshot SHA-256 (uncompressed): 2d197849b6da96594ac6a2722e2b918739a6a4fbd2cf7ab324946bbe9523373f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 262
+GET https://api.twitter.com/2/users/1824947668763992064/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T05:39:10.802Z to 2026-12-23T05:39:11.122Z, HTTP 200, SHA-256 074cfeddf0f683260a4e101ddceddcc747bec405b0ead551f9438430a61c04ea
+Private snapshot SHA-256 (uncompressed): fa4514db4c60e60129c0349f95d862b3a063f07d7239fb2b3e4eef76fdd9bc1a
