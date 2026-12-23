@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 173216951_FOLLOW_aelluswamy_travisk_a7c29127826d.txt
+Original SHA-256: 551323ed4bc6f3224e197660f81925cbcea1e4632587500f8c5652ae088775fb
+Change: FOLLOW @aelluswamy (ID 87657877) -> @travisk (ID 9729502)
+Original observation (UTC): 2026-12-23T17:32:16.951Z
+Verified at (UTC): 2026-12-23T18:02:28.164Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T17:32:20.044Z
+Profile response SHA-256: d7cda605b7b85dc6abeb2e43026bf2ad0b8e6a6e8e56387c7ff7fdb5ab9dc759
+Latest visible post (UTC): 2026-12-23T15:56:47Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 617
+GET https://api.twitter.com/2/users/87657877/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T18:02:27.870Z to 2026-12-23T18:02:28.164Z, HTTP 200, SHA-256 68a011e5824cb09339fad62b2471dca5917a60038beac389af3fd1c559cb6a0c
+Private snapshot SHA-256 (uncompressed): 8151c6365296130a21f09587d00e643e9cef172f6da59b2f09171c750e3ae14a
