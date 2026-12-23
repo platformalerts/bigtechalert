@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 140131181_FOLLOW_lisasu_rookisaacman_8bf3dd92f1b7
+Change: FOLLOW (inferred from account IDs)
+Source: @lisasu (ID 836224570013138944) https://x.com/lisasu
+Target: @rookisaacman (ID 1279551125264445448) https://x.com/rookisaacman
+X account fields (JSON extract): {"id":"1279551125264445448","name":"Jared Isaacman","username":"rookisaacman"}
+Observed at (UTC): 2026-12-23T14:01:31.181Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 490
+GET https://api.twitter.com/2/users/836224570013138944/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T05:38:06.589Z to 2026-12-23T05:38:06.982Z, HTTP 200, SHA-256 66548a94ee8c93910128e52d909d111e8408a4a615dfc23502ae940d847291c3
+Private snapshot SHA-256 (uncompressed): 73acf1f7c6238423d76fc60621420c91c037f3f9eecd7556451cd6245d743c76
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 491
+GET https://api.twitter.com/2/users/836224570013138944/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T14:01:30.851Z to 2026-12-23T14:01:31.181Z, HTTP 200, SHA-256 4b7039be949b7fe3a8f0cfd25ebeedf9c599d3350ace2b53a0aae6a8b513c2cd
+Private snapshot SHA-256 (uncompressed): 2be6b37aece2287811800c7044953ec0f198bb603b27239dce36bcea274fc365
