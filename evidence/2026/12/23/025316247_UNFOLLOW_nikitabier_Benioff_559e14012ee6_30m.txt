@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 025316247_UNFOLLOW_nikitabier_Benioff_559e14012ee6.txt
+Original SHA-256: 93075498d273944aab1c2ea1e532a27cb7f9e6f683017cc5b602a45f75f480e2
+Change: UNFOLLOW @nikitabier (ID 636513296) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-23T02:53:16.247Z
+Verified at (UTC): 2026-12-23T03:23:20.034Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T02:53:23.322Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2067
+GET https://api.twitter.com/2/users/636513296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T03:23:18.854Z to 2026-12-23T03:23:19.242Z, HTTP 200, SHA-256 5099493daa67de943983c469950834a2e5557eeed220516e68e6a5d33f3f6484
+Page 2: 2026-12-23T03:23:19.245Z to 2026-12-23T03:23:19.785Z, HTTP 200, SHA-256 76dd6a108d5e25f9b2b4fdf5eb603826ed0da669a16aa191ceef0510e9c93ada
+Page 3: 2026-12-23T03:23:19.790Z to 2026-12-23T03:23:20.034Z, HTTP 200, SHA-256 0831304baa987c97ecc01df77bd49d53ff3752bba5e32e90b76bcd79c3e625fb
+Private snapshot SHA-256 (uncompressed): c0a0c222bb7a94dc826176293dd3d31c3b8d75f14f0dfa5ae785cb2fdba1ff15
