@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 151823258_FOLLOW_zizhpan_TensorWorldAI_544b3cff99a3
+Change: FOLLOW (inferred from account IDs)
+Source: @zizhpan (ID 1496348031494819842) https://x.com/zizhpan
+Target: @TensorWorldAI (ID 2115632099814432768) https://x.com/TensorWorldAI
+X account fields (JSON extract): {"id":"2115632099814432768","name":"TensorWorld","username":"TensorWorldAI"}
+Observed at (UTC): 2026-12-23T15:18:23.258Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1086
+GET https://api.twitter.com/2/users/1496348031494819842/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T16:39:21.903Z to 2026-12-22T16:39:22.470Z, HTTP 200, SHA-256 b5b9e67ba97cf9c885a0e5e40683eb333dd0df60fb36525d2236a8aada984dfe
+Page 2: 2026-12-22T16:39:22.472Z to 2026-12-22T16:39:22.723Z, HTTP 200, SHA-256 8bcd8b1f586ccb62ba4c3a481bd2ac105d5fc321fb8abda0a552a76e9fdbe871
+Private snapshot SHA-256 (uncompressed): be4de3dde444522f108034056fcbc3bda3e368a1f9e84b9b7fc9302dec5426c5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1087
+GET https://api.twitter.com/2/users/1496348031494819842/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T15:18:22.411Z to 2026-12-23T15:18:22.959Z, HTTP 200, SHA-256 89eed1ef10f74f58bc794714b0883ec1ab9fcb6b9424db034086b606078056b5
+Page 2: 2026-12-23T15:18:22.964Z to 2026-12-23T15:18:23.258Z, HTTP 200, SHA-256 7e604c3c677245aef1ceac0995df35c91ff033d485abba01e802613432080a0d
+Private snapshot SHA-256 (uncompressed): 725f923f435351d5783a8c5451eef369de82054ac27556807bbf2cecc236c83d
