@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 215721362_UNFOLLOW_arthurmensch_a_bergeaud_73e8e075893f
+Change: UNFOLLOW (inferred from account IDs)
+Source: @arthurmensch (ID 51091819) https://x.com/arthurmensch
+Target: @a_bergeaud (ID 734845591537225728) https://x.com/a_bergeaud
+X account fields (JSON extract): {"id":"734845591537225728","name":"Antonin Bergeaud","username":"a_bergeaud"}
+Observed at (UTC): 2026-12-23T21:57:21.362Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 850
+GET https://api.twitter.com/2/users/51091819/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T04:54:24.814Z to 2026-12-23T04:54:25.209Z, HTTP 200, SHA-256 ea835d5a13fda0571465961e55a877e235c5b458dc791bb7ac6f4a2bbcb2827a
+Private snapshot SHA-256 (uncompressed): dea75f7ca11f06e4c11927e0c1a0d6bc1dd8baf476a39acd2e2d4f683ec390a9
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 849
+GET https://api.twitter.com/2/users/51091819/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T21:57:20.985Z to 2026-12-23T21:57:21.362Z, HTTP 200, SHA-256 5548b31e8ff02f18347eaf2ca7a17eb5eed4e49c369e1d975efdb44d0cf8d631
+Private snapshot SHA-256 (uncompressed): f2c591ce4dc15cda78688df243998aa47dade1c5cc9cd9352d5e1b107dad8997
