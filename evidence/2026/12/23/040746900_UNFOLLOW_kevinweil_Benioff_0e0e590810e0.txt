@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 040746900_UNFOLLOW_kevinweil_Benioff_0e0e590810e0
+Change: UNFOLLOW (inferred from account IDs)
+Source: @kevinweil (ID 3452911) https://x.com/kevinweil
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-23T04:07:46.900Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2769
+GET https://api.twitter.com/2/users/3452911/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T11:22:15.911Z to 2026-12-22T11:22:16.568Z, HTTP 200, SHA-256 d3ad8cfbd6c4f4d6d7eb70b3b86d8f383c3355af91e523c1932b6c8dd65ecb2c
+Page 2: 2026-12-22T11:22:16.577Z to 2026-12-22T11:22:16.985Z, HTTP 200, SHA-256 0585f1b8bd40c18251fdbf840634e54ef3cb380f754c1a446034ee67806eb7e4
+Page 3: 2026-12-22T11:22:16.989Z to 2026-12-22T11:22:17.364Z, HTTP 200, SHA-256 b1d57e21d4f2065b8b3c8c16a7af31bde20c91c9fcc0a033f79dd4c0374fae4b
+Private snapshot SHA-256 (uncompressed): 6e4bbf477d3407b6209d917380ef56e4034631cff6063658fa166c6c881865a6
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2768
+GET https://api.twitter.com/2/users/3452911/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T04:07:45.568Z to 2026-12-23T04:07:46.018Z, HTTP 200, SHA-256 d3ad8cfbd6c4f4d6d7eb70b3b86d8f383c3355af91e523c1932b6c8dd65ecb2c
+Page 2: 2026-12-23T04:07:46.022Z to 2026-12-23T04:07:46.568Z, HTTP 200, SHA-256 d1436e1e61b9e6e42ea65284242e5d259fdfa451e45802f04f8024789bd1b392
+Page 3: 2026-12-23T04:07:46.573Z to 2026-12-23T04:07:46.900Z, HTTP 200, SHA-256 df71ef38a777c02df87da3d1f67032d0b41bb6ee210c75bbaee1652e318967bb
+Private snapshot SHA-256 (uncompressed): b7e1de871406ab6ed81e28c6204677271d4ba89d2c25159b586967b79dd54be8
