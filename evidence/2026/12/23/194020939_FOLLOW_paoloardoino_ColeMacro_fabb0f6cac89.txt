@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 194020939_FOLLOW_paoloardoino_ColeMacro_fabb0f6cac89
+Change: FOLLOW (inferred from account IDs)
+Source: @paoloardoino (ID 109404961) https://x.com/paoloardoino
+Target: @ColeMacro (ID 1455383636614647812) https://x.com/ColeMacro
+X account fields (JSON extract): {"id":"1455383636614647812","name":"Matt Cole","username":"ColeMacro"}
+Observed at (UTC): 2026-12-23T19:40:20.939Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 908
+GET https://api.twitter.com/2/users/109404961/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T17:29:06.572Z to 2026-12-22T17:29:06.917Z, HTTP 200, SHA-256 2b3d9769f2b43dec4b0397cabf137474876998bba5cee56eb9f9175890f5c1de
+Private snapshot SHA-256 (uncompressed): d7b671e1187e29a819d62cd30acab722fe4e37ad190787cee81f1266b9fe29bf
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 909
+GET https://api.twitter.com/2/users/109404961/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T19:40:20.581Z to 2026-12-23T19:40:20.939Z, HTTP 200, SHA-256 9c3439760d66c78b2fa6a3757e73a06d5f2cb06a5e62a51488c6d8b0c1bb719a
+Private snapshot SHA-256 (uncompressed): 138455c2367461e0412e6f29d35cfff7834f3dc3bcbba84d62cb0e9ef6aa10ee
