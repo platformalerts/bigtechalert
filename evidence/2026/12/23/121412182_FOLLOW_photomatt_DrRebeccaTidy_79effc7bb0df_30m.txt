@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 121412182_FOLLOW_photomatt_DrRebeccaTidy_79effc7bb0df.txt
+Original SHA-256: 04e92bcb03a0922cc2bf9c6309ed7af877b4475aa7950781e2a97abffbb0efff
+Change: FOLLOW @photomatt (ID 13479) -> @DrRebeccaTidy (ID 59183634)
+Original observation (UTC): 2026-12-23T12:14:12.182Z
+Verified at (UTC): 2026-12-23T12:44:17.846Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T12:14:22.290Z
+Profile response SHA-256: 91cefaddb98b6518e319eb56456c6bf8efadb439dcf63fb44890bd953dee5e3b
+Latest visible post (UTC): 2026-12-22T19:19:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4772
+GET https://api.twitter.com/2/users/13479/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T12:44:15.858Z to 2026-12-23T12:44:16.256Z, HTTP 200, SHA-256 cc252fb806009e42c66424fdef64aadb948f8bf23edcb14728c9696e098853aa
+Page 2: 2026-12-23T12:44:16.259Z to 2026-12-23T12:44:16.622Z, HTTP 200, SHA-256 65b13851f862050a2d68da887e22639fcc1ec423ef37ae613f8ad0203371767f
+Page 3: 2026-12-23T12:44:16.625Z to 2026-12-23T12:44:16.976Z, HTTP 200, SHA-256 099e46a0eee50d4e635626d8458853ec311711e48126c10846a3e78ccfc8a1d6
+Page 4: 2026-12-23T12:44:16.981Z to 2026-12-23T12:44:17.493Z, HTTP 200, SHA-256 54378a3af0e92257904b712eb1c342395ea9f7eb845cb8432fdf7fc3197d2bff
+Page 5: 2026-12-23T12:44:17.495Z to 2026-12-23T12:44:17.846Z, HTTP 200, SHA-256 13742f705f5dc8316d08f1348c4c65987365a4e8b5e050560f00b08169dca2df
+Private snapshot SHA-256 (uncompressed): 667e347a473ddfe13501d3cfd8848101f5b8f0285e8fc06907d880564960d824
