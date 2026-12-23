@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 091806330_FOLLOW_levie_Sam_McCandlish_4922bd049669.txt
+Original SHA-256: 240016606b4700f2f0c8f9a4b3cc28fe1ec2f753225390d69ec58909ce594127
+Change: FOLLOW @levie (ID 914061) -> @Sam_McCandlish (ID 2118413905093607424)
+Original observation (UTC): 2026-12-23T09:18:06.330Z
+Verified at (UTC): 2026-12-23T09:48:11.266Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T09:18:10.095Z
+Profile response SHA-256: a0b9b903b4dcb54ff8c149abf2f093cc05d054f264ea17f237d9a1a0f199b379
+Latest visible post (UTC): 2026-12-22T22:56:26Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 978
+GET https://api.twitter.com/2/users/914061/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T09:48:10.862Z to 2026-12-23T09:48:11.266Z, HTTP 200, SHA-256 07e8a6c5efe8a6daf759bc444d88cd59dbba29e6ae5b6ef8505aea3ba67924a5
+Private snapshot SHA-256 (uncompressed): 514373473cd603d80efadf680c6f2f202f25102153b6e4a51be1d525ef17b8b4
