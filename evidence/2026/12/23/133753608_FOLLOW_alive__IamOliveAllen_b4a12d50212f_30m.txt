@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 133753608_FOLLOW_alive__IamOliveAllen_b4a12d50212f.txt
+Original SHA-256: 3151378850d7ecd415d723e649eca374840e952d8a122f2ae63b0f289a28da0c
+Change: FOLLOW @alive_ (ID 14470738) -> @IamOliveAllen (ID 1649729148)
+Original observation (UTC): 2026-12-23T13:37:53.608Z
+Verified at (UTC): 2026-12-23T14:07:59.930Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T13:38:06.299Z
+Profile response SHA-256: 6e416be1997accf84056ea8c6c36e375f099ee5dae1101dd5ba5f2a19131619a
+Latest visible post (UTC): 2026-12-05T01:49:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4547
+GET https://api.twitter.com/2/users/14470738/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T14:07:57.866Z to 2026-12-23T14:07:58.432Z, HTTP 200, SHA-256 bed39efe7f2a82126a93961d37d15ca3a4d319ed84f6e2dd84923c161d2d0890
+Page 2: 2026-12-23T14:07:58.436Z to 2026-12-23T14:07:58.895Z, HTTP 200, SHA-256 494265de8dbdcfd1ffebbea627338af243c9b9637f827fa0d7432fca5d1f36fb
+Page 3: 2026-12-23T14:07:58.900Z to 2026-12-23T14:07:59.252Z, HTTP 200, SHA-256 ef7692fe7e1152a3115eff2f16821cc823f20f43ae2ec7f2a38dee586a3fbb98
+Page 4: 2026-12-23T14:07:59.256Z to 2026-12-23T14:07:59.617Z, HTTP 200, SHA-256 125fa1480b248d0d3d8250a0017cb11b1d1679cb1caf542689eadc9489c7ec74
+Page 5: 2026-12-23T14:07:59.622Z to 2026-12-23T14:07:59.930Z, HTTP 200, SHA-256 c70f7755fa508978dc41a8610837fe4d1386c4994fccc5d8e4cee5643a0c9276
+Private snapshot SHA-256 (uncompressed): b50b89799b2298c6fbbbfac5e65d8f466bbfbca536552c046e0e3d3f67eaf7e9
