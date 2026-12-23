@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 080118064_FOLLOW_cansar_MicahCarroll_fdd76fdae57f
+Change: FOLLOW (inferred from account IDs)
+Source: @cansar (ID 15775613) https://x.com/cansar
+Target: @MicahCarroll (ID 356711942) https://x.com/MicahCarroll
+X account fields (JSON extract): {"id":"356711942","name":"Micah Carroll","username":"MicahCarroll"}
+Observed at (UTC): 2026-12-23T08:01:18.064Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 374
+GET https://api.twitter.com/2/users/15775613/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T20:35:09.122Z to 2026-12-22T20:35:09.403Z, HTTP 200, SHA-256 39b53f1439e42900ef5f3291989cb0db3db755fa1ed3492d18fabb1887c7a6ca
+Private snapshot SHA-256 (uncompressed): b4279f89b88e22a433db08a0bd075f117128a8d1f107bba8345f6a82765c7a4e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 375
+GET https://api.twitter.com/2/users/15775613/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T08:01:17.729Z to 2026-12-23T08:01:18.064Z, HTTP 200, SHA-256 cbb8bfce0a2a13f77a011509f1247ab070454fcac1070bd8dce151a7d838b059
+Private snapshot SHA-256 (uncompressed): 787601e593119a3e21e480b25b7a4d38ada232c009e6f58a1879b3fdc0e5c729
