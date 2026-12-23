@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 081915033_UNFOLLOW_meta_GrandCircusCo_53e307faf0eb
+Change: UNFOLLOW (inferred from account IDs)
+Source: @meta (ID 2425151) https://x.com/meta
+Target: @GrandCircusCo (ID 542993733) https://x.com/GrandCircusCo
+X account fields (JSON extract): {"id":"542993733","name":"Grand Circus","username":"GrandCircusCo"}
+Observed at (UTC): 2026-12-23T08:19:15.033Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 685
+GET https://api.twitter.com/2/users/2425151/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T19:09:13.256Z to 2026-12-22T19:09:13.597Z, HTTP 200, SHA-256 c746cba7d1b8eccd4a6ff32d5dcee398d0ee7d0b748bd00663380956ad2b9c48
+Private snapshot SHA-256 (uncompressed): abf2f6cc7168dbecb1c98caaa13cbc021cb936593a418fc553550b36587d2c6f
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 684
+GET https://api.twitter.com/2/users/2425151/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T08:19:14.708Z to 2026-12-23T08:19:15.033Z, HTTP 200, SHA-256 0d3b4b34a3afac1983a9903282d48c4d09e63e87bddbd67cc9da26d0aed4c845
+Private snapshot SHA-256 (uncompressed): 9ac87ebe2cca73394f890df0cfdc3ad04de88f572bfe0008e58a786ad46f6bb6
