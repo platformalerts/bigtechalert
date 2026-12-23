@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 025316247_UNFOLLOW_nikitabier_Benioff_559e14012ee6
+Change: UNFOLLOW (inferred from account IDs)
+Source: @nikitabier (ID 636513296) https://x.com/nikitabier
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-23T02:53:16.247Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2068
+GET https://api.twitter.com/2/users/636513296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T10:44:14.721Z to 2026-12-22T10:44:15.115Z, HTTP 200, SHA-256 475bf7d7fc934d07ae15f3c7077a3543abfb85b89f9d4c556a5fbec6c49fdf64
+Page 2: 2026-12-22T10:44:15.120Z to 2026-12-22T10:44:15.445Z, HTTP 200, SHA-256 11c69758a84761fcd865d15508aea11aea0428865a2d47ec2fe791aeb5775946
+Page 3: 2026-12-22T10:44:15.453Z to 2026-12-22T10:44:15.712Z, HTTP 200, SHA-256 2ca2e242cee278c5a0a625bb993dfb4e05339652d5093898d8028a4cb7888012
+Private snapshot SHA-256 (uncompressed): 5391f94b4038bb0e2f10f4f5dbde7725e39c400865e9e44b49fff1383ed9a2fd
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2067
+GET https://api.twitter.com/2/users/636513296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T02:53:15.208Z to 2026-12-23T02:53:15.599Z, HTTP 200, SHA-256 5099493daa67de943983c469950834a2e5557eeed220516e68e6a5d33f3f6484
+Page 2: 2026-12-23T02:53:15.601Z to 2026-12-23T02:53:16.012Z, HTTP 200, SHA-256 76dd6a108d5e25f9b2b4fdf5eb603826ed0da669a16aa191ceef0510e9c93ada
+Page 3: 2026-12-23T02:53:16.016Z to 2026-12-23T02:53:16.247Z, HTTP 200, SHA-256 0831304baa987c97ecc01df77bd49d53ff3752bba5e32e90b76bcd79c3e625fb
+Private snapshot SHA-256 (uncompressed): c104434a5b8469b8d0433752110e809ff2a52e4e8d60c9d3f8a7516996baaec8
