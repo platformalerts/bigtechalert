@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 171518321_UNFOLLOW_bradlightcap_punishedDMD_712db5c7db59
+Change: UNFOLLOW (inferred from account IDs)
+Source: @bradlightcap (ID 296566034) https://x.com/bradlightcap
+Target: @punishedDMD (ID 2012622756269932544) https://x.com/punishedDMD
+X account fields (JSON extract): {"id":"2012622756269932544","name":"Punished DMD 🇺🇦🎄","username":"punishedDMD"}
+Observed at (UTC): 2026-12-23T17:15:18.321Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 999
+GET https://api.twitter.com/2/users/296566034/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T01:28:08.603Z to 2026-12-23T01:28:09.032Z, HTTP 200, SHA-256 3d00932987ee188251c7daa08d955ae949f994a32c06a60a84e839f46acf86c5
+Private snapshot SHA-256 (uncompressed): 06d75360c394a0982476c30fa2de1328377c9070b84abcace638f625dd00833e
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 996
+GET https://api.twitter.com/2/users/296566034/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T17:15:17.837Z to 2026-12-23T17:15:18.321Z, HTTP 200, SHA-256 cadd2ddb8e8e6f48dc38cc9c1074db0af3a878aacdb3c254019e07a53c477fb0
+Private snapshot SHA-256 (uncompressed): f00e0869dc136131257c65e9f51fc284be26f136dcfd92c51a6508a49d03f722
