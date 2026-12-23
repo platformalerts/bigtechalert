@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202911108_FOLLOW_trq212_Sam_McCandlish_3c7b73ce11a7.txt
+Original SHA-256: 6115a1ed2a54c7f978218f17669cddc28b9a5afc5ed321c512c553ae3a894699
+Change: FOLLOW @trq212 (ID 352806502) -> @Sam_McCandlish (ID 2118413905093607424)
+Original observation (UTC): 2026-12-23T20:29:11.108Z
+Verified at (UTC): 2026-12-23T20:59:13.914Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T20:29:13.726Z
+Profile response SHA-256: a0b9b903b4dcb54ff8c149abf2f093cc05d054f264ea17f237d9a1a0f199b379
+Latest visible post (UTC): 2026-12-22T22:56:26Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2094
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T20:59:12.859Z to 2026-12-23T20:59:13.314Z, HTTP 200, SHA-256 3baa4d532fcf269e7263b722e7034506ffd2690fb398449e4fc7589f76d7b17c
+Page 2: 2026-12-23T20:59:13.316Z to 2026-12-23T20:59:13.659Z, HTTP 200, SHA-256 ac1ce2fbc50c53c9bd93f57180ecec48a8c4b9eb6653f37559fe8fb109f8fc39
+Page 3: 2026-12-23T20:59:13.671Z to 2026-12-23T20:59:13.914Z, HTTP 200, SHA-256 538d6cf66a79007e8664d64b4f2f650721a0c096734d7ceae06207d84b415186
+Private snapshot SHA-256 (uncompressed): 0f91e71ee3ee306ef3897be06874ed31602176dd56c09b7864a84b3aca8aa0d3
