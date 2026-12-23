@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 020108499_UNFOLLOW_maithra_raghu_Benioff_a07993f6b068.txt
+Original SHA-256: dc519ae7b56e3a88b66ad30d63d651b3a70a1342a7e76ba681d979c4a59eb217
+Change: UNFOLLOW @maithra_raghu (ID 888216099757490176) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-23T02:01:08.499Z
+Verified at (UTC): 2026-12-23T02:31:15.164Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T02:01:12.222Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 540
+GET https://api.twitter.com/2/users/888216099757490176/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T02:31:14.843Z to 2026-12-23T02:31:15.164Z, HTTP 200, SHA-256 f589e86adeb311f270340eeea0adbf7f76db6cadca22c20d4920918eee3c76a7
+Private snapshot SHA-256 (uncompressed): 32b31e87a99ed92d21b851894853697651dc7332d8210702c9e805a55da03f15
