@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190808655_FOLLOW_dwarkesh_sp_tenobrus_14dfc9466e7d.txt
+Original SHA-256: 8c32f3f5d3f9702b4cb91f8d953b8849a46dbd5a21da28aaa8d08e5c2065215e
+Change: FOLLOW @dwarkesh_sp (ID 1209960539390201864) -> @tenobrus (ID 884616503898910722)
+Original observation (UTC): 2026-12-23T19:08:08.655Z
+Verified at (UTC): 2026-12-23T19:38:17.595Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T19:08:13.047Z
+Profile response SHA-256: 5a83b4e270c8574df0e362b6ba9748372ca7c07e52e764fb3f5809ff26f051a8
+Latest visible post (UTC): 2026-12-23T18:21:54Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1130
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T19:38:16.873Z to 2026-12-23T19:38:17.316Z, HTTP 200, SHA-256 d7f9233a56695dd8caf052a876aded562f4df4be8c6cc415ea0355459adb0573
+Page 2: 2026-12-23T19:38:17.319Z to 2026-12-23T19:38:17.595Z, HTTP 200, SHA-256 636a4184ad729dd909fb37e6adce95ef083c0c2ac3e3f3e7fee9cb14dd93e171
+Private snapshot SHA-256 (uncompressed): eca7100b50c321066b8689152bc01dcf652e32c5b483769da8c562adb801c259
