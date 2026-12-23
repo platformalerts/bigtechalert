@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 053911122_FOLLOW___alpoge___lolpoege_dd599a865645.txt
+Original SHA-256: c80ebbbec525e45ff88e7f0a8472fc337e02ba18daabb1878ed3a5dd4e42eb66
+Change: FOLLOW @__alpoge__ (ID 1824947668763992064) -> @lolpoege (ID 2118591197136465920)
+Original observation (UTC): 2026-12-23T05:39:11.122Z
+Verified at (UTC): 2026-12-23T06:09:19.106Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T05:39:20.601Z
+Profile response SHA-256: 2aed95bbb900677b7c890c659226a4b9937bf38084a1dc248e363e894bc6cd65
+Latest visible post (UTC): 2026-12-22T21:54:39Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 262
+GET https://api.twitter.com/2/users/1824947668763992064/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T06:09:18.853Z to 2026-12-23T06:09:19.106Z, HTTP 200, SHA-256 074cfeddf0f683260a4e101ddceddcc747bec405b0ead551f9438430a61c04ea
+Private snapshot SHA-256 (uncompressed): a6123f1d4ff16d7e7e3a84dcb94b64fe214a63c7a7cc77ddad20ecfe85c9d4d1
