@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 112323758_FOLLOW_jareddk_saprmarks_599646deb403
+Change: FOLLOW (inferred from account IDs)
+Source: @jareddk (ID 18786500) https://x.com/jareddk
+Target: @saprmarks (ID 1712234210109587456) https://x.com/saprmarks
+X account fields (JSON extract): {"id":"1712234210109587456","name":"Samuel Marks","username":"saprmarks"}
+Observed at (UTC): 2026-12-23T11:23:23.758Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 10
+GET https://api.twitter.com/2/users/18786500/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T16:25:19.491Z to 2026-12-22T16:25:19.774Z, HTTP 200, SHA-256 3970b11b9dfb45b9b0ec8d2e2401f7a5c1344a3a8debe5bc73ec43df66698224
+Private snapshot SHA-256 (uncompressed): e9465e883080f260b2b1a952eaad66e8990324ce6d85347367b7e8c106d72fd8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 11
+GET https://api.twitter.com/2/users/18786500/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T11:23:23.522Z to 2026-12-23T11:23:23.758Z, HTTP 200, SHA-256 6cf97b8d8028f6948ba26ca6b6e4079b779409afaaa8415d17907b894c8e6bea
+Private snapshot SHA-256 (uncompressed): 755f6e1ca843550a8e1aa7d04741ed4a2cd9ef88418405bcc09e98dfe64db6da
