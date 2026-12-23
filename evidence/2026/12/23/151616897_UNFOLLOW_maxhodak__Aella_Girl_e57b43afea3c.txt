@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 151616897_UNFOLLOW_maxhodak__Aella_Girl_e57b43afea3c
+Change: UNFOLLOW (inferred from account IDs)
+Source: @maxhodak_ (ID 25863330) https://x.com/maxhodak_
+Target: @Aella_Girl (ID 795885295) https://x.com/Aella_Girl
+X account fields (JSON extract): {"id":"795885295","name":"Aella","username":"Aella_Girl"}
+Observed at (UTC): 2026-12-23T15:16:16.897Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 834
+GET https://api.twitter.com/2/users/25863330/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T00:21:21.652Z to 2026-12-23T00:21:21.981Z, HTTP 200, SHA-256 83575c429799d10a385d9470b2e9c9df589b85e11b3e0457b5d5f10511037982
+Private snapshot SHA-256 (uncompressed): 6397b7d2265e7564473542910cd3fb9f4c530924a8bdc1a29ee5bbd02e6fe05d
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 833
+GET https://api.twitter.com/2/users/25863330/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T15:16:16.487Z to 2026-12-23T15:16:16.897Z, HTTP 200, SHA-256 9ba152c888301278b318177dd9958ab5f7438b932d50d70a1536c1d51252ba03
+Private snapshot SHA-256 (uncompressed): 5dc5aca9b1c306b708041a3e8069426b413a896efe0a9007d274bfb5695a6b08
