@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064521204_FOLLOW_dok2001_uwunetes_28d5e2d54ec0.txt
+Original SHA-256: b1db79d294fac939ab694a16a017a88607ffb2ca65a476880cd6f57e0194498a
+Change: FOLLOW @dok2001 (ID 34799361) -> @uwunetes (ID 1510053242549731328)
+Original observation (UTC): 2026-12-23T06:45:21.204Z
+Verified at (UTC): 2026-12-23T07:15:25.937Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T06:45:28.055Z
+Profile response SHA-256: a9d7f80e539516bb6b40158e8b88cafac6ee6f2df306dd78458677940956d2de
+Latest visible post (UTC): 2026-12-23T04:23:44Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2290
+GET https://api.twitter.com/2/users/34799361/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T07:15:24.839Z to 2026-12-23T07:15:25.272Z, HTTP 200, SHA-256 d26d8e89d7d6ede8874ba3a84e4f45dba388c623df41aa3ba802b9cfb2500b79
+Page 2: 2026-12-23T07:15:25.275Z to 2026-12-23T07:15:25.660Z, HTTP 200, SHA-256 5cf4c5d01ccc8ed928e1a5425675067567f3bf4e2b2969c5acbbce5237bb81f4
+Page 3: 2026-12-23T07:15:25.664Z to 2026-12-23T07:15:25.937Z, HTTP 200, SHA-256 1cd025cd5f71ddc8d0ec28f1b4c74d9a68ab9046b378aaebe0ca3d4be094c93a
+Private snapshot SHA-256 (uncompressed): b6a3369290fe4a4686834ea699da889c4cc7496793fbc4defe289c9eb420ef98
