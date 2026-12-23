@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 071511474_FOLLOW_elonmusk_spacegerst_8821b84b339c
+Change: FOLLOW (inferred from account IDs)
+Source: @elonmusk (ID 44196397) https://x.com/elonmusk
+Target: @spacegerst (ID 336228272) https://x.com/spacegerst
+X account fields (JSON extract): {"id":"336228272","name":"Bill Gerstenmaier","username":"spacegerst"}
+Observed at (UTC): 2026-12-23T07:15:11.474Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1432
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T07:10:04.421Z to 2026-12-23T07:10:04.818Z, HTTP 200, SHA-256 f3086d57fed698e6abaf8948f226a20c8181dc329e0243f452b60d7c525422b7
+Page 2: 2026-12-23T07:10:04.821Z to 2026-12-23T07:10:05.107Z, HTTP 200, SHA-256 9ab38d0cddd89fb5a6dc8a464dde62cd3c17f23dc11e347658b5c8f742460cd7
+Private snapshot SHA-256 (uncompressed): 8a7ef5f86b06cd587eace180f0800444d66221cde361c0cefee0d8425cce633a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1433
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T07:15:10.796Z to 2026-12-23T07:15:11.156Z, HTTP 200, SHA-256 8aac38d1408e4c36bda970c1857056d45f90a1535eb9116ca2829208819b72b9
+Page 2: 2026-12-23T07:15:11.159Z to 2026-12-23T07:15:11.474Z, HTTP 200, SHA-256 c6c96fef81c0e363acad92636a5c908e6e49c621d789b7fd2a32c557a7f77438
+Private snapshot SHA-256 (uncompressed): b04a826886dea85c0ae49aa092b37d01deaa516df61765264aa85e3cc6da4e00
