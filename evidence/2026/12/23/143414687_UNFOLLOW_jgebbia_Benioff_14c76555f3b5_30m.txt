@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 143414687_UNFOLLOW_jgebbia_Benioff_14c76555f3b5.txt
+Original SHA-256: 36f25bee82776593705c316e3b2a8dd0b6fffb9aaa85795c7bfc45848b24b99f
+Change: UNFOLLOW @jgebbia (ID 11417802) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-23T14:34:14.687Z
+Verified at (UTC): 2026-12-23T15:04:17.717Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T14:34:23.716Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1501
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T15:04:16.863Z to 2026-12-23T15:04:17.261Z, HTTP 200, SHA-256 7b4b5d4ab1fd13c67234cbf308c4deafac0ecb17466c9640fec6b5bbf057988d
+Page 2: 2026-12-23T15:04:17.263Z to 2026-12-23T15:04:17.717Z, HTTP 200, SHA-256 059db2773986e22629bce32e8e524eb1cf496f4318c781b56e9025ef459514d5
+Private snapshot SHA-256 (uncompressed): 6b330be3c32aaec918929062a380b26307c13d7881397d2ba32178cde162b76b
