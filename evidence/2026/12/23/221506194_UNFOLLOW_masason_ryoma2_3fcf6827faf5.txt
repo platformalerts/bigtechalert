@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 221506194_UNFOLLOW_masason_ryoma2_3fcf6827faf5
+Change: UNFOLLOW (inferred from account IDs)
+Source: @masason (ID 99008565) https://x.com/masason
+Target: @ryoma2 (ID 97002190) https://x.com/ryoma2
+X account fields (JSON extract): {"id":"97002190","name":"坂本龍馬","username":"ryoma2"}
+Observed at (UTC): 2026-12-23T22:15:06.194Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 73
+GET https://api.twitter.com/2/users/99008565/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T20:43:17.360Z to 2026-12-23T20:43:17.591Z, HTTP 200, SHA-256 dc73c6f22a0ae4c1651f38ac8a6c691db67dda64545d58131b51e7b7e1465dea
+Private snapshot SHA-256 (uncompressed): 353b9c0a4b36abd85ab8cccc24edfa2000e4e769da985f788419584dd3c0ef25
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 72
+GET https://api.twitter.com/2/users/99008565/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T22:15:05.972Z to 2026-12-23T22:15:06.194Z, HTTP 200, SHA-256 8c1242ea3491d08c5e3dd5b1f28c17d7f024f18adfd2f853563899d16941bae5
+Private snapshot SHA-256 (uncompressed): d52bf47b2004e74da9704421f51b0c13197dad03b287bd56ec859e2abc215383
