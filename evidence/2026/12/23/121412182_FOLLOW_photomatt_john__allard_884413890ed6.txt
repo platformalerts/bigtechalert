@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 121412182_FOLLOW_photomatt_john__allard_884413890ed6
+Change: FOLLOW (inferred from account IDs)
+Source: @photomatt (ID 13479) https://x.com/photomatt
+Target: @john__allard (ID 1288679982999285761) https://x.com/john__allard
+X account fields (JSON extract): {"id":"1288679982999285761","name":"john allard","username":"john__allard"}
+Observed at (UTC): 2026-12-23T12:14:12.182Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4769
+GET https://api.twitter.com/2/users/13479/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T08:18:08.662Z to 2026-12-23T08:18:09.032Z, HTTP 200, SHA-256 74a8d6c9a671152e7fb259410507e75e0326c9564537387e68002e701b75ab66
+Page 2: 2026-12-23T08:18:09.035Z to 2026-12-23T08:18:09.401Z, HTTP 200, SHA-256 a6fad2be84ee5c0de7320c38f78c68f1dccd349d61e8cb5a114d76c0424a3b58
+Page 3: 2026-12-23T08:18:09.407Z to 2026-12-23T08:18:09.808Z, HTTP 200, SHA-256 8fde52bbfb4d0f4bfdbf0ed9a98c318e5d451aca27f5041bc8bbf0a7340c30e3
+Page 4: 2026-12-23T08:18:09.814Z to 2026-12-23T08:18:10.191Z, HTTP 200, SHA-256 a22214c90233a378121319d59b3beddc9c20d8fe2fb05db6bfdf39f4b4601160
+Page 5: 2026-12-23T08:18:10.193Z to 2026-12-23T08:18:10.601Z, HTTP 200, SHA-256 dc7faaa53f68e4e2ef48366e2c9cfbfb083563e27839ed5645dd9fa0559b1d6e
+Private snapshot SHA-256 (uncompressed): d0beedee01dc119da7f67049d6e5e30ba0ff88d5245814154adfc3d8ed5602e6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4772
+GET https://api.twitter.com/2/users/13479/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T12:14:10.176Z to 2026-12-23T12:14:10.616Z, HTTP 200, SHA-256 cc252fb806009e42c66424fdef64aadb948f8bf23edcb14728c9696e098853aa
+Page 2: 2026-12-23T12:14:10.619Z to 2026-12-23T12:14:11.025Z, HTTP 200, SHA-256 65b13851f862050a2d68da887e22639fcc1ec423ef37ae613f8ad0203371767f
+Page 3: 2026-12-23T12:14:11.030Z to 2026-12-23T12:14:11.448Z, HTTP 200, SHA-256 099e46a0eee50d4e635626d8458853ec311711e48126c10846a3e78ccfc8a1d6
+Page 4: 2026-12-23T12:14:11.457Z to 2026-12-23T12:14:11.825Z, HTTP 200, SHA-256 54378a3af0e92257904b712eb1c342395ea9f7eb845cb8432fdf7fc3197d2bff
+Page 5: 2026-12-23T12:14:11.829Z to 2026-12-23T12:14:12.182Z, HTTP 200, SHA-256 13742f705f5dc8316d08f1348c4c65987365a4e8b5e050560f00b08169dca2df
+Private snapshot SHA-256 (uncompressed): 38e0ec5cff5e5868c8b40d50aafe17e7874e7e8fde4411ca04fe1ae25c42d1cb
