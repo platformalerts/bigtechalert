@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 184727936_FOLLOW_drfeifei_MarcusBuffett_bd48d2aa2706
+Change: FOLLOW (inferred from account IDs)
+Source: @drfeifei (ID 130745589) https://x.com/drfeifei
+Target: @MarcusBuffett (ID 823743974) https://x.com/MarcusBuffett
+X account fields (JSON extract): {"id":"823743974","name":"Marcus Buffett","username":"MarcusBuffett"}
+Observed at (UTC): 2026-12-23T18:47:27.936Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1214
+GET https://api.twitter.com/2/users/130745589/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T13:41:06.581Z to 2026-12-23T13:41:07.000Z, HTTP 200, SHA-256 81fe9e375026e21694000a9dab496f036e0a8fd66309a37285d5a5a0a09608eb
+Page 2: 2026-12-23T13:41:07.003Z to 2026-12-23T13:41:07.267Z, HTTP 200, SHA-256 9bb9a0d5e19174047238976a0cd4813685ed565ef1327bcaafd699d49ebe3a3d
+Private snapshot SHA-256 (uncompressed): 32def93eaa8e02bc42614554e8c190592f784b3f5c697589df5ed654718e8e22
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1215
+GET https://api.twitter.com/2/users/130745589/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T18:47:27.160Z to 2026-12-23T18:47:27.669Z, HTTP 200, SHA-256 54f936a4113aaeea6454f19fb8adef154ff58576f4cda404ca93bdc42c1821c9
+Page 2: 2026-12-23T18:47:27.673Z to 2026-12-23T18:47:27.936Z, HTTP 200, SHA-256 a9f4fd5f1bbda326ee8f447fdf7090e76ffb6576a747a749285ec699626ca4ae
+Private snapshot SHA-256 (uncompressed): de9253d725a711e4e962f3af15c7ba9d7241bbcd1af05bc4f01cddae0d53a0a2
