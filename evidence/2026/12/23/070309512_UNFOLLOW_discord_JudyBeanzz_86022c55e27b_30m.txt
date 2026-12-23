@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 070309512_UNFOLLOW_discord_JudyBeanzz_86022c55e27b.txt
+Original SHA-256: 91c809d47b0376b0873bbe044f15a56ead6a1af3c129b233e655fcb4807568f2
+Change: UNFOLLOW @discord (ID 3065618342) -> @JudyBeanzz (ID 2696097925)
+Original observation (UTC): 2026-12-23T07:03:09.512Z
+Verified at (UTC): 2026-12-23T07:33:15.190Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T07:03:17.758Z
+Profile response SHA-256: 67f834ef8430526c560b93c8abb5026a928d5875c85e562342eff629741c536a
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 999
+GET https://api.twitter.com/2/users/3065618342/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T07:33:14.843Z to 2026-12-23T07:33:15.190Z, HTTP 200, SHA-256 593e40bbb6706984e726e6a4cb98788c7bfee4e8e92715ca575fa513599f0629
+Private snapshot SHA-256 (uncompressed): 0ced728c75eb640312f32d547a7e61d4dfcd825c875c1d01a5539b3b229b550b
