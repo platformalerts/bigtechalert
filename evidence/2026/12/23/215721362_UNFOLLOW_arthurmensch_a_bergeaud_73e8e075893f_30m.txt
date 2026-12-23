@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 215721362_UNFOLLOW_arthurmensch_a_bergeaud_73e8e075893f.txt
+Original SHA-256: b8ce00a5fc1604226f6b975a775c463570090cf1bae0bae26f0d19ace2df2779
+Change: UNFOLLOW @arthurmensch (ID 51091819) -> @a_bergeaud (ID 734845591537225728)
+Original observation (UTC): 2026-12-23T21:57:21.362Z
+Verified at (UTC): 2026-12-23T22:27:25.401Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T21:57:25.072Z
+Profile response SHA-256: b7daf6b9e75121b47f3fc2e67dcab2b290de6a4ae17e19ae5bd60d7bfd045c8e
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 849
+GET https://api.twitter.com/2/users/51091819/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T22:27:24.883Z to 2026-12-23T22:27:25.401Z, HTTP 200, SHA-256 5548b31e8ff02f18347eaf2ca7a17eb5eed4e49c369e1d975efdb44d0cf8d631
+Private snapshot SHA-256 (uncompressed): 134e4fb876f92c707dd2241d684e92d6de7ac4cfea96d3cb7e18d368dda00f3c
