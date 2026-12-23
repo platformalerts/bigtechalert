@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 051326999_FOLLOW_photomatt_fleshsimulator_ceb4d8d3799a.txt
+Original SHA-256: ac07be82f3b3153485a357b51d8bbc0fd67a8799d7cfbd0793b66b0fb95881e2
+Change: FOLLOW @photomatt (ID 13479) -> @fleshsimulator (ID 1437324518515789825)
+Original observation (UTC): 2026-12-23T05:13:26.999Z
+Verified at (UTC): 2026-12-23T05:43:29.966Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T05:13:37.640Z
+Profile response SHA-256: 3103c6680e6581a8e4ef6c9752c6e61a11de124d25556b689452b8ef2410cd5b
+Latest visible post (UTC): 2026-12-23T04:39:30Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4769
+GET https://api.twitter.com/2/users/13479/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T05:43:28.031Z to 2026-12-23T05:43:28.453Z, HTTP 200, SHA-256 74a8d6c9a671152e7fb259410507e75e0326c9564537387e68002e701b75ab66
+Page 2: 2026-12-23T05:43:28.456Z to 2026-12-23T05:43:28.875Z, HTTP 200, SHA-256 a6fad2be84ee5c0de7320c38f78c68f1dccd349d61e8cb5a114d76c0424a3b58
+Page 3: 2026-12-23T05:43:28.879Z to 2026-12-23T05:43:29.255Z, HTTP 200, SHA-256 8fde52bbfb4d0f4bfdbf0ed9a98c318e5d451aca27f5041bc8bbf0a7340c30e3
+Page 4: 2026-12-23T05:43:29.260Z to 2026-12-23T05:43:29.627Z, HTTP 200, SHA-256 a22214c90233a378121319d59b3beddc9c20d8fe2fb05db6bfdf39f4b4601160
+Page 5: 2026-12-23T05:43:29.629Z to 2026-12-23T05:43:29.966Z, HTTP 200, SHA-256 dc7faaa53f68e4e2ef48366e2c9cfbfb083563e27839ed5645dd9fa0559b1d6e
+Private snapshot SHA-256 (uncompressed): 81b0eb8317b321c8e85c38f864c82dce8292cc448495425687a897861ee36662
