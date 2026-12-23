@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 022958180_FOLLOW_timsweeneyepic_ElliotGlazer_2e676a7c91ae
+Change: FOLLOW (inferred from account IDs)
+Source: @timsweeneyepic (ID 1686323288) https://x.com/timsweeneyepic
+Target: @ElliotGlazer (ID 1855096503993556992) https://x.com/ElliotGlazer
+X account fields (JSON extract): {"id":"1855096503993556992","name":"Elliot Glazer","username":"ElliotGlazer"}
+Observed at (UTC): 2026-12-23T02:29:58.180Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1277
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T11:05:10.966Z to 2026-12-22T11:05:11.457Z, HTTP 200, SHA-256 9f1e62a05bd54636cd9d6ce85e6462b3dfa8217d38f32e6a32e2d5137e249d93
+Page 2: 2026-12-22T11:05:11.462Z to 2026-12-22T11:05:11.723Z, HTTP 200, SHA-256 02bd86fdd7b21445068a21deb64a54b1f9f6201398f1c65c6ff29ba3cafb13f6
+Private snapshot SHA-256 (uncompressed): 93b91092f02b1a21d01b7d42b1613354675b946a0b444c1bfd36054325ce39ad
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1279
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T02:29:57.560Z to 2026-12-23T02:29:57.892Z, HTTP 200, SHA-256 d86f33d596334eb20a7dd1d06b0595c521345d0815fd963fdd39ece4b76979b4
+Page 2: 2026-12-23T02:29:57.894Z to 2026-12-23T02:29:58.180Z, HTTP 200, SHA-256 7fc16811652b0f77e02d44b1bc5ed145c67067787b191f15a97c66c62749cfef
+Private snapshot SHA-256 (uncompressed): dfd448115b4ae3304708f147b5a38f407f09131d80c730f80b1a81df15bb0fca
