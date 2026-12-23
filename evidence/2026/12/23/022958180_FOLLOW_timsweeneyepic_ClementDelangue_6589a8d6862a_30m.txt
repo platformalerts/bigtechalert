@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022958180_FOLLOW_timsweeneyepic_ClementDelangue_6589a8d6862a.txt
+Original SHA-256: 273f9e7bc717ae52efd394c266a67a0fd237c222169fc6e0dfa2f80aa555a55e
+Change: FOLLOW @timsweeneyepic (ID 1686323288) -> @ClementDelangue (ID 186420551)
+Original observation (UTC): 2026-12-23T02:29:58.180Z
+Verified at (UTC): 2026-12-23T03:00:08.505Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T02:30:08.615Z
+Profile response SHA-256: 370755e82342ddf33ff80a22e697f85a91ff29137ffc7db777945916e83b2757
+Latest visible post (UTC): 2026-12-22T19:21:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1279
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T03:00:07.849Z to 2026-12-23T03:00:08.241Z, HTTP 200, SHA-256 d86f33d596334eb20a7dd1d06b0595c521345d0815fd963fdd39ece4b76979b4
+Page 2: 2026-12-23T03:00:08.246Z to 2026-12-23T03:00:08.505Z, HTTP 200, SHA-256 7fc16811652b0f77e02d44b1bc5ed145c67067787b191f15a97c66c62749cfef
+Private snapshot SHA-256 (uncompressed): e1d38658ea1f513301a306ad4bb395d7941fccab12ba25738d73ce3c6c6427e6
