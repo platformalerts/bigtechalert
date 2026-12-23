@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 224116444_UNFOLLOW_jesselyu_Benioff_535f36e2cb42.txt
+Original SHA-256: efe404bb019f6e7254a3478ff1a17ac0747d85b3615c253af9843e3e6c716b85
+Change: UNFOLLOW @jesselyu (ID 1454334880679010309) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-23T22:41:16.444Z
+Verified at (UTC): 2026-12-23T23:11:22.101Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T22:41:22.982Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 469
+GET https://api.twitter.com/2/users/1454334880679010309/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T23:11:21.850Z to 2026-12-23T23:11:22.101Z, HTTP 200, SHA-256 c7f9a252f7b6b220663a4f030cf9f9f6c1e2f5a0c8b2e1bc110798d2b5bb9d66
+Private snapshot SHA-256 (uncompressed): 8859c1398242ae241c558582e4c84e78acff7fc1910c3cf04dda369f066bf736
