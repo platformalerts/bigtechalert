@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 074752758_FOLLOW_epicgames_MTaSandrock_267f79c6a0b4
+Change: FOLLOW (inferred from account IDs)
+Source: @epicgames (ID 121258930) https://x.com/epicgames
+Target: @MTaSandrock (ID 1302874268061937665) https://x.com/MTaSandrock
+X account fields (JSON extract): {"id":"1302874268061937665","name":"MyTimeatSandrock - Evershine Awaits!","username":"MTaSandrock"}
+Observed at (UTC): 2026-12-23T07:47:52.758Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 538
+GET https://api.twitter.com/2/users/121258930/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T18:34:04.584Z to 2026-12-22T18:34:04.912Z, HTTP 200, SHA-256 b2c770014fbba7086dae26097924ac2e754b027f4d17968bd2c053201f89aaa0
+Private snapshot SHA-256 (uncompressed): f08fa5e3a683f9e58630c871c20c549e86e0177f8528fcb72982f3a1bd2e5b39
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 539
+GET https://api.twitter.com/2/users/121258930/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T07:47:52.486Z to 2026-12-23T07:47:52.758Z, HTTP 200, SHA-256 e7288b267d5bf9dbedfc48524d02f67596332cfdf82ad175a09a6005c55ba6eb
+Private snapshot SHA-256 (uncompressed): 42a9ade8e7ab07025cda0693a070cb5cca2cfbeec7ca730cb7c3c6c13803793f
