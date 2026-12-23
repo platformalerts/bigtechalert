@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 145019482_FOLLOW_lindayax_Live_Ancora_acedbc558ef8
+Change: FOLLOW (inferred from account IDs)
+Source: @lindayax (ID 548263294) https://x.com/lindayax
+Target: @Live_Ancora (ID 2029228884437413888) https://x.com/Live_Ancora
+X account fields (JSON extract): {"id":"2029228884437413888","name":"Ancora Residences","username":"Live_Ancora"}
+Observed at (UTC): 2026-12-23T14:50:19.482Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1666
+GET https://api.twitter.com/2/users/548263294/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T15:04:22.960Z to 2026-12-22T15:04:23.402Z, HTTP 200, SHA-256 aa4a1270856a55ef30834c61c039c6475d4340b2569366941a6054a067eba5be
+Page 2: 2026-12-22T15:04:23.405Z to 2026-12-22T15:04:23.885Z, HTTP 200, SHA-256 3f73972bb6ffd8c15b6c7f22abd11ce10c35278aa7dde4d608dbcf4cfc96625d
+Private snapshot SHA-256 (uncompressed): 14d04684a13e369c3c80d423fb0e7389bda27bd4200d06588da7dc97c16206fe
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1667
+GET https://api.twitter.com/2/users/548263294/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T14:50:18.661Z to 2026-12-23T14:50:19.043Z, HTTP 200, SHA-256 d8a2b15d29abc609837373efbc0daeb727e7b586f50e9407394a3d2365a77142
+Page 2: 2026-12-23T14:50:19.047Z to 2026-12-23T14:50:19.482Z, HTTP 200, SHA-256 8d09fc61933dc171d42cddc0d4351050de3935512f65da81b7efd9d56e963aae
+Private snapshot SHA-256 (uncompressed): 00979e163ade624aec4b35e6f24f01ecaffb4540149dcd36c257ce52798092fa
