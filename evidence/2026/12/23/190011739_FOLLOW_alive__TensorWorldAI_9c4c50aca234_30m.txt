@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190011739_FOLLOW_alive__TensorWorldAI_9c4c50aca234.txt
+Original SHA-256: ceec40b1c39cde8d6633e7c597a210620b7dfa6729ee75d14614f4e96406de0e
+Change: FOLLOW @alive_ (ID 14470738) -> @TensorWorldAI (ID 2115632099814432768)
+Original observation (UTC): 2026-12-23T19:00:11.739Z
+Verified at (UTC): 2026-12-23T19:30:20.284Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T19:00:13.731Z
+Profile response SHA-256: 41482f8d826c48c3e457549c72aa8086f4725a0a517b2fd37f91509e817a299f
+Latest visible post (UTC): 2026-12-22T19:45:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4553
+GET https://api.twitter.com/2/users/14470738/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T19:30:18.040Z to 2026-12-23T19:30:18.415Z, HTTP 200, SHA-256 5206c48b71baacb4dcc2ec4154b87b616242dc6bb0dfa5434c6eb5c7fc1a08a8
+Page 2: 2026-12-23T19:30:18.420Z to 2026-12-23T19:30:18.849Z, HTTP 200, SHA-256 4a6b0ae1dc00990429ab9db82ce02528618236fe0cf8a2e01705bbe60b95e7f8
+Page 3: 2026-12-23T19:30:18.854Z to 2026-12-23T19:30:19.322Z, HTTP 200, SHA-256 0fa45f4fe33937197340ad18ad7ffa3a950af00be5abdb9d9c84cc581cd7d622
+Page 4: 2026-12-23T19:30:19.326Z to 2026-12-23T19:30:19.863Z, HTTP 200, SHA-256 7e16a888117c352f077aa88a18dd5f0a88b2434111649117e2f46705555523c2
+Page 5: 2026-12-23T19:30:19.872Z to 2026-12-23T19:30:20.284Z, HTTP 200, SHA-256 6d17ac4a8dc2e67d547a9f74d99ff579599158fabb5b82390e6a9f8d1d26e61b
+Private snapshot SHA-256 (uncompressed): b540e42c727df75f7c33abed5252b6b94a368e47c3889120ecd3e8f88fcc3051
