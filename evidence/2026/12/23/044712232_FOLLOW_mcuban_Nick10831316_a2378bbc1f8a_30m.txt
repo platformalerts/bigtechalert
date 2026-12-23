@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 044712232_FOLLOW_mcuban_Nick10831316_a2378bbc1f8a.txt
+Original SHA-256: 4a9342440f2c79e563bdc9b1b5dd44adc10090af4cc1a03275a4d68508027c01
+Change: FOLLOW @mcuban (ID 16228398) -> @Nick10831316 (ID 1488178815851540481)
+Original observation (UTC): 2026-12-23T04:47:12.232Z
+Verified at (UTC): 2026-12-23T05:17:21.689Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T04:47:20.024Z
+Profile response SHA-256: dbaf32bf53f1f448c252dd3b32c55c8ec10f8566b7c34e5a6a923d853effa778
+Latest visible post (UTC): 2026-12-22T18:39:04Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1819
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T05:17:20.839Z to 2026-12-23T05:17:21.242Z, HTTP 200, SHA-256 7610417164b7c7cdd23bff60d91c03411dd4bccd67d82e8c249b84747df8ee0e
+Page 2: 2026-12-23T05:17:21.245Z to 2026-12-23T05:17:21.689Z, HTTP 200, SHA-256 b6e2e9c36acfc2c5fc5131df52093d3df9a224f9c5ceb9fd56e0db77772f8fd3
+Private snapshot SHA-256 (uncompressed): 7319f0584c96f59cfd29475e0b28c925124f3687345ee49ac01d89ab04e50867
