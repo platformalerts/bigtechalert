@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 125811385_FOLLOW_billym2k_Nonki_3_d9326dc63b87
+Change: FOLLOW (inferred from account IDs)
+Source: @billym2k (ID 30699048) https://x.com/billym2k
+Target: @Nonki_3 (ID 1589876546856050688) https://x.com/Nonki_3
+X account fields (JSON extract): {"id":"1589876546856050688","name":"Nonki🇯🇵ノンキ","username":"Nonki_3"}
+Observed at (UTC): 2026-12-23T12:58:11.385Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T01:06:12.968Z to 2026-12-23T01:06:13.285Z, HTTP 200, SHA-256 53aecaee09f421431741ae6e0f07c8efb18101e9c3c502f8ff08a9b33bfee898
+Private snapshot SHA-256 (uncompressed): 843f00ec3705e080098029a60115760437c9ec89437bb55daf0e1e84baa442c6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T12:58:10.935Z to 2026-12-23T12:58:11.385Z, HTTP 200, SHA-256 169000a5b53bb11137b13109c3c358db6fecdb6090368e95b44803c8dee0dcda
+Private snapshot SHA-256 (uncompressed): a2780b391a21f3f838279f1147aed6f45d42827219afe7d08be7d6d3427837bb
