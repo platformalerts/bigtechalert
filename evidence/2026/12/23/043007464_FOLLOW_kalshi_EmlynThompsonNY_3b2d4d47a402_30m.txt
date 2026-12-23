@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 043007464_FOLLOW_kalshi_EmlynThompsonNY_3b2d4d47a402.txt
+Original SHA-256: f939362ac6e53a88f3bb8ff0ae79268c60d0b864087a6a80bb0f9c8f8f9a3df8
+Change: FOLLOW @kalshi (ID 1071484733543079936) -> @EmlynThompsonNY (ID 1919538120586100737)
+Original observation (UTC): 2026-12-23T04:30:07.464Z
+Verified at (UTC): 2026-12-23T05:00:16.674Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T04:30:17.827Z
+Profile response SHA-256: d77abe4f915c2d448f3fb545cfe8e1bf1b7eaa40e974fd263bbd79e94eafb3d4
+Latest visible post (UTC): 2026-12-22T17:15:19Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1985
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T05:00:15.884Z to 2026-12-23T05:00:16.290Z, HTTP 200, SHA-256 afbc533de37438c8f819de5285fbd73e7a8ada3b4c1a45a5ebff075a5b7e9cfa
+Page 2: 2026-12-23T05:00:16.294Z to 2026-12-23T05:00:16.674Z, HTTP 200, SHA-256 7a6a9bef4d29549eefbe0dea5a7471844f7a3b82671187143c3f17ff523f4616
+Private snapshot SHA-256 (uncompressed): 9cce6a75883c8e88be434e681abd2f7c9bcf027ae71bceaaf5664384263f2142
