@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 010829832_FOLLOW_willdepue_stephanieszhang_0ae6455c7604.txt
+Original SHA-256: e7007f20a262d5e612e3d69d499af4f7d56f057d91a5170d088cd26c35e6d885
+Change: FOLLOW @willdepue (ID 998575387067142144) -> @stephanieszhang (ID 1296702506924302338)
+Original observation (UTC): 2026-12-23T01:08:29.832Z
+Verified at (UTC): 2026-12-23T01:38:36.660Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T01:08:31.960Z
+Profile response SHA-256: 2442a9f9f621d425d098c22cde96830703c2ebb76f794a16f997f45f18d30b96
+Latest visible post (UTC): 2026-12-22T20:13:15Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2906
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T01:38:35.529Z to 2026-12-23T01:38:35.887Z, HTTP 200, SHA-256 dfea9d1bb62191ee8c6cfe46a6c99f981035a0e85d3d66c9816fc30193fa1d8b
+Page 2: 2026-12-23T01:38:35.890Z to 2026-12-23T01:38:36.243Z, HTTP 200, SHA-256 e089230acb7163a6538cb37300765409c3df5fc035370befead2dc03e96a12c3
+Page 3: 2026-12-23T01:38:36.252Z to 2026-12-23T01:38:36.660Z, HTTP 200, SHA-256 52d4714a5c5d19cb5766845639b26962b3b0de18456e5977b3aad285c4064de4
+Private snapshot SHA-256 (uncompressed): e540ff6a8a0c1ee9d79b59c2e1cd787714e72f1d0615552be18d29153269a6f0
