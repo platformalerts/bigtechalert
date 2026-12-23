@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 080118064_FOLLOW_cansar_MicahCarroll_fdd76fdae57f.txt
+Original SHA-256: bfed30c42f0fbaa486d6ca888570ced8b6531b75c9d13f089868f05199a02fee
+Change: FOLLOW @cansar (ID 15775613) -> @MicahCarroll (ID 356711942)
+Original observation (UTC): 2026-12-23T08:01:18.064Z
+Verified at (UTC): 2026-12-23T08:31:19.312Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T08:01:25.041Z
+Profile response SHA-256: a9d016c74fec29bb07b51ad95bd751c68c8f53ff66efea2340fceb0274639acb
+Latest visible post (UTC): 2026-12-22T19:35:15Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 375
+GET https://api.twitter.com/2/users/15775613/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T08:31:19.032Z to 2026-12-23T08:31:19.312Z, HTTP 200, SHA-256 cbb8bfce0a2a13f77a011509f1247ab070454fcac1070bd8dce151a7d838b059
+Private snapshot SHA-256 (uncompressed): 8f6766852051e1b76e3c6d4279ffbbc72f16d2218cd1e95b5db99e13a09c5115
