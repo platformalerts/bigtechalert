@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022958180_FOLLOW_timsweeneyepic_ElliotGlazer_2e676a7c91ae.txt
+Original SHA-256: 2661e82f33cb31e816b05edea08c3d97e18c068ed328425b66e3821618d45247
+Change: FOLLOW @timsweeneyepic (ID 1686323288) -> @ElliotGlazer (ID 1855096503993556992)
+Original observation (UTC): 2026-12-23T02:29:58.180Z
+Verified at (UTC): 2026-12-23T03:00:08.505Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T02:30:09.009Z
+Profile response SHA-256: 4d42ddff76755c99681a4c3e4ceee9a293acb16eeeaf15dc5b4d1544ff88b72c
+Latest visible post (UTC): 2026-12-23T02:23:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1279
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T03:00:07.849Z to 2026-12-23T03:00:08.241Z, HTTP 200, SHA-256 d86f33d596334eb20a7dd1d06b0595c521345d0815fd963fdd39ece4b76979b4
+Page 2: 2026-12-23T03:00:08.246Z to 2026-12-23T03:00:08.505Z, HTTP 200, SHA-256 7fc16811652b0f77e02d44b1bc5ed145c67067787b191f15a97c66c62749cfef
+Private snapshot SHA-256 (uncompressed): e1d38658ea1f513301a306ad4bb395d7941fccab12ba25738d73ce3c6c6427e6
