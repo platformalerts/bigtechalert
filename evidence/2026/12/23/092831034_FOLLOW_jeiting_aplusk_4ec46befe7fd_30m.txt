@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 092831034_FOLLOW_jeiting_aplusk_4ec46befe7fd.txt
+Original SHA-256: 1faf45a4b27b2e55a3c00bde55d9b2d99e8da45b1b2252dbd4fdb95f2faf8e7a
+Change: FOLLOW @jeiting (ID 2381521) -> @aplusk (ID 19058681)
+Original observation (UTC): 2026-12-23T09:28:31.034Z
+Verified at (UTC): 2026-12-23T09:58:45.040Z
+Elapsed seconds: 1814
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T09:28:35.551Z
+Profile response SHA-256: 80b746b9bb1bfaafa7f1ced08ab5b712cbda6d648fbd62ad82b1292dc28335ef
+Latest visible post (UTC): 2026-12-23T05:36:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5095
+GET https://api.twitter.com/2/users/2381521/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-23T09:58:37.861Z to 2026-12-23T09:58:38.200Z, HTTP 200, SHA-256 8b26eec1d8ebaef4802d270f3fef3ce487bceb63290aaba548a8f56ed8e4fa3e
+Page 2: 2026-12-23T09:58:38.202Z to 2026-12-23T09:58:43.664Z, HTTP 200, SHA-256 2673da65e76a31877bf8aa7427f7258a7d51cc1c1003369a47b403cde4799cf7
+Page 3: 2026-12-23T09:58:43.677Z to 2026-12-23T09:58:44.089Z, HTTP 200, SHA-256 c07191dba780b3f2684f636bfec336b7c1b8f4420141291ee62b3520d3862b58
+Page 4: 2026-12-23T09:58:44.094Z to 2026-12-23T09:58:44.431Z, HTTP 200, SHA-256 60290bd156be67015b68136c78d45f5fff23061a961fdb1db4c9575fba997bc4
+Page 5: 2026-12-23T09:58:44.437Z to 2026-12-23T09:58:44.817Z, HTTP 200, SHA-256 aeb8e6a8d16045612acdc59b196496de753568ca80accc766f00d5b01a650e2b
+Page 6: 2026-12-23T09:58:44.819Z to 2026-12-23T09:58:45.040Z, HTTP 200, SHA-256 8706d46031033bc2495370131b277a59c7451dac2a48502f3e55f7b9a3b20e2a
+Private snapshot SHA-256 (uncompressed): d39a73c1afe3cc0b95ffd18e95a9074681f4398ee56d1c12149000aed575306c
