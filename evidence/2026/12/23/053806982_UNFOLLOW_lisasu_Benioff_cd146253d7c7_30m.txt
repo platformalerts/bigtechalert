@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 053806982_UNFOLLOW_lisasu_Benioff_cd146253d7c7.txt
+Original SHA-256: 67dcdb6c2908239fb72307e3b3f92a5e2f49ea685b54a07a60f07f1fae0c2bc0
+Change: UNFOLLOW @lisasu (ID 836224570013138944) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-23T05:38:06.982Z
+Verified at (UTC): 2026-12-23T06:08:15.133Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T05:38:11.372Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 490
+GET https://api.twitter.com/2/users/836224570013138944/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T06:08:14.855Z to 2026-12-23T06:08:15.133Z, HTTP 200, SHA-256 66548a94ee8c93910128e52d909d111e8408a4a615dfc23502ae940d847291c3
+Private snapshot SHA-256 (uncompressed): ea794dad2f434cd4fb495e5f75a497fa885411ff017cdf683f2c570565eb54f1
