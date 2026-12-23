@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 190808655_FOLLOW_dwarkesh_sp_tenobrus_14dfc9466e7d
+Change: FOLLOW (inferred from account IDs)
+Source: @dwarkesh_sp (ID 1209960539390201864) https://x.com/dwarkesh_sp
+Target: @tenobrus (ID 884616503898910722) https://x.com/tenobrus
+X account fields (JSON extract): {"id":"884616503898910722","name":"Tenobrus","username":"tenobrus"}
+Observed at (UTC): 2026-12-23T19:08:08.655Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1129
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T05:15:06.244Z to 2026-12-23T05:15:06.576Z, HTTP 200, SHA-256 bc92db4a3b99b94550ec8c17e2ae07f0baf22c431684b55172ecbd49f3efdf2b
+Page 2: 2026-12-23T05:15:06.581Z to 2026-12-23T05:15:06.821Z, HTTP 200, SHA-256 50c8ac2d2a9765102c4d4cde6d68c31533e9a2fa74bce8fab22e50d29c5c1cae
+Private snapshot SHA-256 (uncompressed): 9311e06975ceecfa8feb074e87a9d461709be9297ce099ee90226af8201b14d2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1130
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T19:08:07.977Z to 2026-12-23T19:08:08.400Z, HTTP 200, SHA-256 93e1f0e968bb4f411a892466d57b7d5dd2c108d0484504371a233b2dd44fd2ba
+Page 2: 2026-12-23T19:08:08.406Z to 2026-12-23T19:08:08.655Z, HTTP 200, SHA-256 636a4184ad729dd909fb37e6adce95ef083c0c2ac3e3f3e7fee9cb14dd93e171
+Private snapshot SHA-256 (uncompressed): 515fc6351d4f61f3d3535a713b8f4843527e8c3d311c651406a585d72903bd03
