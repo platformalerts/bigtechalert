@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 095826764_FOLLOW_openrouter_openstandard_e6a261e36a40.txt
+Original SHA-256: d23f54eb235a9f3e64c3531d2f69a835b02f534b1c8f17eff40b0e0a0693ba13
+Change: FOLLOW @openrouter (ID 1681349314797240320) -> @openstandard (ID 1728583320)
+Original observation (UTC): 2026-12-23T09:58:26.764Z
+Verified at (UTC): 2026-12-23T10:28:27.881Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T09:58:27.505Z
+Profile response SHA-256: 1fcfc6ad1daced38deecfc17ed9956af4f020cf7a802263272c84cb9174fe55d
+Latest visible post (UTC): 2026-12-23T04:57:55Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 392
+GET https://api.twitter.com/2/users/1681349314797240320/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T10:28:27.592Z to 2026-12-23T10:28:27.881Z, HTTP 200, SHA-256 ba4caf8b68e38fb1899ab1ae87af7cb5e51752cd8b365dc9dd22c664806e7556
+Private snapshot SHA-256 (uncompressed): be52c43c182d1641b54628ede47ba8e6efd65659fbdf260202be82106a48dda9
