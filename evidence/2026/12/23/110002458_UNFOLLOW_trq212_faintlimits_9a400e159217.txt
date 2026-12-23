@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 110002458_UNFOLLOW_trq212_faintlimits_9a400e159217
+Change: UNFOLLOW (inferred from account IDs)
+Source: @trq212 (ID 352806502) https://x.com/trq212
+Target: @faintlimits (ID 2010862417602101249) https://x.com/faintlimits
+X account fields (JSON extract): {"id":"2010862417602101249","name":"Eigen","username":"faintlimits"}
+Observed at (UTC): 2026-12-23T11:00:02.458Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2093
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T05:12:07.151Z to 2026-12-23T05:12:07.529Z, HTTP 200, SHA-256 1e4b783e9013440c46e00ac86a4a807b332f53a9c799931eb636ecca37bdc76c
+Page 2: 2026-12-23T05:12:07.532Z to 2026-12-23T05:12:07.944Z, HTTP 200, SHA-256 e50cc18498ce72b132aa64e7c258a23195bbfa33653a36e971c7e582b712de4e
+Page 3: 2026-12-23T05:12:07.952Z to 2026-12-23T05:12:08.187Z, HTTP 200, SHA-256 9fb2f2df37f4fa9032af4b4a08c7eb594b919659fd2cadc845f4b0760b166de6
+Private snapshot SHA-256 (uncompressed): f65a48a0de8a1906bbf200ea8904b61b7b2c7a08d922dbc731091c914a6e6bca
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2092
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T11:00:01.129Z to 2026-12-23T11:00:01.779Z, HTTP 200, SHA-256 9d4f02025bf9153e2e60e96337e11af8e854c3262a3d3f923dc19f6f587de193
+Page 2: 2026-12-23T11:00:01.782Z to 2026-12-23T11:00:02.210Z, HTTP 200, SHA-256 e6c8e205cb830a5ddd91a4cf7c8e6da95e494070c74c9cea0fedda5a4f40dddb
+Page 3: 2026-12-23T11:00:02.217Z to 2026-12-23T11:00:02.458Z, HTTP 200, SHA-256 eb62757eebe322f5947f24968c514cdb5ea8bc8f293a2aceeb48212992e107d1
+Private snapshot SHA-256 (uncompressed): 8180a7fa1c14c0a39f402695406a04ebd56627428917d83406431fab8628eed6
