@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 044712232_FOLLOW_mcuban_vitrupo_c8c0488f63a3
+Change: FOLLOW (inferred from account IDs)
+Source: @mcuban (ID 16228398) https://x.com/mcuban
+Target: @vitrupo (ID 1371310867346681858) https://x.com/vitrupo
+X account fields (JSON extract): {"id":"1371310867346681858","name":"vitrupo","username":"vitrupo"}
+Observed at (UTC): 2026-12-23T04:47:12.232Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1816
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T07:33:13.188Z to 2026-12-22T07:33:13.539Z, HTTP 200, SHA-256 85ce1701374b4f6db5d914ff214b9af394fc7e8df5d574b2c2dae325d404f109
+Page 2: 2026-12-22T07:33:13.544Z to 2026-12-22T07:33:13.855Z, HTTP 200, SHA-256 d6f029bce67a025e1a042f73e17cc95609939625ef8e72d8345f6f89879129d3
+Private snapshot SHA-256 (uncompressed): b2a9260ca6830821077c6447405d7a262930f446c055b656988551dd1b05f5fa
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1819
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T04:47:11.465Z to 2026-12-23T04:47:11.869Z, HTTP 200, SHA-256 7610417164b7c7cdd23bff60d91c03411dd4bccd67d82e8c249b84747df8ee0e
+Page 2: 2026-12-23T04:47:11.874Z to 2026-12-23T04:47:12.232Z, HTTP 200, SHA-256 b6e2e9c36acfc2c5fc5131df52093d3df9a224f9c5ceb9fd56e0db77772f8fd3
+Private snapshot SHA-256 (uncompressed): f4c134e6f648f9a32e1cd2b77ea28e4f3fc4180b57c983781c56144698afe579
