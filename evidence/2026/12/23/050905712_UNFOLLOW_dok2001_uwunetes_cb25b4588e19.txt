@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 050905712_UNFOLLOW_dok2001_uwunetes_cb25b4588e19
+Change: UNFOLLOW (inferred from account IDs)
+Source: @dok2001 (ID 34799361) https://x.com/dok2001
+Target: @uwunetes (ID 1510053242549731328) https://x.com/uwunetes
+X account fields (JSON extract): {"id":"1510053242549731328","name":"addison","username":"uwunetes"}
+Observed at (UTC): 2026-12-23T05:09:05.712Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2287
+GET https://api.twitter.com/2/users/34799361/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T23:42:14.488Z to 2026-12-22T23:42:14.909Z, HTTP 200, SHA-256 44ffbf4da490b34a3c85e6f20ad8406861c68b9a840818cb8f539e20feaa16d6
+Page 2: 2026-12-22T23:42:14.913Z to 2026-12-22T23:42:15.340Z, HTTP 200, SHA-256 41c865452121331ecedd0b3c8e5f7cf284624281dd8a1cdd7c9b90ab51615a11
+Page 3: 2026-12-22T23:42:15.343Z to 2026-12-22T23:42:15.616Z, HTTP 200, SHA-256 3f385a300c64485fd9a984ef9c85bc9abd8cb053dae71bbaf9c049129595ba9d
+Private snapshot SHA-256 (uncompressed): a627e7335e6fe5aa536b8185b0ffc6f08a2feeedcfdf0e677507f59243246df3
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2289
+GET https://api.twitter.com/2/users/34799361/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T05:09:04.565Z to 2026-12-23T05:09:04.962Z, HTTP 200, SHA-256 20037d12b10d03b4c80a4526a65ce892c12bc325d26327e48c13204b55d18e40
+Page 2: 2026-12-23T05:09:04.964Z to 2026-12-23T05:09:05.354Z, HTTP 200, SHA-256 8cae5fb052399e8f83711d34e8d4800e9d2d83bcf0e01093669732dfd19377e5
+Page 3: 2026-12-23T05:09:05.358Z to 2026-12-23T05:09:05.712Z, HTTP 200, SHA-256 66475a44b6ef038d6c9f2a3e39dc763b8d62df4e76e7fdab4f9a5e57c32cc241
+Private snapshot SHA-256 (uncompressed): 385e9a119c5e3bde5820bcbc857308af385eec0e697642295f0c03c9959cc33b
