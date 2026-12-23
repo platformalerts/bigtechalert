@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 202911108_FOLLOW_trq212_Sam_McCandlish_3c7b73ce11a7
+Change: FOLLOW (inferred from account IDs)
+Source: @trq212 (ID 352806502) https://x.com/trq212
+Target: @Sam_McCandlish (ID 2118413905093607424) https://x.com/Sam_McCandlish
+X account fields (JSON extract): {"id":"2118413905093607424","name":"Sam McCandlish","username":"Sam_McCandlish"}
+Observed at (UTC): 2026-12-23T20:29:11.108Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2092
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T15:32:10.993Z to 2026-12-23T15:32:11.469Z, HTTP 200, SHA-256 7ec54d1ba85fe5ebe40fd3ce7a70878696fbb0f4bd3974ef5abad88fdf8c214e
+Page 2: 2026-12-23T15:32:11.475Z to 2026-12-23T15:32:11.889Z, HTTP 200, SHA-256 e6c8e205cb830a5ddd91a4cf7c8e6da95e494070c74c9cea0fedda5a4f40dddb
+Page 3: 2026-12-23T15:32:11.897Z to 2026-12-23T15:32:12.165Z, HTTP 200, SHA-256 eb62757eebe322f5947f24968c514cdb5ea8bc8f293a2aceeb48212992e107d1
+Private snapshot SHA-256 (uncompressed): 1dc33c3a26d6833f15429dfe64b2a768092501bb1c687ad6ec10517b42ae0393
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2094
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T20:29:10.037Z to 2026-12-23T20:29:10.478Z, HTTP 200, SHA-256 3baa4d532fcf269e7263b722e7034506ffd2690fb398449e4fc7589f76d7b17c
+Page 2: 2026-12-23T20:29:10.481Z to 2026-12-23T20:29:10.846Z, HTTP 200, SHA-256 ac1ce2fbc50c53c9bd93f57180ecec48a8c4b9eb6653f37559fe8fb109f8fc39
+Page 3: 2026-12-23T20:29:10.854Z to 2026-12-23T20:29:11.108Z, HTTP 200, SHA-256 538d6cf66a79007e8664d64b4f2f650721a0c096734d7ceae06207d84b415186
+Private snapshot SHA-256 (uncompressed): 3fc5de34acfdd56464ecbbc08b6739f309179cfed135558ebdd52381169b5ef0
