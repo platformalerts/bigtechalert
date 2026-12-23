@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 221506194_UNFOLLOW_masason_ryoma2_3fcf6827faf5.txt
+Original SHA-256: fc9f47bdd795dbe16ce74e8211ee6b1999f16896fea2cdeec8ace0f247c4346e
+Change: UNFOLLOW @masason (ID 99008565) -> @ryoma2 (ID 97002190)
+Original observation (UTC): 2026-12-23T22:15:06.194Z
+Verified at (UTC): 2026-12-23T22:45:10.167Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T22:15:07.245Z
+Profile response SHA-256: 4fbda4cbb58188bcb0238e40d431be60b3fd3a30cd6df26fbbf250aefe7cf120
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 72
+GET https://api.twitter.com/2/users/99008565/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T22:45:09.950Z to 2026-12-23T22:45:10.167Z, HTTP 200, SHA-256 8c1242ea3491d08c5e3dd5b1f28c17d7f024f18adfd2f853563899d16941bae5
+Private snapshot SHA-256 (uncompressed): 68b04852f36d6bb847362badc8b68953c4d219b048e27dd69a12a0753a6a94c8
