@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 050905712_FOLLOW_dok2001_ibbykhajanchi_fc945f9ae960.txt
+Original SHA-256: 53ee1e2d5dca31bff829330b12ba864726d98206e750ce58765c7a2db5ba72ac
+Change: FOLLOW @dok2001 (ID 34799361) -> @ibbykhajanchi (ID 1616444546539216898)
+Original observation (UTC): 2026-12-23T05:09:05.712Z
+Verified at (UTC): 2026-12-23T05:39:09.431Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T05:09:15.945Z
+Profile response SHA-256: 81d1a06e5f0c68b046463bec3b29a73b9baedc231b9a984a99f7d4ec45476021
+Latest visible post (UTC): 2026-12-22T21:17:39Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2289
+GET https://api.twitter.com/2/users/34799361/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T05:39:08.338Z to 2026-12-23T05:39:08.751Z, HTTP 200, SHA-256 20037d12b10d03b4c80a4526a65ce892c12bc325d26327e48c13204b55d18e40
+Page 2: 2026-12-23T05:39:08.753Z to 2026-12-23T05:39:09.153Z, HTTP 200, SHA-256 8cae5fb052399e8f83711d34e8d4800e9d2d83bcf0e01093669732dfd19377e5
+Page 3: 2026-12-23T05:39:09.159Z to 2026-12-23T05:39:09.431Z, HTTP 200, SHA-256 66475a44b6ef038d6c9f2a3e39dc763b8d62df4e76e7fdab4f9a5e57c32cc241
+Private snapshot SHA-256 (uncompressed): 1abc60816419c3d4a3fe68cf2e4961dcab1b6acf244ab2400139b1378875a523
