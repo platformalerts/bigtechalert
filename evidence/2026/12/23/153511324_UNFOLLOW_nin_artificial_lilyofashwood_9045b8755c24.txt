@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 153511324_UNFOLLOW_nin_artificial_lilyofashwood_9045b8755c24
+Change: UNFOLLOW (inferred from account IDs)
+Source: @nin_artificial (ID 1494431362568364037) https://x.com/nin_artificial
+Target: @lilyofashwood (ID 1822803493771431936) https://x.com/lilyofashwood
+X account fields (JSON extract): {"id":"1822803493771431936","name":"mily lily bily","username":"lilyofashwood"}
+Observed at (UTC): 2026-12-23T15:35:11.324Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 816
+GET https://api.twitter.com/2/users/1494431362568364037/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T05:31:10.793Z to 2026-12-23T05:31:11.139Z, HTTP 200, SHA-256 f356b9700f2c99b40c75281cac3092d2dbf8f9dfe8e285e60c52ddb86ea84544
+Private snapshot SHA-256 (uncompressed): 929c9f8afb296b2aff809c0099944616d3c08ace271f83e8417330e8f23b3900
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 815
+GET https://api.twitter.com/2/users/1494431362568364037/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T15:35:10.847Z to 2026-12-23T15:35:11.324Z, HTTP 200, SHA-256 acb0893a2b8261458a68640461104cd9cc72c14968ebf65dbadfbfb2b0566daf
+Private snapshot SHA-256 (uncompressed): 8da77c5628448531fbd2bced4eb69a70f713870b145dbbfe47c3089b56303bc3
