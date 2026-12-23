@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 125811385_UNFOLLOW_billym2k_unstable0x_2a9210d7aab9.txt
+Original SHA-256: 30f063e998cfc5ac7e93ac513fa0e5f76eecd4698632bb5ca6c7465e367c29c0
+Change: UNFOLLOW @billym2k (ID 30699048) -> @unstable0x (ID 1313684770845593600)
+Original observation (UTC): 2026-12-23T12:58:11.385Z
+Verified at (UTC): 2026-12-23T13:28:17.157Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T12:58:22.752Z
+Profile response SHA-256: 78a2c1c3e947c1caf5ea19c8f3f73770af1eb4529ceff0b23eccbb9dcb2bba5f
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T13:28:16.868Z to 2026-12-23T13:28:17.157Z, HTTP 200, SHA-256 169000a5b53bb11137b13109c3c358db6fecdb6090368e95b44803c8dee0dcda
+Private snapshot SHA-256 (uncompressed): 67e196d23949ecd20ac00de344a7242378e5cf4fa8a3c86cd3b77d776bda1a34
