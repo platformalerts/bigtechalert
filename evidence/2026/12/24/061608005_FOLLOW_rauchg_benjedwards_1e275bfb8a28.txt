@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 061608005_FOLLOW_rauchg_benjedwards_1e275bfb8a28
+Change: FOLLOW (inferred from account IDs)
+Source: @rauchg (ID 15540222) https://x.com/rauchg
+Target: @benjedwards (ID 19948217) https://x.com/benjedwards
+X account fields (JSON extract): {"id":"19948217","name":"Benj Edwards","username":"benjedwards"}
+Observed at (UTC): 2026-12-24T06:16:08.005Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 663
+GET https://api.twitter.com/2/users/15540222/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T12:58:19.942Z to 2026-12-23T12:58:20.281Z, HTTP 200, SHA-256 c7dbc5bb35cdc8d8987ae4b0cdd399a3c838d1796d16372238fa8bbc1bb560d6
+Private snapshot SHA-256 (uncompressed): 991a39f2468b409a670ed5928f86f14e946a55317eb852f521df481165400535
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 664
+GET https://api.twitter.com/2/users/15540222/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T06:16:07.609Z to 2026-12-24T06:16:08.005Z, HTTP 200, SHA-256 9eb103be378c4f0013db3bd4e310c9b7caf1c9c1a7dec0da4c7ab2dcdabda166
+Private snapshot SHA-256 (uncompressed): a3114f657b48c6f0409d13984ed620545bdd32ac980c72529eebdbede4a88209
