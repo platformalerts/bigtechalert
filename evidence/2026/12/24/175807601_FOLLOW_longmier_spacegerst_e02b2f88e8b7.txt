@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 175807601_FOLLOW_longmier_spacegerst_e02b2f88e8b7
+Change: FOLLOW (inferred from account IDs)
+Source: @longmier (ID 3082161613) https://x.com/longmier
+Target: @spacegerst (ID 336228272) https://x.com/spacegerst
+X account fields (JSON extract): {"id":"336228272","name":"Bill Gerstenmaier","username":"spacegerst"}
+Observed at (UTC): 2026-12-24T17:58:07.601Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 391
+GET https://api.twitter.com/2/users/3082161613/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T09:31:10.325Z to 2026-12-23T09:31:10.635Z, HTTP 200, SHA-256 ac09d4215bff4fe4e0e70a3e1dc046ee48ddb5e9732cdf3906047f7a658b84a2
+Private snapshot SHA-256 (uncompressed): e4fd6c170fda3de3a9f59dc6fd2ecfd8d0d2ebe4bd8fdadf69e5ec5e6bd7c879
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 391
+GET https://api.twitter.com/2/users/3082161613/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T17:58:07.250Z to 2026-12-24T17:58:07.601Z, HTTP 200, SHA-256 35b7210e11887caa4f19ef2e815f2e53f1272a2f6ed54919f9ad50b243363d2d
+Private snapshot SHA-256 (uncompressed): d2dbd72c947d357f1edcec982edc54bc0737eade8c83831bc44a88cad36b426c
