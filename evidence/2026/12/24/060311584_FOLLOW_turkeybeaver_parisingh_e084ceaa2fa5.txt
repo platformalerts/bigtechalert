@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 060311584_FOLLOW_turkeybeaver_parisingh_e084ceaa2fa5
+Change: FOLLOW (inferred from account IDs)
+Source: @turkeybeaver (ID 954371342115094528) https://x.com/turkeybeaver
+Target: @parisingh (ID 30629058) https://x.com/parisingh
+X account fields (JSON extract): {"id":"30629058","name":"Pari Singh","username":"parisingh"}
+Observed at (UTC): 2026-12-24T06:03:11.584Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 525
+GET https://api.twitter.com/2/users/954371342115094528/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T10:29:12.085Z to 2026-12-23T10:29:12.428Z, HTTP 200, SHA-256 b22db70353ab6a5f1dd3a79c269bb070e1b3833df0fe3c53e1321f0baf767c55
+Private snapshot SHA-256 (uncompressed): 4683dbaaf5a324a01025f5d13fe5fff7644b797ef72a8b289c9be6bcb7ba7ed9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 526
+GET https://api.twitter.com/2/users/954371342115094528/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T06:03:11.282Z to 2026-12-24T06:03:11.584Z, HTTP 200, SHA-256 befd4fa1c23e72046e0049a8e429f16cf0af3eefa524864cb6daeaa89c29fcec
+Private snapshot SHA-256 (uncompressed): 9a5bfd57e6af7c79a02342bcf9350267f18669b733f8ed88318996a0418a4465
