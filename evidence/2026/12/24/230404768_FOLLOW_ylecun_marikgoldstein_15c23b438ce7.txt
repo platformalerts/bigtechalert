@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 230404768_FOLLOW_ylecun_marikgoldstein_15c23b438ce7
+Change: FOLLOW (inferred from account IDs)
+Source: @ylecun (ID 48008938) https://x.com/ylecun
+Target: @marikgoldstein (ID 1186744285439373312) https://x.com/marikgoldstein
+X account fields (JSON extract): {"id":"1186744285439373312","name":"Mark Goldstein","username":"marikgoldstein"}
+Observed at (UTC): 2026-12-24T23:04:04.768Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 814
+GET https://api.twitter.com/2/users/48008938/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T17:59:14.071Z to 2026-12-24T17:59:14.386Z, HTTP 200, SHA-256 1b747a09f9be11dc6bc40f4cdfc8dba345db77be9fe3bcac3e7e0f7df002160b
+Private snapshot SHA-256 (uncompressed): d295340b77b67b48879c12274ad578d6d600b1f27e65e5028a33382c2f6ab98e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 815
+GET https://api.twitter.com/2/users/48008938/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T23:04:04.390Z to 2026-12-24T23:04:04.768Z, HTTP 200, SHA-256 5cc2a53ccd69cff82b444a4d29a37118b667d84f1243a4029d22fbdadcb2d021
+Private snapshot SHA-256 (uncompressed): 793e46487eb323873716a5581b3d9a84e011053c4f079479ee02d9a36a8d3505
