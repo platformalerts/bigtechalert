@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004411912_FOLLOW_jgebbia_HiThereCommies_a72f3d2be187.txt
+Original SHA-256: ba4cdc22bd367ec59cdf6aa358c3496a117dfb5edb93672b14f312ee0b33a178
+Change: FOLLOW @jgebbia (ID 11417802) -> @HiThereCommies (ID 1915724272430964736)
+Original observation (UTC): 2026-12-24T00:44:11.912Z
+Verified at (UTC): 2026-12-24T01:14:16.449Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T00:44:22.200Z
+Profile response SHA-256: f5c5bae98be47e71b97574c583cff62c3348dee7e75906296239496aec8506da
+Latest visible post (UTC): 2026-12-24T00:40:29Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1503
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T01:14:15.855Z to 2026-12-24T01:14:16.171Z, HTTP 200, SHA-256 8434ea4cb7c0632ceb3906b32f6ae60cfe5ade6d1d3cfbba565fb49ae2f75619
+Page 2: 2026-12-24T01:14:16.174Z to 2026-12-24T01:14:16.449Z, HTTP 200, SHA-256 ba01537e407226a0cfefa188654d27e0915fe6c62171a08c7b8990486062cf98
+Private snapshot SHA-256 (uncompressed): f064801035d11c8ccb5d3d4620a961f824f8bac7a46824e01eb9385e0db46afd
