@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 004411912_FOLLOW_jgebbia_HiThereCommies_a72f3d2be187
+Change: FOLLOW (inferred from account IDs)
+Source: @jgebbia (ID 11417802) https://x.com/jgebbia
+Target: @HiThereCommies (ID 1915724272430964736) https://x.com/HiThereCommies
+X account fields (JSON extract): {"id":"1915724272430964736","name":"Former Elon Girl, Former Trump Supporter,","username":"HiThereCommies"}
+Observed at (UTC): 2026-12-24T00:44:11.912Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1501
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T14:34:13.966Z to 2026-12-23T14:34:14.361Z, HTTP 200, SHA-256 7b4b5d4ab1fd13c67234cbf308c4deafac0ecb17466c9640fec6b5bbf057988d
+Page 2: 2026-12-23T14:34:14.362Z to 2026-12-23T14:34:14.687Z, HTTP 200, SHA-256 059db2773986e22629bce32e8e524eb1cf496f4318c781b56e9025ef459514d5
+Private snapshot SHA-256 (uncompressed): f3a446e47c97fcd95fc834ed284778b072806758d1dd75995431062062474040
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1503
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T00:44:11.111Z to 2026-12-24T00:44:11.524Z, HTTP 200, SHA-256 8434ea4cb7c0632ceb3906b32f6ae60cfe5ade6d1d3cfbba565fb49ae2f75619
+Page 2: 2026-12-24T00:44:11.530Z to 2026-12-24T00:44:11.912Z, HTTP 200, SHA-256 ba01537e407226a0cfefa188654d27e0915fe6c62171a08c7b8990486062cf98
+Private snapshot SHA-256 (uncompressed): 1ec666af9680b8bbc9a9fe368c325a48b0936ce81b697766267a52037b9943c8
