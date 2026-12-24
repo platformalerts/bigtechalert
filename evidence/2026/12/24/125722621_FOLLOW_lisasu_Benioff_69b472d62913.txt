@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 125722621_FOLLOW_lisasu_Benioff_69b472d62913
+Change: FOLLOW (inferred from account IDs)
+Source: @lisasu (ID 836224570013138944) https://x.com/lisasu
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-24T12:57:22.621Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 491
+GET https://api.twitter.com/2/users/836224570013138944/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T14:01:30.851Z to 2026-12-23T14:01:31.181Z, HTTP 200, SHA-256 4b7039be949b7fe3a8f0cfd25ebeedf9c599d3350ace2b53a0aae6a8b513c2cd
+Private snapshot SHA-256 (uncompressed): 2be6b37aece2287811800c7044953ec0f198bb603b27239dce36bcea274fc365
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 492
+GET https://api.twitter.com/2/users/836224570013138944/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T12:57:22.297Z to 2026-12-24T12:57:22.621Z, HTTP 200, SHA-256 01933b95c441cfe9d2a9bf32f8b08b13d6d9603533bea305f9dd1ee5b2a82162
+Private snapshot SHA-256 (uncompressed): cd59d5efe504c36c1485b3a5a324530c6f5ad3f8d438bfead2ba7e9d5ba3792a
