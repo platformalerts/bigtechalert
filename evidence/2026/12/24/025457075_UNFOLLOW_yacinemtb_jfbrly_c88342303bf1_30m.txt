@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 025457075_UNFOLLOW_yacinemtb_jfbrly_c88342303bf1.txt
+Original SHA-256: 60e19ce790ec10c44c95190f70afb1e2eb1eb5c97f5e6e063bd23f464ae3f396
+Change: UNFOLLOW @yacinemtb (ID 1173552893003255808) -> @jfbrly (ID 1108883316910886912)
+Original observation (UTC): 2026-12-24T02:54:57.075Z
+Verified at (UTC): 2026-12-24T03:25:05.907Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T02:55:01.169Z
+Profile response SHA-256: 11046bdfac5d929d3a289690095c6fe8b2c45cf5c4a61ed3f094e1a25d62f4df
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6605
+GET https://api.twitter.com/2/users/1173552893003255808/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-24T03:25:02.964Z to 2026-12-24T03:25:03.324Z, HTTP 200, SHA-256 ddff24e9c6da949db884e341ec790913f1a79292e58427f281ee41b8ac4a8c78
+Page 2: 2026-12-24T03:25:03.328Z to 2026-12-24T03:25:03.704Z, HTTP 200, SHA-256 377498850eac33d81de61d692100d03f7618660f9d6a61add868d25ddfef9aaf
+Page 3: 2026-12-24T03:25:03.717Z to 2026-12-24T03:25:04.129Z, HTTP 200, SHA-256 002a250dc95fe18ec2d8105ef36d5080bd69075978a97ae8a9e2648ad71f54f9
+Page 4: 2026-12-24T03:25:04.141Z to 2026-12-24T03:25:04.703Z, HTTP 200, SHA-256 fd96b9972bde77a779e99d71153850a0a64898def47c7aa35376c9151e007508
+Page 5: 2026-12-24T03:25:04.718Z to 2026-12-24T03:25:05.114Z, HTTP 200, SHA-256 c9cfe73d338cfe259c48cab04a66ea1a3b6c86a52e72166a2fd5b15c33fe4998
+Page 6: 2026-12-24T03:25:05.121Z to 2026-12-24T03:25:05.532Z, HTTP 200, SHA-256 fc0d3a8ca323f3cab1be065c09885f5dfdc25fed0c09e3fdd1a54e5c61ca0505
+Page 7: 2026-12-24T03:25:05.542Z to 2026-12-24T03:25:05.907Z, HTTP 200, SHA-256 df2314f1d16539bbd4502f1db9a0e4bcea5757e012cec85718a6c75d59d985a9
+Private snapshot SHA-256 (uncompressed): 10e2fc35c4ed3113d79188ebb8bc7e1b1ac5a8af1afa558f076dd645d2bf23e3
