@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 043307910_UNFOLLOW_kalshi_robertrosenfeld_1e5349d67f74.txt
+Original SHA-256: b452522bda8df8df9750b565172c953ee4b256d1f2c0356c3602b0661733f277
+Change: UNFOLLOW @kalshi (ID 1071484733543079936) -> @robertrosenfeld (ID 11788372)
+Original observation (UTC): 2026-12-24T04:33:07.910Z
+Verified at (UTC): 2026-12-24T05:03:10.666Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T04:33:14.415Z
+Profile response SHA-256: de85fadf025b38dca30a02e9833130eb6ddb9c6679c8392b847128e5d9ee2338
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1984
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T05:03:09.859Z to 2026-12-24T05:03:10.304Z, HTTP 200, SHA-256 ee29530c5fd11b86cb0d5832c011cf0db168b898f36f46b17198fdb850ea4245
+Page 2: 2026-12-24T05:03:10.308Z to 2026-12-24T05:03:10.666Z, HTTP 200, SHA-256 83ae14b576224f9b44fd9fc6e0a69121caf49313e011f5350872a0c73db1fa00
+Private snapshot SHA-256 (uncompressed): e293dd69700e5c7474ca556d9b94b4ae8fdbfce69f472aae2664c4618a7fa6de
