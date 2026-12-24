@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 141011788_FOLLOW_kalshi_robertrosenfeld_5840578a78d3
+Change: FOLLOW (inferred from account IDs)
+Source: @kalshi (ID 1071484733543079936) https://x.com/kalshi
+Target: @robertrosenfeld (ID 11788372) https://x.com/robertrosenfeld
+X account fields (JSON extract): {"id":"11788372","name":"Robert Rosenfeld","username":"robertrosenfeld"}
+Observed at (UTC): 2026-12-24T14:10:11.788Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1984
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T08:40:38.765Z to 2026-12-24T08:40:39.189Z, HTTP 200, SHA-256 ee29530c5fd11b86cb0d5832c011cf0db168b898f36f46b17198fdb850ea4245
+Page 2: 2026-12-24T08:40:39.193Z to 2026-12-24T08:40:39.604Z, HTTP 200, SHA-256 83ae14b576224f9b44fd9fc6e0a69121caf49313e011f5350872a0c73db1fa00
+Private snapshot SHA-256 (uncompressed): 660411f14861b6c457be080dee9679238440ff391d48e7b6eb5fafe76c7b2fde
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1986
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T14:10:11.024Z to 2026-12-24T14:10:11.438Z, HTTP 200, SHA-256 61e66c37d1b45603d993b4aaf48a24bd6429c6d7dd6bc3a64a909f5beb16bac5
+Page 2: 2026-12-24T14:10:11.441Z to 2026-12-24T14:10:11.788Z, HTTP 200, SHA-256 f152dd88047567c8fc0adda05b5d3cd2056102be87b54d5f4a5a50ca3676e674
+Private snapshot SHA-256 (uncompressed): 190c6581c3517d186b11835bb10ad5bf610c3541dd7078631d45222834645f2e
