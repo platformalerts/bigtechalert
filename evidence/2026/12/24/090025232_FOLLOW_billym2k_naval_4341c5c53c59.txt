@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 090025232_FOLLOW_billym2k_naval_4341c5c53c59
+Change: FOLLOW (inferred from account IDs)
+Source: @billym2k (ID 30699048) https://x.com/billym2k
+Target: @naval (ID 745273) https://x.com/naval
+X account fields (JSON extract): {"id":"745273","name":"Naval","username":"naval"}
+Observed at (UTC): 2026-12-24T09:00:25.232Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T12:58:10.935Z to 2026-12-23T12:58:11.385Z, HTTP 200, SHA-256 169000a5b53bb11137b13109c3c358db6fecdb6090368e95b44803c8dee0dcda
+Private snapshot SHA-256 (uncompressed): a2780b391a21f3f838279f1147aed6f45d42827219afe7d08be7d6d3427837bb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T09:00:24.957Z to 2026-12-24T09:00:25.232Z, HTTP 200, SHA-256 5f329de940afb16917b6b81b005f249e751c38292d244ba02b2b4c5c27933359
+Private snapshot SHA-256 (uncompressed): 6be4bbb52ba098c1a64902fe750a48a2feaf08334ae0a77cc251a93b37967eec
