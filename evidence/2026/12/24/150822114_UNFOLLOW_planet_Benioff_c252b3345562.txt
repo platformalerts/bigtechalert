@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 150822114_UNFOLLOW_planet_Benioff_c252b3345562
+Change: UNFOLLOW (inferred from account IDs)
+Source: @planet (ID 17663776) https://x.com/planet
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-24T15:08:22.114Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4024
+GET https://api.twitter.com/2/users/17663776/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-24T02:00:07.458Z to 2026-12-24T02:00:07.840Z, HTTP 200, SHA-256 06f5496b11d164abb6f51a06ca737f513ce2cafca21d5d5a1b109b7bc48eaab2
+Page 2: 2026-12-24T02:00:07.844Z to 2026-12-24T02:00:08.248Z, HTTP 200, SHA-256 cbc85c5b4c16790be497dd49444a0a4c9d9e46d36166791ad5006b98811f55c4
+Page 3: 2026-12-24T02:00:08.253Z to 2026-12-24T02:00:08.634Z, HTTP 200, SHA-256 7b5aa286fe4fe3e428331e22b637d5db4ae4cbbdc57ce05333bf79f485ef75a9
+Page 4: 2026-12-24T02:00:08.639Z to 2026-12-24T02:00:08.990Z, HTTP 200, SHA-256 528d5ad3a82e5322c9e441b8dbabe9be13964c9b09f06a63976c7351c423f3f0
+Page 5: 2026-12-24T02:00:08.994Z to 2026-12-24T02:00:09.289Z, HTTP 200, SHA-256 29a8cec9aef1bf7445e85c568adc109db7d81c0216cbb72fb036a9268a3752f8
+Private snapshot SHA-256 (uncompressed): 2580d96104c7dabb3a52eee98bb2b6abd564a9eaa0f3e8a9d2e0cd66eaf364f9
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4023
+GET https://api.twitter.com/2/users/17663776/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-24T15:08:20.239Z to 2026-12-24T15:08:20.589Z, HTTP 200, SHA-256 06f5496b11d164abb6f51a06ca737f513ce2cafca21d5d5a1b109b7bc48eaab2
+Page 2: 2026-12-24T15:08:20.593Z to 2026-12-24T15:08:21.028Z, HTTP 200, SHA-256 cbc85c5b4c16790be497dd49444a0a4c9d9e46d36166791ad5006b98811f55c4
+Page 3: 2026-12-24T15:08:21.033Z to 2026-12-24T15:08:21.446Z, HTTP 200, SHA-256 7b5aa286fe4fe3e428331e22b637d5db4ae4cbbdc57ce05333bf79f485ef75a9
+Page 4: 2026-12-24T15:08:21.451Z to 2026-12-24T15:08:21.860Z, HTTP 200, SHA-256 735f5fcd2f4d6c0ce93c702f794ff03d10489aa6149b87cb9a77916a5ed23b58
+Page 5: 2026-12-24T15:08:21.862Z to 2026-12-24T15:08:22.114Z, HTTP 200, SHA-256 21f8143d114834b31df49e8cb90ae18c83ea1b872900ea101ffd586efbadc30a
+Private snapshot SHA-256 (uncompressed): 20a3e376cb050c2b8cac90e203b03e40c3fa845134a569c3af71a11e88a6b82e
