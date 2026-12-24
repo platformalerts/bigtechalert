@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 202705854_FOLLOW_stephengillett_GoldStarGamers_82e23c7ddbf4
+Change: FOLLOW (inferred from account IDs)
+Source: @stephengillett (ID 16847211) https://x.com/stephengillett
+Target: @GoldStarGamers (ID 1989399500381880320) https://x.com/GoldStarGamers
+X account fields (JSON extract): {"id":"1989399500381880320","name":"Gold Star Gamers","username":"GoldStarGamers"}
+Observed at (UTC): 2026-12-24T20:27:05.854Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 961
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T17:19:19.804Z to 2026-12-24T17:19:20.189Z, HTTP 200, SHA-256 fe726cc0c8fc0ba751e74a04148aac881ab7deb835d1dbbadc915a240c73ff3f
+Private snapshot SHA-256 (uncompressed): 57bc1d2a07cf398644c9b3615b32b77678c51dae0e6c1412d584a7511d87c422
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 962
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T20:27:05.465Z to 2026-12-24T20:27:05.854Z, HTTP 200, SHA-256 6d32e9fcfd046afc460ad458a901c5dbbd4ed718866686906432ac1c6899d313
+Private snapshot SHA-256 (uncompressed): 0e5f33b328e9ab4d900e615d28aecb90c70498c40c5ce8e7816dbe1db4e231b1
