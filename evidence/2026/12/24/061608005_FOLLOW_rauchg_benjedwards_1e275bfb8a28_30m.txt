@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 061608005_FOLLOW_rauchg_benjedwards_1e275bfb8a28.txt
+Original SHA-256: a65f89897366859ff5005080035bc89148ca75d5c0acfec1ce0c7d066f98a441
+Change: FOLLOW @rauchg (ID 15540222) -> @benjedwards (ID 19948217)
+Original observation (UTC): 2026-12-24T06:16:08.005Z
+Verified at (UTC): 2026-12-24T06:46:15.469Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T06:16:11.362Z
+Profile response SHA-256: 364e8d1737f51848b50e6c89694e8797a3fd3e61e2f65870f390b9d3ba173553
+Latest visible post (UTC): 2026-12-24T06:12:08Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 664
+GET https://api.twitter.com/2/users/15540222/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T06:46:15.069Z to 2026-12-24T06:46:15.469Z, HTTP 200, SHA-256 9eb103be378c4f0013db3bd4e310c9b7caf1c9c1a7dec0da4c7ab2dcdabda166
+Private snapshot SHA-256 (uncompressed): 86acec9f5b2ef961ce04ca7e66454e8796124e9933990a506ae692f2a5eeac5e
