@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 015135384_FOLLOW_masason_ryoma2_07ddd8db55ca.txt
+Original SHA-256: 5dc5c0da5a87bf081a42bf40bf799a247c5e84065e9a19a86f7b927178d39e15
+Change: FOLLOW @masason (ID 99008565) -> @ryoma2 (ID 97002190)
+Original observation (UTC): 2026-12-24T01:51:35.384Z
+Verified at (UTC): 2026-12-24T02:21:36.225Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T01:51:46.270Z
+Profile response SHA-256: 237ecfb4294031df2b03930b2d64c3386a6e8ea048b18a458110e58879cee4fc
+Latest visible post (UTC): 2026-12-24T00:48:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 73
+GET https://api.twitter.com/2/users/99008565/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T02:21:36.008Z to 2026-12-24T02:21:36.225Z, HTTP 200, SHA-256 dc73c6f22a0ae4c1651f38ac8a6c691db67dda64545d58131b51e7b7e1465dea
+Private snapshot SHA-256 (uncompressed): c26ef68f9e8d296abb4229864d14d54964f949b5959203fb9b1c874ebdb22873
