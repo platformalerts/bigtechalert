@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 231314887_FOLLOW_trq212_faintlimits_0dc13aefa79e.txt
+Original SHA-256: 19731a1784c9bdc33d2cf836bcc37e0ca8d284342d718c85f5b4fcac94f3603a
+Change: FOLLOW @trq212 (ID 352806502) -> @faintlimits (ID 2010862417602101249)
+Original observation (UTC): 2026-12-24T23:13:14.887Z
+Verified at (UTC): 2026-12-24T23:43:19.845Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T23:13:26.012Z
+Profile response SHA-256: 2abf5584f043efab20e9528312bfa4244ecdb15c78462291d22d0f5be96ab7c3
+Latest visible post (UTC): 2026-12-24T21:39:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2099
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T23:43:18.873Z to 2026-12-24T23:43:19.266Z, HTTP 200, SHA-256 cadbd6c667a6cde94cbabbc14b8bc5538b577462aebee173405fff3a34902915
+Page 2: 2026-12-24T23:43:19.268Z to 2026-12-24T23:43:19.621Z, HTTP 200, SHA-256 513554d167582475f3587e26a2b2fbd6697446f76a23ba9af3705f1b09a5e168
+Page 3: 2026-12-24T23:43:19.624Z to 2026-12-24T23:43:19.845Z, HTTP 200, SHA-256 e6870782d5de2202dc0ce6e9a8d99f555108e28ee0931848a26eb63dc7f88aca
+Private snapshot SHA-256 (uncompressed): 561cf290f4c97f0a02e81fc6b279c1a1ac8c7bcd03016530042253eb5bf7c2c1
