@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 054709941_FOLLOW_johnzimmer_joshelman_a54b337dfa52
+Change: FOLLOW (inferred from account IDs)
+Source: @johnzimmer (ID 17930811) https://x.com/johnzimmer
+Target: @joshelman (ID 1979921) https://x.com/joshelman
+X account fields (JSON extract): {"id":"1979921","name":"Josh Elman","username":"joshelman"}
+Observed at (UTC): 2026-12-24T05:47:09.941Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 386
+GET https://api.twitter.com/2/users/17930811/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T10:13:09.915Z to 2026-12-23T10:13:10.357Z, HTTP 200, SHA-256 de24589ebbf0c4681e9cc1abb3ac2396cc449162566d96fe878e023e8f0b6197
+Private snapshot SHA-256 (uncompressed): f22f1e8e27f80d5dd5adb4e4a44ba28a3504d5f2652cbb3483dd073e6c9ab339
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 388
+GET https://api.twitter.com/2/users/17930811/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T05:47:09.562Z to 2026-12-24T05:47:09.941Z, HTTP 200, SHA-256 1fe1ac9164a0f48ae64c878371fc8eca7aa55ab104202b1ecb657f0fd665383e
+Private snapshot SHA-256 (uncompressed): addb1a522c68e3d77ad5924fdefd29464a46bb491391a678dfa6fed542d1d8ee
