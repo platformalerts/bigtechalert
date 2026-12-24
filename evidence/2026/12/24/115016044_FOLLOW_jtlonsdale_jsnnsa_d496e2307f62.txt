@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 115016044_FOLLOW_jtlonsdale_jsnnsa_d496e2307f62
+Change: FOLLOW (inferred from account IDs)
+Source: @jtlonsdale (ID 134321104) https://x.com/jtlonsdale
+Target: @jsnnsa (ID 1052605092057243648) https://x.com/jsnnsa
+X account fields (JSON extract): {"id":"1052605092057243648","name":"jacob","username":"jsnnsa"}
+Observed at (UTC): 2026-12-24T11:50:16.044Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 536
+GET https://api.twitter.com/2/users/134321104/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T01:18:09.682Z to 2026-12-24T01:18:09.980Z, HTTP 200, SHA-256 ff7abec2d8ddf0dfcd72201c357441f4f87fd216ac4fd75d10c51f92ab6cab45
+Private snapshot SHA-256 (uncompressed): 23ad2e24d10c5e33ebdbdaebf8d88a13a9770a3c7628c93e02080ebace2785c5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 537
+GET https://api.twitter.com/2/users/134321104/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T11:50:15.753Z to 2026-12-24T11:50:16.044Z, HTTP 200, SHA-256 977c4f21fcc2a9caf3308090f65333d18ff474476299037bfa56ba5f6981c629
+Private snapshot SHA-256 (uncompressed): 6911cb01cd09742c152946f5f241d7a32bd3ace961e72c24cc1f655276cd0c6d
