@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 090025232_UNFOLLOW_billym2k_Polygon_fceef1d37b95.txt
+Original SHA-256: a5cff53d6ba1a6947ab353e4eb56a36fb53b79c4fdd38ac7dd8d60e6b5565513
+Change: UNFOLLOW @billym2k (ID 30699048) -> @Polygon (ID 454340464)
+Original observation (UTC): 2026-12-24T09:00:25.232Z
+Verified at (UTC): 2026-12-24T09:30:32.146Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T09:00:35.572Z
+Profile response SHA-256: e8763620e7abc6752f7ac58e8f3b076f39c388fe0fdb21a84a7c55fbf830ee14
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T09:30:31.858Z to 2026-12-24T09:30:32.146Z, HTTP 200, SHA-256 5f329de940afb16917b6b81b005f249e751c38292d244ba02b2b4c5c27933359
+Private snapshot SHA-256 (uncompressed): f57d3199a52a5adfa70ce66f60c0f6469889e28402968588c34282809a04846a
