@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 114620462_FOLLOW_huaweimobile_Alavitdinn_d7f6727a29b1
+Change: FOLLOW (inferred from account IDs)
+Source: @huaweimobile (ID 167324989) https://x.com/huaweimobile
+Target: @Alavitdinn (ID 238531930) https://x.com/Alavitdinn
+X account fields (JSON extract): {"id":"238531930","name":"Alavitdin","username":"Alavitdinn"}
+Observed at (UTC): 2026-12-24T11:46:20.462Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 215
+GET https://api.twitter.com/2/users/167324989/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T04:48:18.771Z to 2026-12-24T04:48:19.013Z, HTTP 200, SHA-256 8846eb929d74bce5c505a535f1ec97306277522c2c98f084f687f021faeafc2c
+Private snapshot SHA-256 (uncompressed): b421d2fe5d0effcfccabb73ebe34c28bbbeb16c1e82898145f229dcc3ef80655
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 216
+GET https://api.twitter.com/2/users/167324989/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T11:46:20.209Z to 2026-12-24T11:46:20.462Z, HTTP 200, SHA-256 bff18a687899f2b52d7e8fc9401e2c795a017d82f377f4e481b2e1d348b38984
+Private snapshot SHA-256 (uncompressed): c6ad328dc958a114ff035a6793bfb8012dd527f50cf2290df06f79ebe99c4507
