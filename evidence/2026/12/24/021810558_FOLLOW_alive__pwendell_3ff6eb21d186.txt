@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 021810558_FOLLOW_alive__pwendell_3ff6eb21d186
+Change: FOLLOW (inferred from account IDs)
+Source: @alive_ (ID 14470738) https://x.com/alive_
+Target: @pwendell (ID 48159875) https://x.com/pwendell
+X account fields (JSON extract): {"id":"48159875","name":"Patrick Wendell","username":"pwendell"}
+Observed at (UTC): 2026-12-24T02:18:10.558Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4552
+GET https://api.twitter.com/2/users/14470738/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T19:00:08.998Z to 2026-12-23T19:00:09.624Z, HTTP 200, SHA-256 9d91da6893d95209b2502e79f72474639be2910244f061953f8d9226af809d6d
+Page 2: 2026-12-23T19:00:09.627Z to 2026-12-23T19:00:10.219Z, HTTP 200, SHA-256 0a424fcc114d787e440f9f8796a4b05ee68d98b8c40c909b95754c2526fa55ea
+Page 3: 2026-12-23T19:00:10.224Z to 2026-12-23T19:00:10.847Z, HTTP 200, SHA-256 f680ff76768f1a79aeec1cb2f71344ea06bc4de213ad32a778934d1e6644e970
+Page 4: 2026-12-23T19:00:10.852Z to 2026-12-23T19:00:11.430Z, HTTP 200, SHA-256 e126efdce0e7e8ca70d944c3f5aa1a44b0f7c5e2f7547ac8a0ef462bcc0d6984
+Page 5: 2026-12-23T19:00:11.433Z to 2026-12-23T19:00:11.739Z, HTTP 200, SHA-256 ed795d5a63a01fd83b6f80559f9c5825d75b355d1096b4fdf2cd6b050754bf52
+Private snapshot SHA-256 (uncompressed): 2c319823f57b95add363fd8dc467ded67cc01042c92d80d9808badbe0a8169b5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4554
+GET https://api.twitter.com/2/users/14470738/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-24T02:18:08.491Z to 2026-12-24T02:18:08.853Z, HTTP 200, SHA-256 f709bfc1353082f4cc762fea4031b938ef3c9b516cb2047d60a4ea34420fde4d
+Page 2: 2026-12-24T02:18:08.855Z to 2026-12-24T02:18:09.209Z, HTTP 200, SHA-256 371f9896e57d400d0c1ea3a1d5ae0f74eb199a6c9e971e0078b9c0bc2ca06b21
+Page 3: 2026-12-24T02:18:09.221Z to 2026-12-24T02:18:09.781Z, HTTP 200, SHA-256 34db1496613c38dd34fb5a9566633d32c60832289403f1f01c82aaf216ec268a
+Page 4: 2026-12-24T02:18:09.791Z to 2026-12-24T02:18:10.124Z, HTTP 200, SHA-256 de948d5807b6839f6c8ca94a2de2b4adfa998c3e8c02f5888abfab81a1bed43a
+Page 5: 2026-12-24T02:18:10.128Z to 2026-12-24T02:18:10.558Z, HTTP 200, SHA-256 d0e284a5b84342783063823a6c5b4e82af0567a2118f467785ff4d9f80d0a779
+Private snapshot SHA-256 (uncompressed): 43542c32b5f55732256f20b980bce2646e233facdb7b3e6edbd80dec7ca637f0
