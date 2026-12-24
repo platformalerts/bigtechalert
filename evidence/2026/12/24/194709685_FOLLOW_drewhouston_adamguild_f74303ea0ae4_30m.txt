@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 194709685_FOLLOW_drewhouston_adamguild_f74303ea0ae4.txt
+Original SHA-256: c80152b8c49f60fbb14af2115bbc67d9eebc3d5ec70e7030b254181ee3070de0
+Change: FOLLOW @drewhouston (ID 14225267) -> @adamguild (ID 1133716729920536576)
+Original observation (UTC): 2026-12-24T19:47:09.685Z
+Verified at (UTC): 2026-12-24T20:17:15.844Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T19:47:15.042Z
+Profile response SHA-256: 56b82aff15fdd41a7cdfd5f5e3f8a33751284f9d9b24668d074d3d1e66c7c6bc
+Latest visible post (UTC): 2026-12-23T20:20:15Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1489
+GET https://api.twitter.com/2/users/14225267/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T20:17:15.142Z to 2026-12-24T20:17:15.511Z, HTTP 200, SHA-256 b08d65fce5d23442fc1ed48d46e9786f6f4be5839c69798e1b5689a172221ea7
+Page 2: 2026-12-24T20:17:15.514Z to 2026-12-24T20:17:15.844Z, HTTP 200, SHA-256 6ac170d0f6db9dac6a27310eaf8be963c18f43d7a946b94ec68c5177402fe1d1
+Private snapshot SHA-256 (uncompressed): 3c950772ccee00548c43b3938d1c4af8ebbfb912be6ae12f81b44728d7dcb1c8
