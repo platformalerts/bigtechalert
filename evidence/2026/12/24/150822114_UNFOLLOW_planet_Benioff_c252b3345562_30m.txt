@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 150822114_UNFOLLOW_planet_Benioff_c252b3345562.txt
+Original SHA-256: b8df693b13479df0af4c58ea282b0e2ce98a0e87f5e106691941598a6513e69c
+Change: UNFOLLOW @planet (ID 17663776) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-24T15:08:22.114Z
+Verified at (UTC): 2026-12-24T15:38:34.006Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T15:08:28.040Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4023
+GET https://api.twitter.com/2/users/17663776/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-24T15:38:31.854Z to 2026-12-24T15:38:32.324Z, HTTP 200, SHA-256 06f5496b11d164abb6f51a06ca737f513ce2cafca21d5d5a1b109b7bc48eaab2
+Page 2: 2026-12-24T15:38:32.327Z to 2026-12-24T15:38:32.793Z, HTTP 200, SHA-256 cbc85c5b4c16790be497dd49444a0a4c9d9e46d36166791ad5006b98811f55c4
+Page 3: 2026-12-24T15:38:32.798Z to 2026-12-24T15:38:33.199Z, HTTP 200, SHA-256 7b5aa286fe4fe3e428331e22b637d5db4ae4cbbdc57ce05333bf79f485ef75a9
+Page 4: 2026-12-24T15:38:33.203Z to 2026-12-24T15:38:33.790Z, HTTP 200, SHA-256 735f5fcd2f4d6c0ce93c702f794ff03d10489aa6149b87cb9a77916a5ed23b58
+Page 5: 2026-12-24T15:38:33.792Z to 2026-12-24T15:38:34.006Z, HTTP 200, SHA-256 21f8143d114834b31df49e8cb90ae18c83ea1b872900ea101ffd586efbadc30a
+Private snapshot SHA-256 (uncompressed): d4c47cddd09ae09090ff3d0f1b0cc6b181dda6e5e84357a1cec5b16028934654
