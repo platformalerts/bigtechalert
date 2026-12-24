@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 114917039_FOLLOW_palmerluckey_varsharao_650ec7f95911.txt
+Original SHA-256: 104aeeb35fcdea7201af772e4a46fd0b21842f789cf9445b0b0e6cceb4a06fb2
+Change: FOLLOW @palmerluckey (ID 294306372) -> @varsharao (ID 41114161)
+Original observation (UTC): 2026-12-24T11:49:17.039Z
+Verified at (UTC): 2026-12-24T12:19:26.022Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T11:49:24.583Z
+Profile response SHA-256: f274a2588b0c1f5061138e792b272f3578c80cfeed43a8a1334a8308e7254933
+Latest visible post (UTC): 2026-12-24T10:29:24Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2342
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T12:19:24.956Z to 2026-12-24T12:19:25.353Z, HTTP 200, SHA-256 5b2d74e255d358e9702d526fbc6fe79e4a73c3b4668216e9528dd172426a4435
+Page 2: 2026-12-24T12:19:25.358Z to 2026-12-24T12:19:25.732Z, HTTP 200, SHA-256 86af9b2da98c46fcad4c7820cb8dea7251c98ee740b81a8111cf55b4dcb79a53
+Page 3: 2026-12-24T12:19:25.739Z to 2026-12-24T12:19:26.022Z, HTTP 200, SHA-256 a878b5322268c5a808659ccc13cd7b1a4b326bb80441f0e960b4d983e19f560c
+Private snapshot SHA-256 (uncompressed): dd48ef681f4534f3cb7da467c58a1a6fdd39a1d3575b70a2798a0899af4d0f68
