@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 115016044_FOLLOW_jtlonsdale_jsnnsa_d496e2307f62.txt
+Original SHA-256: 0267525c56de7aabc3016162c06aa83d670ac8ca9c0a63a23a1475b1b0ff3fd4
+Change: FOLLOW @jtlonsdale (ID 134321104) -> @jsnnsa (ID 1052605092057243648)
+Original observation (UTC): 2026-12-24T11:50:16.044Z
+Verified at (UTC): 2026-12-24T12:20:19.627Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T11:50:19.889Z
+Profile response SHA-256: fecd267ae35098ed708fe164d8c46954dfa1ba43839bcff8176978943c7ca289
+Latest visible post (UTC): 2026-12-24T01:56:24Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 537
+GET https://api.twitter.com/2/users/134321104/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T12:20:19.339Z to 2026-12-24T12:20:19.627Z, HTTP 200, SHA-256 977c4f21fcc2a9caf3308090f65333d18ff474476299037bfa56ba5f6981c629
+Private snapshot SHA-256 (uncompressed): cb8a53f1bb67f728120fa5c26f7b172253996cd8c7171f4f8b39f5cbb41bc8b5
