@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 110105401_FOLLOW_brentm_spacex_spothanis_9184e2574694.txt
+Original SHA-256: b8172680eb8faa45f5bfa259f023f1c14554d5bd300973d582da9ac83ca32e5e
+Change: FOLLOW @brentm_spacex (ID 1505635897810821120) -> @spothanis (ID 1581010974)
+Original observation (UTC): 2026-12-24T11:01:05.401Z
+Verified at (UTC): 2026-12-24T11:31:06.466Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T11:01:07.219Z
+Profile response SHA-256: 73a06866ddec27b0eab8d94dff7b8d3008792d13d63d17658d332f924863f1eb
+Latest visible post (UTC): 2026-08-23T19:59:11Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 209
+GET https://api.twitter.com/2/users/1505635897810821120/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T11:31:06.123Z to 2026-12-24T11:31:06.466Z, HTTP 200, SHA-256 73f2f6c528e0ccef2ef0670b8e240a46603528909143323d3f108655b3710589
+Private snapshot SHA-256 (uncompressed): db7325bddce0d8122d3eee0ff20d68dc5e386579b41db327021c5e967604717d
