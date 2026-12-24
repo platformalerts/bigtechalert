@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 060311584_FOLLOW_turkeybeaver_parisingh_e084ceaa2fa5.txt
+Original SHA-256: c2c90032eb00818e2ccb5cfe7b79cb440eb1683ca04b372b9fdc69cc097c7992
+Change: FOLLOW @turkeybeaver (ID 954371342115094528) -> @parisingh (ID 30629058)
+Original observation (UTC): 2026-12-24T06:03:11.584Z
+Verified at (UTC): 2026-12-24T06:33:17.111Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T06:03:18.984Z
+Profile response SHA-256: 31780320ac5dfc05b5956b46421a876c90bd4bbeaa7d754760ee41747c24d450
+Latest visible post (UTC): 2026-12-23T19:27:43Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 526
+GET https://api.twitter.com/2/users/954371342115094528/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T06:33:16.843Z to 2026-12-24T06:33:17.111Z, HTTP 200, SHA-256 befd4fa1c23e72046e0049a8e429f16cf0af3eefa524864cb6daeaa89c29fcec
+Private snapshot SHA-256 (uncompressed): aca2687ab434784a693e52fb1bb30321dc0b6d03d0ef4da7695d495f0e924780
