@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 045211463_FOLLOW_suhail_arshdeep_a50b4c1ba226
+Change: FOLLOW (inferred from account IDs)
+Source: @suhail (ID 793023) https://x.com/suhail
+Target: @arshdeep (ID 3104708414) https://x.com/arshdeep
+X account fields (JSON extract): {"id":"3104708414","name":"Arshdeep Singh","username":"arshdeep"}
+Observed at (UTC): 2026-12-24T04:52:11.463Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 736
+GET https://api.twitter.com/2/users/793023/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T19:19:42.098Z to 2026-12-23T19:19:42.449Z, HTTP 200, SHA-256 fe238ca5ecab8409097ad5f2b17916f3d81ad3d61feb8ed38358a9f30a1f1819
+Private snapshot SHA-256 (uncompressed): df036f5f448e7b3359d5fbfe2d66441258e8709f81a99f8a6e561b525deca0de
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 737
+GET https://api.twitter.com/2/users/793023/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T04:52:11.092Z to 2026-12-24T04:52:11.463Z, HTTP 200, SHA-256 372ec83f5f6749af44a8ed89801723b794c61c909326b0339062a9daad4bee20
+Private snapshot SHA-256 (uncompressed): 6176aadede8c327238817fa2caf31ba4fb70b1d302cde972fe54fa0063e0ca14
