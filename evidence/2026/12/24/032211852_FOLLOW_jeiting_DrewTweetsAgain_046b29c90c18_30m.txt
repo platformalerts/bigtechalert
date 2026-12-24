@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 032211852_FOLLOW_jeiting_DrewTweetsAgain_046b29c90c18.txt
+Original SHA-256: 0f547b57f3fe69f3bdc95780ac5c8c16c609157fbc1da205e82b44b8dd6799cd
+Change: FOLLOW @jeiting (ID 2381521) -> @DrewTweetsAgain (ID 2933334358)
+Original observation (UTC): 2026-12-24T03:22:11.852Z
+Verified at (UTC): 2026-12-24T03:52:25.259Z
+Elapsed seconds: 1814
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T03:22:20.366Z
+Profile response SHA-256: 6afe88524844db638cebe2cd21787c63270409593910b770ad4c044fc128a4c8
+Latest visible post (UTC): 2026-12-24T03:20:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5099
+GET https://api.twitter.com/2/users/2381521/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-24T03:52:22.854Z to 2026-12-24T03:52:23.189Z, HTTP 200, SHA-256 722039d87a25f8e3103cf917a8cb4d9b4b08961e18a93c7b2e68573d63057863
+Page 2: 2026-12-24T03:52:23.191Z to 2026-12-24T03:52:23.725Z, HTTP 200, SHA-256 08992b7e99b305e243d09229efd9aa2b2ba9f428d85cb726fe464169b5c78f19
+Page 3: 2026-12-24T03:52:23.731Z to 2026-12-24T03:52:24.163Z, HTTP 200, SHA-256 1b49908fad57876c9f05e0606c572636f11d314058b5a5bd6f5874c7761d2281
+Page 4: 2026-12-24T03:52:24.167Z to 2026-12-24T03:52:24.571Z, HTTP 200, SHA-256 1ab9126af2b2cf687cc03f730d68639e7a94ead8c4e36041f71577bd9ce181b1
+Page 5: 2026-12-24T03:52:24.574Z to 2026-12-24T03:52:24.949Z, HTTP 200, SHA-256 43c6d8a6139dd4f2c3de3e866fb54888b025c78e1c3fbd2a152da0599c8892d8
+Page 6: 2026-12-24T03:52:24.952Z to 2026-12-24T03:52:25.259Z, HTTP 200, SHA-256 27b10c4a1054cd76617dff853bda6fc63ccabdeef92b79b40e9349f6145899b9
+Private snapshot SHA-256 (uncompressed): d963516d90d1df7bc18b24171932bba5db6b45215f8be70d703903b535ab434d
