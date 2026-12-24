@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 084211563_FOLLOW_timsweeneyepic_ncfrontiersman_7636890fb872.txt
+Original SHA-256: fdf2a67e462b762b92722eb52a454d11ca14b409f901cb7f00148acc59c3be1b
+Change: FOLLOW @timsweeneyepic (ID 1686323288) -> @ncfrontiersman (ID 1854008528064724992)
+Original observation (UTC): 2026-12-24T08:42:11.563Z
+Verified at (UTC): 2026-12-24T09:12:12.448Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T08:42:17.067Z
+Profile response SHA-256: 2fee7a2a39b63948676f7c2ec9c09a1b70b7f6a77b2141fdac953a3ba44601c6
+Latest visible post (UTC): 2026-12-24T05:03:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1279
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T09:12:11.848Z to 2026-12-24T09:12:12.192Z, HTTP 200, SHA-256 365a38da2512477e475d2b64157beea3001f29a8c235c660f5d03d73b48126c3
+Page 2: 2026-12-24T09:12:12.195Z to 2026-12-24T09:12:12.448Z, HTTP 200, SHA-256 7fc16811652b0f77e02d44b1bc5ed145c67067787b191f15a97c66c62749cfef
+Private snapshot SHA-256 (uncompressed): bce56f0df71072f83132955e10fc19975ac153825f26aea5bd0a61d2b9920f74
