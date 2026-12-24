@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 114917039_FOLLOW_palmerluckey_varsharao_650ec7f95911
+Change: FOLLOW (inferred from account IDs)
+Source: @palmerluckey (ID 294306372) https://x.com/palmerluckey
+Target: @varsharao (ID 41114161) https://x.com/varsharao
+X account fields (JSON extract): {"id":"41114161","name":"Varsha Rao","username":"varsharao"}
+Observed at (UTC): 2026-12-24T11:49:17.039Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2338
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T21:08:20.022Z to 2026-12-23T21:08:20.388Z, HTTP 200, SHA-256 c6bd27b66fe7dd0f19d2184247a17569a30149c6a55b67a7d2360d1938b719e1
+Page 2: 2026-12-23T21:08:20.396Z to 2026-12-23T21:08:20.796Z, HTTP 200, SHA-256 69a0611811ac0027c5ad05c3da98148e936cb0225eb8a1073893b0ce296349a4
+Page 3: 2026-12-23T21:08:20.802Z to 2026-12-23T21:08:21.082Z, HTTP 200, SHA-256 edf78ae3dc16139f4234cf3722d47e0221ee0447ea27ab2a6c8c63f6aad664be
+Private snapshot SHA-256 (uncompressed): b53c16616c6ca4f8fec461ba993ae6a98488f6c6365062b8441d1d835e521844
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2342
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T11:49:16.065Z to 2026-12-24T11:49:16.407Z, HTTP 200, SHA-256 5b2d74e255d358e9702d526fbc6fe79e4a73c3b4668216e9528dd172426a4435
+Page 2: 2026-12-24T11:49:16.412Z to 2026-12-24T11:49:16.766Z, HTTP 200, SHA-256 86af9b2da98c46fcad4c7820cb8dea7251c98ee740b81a8111cf55b4dcb79a53
+Page 3: 2026-12-24T11:49:16.770Z to 2026-12-24T11:49:17.039Z, HTTP 200, SHA-256 a878b5322268c5a808659ccc13cd7b1a4b326bb80441f0e960b4d983e19f560c
+Private snapshot SHA-256 (uncompressed): ae2e22a706e92339216c4fac5ef6ced3efa1552e1d1ced0ca8cea6e61744ef50
