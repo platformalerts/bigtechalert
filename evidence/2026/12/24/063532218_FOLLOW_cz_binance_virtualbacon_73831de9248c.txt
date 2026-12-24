@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 063532218_FOLLOW_cz_binance_virtualbacon_73831de9248c
+Change: FOLLOW (inferred from account IDs)
+Source: @cz_binance (ID 902926941413453824) https://x.com/cz_binance
+Target: @virtualbacon (ID 1615153610047848448) https://x.com/virtualbacon
+X account fields (JSON extract): {"id":"1615153610047848448","name":"VirtualBacon","username":"virtualbacon"}
+Observed at (UTC): 2026-12-24T06:35:32.218Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1282
+GET https://api.twitter.com/2/users/902926941413453824/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T02:12:09.290Z to 2026-12-24T02:12:09.671Z, HTTP 200, SHA-256 df53a9484e97b93ead8bc0c2b30e59f305bc69c4bcf4f86fedccfee801c733b1
+Page 2: 2026-12-24T02:12:09.676Z to 2026-12-24T02:12:09.943Z, HTTP 200, SHA-256 8fee6c54664662ef8486c56c49f017602f8dcf74f15547b84ff5cd5146e26817
+Private snapshot SHA-256 (uncompressed): 7b19a38072926855158a4fa24dc59f4b739c3c379af97182f9badb21bcb8f286
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1282
+GET https://api.twitter.com/2/users/902926941413453824/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T06:35:31.581Z to 2026-12-24T06:35:31.917Z, HTTP 200, SHA-256 95f8d2388a418479ba1df3083be0bb888524978a823c9a658294f9976cbc0be6
+Page 2: 2026-12-24T06:35:31.923Z to 2026-12-24T06:35:32.218Z, HTTP 200, SHA-256 8fee6c54664662ef8486c56c49f017602f8dcf74f15547b84ff5cd5146e26817
+Private snapshot SHA-256 (uncompressed): 5bb5fab334c5754b18eb33a77d9da362ecbf918d250fed428259fe1313e8a604
