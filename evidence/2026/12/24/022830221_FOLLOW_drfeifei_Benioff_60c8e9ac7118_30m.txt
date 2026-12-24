@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022830221_FOLLOW_drfeifei_Benioff_60c8e9ac7118.txt
+Original SHA-256: 05b84ab9ea0eb05d8c7228b89536c2e3dc7df9b6d3084073dcb45e96b671ec02
+Change: FOLLOW @drfeifei (ID 130745589) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-24T02:28:30.221Z
+Verified at (UTC): 2026-12-24T02:58:38.522Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T02:28:37.100Z
+Profile response SHA-256: 19f86c0ee32666873eced7eea929525471cce30b05899d525e5e35bd28137ec8
+Latest visible post (UTC): 2026-12-23T23:41:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1216
+GET https://api.twitter.com/2/users/130745589/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T02:58:37.845Z to 2026-12-24T02:58:38.271Z, HTTP 200, SHA-256 325304e64b3ac50fd4ebc7caeb58798e2711c9de141902efc5fad4f5a686099f
+Page 2: 2026-12-24T02:58:38.277Z to 2026-12-24T02:58:38.522Z, HTTP 200, SHA-256 f1d84ae11dbe89c04420f832a15cdcbafe222b41dd0c4ed078960c324a8629e8
+Private snapshot SHA-256 (uncompressed): 20bce4568b561f1f9836f9bd05eb68bc381cf720c4690918fdf1ea6976ac3930
