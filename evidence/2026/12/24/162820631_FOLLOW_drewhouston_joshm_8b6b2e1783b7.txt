@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 162820631_FOLLOW_drewhouston_joshm_8b6b2e1783b7
+Change: FOLLOW (inferred from account IDs)
+Source: @drewhouston (ID 14225267) https://x.com/drewhouston
+Target: @joshm (ID 42559115) https://x.com/joshm
+X account fields (JSON extract): {"id":"42559115","name":"Josh Miller","username":"joshm"}
+Observed at (UTC): 2026-12-24T16:28:20.631Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1485
+GET https://api.twitter.com/2/users/14225267/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T16:38:10.266Z to 2026-12-23T16:38:10.652Z, HTTP 200, SHA-256 64bac5d0c493058b0288fc028450980352c947c53542eac4a4224f25187d665b
+Page 2: 2026-12-23T16:38:10.656Z to 2026-12-23T16:38:11.031Z, HTTP 200, SHA-256 4c767cb72f8fd87bc2ee9dc52cf81454981aa7eccfed5186ce01db114d45e20d
+Private snapshot SHA-256 (uncompressed): 96acb672092a9c8255a4d6dffc4cf1780298fb69578ec769bf8de3246f7a4ca9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1488
+GET https://api.twitter.com/2/users/14225267/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T16:28:19.828Z to 2026-12-24T16:28:20.292Z, HTTP 200, SHA-256 01013d0f00ee20fbad57f9cd5e09bbe983a6ef214c1fa29843210503217d684c
+Page 2: 2026-12-24T16:28:20.294Z to 2026-12-24T16:28:20.631Z, HTTP 200, SHA-256 2c639b996b84f3e3e07ee011ec577aaa22462cb1d81f585dbe017cede3106492
+Private snapshot SHA-256 (uncompressed): 676fdc9c10a3bf9ecce3a3efcd08cd4eec3a4707fe60dbe5f208ee2f85464357
