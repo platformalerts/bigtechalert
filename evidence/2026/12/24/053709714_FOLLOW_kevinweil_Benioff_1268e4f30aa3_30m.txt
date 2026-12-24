@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 053709714_FOLLOW_kevinweil_Benioff_1268e4f30aa3.txt
+Original SHA-256: 6f069d638eb2fa42a7480014f759b98083f7472d5cc3388d5922f4737d1a3347
+Change: FOLLOW @kevinweil (ID 3452911) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-24T05:37:09.714Z
+Verified at (UTC): 2026-12-24T06:07:19.886Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T05:37:18.860Z
+Profile response SHA-256: 19f86c0ee32666873eced7eea929525471cce30b05899d525e5e35bd28137ec8
+Latest visible post (UTC): 2026-12-23T23:41:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2769
+GET https://api.twitter.com/2/users/3452911/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T06:07:18.829Z to 2026-12-24T06:07:19.170Z, HTTP 200, SHA-256 d3ad8cfbd6c4f4d6d7eb70b3b86d8f383c3355af91e523c1932b6c8dd65ecb2c
+Page 2: 2026-12-24T06:07:19.174Z to 2026-12-24T06:07:19.517Z, HTTP 200, SHA-256 0585f1b8bd40c18251fdbf840634e54ef3cb380f754c1a446034ee67806eb7e4
+Page 3: 2026-12-24T06:07:19.525Z to 2026-12-24T06:07:19.886Z, HTTP 200, SHA-256 b1d57e21d4f2065b8b3c8c16a7af31bde20c91c9fcc0a033f79dd4c0374fae4b
+Private snapshot SHA-256 (uncompressed): 038694c902492c52c1ed11327cbfb1d0dfab1992feb0b979fb76f0fe34c3f4b3
