@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 070007624_UNFOLLOW_wikileaks_Muqadaam_479bdeabd833.txt
+Original SHA-256: fbe25eae22ba9ad3d9115db268a8115f05b63d2495e0e8211e8676bc1654cab8
+Change: UNFOLLOW @wikileaks (ID 16589206) -> @Muqadaam (ID 2372092065)
+Original observation (UTC): 2026-12-24T07:00:07.624Z
+Verified at (UTC): 2026-12-24T07:30:14.449Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T07:00:11.002Z
+Profile response SHA-256: 92b4b45bcd084f33e7774e3537cc0e41c7243ed6132d54fd63d357d5f648770d
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6872
+GET https://api.twitter.com/2/users/16589206/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-24T07:30:11.840Z to 2026-12-24T07:30:12.282Z, HTTP 200, SHA-256 208749c1f085a5a08259451318744e6994c76aac267d56071a404af0ee002a3b
+Page 2: 2026-12-24T07:30:12.284Z to 2026-12-24T07:30:12.629Z, HTTP 200, SHA-256 19638b5ab8bca96e9327a5cd8e4c624b55f3df89b927c8ce2d564781f3a57dff
+Page 3: 2026-12-24T07:30:12.633Z to 2026-12-24T07:30:12.988Z, HTTP 200, SHA-256 c7e04847b970a145b45948bdb4e15341b3c81c88249abad93c7342de72e1f700
+Page 4: 2026-12-24T07:30:12.990Z to 2026-12-24T07:30:13.367Z, HTTP 200, SHA-256 85d548223097050fb9ef57e48a3bed923c1d53657263ab44eb9f3105395d07fb
+Page 5: 2026-12-24T07:30:13.370Z to 2026-12-24T07:30:13.763Z, HTTP 200, SHA-256 1abe246c91cb0e0e6b1ba9aa3d25166252f70c26797b718a489e412f6a4802a2
+Page 6: 2026-12-24T07:30:13.767Z to 2026-12-24T07:30:14.093Z, HTTP 200, SHA-256 b05c85aaf4f3313fa3c086c6948b9ca2f5e7b64e7ffbee8d4a5b4e401a1c076a
+Page 7: 2026-12-24T07:30:14.100Z to 2026-12-24T07:30:14.449Z, HTTP 200, SHA-256 caedaede345a3a4beac0a1a88dd7f6f9b8c12baf7847b5e6ed08b7c4a5f5b9f8
+Private snapshot SHA-256 (uncompressed): 032181d2f10c08c4ff7a5f1b1e3dd8847e84cba8b5d7b7ca43509697f191c57b
