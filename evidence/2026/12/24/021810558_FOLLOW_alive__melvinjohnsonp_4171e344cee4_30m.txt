@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 021810558_FOLLOW_alive__melvinjohnsonp_4171e344cee4.txt
+Original SHA-256: 3664c645095c08c13149b0e3137967491815dd17a9a6ff876ce8041468ea9fd5
+Change: FOLLOW @alive_ (ID 14470738) -> @melvinjohnsonp (ID 2833321760)
+Original observation (UTC): 2026-12-24T02:18:10.558Z
+Verified at (UTC): 2026-12-24T02:48:16.495Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T02:18:20.289Z
+Profile response SHA-256: 6c4442cc724bdb0ae659ddf85868a49d7448b7907e521e1010967aff0ae5952c
+Latest visible post (UTC): 2026-12-24T01:47:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4554
+GET https://api.twitter.com/2/users/14470738/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-24T02:48:14.837Z to 2026-12-24T02:48:15.191Z, HTTP 200, SHA-256 f709bfc1353082f4cc762fea4031b938ef3c9b516cb2047d60a4ea34420fde4d
+Page 2: 2026-12-24T02:48:15.194Z to 2026-12-24T02:48:15.495Z, HTTP 200, SHA-256 371f9896e57d400d0c1ea3a1d5ae0f74eb199a6c9e971e0078b9c0bc2ca06b21
+Page 3: 2026-12-24T02:48:15.501Z to 2026-12-24T02:48:15.914Z, HTTP 200, SHA-256 34db1496613c38dd34fb5a9566633d32c60832289403f1f01c82aaf216ec268a
+Page 4: 2026-12-24T02:48:15.919Z to 2026-12-24T02:48:16.230Z, HTTP 200, SHA-256 de948d5807b6839f6c8ca94a2de2b4adfa998c3e8c02f5888abfab81a1bed43a
+Page 5: 2026-12-24T02:48:16.239Z to 2026-12-24T02:48:16.495Z, HTTP 200, SHA-256 d0e284a5b84342783063823a6c5b4e82af0567a2118f467785ff4d9f80d0a779
+Private snapshot SHA-256 (uncompressed): 6fdfdebdce4f380b54ec283af3300926a2c9ae43581d287ac25022bc616bd65e
