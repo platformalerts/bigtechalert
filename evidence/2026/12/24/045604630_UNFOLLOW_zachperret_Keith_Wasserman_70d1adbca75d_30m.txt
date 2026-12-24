@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 045604630_UNFOLLOW_zachperret_Keith_Wasserman_70d1adbca75d.txt
+Original SHA-256: 2f29c2b658a3ba0220a76abc41700cbad5c4c777e6c1a7e6cb980b99e069f7ac
+Change: UNFOLLOW @zachperret (ID 20332522) -> @Keith_Wasserman (ID 1368895981)
+Original observation (UTC): 2026-12-24T04:56:04.630Z
+Verified at (UTC): 2026-12-24T05:26:11.119Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T04:56:07.069Z
+Profile response SHA-256: 2e08562b828258f048c7dd4b8b17246b548f124c6b6739d5e6d33723d7ea8c1b
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 516
+GET https://api.twitter.com/2/users/20332522/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T05:26:10.844Z to 2026-12-24T05:26:11.119Z, HTTP 200, SHA-256 d80b00835c4633965b0f395e1e2e67ba1a80bb2a17e58ed67bd34f112d438b06
+Private snapshot SHA-256 (uncompressed): e82622afabf805c35f23643755713d26988b56d2cbc3e3b8d20c8826e8e5c0cd
