@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 124412369_FOLLOW_andymstone_justinbaragona_14ff95d1655f.txt
+Original SHA-256: 762d793ad305bc3bd13f4042df47cc51e54f5f29eb6d348f62389d81585e741d
+Change: FOLLOW @andymstone (ID 40319114) -> @justinbaragona (ID 143500773)
+Original observation (UTC): 2026-12-24T12:44:12.369Z
+Verified at (UTC): 2026-12-24T13:14:22.573Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T12:44:22.607Z
+Profile response SHA-256: 5bf6fa5cf06bf8bb2e2bf7ef3d61e939386c9faff4406f190116322b7921568f
+Latest visible post (UTC): 2026-12-23T19:55:24Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1809
+GET https://api.twitter.com/2/users/40319114/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T13:14:21.859Z to 2026-12-24T13:14:22.223Z, HTTP 200, SHA-256 385b997e3b4e3fc54730c03ea5489c685580791a19db12522a10c3feec1c0cdd
+Page 2: 2026-12-24T13:14:22.226Z to 2026-12-24T13:14:22.573Z, HTTP 200, SHA-256 22f8f96cc7d5caa2cf7aecf1c40166bf3a575691695e6b54142680550b6459a4
+Private snapshot SHA-256 (uncompressed): f2e0feb87a964dfba8294ebb522d5aba439a1cecb64786a77f88857060efe46e
