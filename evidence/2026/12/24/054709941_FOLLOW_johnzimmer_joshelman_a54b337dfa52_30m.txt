@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 054709941_FOLLOW_johnzimmer_joshelman_a54b337dfa52.txt
+Original SHA-256: 640515f12be112de4d30142b8eee452ce0b15d525b5f1c6991dfc6dd7c42d93b
+Change: FOLLOW @johnzimmer (ID 17930811) -> @joshelman (ID 1979921)
+Original observation (UTC): 2026-12-24T05:47:09.941Z
+Verified at (UTC): 2026-12-24T06:17:17.144Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T05:47:18.049Z
+Profile response SHA-256: c542224bf1719faabd66a681977bb734ff277fb8858bbe1f476defb505cacfb0
+Latest visible post (UTC): 2026-12-24T05:10:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 388
+GET https://api.twitter.com/2/users/17930811/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T06:17:16.853Z to 2026-12-24T06:17:17.144Z, HTTP 200, SHA-256 1fe1ac9164a0f48ae64c878371fc8eca7aa55ab104202b1ecb657f0fd665383e
+Private snapshot SHA-256 (uncompressed): aa66a138cb5c5e33ee8810938fedc0f4ae301626183ad1fd9392f3d47cc05ef0
