@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064408160_FOLLOW_clmt_RyanGreenblatt_e854e301aca7.txt
+Original SHA-256: 25b2b2453f3b8e6ddeffa2aa3caa89617a70d94964d4aa0630be2b8983fcf746
+Change: FOLLOW @clmt (ID 98073161) -> @RyanGreenblatt (ID 1705245484628226048)
+Original observation (UTC): 2026-12-24T06:44:08.160Z
+Verified at (UTC): 2026-12-24T07:14:11.909Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T06:44:18.021Z
+Profile response SHA-256: 5e9bb143599ca28f80977892c456a9ae87cf2b11a164a33021fbae5edf061921
+Latest visible post (UTC): 2026-12-24T04:16:08Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2412
+GET https://api.twitter.com/2/users/98073161/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T07:14:10.848Z to 2026-12-24T07:14:11.194Z, HTTP 200, SHA-256 00a42b3d8da00fdba7fd8a94f2415b94819bfb1f2af6755d75855f0243579754
+Page 2: 2026-12-24T07:14:11.196Z to 2026-12-24T07:14:11.605Z, HTTP 200, SHA-256 75c63ad9e037f2c2c926e4763244c9bdbede448c1e5685492588e701384aba4e
+Page 3: 2026-12-24T07:14:11.609Z to 2026-12-24T07:14:11.909Z, HTTP 200, SHA-256 bddbe3e12345ac0b688cee1037f583dbeb795fda13d06f85ada769c65611e2f4
+Private snapshot SHA-256 (uncompressed): 6e05212c53fbb916c2df914db5744e23686eebf434225eafc574dd828e7a9e89
