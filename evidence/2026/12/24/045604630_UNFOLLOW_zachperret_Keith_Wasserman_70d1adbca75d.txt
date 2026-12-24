@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 045604630_UNFOLLOW_zachperret_Keith_Wasserman_70d1adbca75d
+Change: UNFOLLOW (inferred from account IDs)
+Source: @zachperret (ID 20332522) https://x.com/zachperret
+Target: @Keith_Wasserman (ID 1368895981) https://x.com/Keith_Wasserman
+X account fields (JSON extract): {"id":"1368895981","name":"Keith Wasserman","username":"Keith_Wasserman"}
+Observed at (UTC): 2026-12-24T04:56:04.630Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 517
+GET https://api.twitter.com/2/users/20332522/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T08:23:34.839Z to 2026-12-23T08:23:35.157Z, HTTP 200, SHA-256 44e06926fb7e296a29835b7d55809aa5db436cdb818e2828094dede2167a7ccd
+Private snapshot SHA-256 (uncompressed): 9d2122adfbaaa992f5c0fa8d3d45ed2e839941a1a232a446c4615e77201bc623
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 516
+GET https://api.twitter.com/2/users/20332522/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T04:56:04.327Z to 2026-12-24T04:56:04.630Z, HTTP 200, SHA-256 d80b00835c4633965b0f395e1e2e67ba1a80bb2a17e58ed67bd34f112d438b06
+Private snapshot SHA-256 (uncompressed): 45499cd0ec3b98f091c52789993933753b3f155f402629ac73fa8f487aef6608
