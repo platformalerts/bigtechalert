@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 141011788_FOLLOW_kalshi_TheGOP_Tracker_9640828a8817.txt
+Original SHA-256: 7e9b8b4e633a0e63ec371369e99c213b3cdf485c41abc0be1706975115fba0fc
+Change: FOLLOW @kalshi (ID 1071484733543079936) -> @TheGOP_Tracker (ID 2083590007130898432)
+Original observation (UTC): 2026-12-24T14:10:11.788Z
+Verified at (UTC): 2026-12-24T14:40:17.585Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T14:10:18.319Z
+Profile response SHA-256: d45fa31b6c1caeb4562e672651d6d13b2ca62e8ed745cc7c3f789b25a43b6909
+Latest visible post (UTC): 2026-12-24T04:35:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1986
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T14:40:16.840Z to 2026-12-24T14:40:17.242Z, HTTP 200, SHA-256 61e66c37d1b45603d993b4aaf48a24bd6429c6d7dd6bc3a64a909f5beb16bac5
+Page 2: 2026-12-24T14:40:17.246Z to 2026-12-24T14:40:17.585Z, HTTP 200, SHA-256 f152dd88047567c8fc0adda05b5d3cd2056102be87b54d5f4a5a50ca3676e674
+Private snapshot SHA-256 (uncompressed): 6b3b2a901193c60b3da146bbce77932234d085df2e69fa4aefa4fff4e9a5fbe5
