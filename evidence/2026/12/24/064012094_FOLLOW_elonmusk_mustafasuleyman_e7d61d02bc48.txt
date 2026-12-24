@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 064012094_FOLLOW_elonmusk_mustafasuleyman_e7d61d02bc48
+Change: FOLLOW (inferred from account IDs)
+Source: @elonmusk (ID 44196397) https://x.com/elonmusk
+Target: @mustafasuleyman (ID 2314443930) https://x.com/mustafasuleyman
+X account fields (JSON extract): {"id":"2314443930","name":"Mustafa Suleyman","username":"mustafasuleyman"}
+Observed at (UTC): 2026-12-24T06:40:12.094Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1433
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T06:35:08.486Z to 2026-12-24T06:35:08.866Z, HTTP 200, SHA-256 8aac38d1408e4c36bda970c1857056d45f90a1535eb9116ca2829208819b72b9
+Page 2: 2026-12-24T06:35:08.868Z to 2026-12-24T06:35:09.133Z, HTTP 200, SHA-256 c6c96fef81c0e363acad92636a5c908e6e49c621d789b7fd2a32c557a7f77438
+Private snapshot SHA-256 (uncompressed): 2a05dd99774f128e34d4f7d5efdfe650e2ad0aaadf440905732af80d4a37bc8e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1434
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T06:40:11.354Z to 2026-12-24T06:40:11.792Z, HTTP 200, SHA-256 917a7704fa93b3cd6f823d6e894b16857f8b730e9149e02552057d2a821e3c62
+Page 2: 2026-12-24T06:40:11.795Z to 2026-12-24T06:40:12.094Z, HTTP 200, SHA-256 339f833f114b74234366ba06b4e2ca24ec2ba80bfd3cee029e891796d93544f0
+Private snapshot SHA-256 (uncompressed): 3089723923068f259a78d19f0a53291146c40855ff60cc3ba7dfa895eeb53e9e
