@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024702951_FOLLOW_justinsuntron_SenSchumer_6f3a31ea308e.txt
+Original SHA-256: 4d7139d3be0679d749c3c6ea0ab2db0b7bf54557e786459c8ff89434ab882a07
+Change: FOLLOW @justinsuntron (ID 902839045356744704) -> @SenSchumer (ID 17494010)
+Original observation (UTC): 2026-12-24T02:47:02.951Z
+Verified at (UTC): 2026-12-24T03:17:09.495Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T02:47:13.215Z
+Profile response SHA-256: 910a0bb8fac9971186f998fb8f0390bdfc0c7b5d21fcf8be8af8422e04d4046a
+Latest visible post (UTC): 2026-12-23T21:17:48Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4000
+GET https://api.twitter.com/2/users/902839045356744704/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-24T03:17:07.851Z to 2026-12-24T03:17:08.192Z, HTTP 200, SHA-256 8127f3f7e576a9c0aad3a1281bbe480f13fa1b34ada9b1be6c191d192500f7a3
+Page 2: 2026-12-24T03:17:08.195Z to 2026-12-24T03:17:08.733Z, HTTP 200, SHA-256 819f2d39f891bf7806383dce3fba18eb019bd1c1cf6a98ab0460f824385a83fd
+Page 3: 2026-12-24T03:17:08.739Z to 2026-12-24T03:17:09.080Z, HTTP 200, SHA-256 4166829e37b6f31f995f8790855210d6fd966de57afb92db938fd74c528a947f
+Page 4: 2026-12-24T03:17:09.088Z to 2026-12-24T03:17:09.495Z, HTTP 200, SHA-256 e92f143fcbf58a78eec59c0bbe1d4a2b0f2e5b37bbd72354e2c227f8302fe9db
+Private snapshot SHA-256 (uncompressed): 97081ad46621a163df159c1cb017034e09c121ae48ef76d030bbd2900545c75d
