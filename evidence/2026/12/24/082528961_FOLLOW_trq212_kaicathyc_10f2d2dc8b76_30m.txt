@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 082528961_FOLLOW_trq212_kaicathyc_10f2d2dc8b76.txt
+Original SHA-256: 5afabba5ec1ff28fa21ee85ded4e638860ec1c5d3a4b8cd6452da233f2cc78f6
+Change: FOLLOW @trq212 (ID 352806502) -> @kaicathyc (ID 1181779988)
+Original observation (UTC): 2026-12-24T08:25:28.961Z
+Verified at (UTC): 2026-12-24T08:55:30.869Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T08:25:32.041Z
+Profile response SHA-256: 9d30abf1127aaa34417ff4ba87020fa340494f430a982c00992f81ab57c2e19b
+Latest visible post (UTC): 2026-12-24T03:39:41Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2095
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T08:55:29.871Z to 2026-12-24T08:55:30.266Z, HTTP 200, SHA-256 66a40b408298cf547e1ffc4005bb2c69c5faf3fe999d256ef02d523cb80d5680
+Page 2: 2026-12-24T08:55:30.269Z to 2026-12-24T08:55:30.625Z, HTTP 200, SHA-256 6b7ec53f64e329763c397857c7bdd401e0cc5180fa9349d4de263b431e635a73
+Page 3: 2026-12-24T08:55:30.629Z to 2026-12-24T08:55:30.869Z, HTTP 200, SHA-256 6ad1cb8e3aa77594f306db4e40f7eb4022c8fc5cd98668f528dabd3ee4f05340
+Private snapshot SHA-256 (uncompressed): c25efbe2adb80316db17b4bb7fcb74da02d4527872c99a678409527accbb0d75
