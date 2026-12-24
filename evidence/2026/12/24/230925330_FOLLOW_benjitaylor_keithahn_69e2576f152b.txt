@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 230925330_FOLLOW_benjitaylor_keithahn_69e2576f152b
+Change: FOLLOW (inferred from account IDs)
+Source: @benjitaylor (ID 2606432720) https://x.com/benjitaylor
+Target: @keithahn (ID 602117001) https://x.com/keithahn
+X account fields (JSON extract): {"id":"602117001","name":"Keith Ahn","username":"keithahn"}
+Observed at (UTC): 2026-12-24T23:09:25.330Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 491
+GET https://api.twitter.com/2/users/2606432720/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T23:29:25.472Z to 2026-12-23T23:29:25.743Z, HTTP 200, SHA-256 1f1d796f082bb2b660367ad6203e03c16a65173ee074766f013a402bc18f1dd1
+Private snapshot SHA-256 (uncompressed): 7889dc3553e1f1e7954423a46be34fd3e5de724fead61591a7b7d26368bd35f6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 492
+GET https://api.twitter.com/2/users/2606432720/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T23:09:25.014Z to 2026-12-24T23:09:25.330Z, HTTP 200, SHA-256 28eb0e909863d3afc293a750a36e4a4a517e9afc6907320cf280c815bb0497db
+Private snapshot SHA-256 (uncompressed): 9b132050bb4e1429f62cc2c71a24c1e16cc28bc1738a929f64491c38d7e95695
