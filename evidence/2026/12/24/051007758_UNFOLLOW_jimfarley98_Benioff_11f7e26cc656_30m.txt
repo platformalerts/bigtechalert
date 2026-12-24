@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 051007758_UNFOLLOW_jimfarley98_Benioff_11f7e26cc656.txt
+Original SHA-256: f6cd5f486bd46fce65e004aed0e530b30cb23bc53c494cc2b2a22ad8c1fad120
+Change: UNFOLLOW @jimfarley98 (ID 1106321031566893057) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-24T05:10:07.758Z
+Verified at (UTC): 2026-12-24T05:40:12.258Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T05:10:18.024Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 776
+GET https://api.twitter.com/2/users/1106321031566893057/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T05:40:11.841Z to 2026-12-24T05:40:12.258Z, HTTP 200, SHA-256 c4965c27140ece34b6f100d957908709b6fe205d8727dee838a8abd19b768ec2
+Private snapshot SHA-256 (uncompressed): b63cb6389841083e79f6a624a381f179ea68d28bb4964673bcac6981689eba2f
