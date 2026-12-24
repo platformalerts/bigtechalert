@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 161953316_FOLLOW_jeiting_AndBergmeister_12a4a5f1fe81.txt
+Original SHA-256: 41e919e4da864b0b3ca806dbdcbcc3b461da54a17842a06be238ab7b18e833cf
+Change: FOLLOW @jeiting (ID 2381521) -> @AndBergmeister (ID 1494337111704494081)
+Original observation (UTC): 2026-12-24T16:19:53.316Z
+Verified at (UTC): 2026-12-24T16:50:00.218Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T16:19:59.264Z
+Profile response SHA-256: 306daf28e0dc9321946495b0b241e7ac1e28b80ce151534d7d0f7541cef5e28e
+Latest visible post (UTC): 2026-12-24T10:44:53Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5100
+GET https://api.twitter.com/2/users/2381521/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-24T16:49:57.869Z to 2026-12-24T16:49:58.225Z, HTTP 200, SHA-256 39e2856c0ef79a09ea62ac1a6383a5e9151328b924aa7e4bec40c6955954be1c
+Page 2: 2026-12-24T16:49:58.230Z to 2026-12-24T16:49:58.639Z, HTTP 200, SHA-256 b1215645c6206cb76b19f9f21286668fbc2414550d50789f845ca4165a28f402
+Page 3: 2026-12-24T16:49:58.643Z to 2026-12-24T16:49:59.028Z, HTTP 200, SHA-256 1800fcd636dbed8594f173a8526df737e2e4ae943172e2b5214d5d9500837451
+Page 4: 2026-12-24T16:49:59.032Z to 2026-12-24T16:49:59.584Z, HTTP 200, SHA-256 01cb2f2919996cec69287e59631361da737015ad2ac87cce13157a6b16f31669
+Page 5: 2026-12-24T16:49:59.588Z to 2026-12-24T16:49:59.978Z, HTTP 200, SHA-256 0ae3ab147644e019fb87de7ebcb155f540f5dbbf4eaf0c00f4c35222e442d3bb
+Page 6: 2026-12-24T16:49:59.980Z to 2026-12-24T16:50:00.218Z, HTTP 200, SHA-256 a78b15b97f914164a91c661efee4489a1b1c974338ce67861c125ed1e2117b65
+Private snapshot SHA-256 (uncompressed): 6f163b6ec5d527068957804ab2bd388351cc3f2d7c314e7148ba2a63d79ebe36
