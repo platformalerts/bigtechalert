@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 164815013_FOLLOW_eladgil_RyanGreenblatt_cfac9bc2597a.txt
+Original SHA-256: 865856f8c98bcbdf700a0e3a85ab2b5865bc60ef6a33bcf86fcb0c4b46f399e9
+Change: FOLLOW @eladgil (ID 6535212) -> @RyanGreenblatt (ID 1705245484628226048)
+Original observation (UTC): 2026-12-24T16:48:15.013Z
+Verified at (UTC): 2026-12-24T17:18:26.041Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T16:48:18.574Z
+Profile response SHA-256: 5e9bb143599ca28f80977892c456a9ae87cf2b11a164a33021fbae5edf061921
+Latest visible post (UTC): 2026-12-24T04:16:08Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1879
+GET https://api.twitter.com/2/users/6535212/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T17:18:24.964Z to 2026-12-24T17:18:25.497Z, HTTP 200, SHA-256 1d7313057ca8c3130aa81ba45fecc7fba20174c6069715a5f70571084555a64f
+Page 2: 2026-12-24T17:18:25.501Z to 2026-12-24T17:18:26.041Z, HTTP 200, SHA-256 2b9ea8b12049399678f64d7c48a29a9144eb95fbc0c130a4173efd7886298575
+Private snapshot SHA-256 (uncompressed): 9e7818006d79090b8182074474ed0a0175ff1df5a636e6fbfedaf513f9ad9988
