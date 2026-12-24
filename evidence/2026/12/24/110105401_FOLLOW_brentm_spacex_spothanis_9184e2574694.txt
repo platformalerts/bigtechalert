@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 110105401_FOLLOW_brentm_spacex_spothanis_9184e2574694
+Change: FOLLOW (inferred from account IDs)
+Source: @brentm_spacex (ID 1505635897810821120) https://x.com/brentm_spacex
+Target: @spothanis (ID 1581010974) https://x.com/spothanis
+X account fields (JSON extract): {"id":"1581010974","name":"Sreekanth Pothanis","username":"spothanis"}
+Observed at (UTC): 2026-12-24T11:01:05.401Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 208
+GET https://api.twitter.com/2/users/1505635897810821120/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T21:27:26.084Z to 2026-12-23T21:27:26.329Z, HTTP 200, SHA-256 8db6af60e29cf6f079e378975cb20b6f0ebec385da41ad23136c12881de3bdb5
+Private snapshot SHA-256 (uncompressed): 42e33b2a9cb0b5d12c143a764e6f48bb766e6a4b29fed667d81f8ad85e19c749
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 209
+GET https://api.twitter.com/2/users/1505635897810821120/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T11:01:05.140Z to 2026-12-24T11:01:05.401Z, HTTP 200, SHA-256 73f2f6c528e0ccef2ef0670b8e240a46603528909143323d3f108655b3710589
+Private snapshot SHA-256 (uncompressed): 1559bb601d027ed917cb07417a9947a7eec735de41b90136f73eff51f011e9bc
