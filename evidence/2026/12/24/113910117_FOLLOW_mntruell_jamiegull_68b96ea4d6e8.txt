@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 113910117_FOLLOW_mntruell_jamiegull_68b96ea4d6e8
+Change: FOLLOW (inferred from account IDs)
+Source: @mntruell (ID 2755860644) https://x.com/mntruell
+Target: @jamiegull (ID 23544301) https://x.com/jamiegull
+X account fields (JSON extract): {"id":"23544301","name":"Jamie Gull","username":"jamiegull"}
+Observed at (UTC): 2026-12-24T11:39:10.117Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 969
+GET https://api.twitter.com/2/users/2755860644/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T21:11:15.472Z to 2026-12-23T21:11:15.850Z, HTTP 200, SHA-256 bd3ea283f71ce80c36fa1b7e1cd76ef78252adbd1589f8c56bd28aa9d4b57a9a
+Private snapshot SHA-256 (uncompressed): e1eaba601c290971d6b2e0cddc3368defde8f5c3c71335748b7f9b05272278f3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 970
+GET https://api.twitter.com/2/users/2755860644/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T11:39:09.761Z to 2026-12-24T11:39:10.117Z, HTTP 200, SHA-256 4085aaf01c44e7e8d893806662659b3a3d5eba9f4d2baffc2ca7f1a10c5fec9d
+Private snapshot SHA-256 (uncompressed): 9c4877fa2a13aa0d3100e3e723b601ddc7b2b8fb475c141c5c488def341978d5
