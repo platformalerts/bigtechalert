@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 162620731_FOLLOW_jackclarksf_ProfDavidDeming_dc5a7dc7205d.txt
+Original SHA-256: 0cea99a5131fc4e8a99842a9e9d2ddb19f631c9a02e1d8e1c13e29511c3a8cfe
+Change: FOLLOW @jackclarksf (ID 86351835) -> @ProfDavidDeming (ID 821415247651209217)
+Original observation (UTC): 2026-12-24T16:26:20.731Z
+Verified at (UTC): 2026-12-24T16:56:26.556Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T16:26:31.563Z
+Profile response SHA-256: 0ec54d71cf58f433a296282e2794e1f0bf914c09c7d03764c94c56952c945da7
+Latest visible post (UTC): 2026-12-23T21:55:27Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4614
+GET https://api.twitter.com/2/users/86351835/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-24T16:56:24.138Z to 2026-12-24T16:56:24.705Z, HTTP 200, SHA-256 68f33ad384e62c6a5fd0b219206aae10dec31d1e8fa5552c42434a246f166eaa
+Page 2: 2026-12-24T16:56:24.708Z to 2026-12-24T16:56:25.194Z, HTTP 200, SHA-256 b33d5c0718cc080d3b7dd9583aed2dbf225d554b019c2edd014d9c286dbf4f9b
+Page 3: 2026-12-24T16:56:25.198Z to 2026-12-24T16:56:25.687Z, HTTP 200, SHA-256 8a22dd01933c27df6f81f04160d28522b3d6b5b28102ce9e0a3aaad212996edd
+Page 4: 2026-12-24T16:56:25.691Z to 2026-12-24T16:56:26.137Z, HTTP 200, SHA-256 345afdfece005510c85dfe3fc52fa7b92982becb4884d6b391bd6a9669548e21
+Page 5: 2026-12-24T16:56:26.143Z to 2026-12-24T16:56:26.556Z, HTTP 200, SHA-256 1cb399dfee91622b517b26de244dbf5aec59ee2dbd4964d59ee49142382d08e9
+Private snapshot SHA-256 (uncompressed): c00046c66d39b595b5cc6a40ffe711d3c4ddd8e6e64e515b89beb65b214243e3
