@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 162820631_FOLLOW_drewhouston_mooncat_is_ea8bd903b878.txt
+Original SHA-256: e67892adba7d47aff79733b24dbf65a20868f90a13f1fb07f486afa0430df897
+Change: FOLLOW @drewhouston (ID 14225267) -> @mooncat_is (ID 906627822)
+Original observation (UTC): 2026-12-24T16:28:20.631Z
+Verified at (UTC): 2026-12-24T16:58:24.568Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T16:28:31.057Z
+Profile response SHA-256: 663e48d60d3b69c0f58cea5ffaf8205dda5f1499445242664c5c5cd099df637c
+Latest visible post (UTC): 2026-12-24T10:24:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1488
+GET https://api.twitter.com/2/users/14225267/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T16:58:23.880Z to 2026-12-24T16:58:24.276Z, HTTP 200, SHA-256 01013d0f00ee20fbad57f9cd5e09bbe983a6ef214c1fa29843210503217d684c
+Page 2: 2026-12-24T16:58:24.280Z to 2026-12-24T16:58:24.568Z, HTTP 200, SHA-256 2c639b996b84f3e3e07ee011ec577aaa22462cb1d81f585dbe017cede3106492
+Private snapshot SHA-256 (uncompressed): e0e4b5cad1233be6c0475609e8997f522ae5c82a096cbd4fef1398f59a2cde21
