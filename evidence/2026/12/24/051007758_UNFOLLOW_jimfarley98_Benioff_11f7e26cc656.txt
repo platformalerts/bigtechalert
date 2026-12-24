@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 051007758_UNFOLLOW_jimfarley98_Benioff_11f7e26cc656
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jimfarley98 (ID 1106321031566893057) https://x.com/jimfarley98
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-24T05:10:07.758Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 777
+GET https://api.twitter.com/2/users/1106321031566893057/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T02:56:11.621Z to 2026-12-24T02:56:11.954Z, HTTP 200, SHA-256 627f04baf70169a6783b029e035feaba71f37f80df707abe9ed6418cde8261d9
+Private snapshot SHA-256 (uncompressed): a770f9c305f40d04a3585ce5aa7d26bc8dfbc65ad9c7007e40ed406c9c1fbc6e
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 776
+GET https://api.twitter.com/2/users/1106321031566893057/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T05:10:07.422Z to 2026-12-24T05:10:07.758Z, HTTP 200, SHA-256 c4965c27140ece34b6f100d957908709b6fe205d8727dee838a8abd19b768ec2
+Private snapshot SHA-256 (uncompressed): 38651df8863d74f05d0f32fe122ef197839a6ffdd390751ce30188e734f6b3af
