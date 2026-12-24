@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 221534972_UNFOLLOW_garrytan_jmkettle_1bdad45e7e32.txt
+Original SHA-256: 0f3ffc18a50fff9a85b637e6188bf5a9df490aa26318516c158f91d268241427
+Change: UNFOLLOW @garrytan (ID 11768582) -> @jmkettle (ID 1193100071669293061)
+Original observation (UTC): 2026-12-24T22:15:34.972Z
+Verified at (UTC): 2026-12-24T22:45:38.430Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T22:15:42.026Z
+Profile response SHA-256: 2b19f9a6caad48306f9fe628fc0ed79afc5ef586dec4a95b3cc1b4009e2ca655
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5731
+GET https://api.twitter.com/2/users/11768582/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-24T22:45:35.853Z to 2026-12-24T22:45:36.255Z, HTTP 200, SHA-256 1e4552eb2aefd5f16d16c35436993ff8f4a3a1214e44ba50b05ba55b3fa0bc08
+Page 2: 2026-12-24T22:45:36.257Z to 2026-12-24T22:45:36.848Z, HTTP 200, SHA-256 ac8302b4f56ec538eed4c2f14ed62ae7851eded46c46c15a03093e244785d3bc
+Page 3: 2026-12-24T22:45:36.857Z to 2026-12-24T22:45:37.248Z, HTTP 200, SHA-256 49155c12a8c7254a9d091369440a2466ba31944e317d25aea577dd0b5ae9bf72
+Page 4: 2026-12-24T22:45:37.255Z to 2026-12-24T22:45:37.653Z, HTTP 200, SHA-256 c5072f442dd8bd9539f0031a3821440db5f4b425225b1a05fbcb5233ffe46272
+Page 5: 2026-12-24T22:45:37.659Z to 2026-12-24T22:45:38.045Z, HTTP 200, SHA-256 1674c403424457150ff05b4ec93be2004a3fdbbd3184f28f69c1654d67ea76e1
+Page 6: 2026-12-24T22:45:38.049Z to 2026-12-24T22:45:38.430Z, HTTP 200, SHA-256 3bb815b4d96d108a863f42484ff01375e94dd1ebfdfe57c20a773dda4d9e66cc
+Private snapshot SHA-256 (uncompressed): ddf20a6fd23c50a6332592bce640ed974b7b79e595c15cc5d6c3a0b5dea2f135
