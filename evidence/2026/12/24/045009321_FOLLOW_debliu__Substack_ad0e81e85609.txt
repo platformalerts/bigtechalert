@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 045009321_FOLLOW_debliu__Substack_ad0e81e85609
+Change: FOLLOW (inferred from account IDs)
+Source: @debliu_ (ID 1486435330676989960) https://x.com/debliu_
+Target: @Substack (ID 877295296828522496) https://x.com/Substack
+X account fields (JSON extract): {"id":"877295296828522496","name":"Substack","username":"Substack"}
+Observed at (UTC): 2026-12-24T04:50:09.321Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 312
+GET https://api.twitter.com/2/users/1486435330676989960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T19:17:17.132Z to 2026-12-22T19:17:17.413Z, HTTP 200, SHA-256 d11abe68faed21fcc86502af299acd21cd719e48c3aa9c56daf054fc59b07b36
+Private snapshot SHA-256 (uncompressed): 487dad14f75c13c21666b071de3cb5910777c8cc61d4c0d3a5a1ec6146499dc2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 314
+GET https://api.twitter.com/2/users/1486435330676989960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T04:50:09.073Z to 2026-12-24T04:50:09.321Z, HTTP 200, SHA-256 f987a2f272f937ec30ebf6475c68ad8cd495d0ca9acc6a5119373ff7d3a53ffe
+Private snapshot SHA-256 (uncompressed): 3398dfc3217e8f1f5ceafb44196c6a47d08a97f5dd719d6a3acf406e02ca0806
