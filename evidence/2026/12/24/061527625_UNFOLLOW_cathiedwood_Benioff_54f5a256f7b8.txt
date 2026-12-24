@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 061527625_UNFOLLOW_cathiedwood_Benioff_54f5a256f7b8
+Change: UNFOLLOW (inferred from account IDs)
+Source: @cathiedwood (ID 2361631088) https://x.com/cathiedwood
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-24T06:15:27.625Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 526
+GET https://api.twitter.com/2/users/2361631088/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T19:06:07.434Z to 2026-12-23T19:06:07.745Z, HTTP 200, SHA-256 6c6f60dfa101f292c3b774b585137ab892308eeb056d598bbe5285ec0af7dcfc
+Private snapshot SHA-256 (uncompressed): a53fba7cc733835eb456934f350bb3b03349415fef8009d9c019a5b4445eedbb
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 525
+GET https://api.twitter.com/2/users/2361631088/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T06:15:27.279Z to 2026-12-24T06:15:27.625Z, HTTP 200, SHA-256 c1aa90b09a13f7db7b28b0002601a3eb68b8be188ae02fb475340702971f2206
+Private snapshot SHA-256 (uncompressed): 540f3fc8b0df5a64c13ea8ef8fc548bfac4f342957f82f314ebd75df2844d93c
