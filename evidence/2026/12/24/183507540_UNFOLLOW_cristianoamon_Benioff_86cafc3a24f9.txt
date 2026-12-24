@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 183507540_UNFOLLOW_cristianoamon_Benioff_86cafc3a24f9
+Change: UNFOLLOW (inferred from account IDs)
+Source: @cristianoamon (ID 234930762) https://x.com/cristianoamon
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-24T18:35:07.540Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 926
+GET https://api.twitter.com/2/users/234930762/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T22:34:27.183Z to 2026-12-22T22:34:27.557Z, HTTP 200, SHA-256 b4a747b7e83c6d21971c7ccb872724d8efcff23d62b466f0f787a87ed58c9e13
+Private snapshot SHA-256 (uncompressed): 6438c11c7b51371c3ff92c5797956b4f68d84be7ab08945397a2c2f3e1422c13
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 925
+GET https://api.twitter.com/2/users/234930762/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T18:35:07.169Z to 2026-12-24T18:35:07.540Z, HTTP 200, SHA-256 9e3e808eaf3546d9fec42185dee2a3082ec1b063ea1b2f5ea4b82b1a1fd414f7
+Private snapshot SHA-256 (uncompressed): bcf3f6428c24ac17176b3bb96db569bf9978dda197c5d5d8b0f07d67f897dd3e
