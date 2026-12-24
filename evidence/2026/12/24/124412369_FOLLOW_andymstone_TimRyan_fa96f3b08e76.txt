@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 124412369_FOLLOW_andymstone_TimRyan_fa96f3b08e76
+Change: FOLLOW (inferred from account IDs)
+Source: @andymstone (ID 40319114) https://x.com/andymstone
+Target: @TimRyan (ID 466532637) https://x.com/TimRyan
+X account fields (JSON extract): {"id":"466532637","name":"Tim Ryan","username":"TimRyan"}
+Observed at (UTC): 2026-12-24T12:44:12.369Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1807
+GET https://api.twitter.com/2/users/40319114/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T14:02:20.561Z to 2026-12-23T14:02:20.959Z, HTTP 200, SHA-256 a444b2acb9f91c0b8a0fab04d93211a3829883035be1900e5e665b16b56368c8
+Page 2: 2026-12-23T14:02:20.963Z to 2026-12-23T14:02:21.569Z, HTTP 200, SHA-256 ce24dddf77225f0471531b642508db33adf411954473012e51fc1fb7c75abc4e
+Private snapshot SHA-256 (uncompressed): be6fdd83e988bed72898f7be1dacc7c51003a75dc66ba708a0491982edf50ac1
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1809
+GET https://api.twitter.com/2/users/40319114/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T12:44:11.601Z to 2026-12-24T12:44:12.023Z, HTTP 200, SHA-256 385b997e3b4e3fc54730c03ea5489c685580791a19db12522a10c3feec1c0cdd
+Page 2: 2026-12-24T12:44:12.028Z to 2026-12-24T12:44:12.369Z, HTTP 200, SHA-256 22f8f96cc7d5caa2cf7aecf1c40166bf3a575691695e6b54142680550b6459a4
+Private snapshot SHA-256 (uncompressed): dec327984edade1204c55be8f4143bfcea1ac84e7a227968af60e5091a03ac09
