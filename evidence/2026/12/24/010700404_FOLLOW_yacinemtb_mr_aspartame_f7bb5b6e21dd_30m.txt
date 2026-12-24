@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 010700404_FOLLOW_yacinemtb_mr_aspartame_f7bb5b6e21dd.txt
+Original SHA-256: ba1ff241c79051d179f79c3540608ce92510626266443ab85d81f4c426cc66dd
+Change: FOLLOW @yacinemtb (ID 1173552893003255808) -> @mr_aspartame (ID 1161028490)
+Original observation (UTC): 2026-12-24T01:07:00.404Z
+Verified at (UTC): 2026-12-24T01:37:07.863Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T01:07:08.770Z
+Profile response SHA-256: 1b911463cfd40fdd02f1a34b24aaed18f5c7f574bceeeba70dabcda69f6184bb
+Latest visible post (UTC): 2026-12-01T03:21:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6605
+GET https://api.twitter.com/2/users/1173552893003255808/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-24T01:37:04.845Z to 2026-12-24T01:37:05.387Z, HTTP 200, SHA-256 ddff24e9c6da949db884e341ec790913f1a79292e58427f281ee41b8ac4a8c78
+Page 2: 2026-12-24T01:37:05.389Z to 2026-12-24T01:37:05.775Z, HTTP 200, SHA-256 377498850eac33d81de61d692100d03f7618660f9d6a61add868d25ddfef9aaf
+Page 3: 2026-12-24T01:37:05.786Z to 2026-12-24T01:37:06.307Z, HTTP 200, SHA-256 002a250dc95fe18ec2d8105ef36d5080bd69075978a97ae8a9e2648ad71f54f9
+Page 4: 2026-12-24T01:37:06.317Z to 2026-12-24T01:37:06.688Z, HTTP 200, SHA-256 006f9232ed6aab675be758c309a685da6b7d34e22060c47d43fbd98a3bafa063
+Page 5: 2026-12-24T01:37:06.705Z to 2026-12-24T01:37:07.125Z, HTTP 200, SHA-256 e6dbe9139b6e9e2a1375c3e8e1be13a3e36e61e074d9cc4effe9ed571c49f605
+Page 6: 2026-12-24T01:37:07.134Z to 2026-12-24T01:37:07.547Z, HTTP 200, SHA-256 ce35c695308e2ec7e45b5e79074e457aaac4fd631c6ced1e443f3fb38b3a2ce8
+Page 7: 2026-12-24T01:37:07.551Z to 2026-12-24T01:37:07.863Z, HTTP 200, SHA-256 df2314f1d16539bbd4502f1db9a0e4bcea5757e012cec85718a6c75d59d985a9
+Private snapshot SHA-256 (uncompressed): 2c5dcd99455ff33e846e073d8ef266a4ccd60d5833a08ae87696afca2d34dcd9
