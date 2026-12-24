@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230404768_FOLLOW_ylecun_marikgoldstein_15c23b438ce7.txt
+Original SHA-256: 50d2468d7f9d1278d3c0ec50a48a4e95f34ad18f419ef8e3a402c47f1c7551d3
+Change: FOLLOW @ylecun (ID 48008938) -> @marikgoldstein (ID 1186744285439373312)
+Original observation (UTC): 2026-12-24T23:04:04.768Z
+Verified at (UTC): 2026-12-24T23:34:13.225Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T23:04:06.720Z
+Profile response SHA-256: 7ee84df7095e65b768917cfc1f86bb7678bc65dbacce9fcab4a2dfc146886acd
+Latest visible post (UTC): 2026-12-24T16:06:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 815
+GET https://api.twitter.com/2/users/48008938/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T23:34:12.870Z to 2026-12-24T23:34:13.225Z, HTTP 200, SHA-256 5cc2a53ccd69cff82b444a4d29a37118b667d84f1243a4029d22fbdadcb2d021
+Private snapshot SHA-256 (uncompressed): b258e9da50c939afcbc1964274ed440ae5614429e6d2e38aed8074d2c8e59dbb
