@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 020749645_UNFOLLOW_eldsjal_cyrille_juuf_25ee8f5d8e03.txt
+Original SHA-256: 747abd45f16ad8c8c95e1a3a1d6a1c2a3c9a0f1fad6ea439aa4f806cd3e1c4a3
+Change: UNFOLLOW @eldsjal (ID 11094232) -> @cyrille_juuf (ID 1133914665313087489)
+Original observation (UTC): 2026-12-24T02:07:49.645Z
+Verified at (UTC): 2026-12-24T02:38:01.681Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-24T02:07:58.252Z
+Profile response SHA-256: 277641f0bcc1264f98daaf209fa9abb4a215582b66ab5547e0d99a0c9a943df3
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 969
+GET https://api.twitter.com/2/users/11094232/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T02:38:01.112Z to 2026-12-24T02:38:01.681Z, HTTP 200, SHA-256 4ffb246c0c161d793478d5542ca8e4cf68ada82b25a28c6bb44b9a0a0095838f
+Private snapshot SHA-256 (uncompressed): 44e5f8af4565db9b321b7754d8932e8877880c7600be2f22e47316b107eef56a
