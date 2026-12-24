@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 113910117_FOLLOW_mntruell_jamiegull_68b96ea4d6e8.txt
+Original SHA-256: 2febeac59af07afedcfe156c167f38d3050509a4806f6ec9b0124c7da063c287
+Change: FOLLOW @mntruell (ID 2755860644) -> @jamiegull (ID 23544301)
+Original observation (UTC): 2026-12-24T11:39:10.117Z
+Verified at (UTC): 2026-12-24T12:09:12.186Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T11:39:11.022Z
+Profile response SHA-256: edfc5ea6d6d8b20c3ebd55033d6680b5c08c2440ef541aec61e4b8c920943b0a
+Latest visible post (UTC): 2026-12-24T03:51:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 970
+GET https://api.twitter.com/2/users/2755860644/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T12:09:11.860Z to 2026-12-24T12:09:12.186Z, HTTP 200, SHA-256 4085aaf01c44e7e8d893806662659b3a3d5eba9f4d2baffc2ca7f1a10c5fec9d
+Private snapshot SHA-256 (uncompressed): 09d1ccaad7946641b9e7a3cca761099d6c8e291c705f65db704267195072c160
