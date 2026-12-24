@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 194709685_FOLLOW_drewhouston_adamguild_f74303ea0ae4
+Change: FOLLOW (inferred from account IDs)
+Source: @drewhouston (ID 14225267) https://x.com/drewhouston
+Target: @adamguild (ID 1133716729920536576) https://x.com/adamguild
+X account fields (JSON extract): {"id":"1133716729920536576","name":"Adam Guild","username":"adamguild"}
+Observed at (UTC): 2026-12-24T19:47:09.685Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1488
+GET https://api.twitter.com/2/users/14225267/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T16:28:19.828Z to 2026-12-24T16:28:20.292Z, HTTP 200, SHA-256 01013d0f00ee20fbad57f9cd5e09bbe983a6ef214c1fa29843210503217d684c
+Page 2: 2026-12-24T16:28:20.294Z to 2026-12-24T16:28:20.631Z, HTTP 200, SHA-256 2c639b996b84f3e3e07ee011ec577aaa22462cb1d81f585dbe017cede3106492
+Private snapshot SHA-256 (uncompressed): 676fdc9c10a3bf9ecce3a3efcd08cd4eec3a4707fe60dbe5f208ee2f85464357
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1489
+GET https://api.twitter.com/2/users/14225267/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T19:47:08.962Z to 2026-12-24T19:47:09.327Z, HTTP 200, SHA-256 b08d65fce5d23442fc1ed48d46e9786f6f4be5839c69798e1b5689a172221ea7
+Page 2: 2026-12-24T19:47:09.332Z to 2026-12-24T19:47:09.685Z, HTTP 200, SHA-256 6ac170d0f6db9dac6a27310eaf8be963c18f43d7a946b94ec68c5177402fe1d1
+Private snapshot SHA-256 (uncompressed): d610bbd0c093f95f05ee1452e20258f4c41c24c877bbf74ff13d7e8ceacc82c5
