@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 182118836_UNFOLLOW_lorrainetwohill_Benioff_035d4006967b
+Change: UNFOLLOW (inferred from account IDs)
+Source: @lorrainetwohill (ID 49619965) https://x.com/lorrainetwohill
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-24T18:21:18.836Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 365
+GET https://api.twitter.com/2/users/49619965/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T02:12:43.793Z to 2026-12-24T02:12:44.056Z, HTTP 200, SHA-256 6a3ff0e1e409391aed53246d37daa8a91ab28f87629e125399d664f7d654077d
+Private snapshot SHA-256 (uncompressed): cae9d8f9810ac6faaf4ea056d606f199632c30ad353e0e06e4f649e14554fcc8
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 364
+GET https://api.twitter.com/2/users/49619965/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T18:21:18.473Z to 2026-12-24T18:21:18.836Z, HTTP 200, SHA-256 cccdd2d8de385b5395b67e9e27d675604e097c8aa9bd1c0754d08bcc2b34f682
+Private snapshot SHA-256 (uncompressed): 755c698cc82407d9337b4f4934220d3c873c6e42db4a686d3b1e7de1343cb903
