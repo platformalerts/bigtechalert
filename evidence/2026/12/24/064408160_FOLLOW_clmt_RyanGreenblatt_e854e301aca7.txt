@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 064408160_FOLLOW_clmt_RyanGreenblatt_e854e301aca7
+Change: FOLLOW (inferred from account IDs)
+Source: @clmt (ID 98073161) https://x.com/clmt
+Target: @RyanGreenblatt (ID 1705245484628226048) https://x.com/RyanGreenblatt
+X account fields (JSON extract): {"id":"1705245484628226048","name":"Ryan Greenblatt","username":"RyanGreenblatt"}
+Observed at (UTC): 2026-12-24T06:44:08.160Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2411
+GET https://api.twitter.com/2/users/98073161/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T21:08:14.879Z to 2026-12-23T21:08:15.300Z, HTTP 200, SHA-256 9ed9e8dcb94793524be95d6b8761d31457c05296f8332e5b5be88b71710e9d7c
+Page 2: 2026-12-23T21:08:15.305Z to 2026-12-23T21:08:15.664Z, HTTP 200, SHA-256 4670fd51cc1d5a5552fa2fc6a055b25c436079a8f35995282b6a2a35345a17ee
+Page 3: 2026-12-23T21:08:15.666Z to 2026-12-23T21:08:15.951Z, HTTP 200, SHA-256 e8ab0d455c01917df87d8f88564780d10c245a1ab7d9921d988cccfb7a0aea9d
+Private snapshot SHA-256 (uncompressed): 7d6eebb8661fbf88b4e26dd82ab6f5587e006eb367956a217bee6f1dc45ae323
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2412
+GET https://api.twitter.com/2/users/98073161/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T06:44:06.895Z to 2026-12-24T06:44:07.507Z, HTTP 200, SHA-256 00a42b3d8da00fdba7fd8a94f2415b94819bfb1f2af6755d75855f0243579754
+Page 2: 2026-12-24T06:44:07.512Z to 2026-12-24T06:44:07.855Z, HTTP 200, SHA-256 75c63ad9e037f2c2c926e4763244c9bdbede448c1e5685492588e701384aba4e
+Page 3: 2026-12-24T06:44:07.861Z to 2026-12-24T06:44:08.160Z, HTTP 200, SHA-256 bddbe3e12345ac0b688cee1037f583dbeb795fda13d06f85ada769c65611e2f4
+Private snapshot SHA-256 (uncompressed): 068a5edc0341f96a37696b886269a0a503f38c102ca768a009ad68dbd767263d
