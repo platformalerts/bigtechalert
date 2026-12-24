@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 231914689_UNFOLLOW_amazonnews_pxkelley_80f82a3fd142
+Change: UNFOLLOW (inferred from account IDs)
+Source: @amazonnews (ID 818902172347678720) https://x.com/amazonnews
+Target: @pxkelley (ID 46491015) https://x.com/pxkelley
+X account fields (JSON extract): {"id":"46491015","name":"S","username":"pxkelley"}
+Observed at (UTC): 2026-12-24T23:19:14.689Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 806
+GET https://api.twitter.com/2/users/818902172347678720/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T16:23:28.722Z to 2026-12-24T16:23:29.093Z, HTTP 200, SHA-256 15cc5198c025dd183322ea5c4dc7a1fdcd7f9c2a4ffed9279f574320b5ad6720
+Private snapshot SHA-256 (uncompressed): 9167517626cf7627a28b1c8a0874960a3b5016f2f8a013273695e99cf4bc2909
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 805
+GET https://api.twitter.com/2/users/818902172347678720/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T23:19:14.333Z to 2026-12-24T23:19:14.689Z, HTTP 200, SHA-256 533284c5ffc9574d6cb67583c5f054fe420bd93fa09195a58c10fd852d31c7f2
+Private snapshot SHA-256 (uncompressed): a4a5bc863795dad30d9b6a4001e616290887e853b8fe93ddff9fbfb0395772bf
