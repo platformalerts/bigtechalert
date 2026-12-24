@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 173728769_FOLLOW_clmt_LiminalAGI_fc371a23b581.txt
+Original SHA-256: c013f55ef09a019cbd0e576932fa2331069c1726e32f6164a46ac8d0e7baef3b
+Change: FOLLOW @clmt (ID 98073161) -> @LiminalAGI (ID 1907764784574967808)
+Original observation (UTC): 2026-12-24T17:37:28.769Z
+Verified at (UTC): 2026-12-24T18:07:36.949Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T17:37:39.388Z
+Profile response SHA-256: e0c35c17111702f39b8014c4bd7a9696a859a9d9b37c396715ee111d5a873b0d
+Latest visible post (UTC): 2026-12-24T16:14:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2413
+GET https://api.twitter.com/2/users/98073161/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T18:07:35.861Z to 2026-12-24T18:07:36.329Z, HTTP 200, SHA-256 89761184e7dd15676e139fc1eee0f93d9aabc939b057a6835269ebc28de8d132
+Page 2: 2026-12-24T18:07:36.331Z to 2026-12-24T18:07:36.663Z, HTTP 200, SHA-256 088cde7150fc7ba8b4bc41291a367c830c7b87136f869d09e7cf066bc4d8f548
+Page 3: 2026-12-24T18:07:36.666Z to 2026-12-24T18:07:36.949Z, HTTP 200, SHA-256 49d4b17915069e5b9689786113cdb5f35333c3ec632cef816db3cf1b6ff17074
+Private snapshot SHA-256 (uncompressed): d13c7553a8594b8dc915231a552f8b561d21f6993eb17b4510e7d349ad331310
