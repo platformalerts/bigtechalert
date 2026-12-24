@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230925330_FOLLOW_benjitaylor_keithahn_69e2576f152b.txt
+Original SHA-256: cfda7d53895debb40703e5d94491d88f4c7bea42aa48d70b68cec3b2d614ba26
+Change: FOLLOW @benjitaylor (ID 2606432720) -> @keithahn (ID 602117001)
+Original observation (UTC): 2026-12-24T23:09:25.330Z
+Verified at (UTC): 2026-12-24T23:39:27.181Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T23:09:26.066Z
+Profile response SHA-256: e249c082559766cc17087520448f1f7576c275e94c21fbfe01e5c93f6abe84e4
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 492
+GET https://api.twitter.com/2/users/2606432720/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T23:39:26.851Z to 2026-12-24T23:39:27.181Z, HTTP 200, SHA-256 28eb0e909863d3afc293a750a36e4a4a517e9afc6907320cf280c815bb0497db
+Private snapshot SHA-256 (uncompressed): 8c0062a073ab33f0033013413e14d19100a2d7ebf5c183b957e62e7949e1f8df
