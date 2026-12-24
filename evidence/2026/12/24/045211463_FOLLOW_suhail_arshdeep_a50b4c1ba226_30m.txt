@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 045211463_FOLLOW_suhail_arshdeep_a50b4c1ba226.txt
+Original SHA-256: e9e5e3ac6e322a6c1ef1d0f3697321c5cc29d3642aecfbeae7359fe8206a6698
+Change: FOLLOW @suhail (ID 793023) -> @arshdeep (ID 3104708414)
+Original observation (UTC): 2026-12-24T04:52:11.463Z
+Verified at (UTC): 2026-12-24T05:22:19.247Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T04:52:20.083Z
+Profile response SHA-256: 3480e53b33d328e09af76767adef2303cbcd24de9d3879297300397ba7451aa5
+Latest visible post (UTC): 2026-12-24T00:14:35Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 737
+GET https://api.twitter.com/2/users/793023/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T05:22:18.947Z to 2026-12-24T05:22:19.247Z, HTTP 200, SHA-256 372ec83f5f6749af44a8ed89801723b794c61c909326b0339062a9daad4bee20
+Private snapshot SHA-256 (uncompressed): fa6e898164d56a7c89f8f0b2168f5c4dcd58e9f2dee0a2d3db8f721088bd00fe
