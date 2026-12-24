@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 013706057_FOLLOW_eladgil_Cathedral_2e5d6a6b7ec3
+Change: FOLLOW (inferred from account IDs)
+Source: @eladgil (ID 6535212) https://x.com/eladgil
+Target: @Cathedral (ID 2113385602372534272) https://x.com/Cathedral
+X account fields (JSON extract): {"id":"2113385602372534272","name":"Cathedral","username":"Cathedral"}
+Observed at (UTC): 2026-12-24T01:37:06.057Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1877
+GET https://api.twitter.com/2/users/6535212/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T17:24:17.275Z to 2026-12-22T17:24:17.782Z, HTTP 200, SHA-256 6414487040efd60fe5f8be57a1b08251e5d310376ffd73c9b570c8d8add93ba8
+Page 2: 2026-12-22T17:24:17.785Z to 2026-12-22T17:24:18.226Z, HTTP 200, SHA-256 125c27b5217121eba6564a4e60d9de505c7f9072447a4c4f9fba2fbcf1c4e3c7
+Private snapshot SHA-256 (uncompressed): e95ace648227a9098f822edfcd6b20985348f4f17ab5acdda790a2c3c0ba7fcf
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1878
+GET https://api.twitter.com/2/users/6535212/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T01:37:05.357Z to 2026-12-24T01:37:05.702Z, HTTP 200, SHA-256 c0348ebc3b8b91abcdc5c45436bad314ff76ba93618033201a3f134905f53d2e
+Page 2: 2026-12-24T01:37:05.708Z to 2026-12-24T01:37:06.057Z, HTTP 200, SHA-256 c9c2e0f3bf7dd977bd6aabbcafc14d9c8ce5e8972c831cb1934764266fdf089f
+Private snapshot SHA-256 (uncompressed): d12a9d01184f67f0bd9feff9e53d43c5e679ea50eaa01551ec0ba64685b5aad0
