@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 113319257_UNFOLLOW_aelluswamy_ColoursOfWorld1_7a2da771346c
+Change: UNFOLLOW (inferred from account IDs)
+Source: @aelluswamy (ID 87657877) https://x.com/aelluswamy
+Target: @ColoursOfWorld1 (ID 1482982770913976324) https://x.com/ColoursOfWorld1
+X account fields (JSON extract): {"id":"1482982770913976324","name":"Colours of The world","username":"ColoursOfWorld1"}
+Observed at (UTC): 2026-12-24T11:33:19.257Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 617
+GET https://api.twitter.com/2/users/87657877/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T21:50:23.172Z to 2026-12-23T21:50:23.510Z, HTTP 200, SHA-256 68a011e5824cb09339fad62b2471dca5917a60038beac389af3fd1c559cb6a0c
+Private snapshot SHA-256 (uncompressed): a820099aed1237fe7715e40998d999f414ecf875d844c92c61cb0dc998cae470
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 616
+GET https://api.twitter.com/2/users/87657877/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T11:33:18.898Z to 2026-12-24T11:33:19.257Z, HTTP 200, SHA-256 3734010945d1374e4c2b8d2bd74fb32807707c7a5b43cd7fa1bdcb366b5d9fc9
+Private snapshot SHA-256 (uncompressed): 9bc90c624f5f92648da42117d6a319c7227313d5095d56aa14f514067f47e10c
