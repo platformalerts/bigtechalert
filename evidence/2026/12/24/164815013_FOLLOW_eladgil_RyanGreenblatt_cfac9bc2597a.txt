@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 164815013_FOLLOW_eladgil_RyanGreenblatt_cfac9bc2597a
+Change: FOLLOW (inferred from account IDs)
+Source: @eladgil (ID 6535212) https://x.com/eladgil
+Target: @RyanGreenblatt (ID 1705245484628226048) https://x.com/RyanGreenblatt
+X account fields (JSON extract): {"id":"1705245484628226048","name":"Ryan Greenblatt","username":"RyanGreenblatt"}
+Observed at (UTC): 2026-12-24T16:48:15.013Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1878
+GET https://api.twitter.com/2/users/6535212/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T08:57:11.411Z to 2026-12-24T08:57:11.769Z, HTTP 200, SHA-256 fcac6244eaa2c378158bb01102ea3e63bda028fae9d4eba1aff76cce5bd08f93
+Page 2: 2026-12-24T08:57:11.773Z to 2026-12-24T08:57:12.122Z, HTTP 200, SHA-256 c9c2e0f3bf7dd977bd6aabbcafc14d9c8ce5e8972c831cb1934764266fdf089f
+Private snapshot SHA-256 (uncompressed): 494e3c521b4192653ee61f2bb9ff6733688135fe2d4fac12a976559e0ac79a72
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1879
+GET https://api.twitter.com/2/users/6535212/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T16:48:14.287Z to 2026-12-24T16:48:14.638Z, HTTP 200, SHA-256 1d7313057ca8c3130aa81ba45fecc7fba20174c6069715a5f70571084555a64f
+Page 2: 2026-12-24T16:48:14.641Z to 2026-12-24T16:48:15.013Z, HTTP 200, SHA-256 2b9ea8b12049399678f64d7c48a29a9144eb95fbc0c130a4173efd7886298575
+Private snapshot SHA-256 (uncompressed): 40219e569d50fd21f962ec393dd0d91e0893bf62ae512403416bebbeec16af5e
