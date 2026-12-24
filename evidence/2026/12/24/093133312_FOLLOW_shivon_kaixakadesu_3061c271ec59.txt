@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 093133312_FOLLOW_shivon_kaixakadesu_3061c271ec59
+Change: FOLLOW (inferred from account IDs)
+Source: @shivon (ID 446719282) https://x.com/shivon
+Target: @kaixakadesu (ID 1950054737052565504) https://x.com/kaixakadesu
+X account fields (JSON extract): {"id":"1950054737052565504","name":"かい","username":"kaixakadesu"}
+Observed at (UTC): 2026-12-24T09:31:33.312Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1744
+GET https://api.twitter.com/2/users/446719282/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T18:28:30.140Z to 2026-12-23T18:28:30.503Z, HTTP 200, SHA-256 a1aa808a3d734013f7fec3149c121f66dd12278f490873906105a033373ec27f
+Page 2: 2026-12-23T18:28:30.505Z to 2026-12-23T18:28:30.858Z, HTTP 200, SHA-256 180c53b5c60fb97b2fb583a986c6f6228c1954e04ee34513b3066031f9cc9939
+Private snapshot SHA-256 (uncompressed): 2e0d8b8bcc157ffe61f48497ff5101a046c3046399e6a7fd33bb2fdf8e8bb7d2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1745
+GET https://api.twitter.com/2/users/446719282/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T09:31:32.468Z to 2026-12-24T09:31:32.947Z, HTTP 200, SHA-256 766183a53ab3a4dc743bac5dc0635f308cb21842f200dcd5209d3fde57a8fecb
+Page 2: 2026-12-24T09:31:32.951Z to 2026-12-24T09:31:33.312Z, HTTP 200, SHA-256 f7a29222c48b2153cd4657a2fefb3c284ebfa6db5a2aa9879a6625e18ca19a2b
+Private snapshot SHA-256 (uncompressed): 5914186555174fefae77978f6e5c873dba7aa472e674b8493558510fb7448149
