@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 164605950_UNFOLLOW_pinterest_nu_mindframe_a5453d201524.txt
+Original SHA-256: c155b732eaba00bb2e59e211149684b263ba281be473ff90ce7a0f578fca5226
+Change: UNFOLLOW @pinterest (ID 106837463) -> @nu_mindframe (ID 2457979341)
+Original observation (UTC): 2026-12-24T16:46:05.950Z
+Verified at (UTC): 2026-12-24T17:16:14.119Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T16:46:17.097Z
+Profile response SHA-256: e85305814412f6ac79edcd168154557fa3e7473fb4308aee1959e58c4eee82eb
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 323
+GET https://api.twitter.com/2/users/106837463/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T17:16:13.840Z to 2026-12-24T17:16:14.119Z, HTTP 200, SHA-256 c6f3d51352b9281f8adf4b4895e4a154f74756007d4c06d07b2ba25e02acc3cd
+Private snapshot SHA-256 (uncompressed): 0918acdcf85ce34edb6c1ed0e87cf17114d898214123b86a9b33b7b20cb6fc9f
