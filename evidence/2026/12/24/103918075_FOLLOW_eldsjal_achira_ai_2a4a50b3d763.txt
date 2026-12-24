@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 103918075_FOLLOW_eldsjal_achira_ai_2a4a50b3d763
+Change: FOLLOW (inferred from account IDs)
+Source: @eldsjal (ID 11094232) https://x.com/eldsjal
+Target: @achira_ai (ID 1972846997490241536) https://x.com/achira_ai
+X account fields (JSON extract): {"id":"1972846997490241536","name":"achira-ai","username":"achira_ai"}
+Observed at (UTC): 2026-12-24T10:39:18.075Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 969
+GET https://api.twitter.com/2/users/11094232/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T06:18:46.857Z to 2026-12-24T06:18:47.242Z, HTTP 200, SHA-256 4ffb246c0c161d793478d5542ca8e4cf68ada82b25a28c6bb44b9a0a0095838f
+Private snapshot SHA-256 (uncompressed): 375841f93e96d62b7fc34b5f28c4a24f3819d010fb0d2292d50c12fd750d37e9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 970
+GET https://api.twitter.com/2/users/11094232/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T10:39:17.681Z to 2026-12-24T10:39:18.075Z, HTTP 200, SHA-256 6d908ae868277b834600b4f9f6927c42a75fbde0e159c6db015ec9d7708c9cac
+Private snapshot SHA-256 (uncompressed): f9657e6819a4485e212089b30cad0f5f0d9a01943b4426262347c1096ae0fe06
