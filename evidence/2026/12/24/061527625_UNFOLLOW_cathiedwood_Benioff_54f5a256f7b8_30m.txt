@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 061527625_UNFOLLOW_cathiedwood_Benioff_54f5a256f7b8.txt
+Original SHA-256: c8f3cb27207352ce09b59aa66fc43f2f7e02baa758e78e7e8cbf3a361475740f
+Change: UNFOLLOW @cathiedwood (ID 2361631088) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-24T06:15:27.625Z
+Verified at (UTC): 2026-12-24T06:45:34.175Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T06:15:28.048Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 525
+GET https://api.twitter.com/2/users/2361631088/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T06:45:33.871Z to 2026-12-24T06:45:34.175Z, HTTP 200, SHA-256 c1aa90b09a13f7db7b28b0002601a3eb68b8be188ae02fb475340702971f2206
+Private snapshot SHA-256 (uncompressed): c588bb21f3f52276574fc1125c6846e125904ed55cacf6a75e4863e9b881fb0e
