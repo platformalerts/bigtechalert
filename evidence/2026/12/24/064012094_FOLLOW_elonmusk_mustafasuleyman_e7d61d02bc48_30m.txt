@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064012094_FOLLOW_elonmusk_mustafasuleyman_e7d61d02bc48.txt
+Original SHA-256: e32825344f6405fcaf1a6b46367d079e1fb97b0d8e5417f99f35e3fdce9dbc51
+Change: FOLLOW @elonmusk (ID 44196397) -> @mustafasuleyman (ID 2314443930)
+Original observation (UTC): 2026-12-24T06:40:12.094Z
+Verified at (UTC): 2026-12-24T07:10:14.556Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T06:40:19.034Z
+Profile response SHA-256: f076dcd819a97c61294d4fcfcac9eb64a3e89415af45c66be44fbb47c527169b
+Latest visible post (UTC): 2026-12-23T17:46:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1434
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T07:10:13.910Z to 2026-12-24T07:10:14.267Z, HTTP 200, SHA-256 917a7704fa93b3cd6f823d6e894b16857f8b730e9149e02552057d2a821e3c62
+Page 2: 2026-12-24T07:10:14.271Z to 2026-12-24T07:10:14.556Z, HTTP 200, SHA-256 339f833f114b74234366ba06b4e2ca24ec2ba80bfd3cee029e891796d93544f0
+Private snapshot SHA-256 (uncompressed): 2311aea8c869f3a0eeedf5e91ae9a3a2f3ab2208dd5b04e0133f99a8d4576ecb
