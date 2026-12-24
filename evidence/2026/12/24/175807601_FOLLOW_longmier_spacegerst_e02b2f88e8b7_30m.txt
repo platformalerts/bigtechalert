@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 175807601_FOLLOW_longmier_spacegerst_e02b2f88e8b7.txt
+Original SHA-256: b76876dd812c0a1993c0b5cc6568623c28a5601a456a24db4cb0a4ff09800374
+Change: FOLLOW @longmier (ID 3082161613) -> @spacegerst (ID 336228272)
+Original observation (UTC): 2026-12-24T17:58:07.601Z
+Verified at (UTC): 2026-12-24T18:28:11.132Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T17:58:18.596Z
+Profile response SHA-256: f8e96c0502e4d1bdf51b47e57b1df41338abaf93c257137dade694a2f24790c9
+Latest visible post (UTC): 2026-12-24T16:24:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 391
+GET https://api.twitter.com/2/users/3082161613/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T18:28:10.844Z to 2026-12-24T18:28:11.132Z, HTTP 200, SHA-256 35b7210e11887caa4f19ef2e815f2e53f1272a2f6ed54919f9ad50b243363d2d
+Private snapshot SHA-256 (uncompressed): 050ddfc0f436d423d7bd18cd5a9d4307b852094a50c86fd9d64c3f3c4b7c3360
