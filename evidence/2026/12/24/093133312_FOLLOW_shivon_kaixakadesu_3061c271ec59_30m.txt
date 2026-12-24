@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 093133312_FOLLOW_shivon_kaixakadesu_3061c271ec59.txt
+Original SHA-256: 960cbd087ded393d52675b1dd2dbdf37f1259b849d6e268abe64767a26110e8e
+Change: FOLLOW @shivon (ID 446719282) -> @kaixakadesu (ID 1950054737052565504)
+Original observation (UTC): 2026-12-24T09:31:33.312Z
+Verified at (UTC): 2026-12-24T10:01:37.656Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T09:31:39.583Z
+Profile response SHA-256: 8435544283a462259b9911ac7dbe180c7d4e2f78fc20329924cbff8879cef8ec
+Latest visible post (UTC): 2026-12-24T09:30:53Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1745
+GET https://api.twitter.com/2/users/446719282/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T10:01:36.856Z to 2026-12-24T10:01:37.333Z, HTTP 200, SHA-256 766183a53ab3a4dc743bac5dc0635f308cb21842f200dcd5209d3fde57a8fecb
+Page 2: 2026-12-24T10:01:37.337Z to 2026-12-24T10:01:37.656Z, HTTP 200, SHA-256 f7a29222c48b2153cd4657a2fefb3c284ebfa6db5a2aa9879a6625e18ca19a2b
+Private snapshot SHA-256 (uncompressed): 4e9aa084e6dcdeb5f63cf91a61fbbb5034795021eeab627ac13bf38f9064175d
