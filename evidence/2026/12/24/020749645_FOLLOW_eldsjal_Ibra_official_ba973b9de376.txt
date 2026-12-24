@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 020749645_FOLLOW_eldsjal_Ibra_official_ba973b9de376
+Change: FOLLOW (inferred from account IDs)
+Source: @eldsjal (ID 11094232) https://x.com/eldsjal
+Target: @Ibra_official (ID 461922813) https://x.com/Ibra_official
+X account fields (JSON extract): {"id":"461922813","name":"Zlatan Ibrahimović","username":"Ibra_official"}
+Observed at (UTC): 2026-12-24T02:07:49.645Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 969
+GET https://api.twitter.com/2/users/11094232/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T23:35:07.351Z to 2026-12-22T23:35:07.751Z, HTTP 200, SHA-256 2205e9f73f07a2db05700ee460eb11913e2ffe9d83ce732f14f7b016ee18401b
+Private snapshot SHA-256 (uncompressed): d87a7f5fe095b71ae535e42f371d79fd04736d5dc9af82afd20ae4ff47d3e79f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 969
+GET https://api.twitter.com/2/users/11094232/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T02:07:49.283Z to 2026-12-24T02:07:49.645Z, HTTP 200, SHA-256 4ffb246c0c161d793478d5542ca8e4cf68ada82b25a28c6bb44b9a0a0095838f
+Private snapshot SHA-256 (uncompressed): ed48ffd826f561f5daa0aeb83d2ba585a9ca45d195d7a052ee3293d9222926ee
