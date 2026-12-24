@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 082528961_FOLLOW_trq212_kaicathyc_10f2d2dc8b76
+Change: FOLLOW (inferred from account IDs)
+Source: @trq212 (ID 352806502) https://x.com/trq212
+Target: @kaicathyc (ID 1181779988) https://x.com/kaicathyc
+X account fields (JSON extract): {"id":"1181779988","name":"Kai","username":"kaicathyc"}
+Observed at (UTC): 2026-12-24T08:25:28.961Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2094
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T20:29:10.037Z to 2026-12-23T20:29:10.478Z, HTTP 200, SHA-256 3baa4d532fcf269e7263b722e7034506ffd2690fb398449e4fc7589f76d7b17c
+Page 2: 2026-12-23T20:29:10.481Z to 2026-12-23T20:29:10.846Z, HTTP 200, SHA-256 ac1ce2fbc50c53c9bd93f57180ecec48a8c4b9eb6653f37559fe8fb109f8fc39
+Page 3: 2026-12-23T20:29:10.854Z to 2026-12-23T20:29:11.108Z, HTTP 200, SHA-256 538d6cf66a79007e8664d64b4f2f650721a0c096734d7ceae06207d84b415186
+Private snapshot SHA-256 (uncompressed): 3fc5de34acfdd56464ecbbc08b6739f309179cfed135558ebdd52381169b5ef0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2095
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T08:25:27.897Z to 2026-12-24T08:25:28.283Z, HTTP 200, SHA-256 66a40b408298cf547e1ffc4005bb2c69c5faf3fe999d256ef02d523cb80d5680
+Page 2: 2026-12-24T08:25:28.287Z to 2026-12-24T08:25:28.716Z, HTTP 200, SHA-256 6b7ec53f64e329763c397857c7bdd401e0cc5180fa9349d4de263b431e635a73
+Page 3: 2026-12-24T08:25:28.722Z to 2026-12-24T08:25:28.961Z, HTTP 200, SHA-256 6ad1cb8e3aa77594f306db4e40f7eb4022c8fc5cd98668f528dabd3ee4f05340
+Private snapshot SHA-256 (uncompressed): 04707b21d0fa504e8eab8a5a576e7591875025518c374f5b0fb0f4ee2423f1ad
