@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 013706057_FOLLOW_eladgil_Cathedral_2e5d6a6b7ec3.txt
+Original SHA-256: c728bdc62fcfdf1abbd5bc8c412a7643df034c72a618b35b9678ca4690b47acb
+Change: FOLLOW @eladgil (ID 6535212) -> @Cathedral (ID 2113385602372534272)
+Original observation (UTC): 2026-12-24T01:37:06.057Z
+Verified at (UTC): 2026-12-24T02:07:15.556Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T01:37:19.231Z
+Profile response SHA-256: 8e058dbed78a31bd0dd6bb9c0d31bbeb3cccd395f394e08e10bb4c8872e03961
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1878
+GET https://api.twitter.com/2/users/6535212/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T02:07:14.847Z to 2026-12-24T02:07:15.215Z, HTTP 200, SHA-256 c0348ebc3b8b91abcdc5c45436bad314ff76ba93618033201a3f134905f53d2e
+Page 2: 2026-12-24T02:07:15.221Z to 2026-12-24T02:07:15.556Z, HTTP 200, SHA-256 c9c2e0f3bf7dd977bd6aabbcafc14d9c8ce5e8972c831cb1934764266fdf089f
+Private snapshot SHA-256 (uncompressed): 5642b27fcd3b530b3bc33f8959d129f54802d9c942c9ea374060851093e32156
