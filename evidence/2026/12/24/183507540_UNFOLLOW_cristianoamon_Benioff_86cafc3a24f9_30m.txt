@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 183507540_UNFOLLOW_cristianoamon_Benioff_86cafc3a24f9.txt
+Original SHA-256: 1165f63f844873cd152eaa64394e9592e07878e87f5e8bf6060cdd1844bd331e
+Change: UNFOLLOW @cristianoamon (ID 234930762) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-24T18:35:07.540Z
+Verified at (UTC): 2026-12-24T19:05:12.173Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T18:35:13.318Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 925
+GET https://api.twitter.com/2/users/234930762/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T19:05:11.750Z to 2026-12-24T19:05:12.173Z, HTTP 200, SHA-256 9e3e808eaf3546d9fec42185dee2a3082ec1b063ea1b2f5ea4b82b1a1fd414f7
+Private snapshot SHA-256 (uncompressed): f740fef36d69a0b973a971d5ee951664a1e1355c5eea997e4dcb882e56d33892
