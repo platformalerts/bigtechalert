@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 093106867_FOLLOW_jeffbezos_InvestmentTalkk_6dac563038f8
+Change: FOLLOW (inferred from account IDs)
+Source: @jeffbezos (ID 15506669) https://x.com/jeffbezos
+Target: @InvestmentTalkk (ID 1226182750866149383) https://x.com/InvestmentTalkk
+X account fields (JSON extract): {"id":"1226182750866149383","name":"CMac","username":"InvestmentTalkk"}
+Observed at (UTC): 2026-12-24T09:31:06.867Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 651
+GET https://api.twitter.com/2/users/15506669/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T10:55:24.997Z to 2026-12-23T10:55:25.393Z, HTTP 200, SHA-256 6e7768f00fd2c13ec57a4d5950e43d7bf410acbc248a5c9ba3fa91a1af9641d7
+Private snapshot SHA-256 (uncompressed): cbd2890dbb7c83012b0bc21b00771d71964a6f397c9e5e7782e423f235fdca8d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 652
+GET https://api.twitter.com/2/users/15506669/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T09:31:06.521Z to 2026-12-24T09:31:06.867Z, HTTP 200, SHA-256 e29bfd7c9752b17d073618dc0cf4eb68a474b070271902fead8a4c8e54cc3164
+Private snapshot SHA-256 (uncompressed): 1b10fd5946d9b5b5d2bd1a5f68ba96c74ffe940fd65337bffa2ea9ae5f344825
