@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 090025232_FOLLOW_billym2k_naval_4341c5c53c59.txt
+Original SHA-256: efe24efb92f04f5c38ae53e2361fb110d8a10340de99d00cb6be7e2db5243f71
+Change: FOLLOW @billym2k (ID 30699048) -> @naval (ID 745273)
+Original observation (UTC): 2026-12-24T09:00:25.232Z
+Verified at (UTC): 2026-12-24T09:30:32.146Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T09:00:35.280Z
+Profile response SHA-256: 078ea00dc13ef1ca7d75f0aff40fa61f90b249aab1e1dac472336ffd48afa812
+Latest visible post (UTC): 2026-12-24T05:19:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T09:30:31.858Z to 2026-12-24T09:30:32.146Z, HTTP 200, SHA-256 5f329de940afb16917b6b81b005f249e751c38292d244ba02b2b4c5c27933359
+Private snapshot SHA-256 (uncompressed): f57d3199a52a5adfa70ce66f60c0f6469889e28402968588c34282809a04846a
