@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 062708159_FOLLOW_rauchg_steeve_8863ad46007c.txt
+Original SHA-256: bc46574612a0e64aa971de5d018a1a87d05d9fc8e8a4925bd566cc7db7e89b55
+Change: FOLLOW @rauchg (ID 15540222) -> @steeve (ID 197242801)
+Original observation (UTC): 2026-12-25T06:27:08.159Z
+Verified at (UTC): 2026-12-25T06:57:16.199Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T06:27:14.103Z
+Profile response SHA-256: d6768babc16db4181c0835086c264b6b187888b01c9bc49953711d1d249ad2d0
+Latest visible post (UTC): 2026-12-24T20:55:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 665
+GET https://api.twitter.com/2/users/15540222/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T06:57:15.867Z to 2026-12-25T06:57:16.199Z, HTTP 200, SHA-256 6c2b05f838806e9262dcdc56d68b1d152b430822ed6ebf3b50c94195348cb049
+Private snapshot SHA-256 (uncompressed): e83e53063dc02afad15f9d10c01a560d4db34264e4409ccf106204fd7f6bf88b
