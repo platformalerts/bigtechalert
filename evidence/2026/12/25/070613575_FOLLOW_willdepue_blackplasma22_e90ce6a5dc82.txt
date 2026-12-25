@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 070613575_FOLLOW_willdepue_blackplasma22_e90ce6a5dc82
+Change: FOLLOW (inferred from account IDs)
+Source: @willdepue (ID 998575387067142144) https://x.com/willdepue
+Target: @blackplasma22 (ID 1872432125506641920) https://x.com/blackplasma22
+X account fields (JSON extract): {"id":"1872432125506641920","name":"shyam","username":"blackplasma22"}
+Observed at (UTC): 2026-12-25T07:06:13.575Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2914
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T02:58:11.779Z to 2026-12-25T02:58:12.256Z, HTTP 200, SHA-256 563feb4401a5e4477e73562517c3eb735f305a1c01884d23268cf8b7bf9dee9d
+Page 2: 2026-12-25T02:58:12.259Z to 2026-12-25T02:58:12.740Z, HTTP 200, SHA-256 8e9102d684c0c1046a1510e33cd458337059d986457f3f8cc65bf8cb61d828f4
+Page 3: 2026-12-25T02:58:12.750Z to 2026-12-25T02:58:13.085Z, HTTP 200, SHA-256 5509ecdacba087bedad18fbd558817607dc107754e9b34b50a2a3711d318f071
+Private snapshot SHA-256 (uncompressed): e050e38f04a6e86122647bc8f3b957a579ed05d9deab07541453d85a518d1bb6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2914
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T07:06:12.120Z to 2026-12-25T07:06:12.493Z, HTTP 200, SHA-256 f2c453793fd66e4f24f17ba6c36a0bc728f21be868ed71cd234cd840a0867b92
+Page 2: 2026-12-25T07:06:12.499Z to 2026-12-25T07:06:13.156Z, HTTP 200, SHA-256 231987e2fdea7b15874c950b93c33adc9cbf486547eecdc813179c4851525d46
+Page 3: 2026-12-25T07:06:13.162Z to 2026-12-25T07:06:13.575Z, HTTP 200, SHA-256 5509ecdacba087bedad18fbd558817607dc107754e9b34b50a2a3711d318f071
+Private snapshot SHA-256 (uncompressed): 4e8c0dc5eed5335f4019047f353d4cd6ca7bfae1c557eaf3af7937365e6312d4
