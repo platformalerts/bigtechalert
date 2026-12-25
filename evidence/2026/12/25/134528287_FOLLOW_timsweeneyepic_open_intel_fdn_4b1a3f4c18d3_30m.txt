@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 134528287_FOLLOW_timsweeneyepic_open_intel_fdn_4b1a3f4c18d3.txt
+Original SHA-256: 8012e4bdd53e64996a9d2d6a18dff63e3dd81a5debf5a3a7a8ee9a1c52c7664b
+Change: FOLLOW @timsweeneyepic (ID 1686323288) -> @open_intel_fdn (ID 2081771122748764160)
+Original observation (UTC): 2026-12-25T13:45:28.287Z
+Verified at (UTC): 2026-12-25T14:15:36.509Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T13:45:30.054Z
+Profile response SHA-256: 97d3b8f9bdeb9c9691cb98f90a287387f70057bf5a27ef23e1c99084f3ddcb6c
+Latest visible post (UTC): 2026-12-24T20:03:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1280
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T14:15:35.864Z to 2026-12-25T14:15:36.247Z, HTTP 200, SHA-256 5ac3f8f6523d34a7ee74f3aae1f3a7570128d06f94ea6f212187e076e921e7da
+Page 2: 2026-12-25T14:15:36.251Z to 2026-12-25T14:15:36.509Z, HTTP 200, SHA-256 dec1c56b64f513d72a88ca9b14a6a960a60ff1269db4032f510001ff26bf72f9
+Private snapshot SHA-256 (uncompressed): c52ce2f7e3ead43d07977040782aa9a5f6b9b4447b1097c4b5a1ca86cd3a905c
