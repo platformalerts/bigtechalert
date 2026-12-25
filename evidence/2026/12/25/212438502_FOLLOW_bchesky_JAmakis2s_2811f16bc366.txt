@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 212438502_FOLLOW_bchesky_JAmakis2s_2811f16bc366
+Change: FOLLOW (inferred from account IDs)
+Source: @bchesky (ID 12901712) https://x.com/bchesky
+Target: @JAmakis2s (ID 1497179094999515139) https://x.com/JAmakis2s
+X account fields (JSON extract): {"id":"1497179094999515139","name":"Ämkiss","username":"JAmakis2s"}
+Observed at (UTC): 2026-12-25T21:24:38.502Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 157
+GET https://api.twitter.com/2/users/12901712/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T17:27:19.088Z to 2026-12-25T17:27:19.319Z, HTTP 200, SHA-256 eae39f203ee09f55df12ddbff03c0ac2a0ef2284afc84709d57c3dae0257b23d
+Private snapshot SHA-256 (uncompressed): 5320bcc5719dcfdcd40b3d2b70c66416e07a2698d54285597413f8e75a72ae4a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 158
+GET https://api.twitter.com/2/users/12901712/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T21:24:38.252Z to 2026-12-25T21:24:38.502Z, HTTP 200, SHA-256 517a98e1aa82af2dd93fbc0da02bf694d45e36876dd7c0cd565986e54e5c6b51
+Private snapshot SHA-256 (uncompressed): 3075db59840f44c41383f241e8a2555a9561cedcd59f48239eae89a8572d10b4
