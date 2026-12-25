@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024909126_FOLLOW_petersellis_TimSweeneyEpic_a6d20d8f6f57.txt
+Original SHA-256: a12c3dffc23f4669c90563bc0d76d2d11abe199f1e1497f98292cbcb1f9e81c4
+Change: FOLLOW @petersellis (ID 15093118) -> @TimSweeneyEpic (ID 1686323288)
+Original observation (UTC): 2026-12-25T02:49:09.126Z
+Verified at (UTC): 2026-12-25T03:19:10.489Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T02:49:18.078Z
+Profile response SHA-256: 3255de66d2575ec0ffd494cb1486519c63b37900aa6f48ef04a7a052cf2724b4
+Latest visible post (UTC): 2026-12-24T23:41:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1256
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T03:19:09.695Z to 2026-12-25T03:19:10.229Z, HTTP 200, SHA-256 ef920ee4bdc406667ea4da734f48fea54d94f689eb7361e9889014535a7dc167
+Page 2: 2026-12-25T03:19:10.235Z to 2026-12-25T03:19:10.489Z, HTTP 200, SHA-256 10c1df3d33d46fa200e57657264f2530f73b21aede20ceed5ddb7a7bf91f3512
+Private snapshot SHA-256 (uncompressed): dd3728531cbcb8312074b905b986ea39814920874985df9c579b1058493cff83
