@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 170609015_FOLLOW_stripe_isaacinthesky_01a4fb9b0827
+Change: FOLLOW (inferred from account IDs)
+Source: @stripe (ID 102812444) https://x.com/stripe
+Target: @isaacinthesky (ID 15626128) https://x.com/isaacinthesky
+X account fields (JSON extract): {"id":"15626128","name":"isaac","username":"isaacinthesky"}
+Observed at (UTC): 2026-12-25T17:06:09.015Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 559
+GET https://api.twitter.com/2/users/102812444/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T04:30:11.233Z to 2026-12-24T04:30:11.546Z, HTTP 200, SHA-256 1c51f276c3bfc4bd04fc71098621f0434327a2bd3cbe2e7cd1d353da4df30e96
+Private snapshot SHA-256 (uncompressed): 988a935a208c6cf6a4472046f1b1e3b63b9b038c0a0b72c7db2733fca4b8e5e3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 560
+GET https://api.twitter.com/2/users/102812444/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T17:06:08.716Z to 2026-12-25T17:06:09.015Z, HTTP 200, SHA-256 8f21ab6766a7e458506a8a0b944fcf6039d8e2fe8ff65dace6838f290892cca7
+Private snapshot SHA-256 (uncompressed): 8d83c8a3e2c7be487a63946fea8af90dd626b9cd8d77e25d8926334040506543
