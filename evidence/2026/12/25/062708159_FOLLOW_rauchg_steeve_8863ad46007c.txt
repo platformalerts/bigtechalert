@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 062708159_FOLLOW_rauchg_steeve_8863ad46007c
+Change: FOLLOW (inferred from account IDs)
+Source: @rauchg (ID 15540222) https://x.com/rauchg
+Target: @steeve (ID 197242801) https://x.com/steeve
+X account fields (JSON extract): {"id":"197242801","name":"Steeve Morin","username":"steeve"}
+Observed at (UTC): 2026-12-25T06:27:08.159Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 664
+GET https://api.twitter.com/2/users/15540222/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T06:16:07.609Z to 2026-12-24T06:16:08.005Z, HTTP 200, SHA-256 9eb103be378c4f0013db3bd4e310c9b7caf1c9c1a7dec0da4c7ab2dcdabda166
+Private snapshot SHA-256 (uncompressed): a3114f657b48c6f0409d13984ed620545bdd32ac980c72529eebdbede4a88209
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 665
+GET https://api.twitter.com/2/users/15540222/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T06:27:07.623Z to 2026-12-25T06:27:08.159Z, HTTP 200, SHA-256 6c2b05f838806e9262dcdc56d68b1d152b430822ed6ebf3b50c94195348cb049
+Private snapshot SHA-256 (uncompressed): 4c0a3016ce3cb5608d8e5c4909ea0944e51a089be91d06c6620ddedaa2bd421a
