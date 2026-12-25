@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 030823034_UNFOLLOW_friedberg_Benioff_8ba041f09545.txt
+Original SHA-256: 7dbae2fec0ddaaa9832a79367b1fdad9d1125f271d2f343f0eba3baa7886afe4
+Change: UNFOLLOW @friedberg (ID 16359535) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-25T03:08:23.034Z
+Verified at (UTC): 2026-12-25T03:38:32.499Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T03:08:33.357Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 989
+GET https://api.twitter.com/2/users/16359535/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T03:38:32.067Z to 2026-12-25T03:38:32.499Z, HTTP 200, SHA-256 cd2f48d6d3c8fd0254a4fd80b2aa6333722b8beb0ff60335068a745e102d8d02
+Private snapshot SHA-256 (uncompressed): c1253a52af4b2ac3d01a5e21a6b2139da7bfa24315731cf412684da4a5e034e3
