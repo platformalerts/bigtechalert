@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 215012614_UNFOLLOW_behance_brian_mcdermott_0b826b3e3cc4
+Change: UNFOLLOW (inferred from account IDs)
+Source: @behance (ID 9313022) https://x.com/behance
+Target: @brian_mcdermott (ID 23926877) https://x.com/brian_mcdermott
+X account fields (JSON extract): {"id":"23926877","name":"Tentin Quarantino","username":"brian_mcdermott"}
+Observed at (UTC): 2026-12-25T21:50:12.614Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1100
+GET https://api.twitter.com/2/users/9313022/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T18:05:13.110Z to 2026-12-24T18:05:13.664Z, HTTP 200, SHA-256 701933e0d5a8ad022a250bde30d5441976998335f18dd461044363e71a0113b0
+Page 2: 2026-12-24T18:05:13.666Z to 2026-12-24T18:05:13.907Z, HTTP 200, SHA-256 bb25ffb3a6126515f1546db2f7fbb95d55baf221f1ed04d669c7b25eb8b4ef83
+Private snapshot SHA-256 (uncompressed): a3288310ecb192cad2c9d5fd582aac1c9e63e36fe3fbb337f89ffa2f49c17d8b
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1099
+GET https://api.twitter.com/2/users/9313022/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T21:50:11.886Z to 2026-12-25T21:50:12.368Z, HTTP 200, SHA-256 db18d0d0ec5902c5917c18432e2b1f2e1b852e81d6dc7148fa86f4810dd73b5b
+Page 2: 2026-12-25T21:50:12.373Z to 2026-12-25T21:50:12.614Z, HTTP 200, SHA-256 450b868ee90e19634b0cad8ad4c9ede61e3407b4bb26c1e63e3cbe3f5f92f991
+Private snapshot SHA-256 (uncompressed): 8ec43d320ef698dab6b7058e140b9b6562c8baed900a095ed1127d884abaa506
