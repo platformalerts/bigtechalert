@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 155017589_FOLLOW_mcuban_mooncat_is_aaaf703826e5.txt
+Original SHA-256: c14bf47642c5a360ebcff71509f3fad203580538131bc285d0ac37ddd8cabd50
+Change: FOLLOW @mcuban (ID 16228398) -> @mooncat_is (ID 906627822)
+Original observation (UTC): 2026-12-25T15:50:17.589Z
+Verified at (UTC): 2026-12-25T16:20:23.559Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T15:50:28.251Z
+Profile response SHA-256: 663e48d60d3b69c0f58cea5ffaf8205dda5f1499445242664c5c5cd099df637c
+Latest visible post (UTC): 2026-12-24T10:24:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1821
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T16:20:22.838Z to 2026-12-25T16:20:23.181Z, HTTP 200, SHA-256 7c3fb6c79589e7807dd060db325f1547a191528a6972d8196a6e84ba5eef137a
+Page 2: 2026-12-25T16:20:23.183Z to 2026-12-25T16:20:23.559Z, HTTP 200, SHA-256 22d796d688c3f6dad178260fefb9730c260af0eafb36a920f8d463411443ad22
+Private snapshot SHA-256 (uncompressed): 430c8403660ee96c4b1d3bc335a5ee6325fc0c54105b0ddd5a7f4f6268babacd
