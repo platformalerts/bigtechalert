@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 131410843_FOLLOW_photomatt_alexyz_05ccfb3b1e74.txt
+Original SHA-256: db574c7af7bd3247cdadf4f6c1ff8c2df09137fb96e09f58680317c9a5ae3d9a
+Change: FOLLOW @photomatt (ID 13479) -> @alexyz (ID 1372613394013036553)
+Original observation (UTC): 2026-12-25T13:14:10.843Z
+Verified at (UTC): 2026-12-25T13:44:16.107Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T13:14:21.654Z
+Profile response SHA-256: 089ea2cf5f8eaf887f8cf7c95b537632a1c1f05127f6b98c43332250bfcff97e
+Latest visible post (UTC): 2026-12-25T11:19:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4783
+GET https://api.twitter.com/2/users/13479/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-25T13:44:13.842Z to 2026-12-25T13:44:14.283Z, HTTP 200, SHA-256 748fdf8a9def4a51cc55bb8b3e81fe5931877d5bb719456e7b748665922b4c9c
+Page 2: 2026-12-25T13:44:14.286Z to 2026-12-25T13:44:14.820Z, HTTP 200, SHA-256 d7d260ae17513ea41359343f97228349c81d381ddac4b2f227c0ae29d63e52dc
+Page 3: 2026-12-25T13:44:14.828Z to 2026-12-25T13:44:15.251Z, HTTP 200, SHA-256 7b7a95e985ba1c5d7e4dc705681bf701e42fde6469018efa7466cdfacc64aad4
+Page 4: 2026-12-25T13:44:15.253Z to 2026-12-25T13:44:15.690Z, HTTP 200, SHA-256 9d0bce0a7cfb1eed4c9ddbea5280447edcaacb98f5ec6e9713db6daac74fbb6d
+Page 5: 2026-12-25T13:44:15.695Z to 2026-12-25T13:44:16.107Z, HTTP 200, SHA-256 4646ac45bf25f4f505eb9eb814bd3ba4389fb0f9b5cdae9f58754ee2ca966b4a
+Private snapshot SHA-256 (uncompressed): 6af64d66ec5a3043f34819a33d19074cdb23a7992e145f1e72801d56ef6eb329
