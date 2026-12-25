@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 115710417_FOLLOW_applepodcasts_truestorytime_d8d76ec06d9d
+Change: FOLLOW (inferred from account IDs)
+Source: @applepodcasts (ID 48436234) https://x.com/applepodcasts
+Target: @truestorytime (ID 742186806) https://x.com/truestorytime
+X account fields (JSON extract): {"id":"742186806","name":"True Story","username":"truestorytime"}
+Observed at (UTC): 2026-12-25T11:57:10.417Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1933
+GET https://api.twitter.com/2/users/48436234/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T18:41:15.596Z to 2026-12-24T18:41:15.945Z, HTTP 200, SHA-256 017e0bcf29c56b9b5dc09dcca93eef0256bad387114d112616a1273d20a15ada
+Page 2: 2026-12-24T18:41:15.947Z to 2026-12-24T18:41:16.273Z, HTTP 200, SHA-256 b169ce492cdac35cd14c37fc271238a5eb698b3a5fbde413a38a8a3d251f74e7
+Private snapshot SHA-256 (uncompressed): cb0a257f04b149af2455cbb58f50c3b8b1619a6228db1f81c21766a0f13910bb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1934
+GET https://api.twitter.com/2/users/48436234/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T11:57:09.495Z to 2026-12-25T11:57:09.967Z, HTTP 200, SHA-256 017e0bcf29c56b9b5dc09dcca93eef0256bad387114d112616a1273d20a15ada
+Page 2: 2026-12-25T11:57:09.969Z to 2026-12-25T11:57:10.417Z, HTTP 200, SHA-256 43248fc8df548ce6432f9106268e7d5d4506903de62fd4554b8f423566539a03
+Private snapshot SHA-256 (uncompressed): eef8722b7ce9300dee7ded7f64c1dafde6725035500548e13862b7924868806a
