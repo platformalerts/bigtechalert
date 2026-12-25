@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 012205529_FOLLOW_debliu__Galois1997_6cec3ee7a238
+Change: FOLLOW (inferred from account IDs)
+Source: @debliu_ (ID 1486435330676989960) https://x.com/debliu_
+Target: @Galois1997 (ID 1908928655109316608) https://x.com/Galois1997
+X account fields (JSON extract): {"id":"1908928655109316608","name":"Ryan Douglas","username":"Galois1997"}
+Observed at (UTC): 2026-12-25T01:22:05.529Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 314
+GET https://api.twitter.com/2/users/1486435330676989960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T20:03:08.699Z to 2026-12-24T20:03:08.984Z, HTTP 200, SHA-256 f987a2f272f937ec30ebf6475c68ad8cd495d0ca9acc6a5119373ff7d3a53ffe
+Private snapshot SHA-256 (uncompressed): 8caf183db1ab53bc5efdcb322bcde71f5e878d1856007a9b38a89d21b36dbe20
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 315
+GET https://api.twitter.com/2/users/1486435330676989960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T01:22:05.265Z to 2026-12-25T01:22:05.529Z, HTTP 200, SHA-256 45acc04a5925ddc74ed4aa1c4880e8567b6d3d309cfb14973b4e052ef86b4059
+Private snapshot SHA-256 (uncompressed): 57b7d4f74b0c28276eb6bc5364eae27e5a2ef901f4f81edddebb53076bb2816d
