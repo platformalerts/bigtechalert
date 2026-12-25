@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 083909262_FOLLOW_alexolegimas_martin_casado_3ed480cc8f74.txt
+Original SHA-256: 58a2eeccd8b8722a514dc8f9dd64b73c8576a95f42916d62180c5a0aa36697ea
+Change: FOLLOW @alexolegimas (ID 1761533439566639105) -> @martin_casado (ID 16591288)
+Original observation (UTC): 2026-12-25T08:39:09.262Z
+Verified at (UTC): 2026-12-25T09:09:12.027Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T08:39:14.830Z
+Profile response SHA-256: 14caaeebc8b35f1de90e730fd927304a828000665efd625626a04d67e41207c8
+Latest visible post (UTC): 2026-12-25T08:22:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2191
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T09:09:10.845Z to 2026-12-25T09:09:11.216Z, HTTP 200, SHA-256 05e5d3933f449701aac38d1c752117c1db19a0e3efed30e3c7689b49de9956ac
+Page 2: 2026-12-25T09:09:11.220Z to 2026-12-25T09:09:11.771Z, HTTP 200, SHA-256 6071ae0f57d36fab839437a1f292af29f037115946e50e5aa5318dcf75740c18
+Page 3: 2026-12-25T09:09:11.778Z to 2026-12-25T09:09:12.027Z, HTTP 200, SHA-256 0831528dbfb74c289957e74ec9872a1ee5007ba8bc3e26cc90593aae2348532c
+Private snapshot SHA-256 (uncompressed): a4736f4a395c5e46956260664a30566f37227941551fb42fb4c8dd88980fe138
