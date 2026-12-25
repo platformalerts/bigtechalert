@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 054127786_UNFOLLOW_ajassy_Benioff_810931e10e7f
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ajassy (ID 26389359) https://x.com/ajassy
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-25T05:41:27.786Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 287
+GET https://api.twitter.com/2/users/26389359/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T02:37:20.671Z to 2026-12-24T02:37:20.927Z, HTTP 200, SHA-256 e19b53fddf82433b5b9e16eb1cacca22f5e1a747d8649b628006a6cb6ab8b3c9
+Private snapshot SHA-256 (uncompressed): 0d07d8e4c34887d5b548a4cbea4bf7e586350d769800993e6d9cef54a3a2070c
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 286
+GET https://api.twitter.com/2/users/26389359/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T05:41:27.529Z to 2026-12-25T05:41:27.786Z, HTTP 200, SHA-256 e57656c80d7ee3097623149fbff714c13cb8ac172012fc4c9b8dfbb2ce22d84c
+Private snapshot SHA-256 (uncompressed): 28fdf78489ed5395dd4ba2a887611c72e58abf5f8950c4a8752972d5e32181aa
