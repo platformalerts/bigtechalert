@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 155017589_FOLLOW_mcuban_Wulf6Wulf_9be1594809b2
+Change: FOLLOW (inferred from account IDs)
+Source: @mcuban (ID 16228398) https://x.com/mcuban
+Target: @Wulf6Wulf (ID 820678023431061504) https://x.com/Wulf6Wulf
+X account fields (JSON extract): {"id":"820678023431061504","name":"Linda Wulf","username":"Wulf6Wulf"}
+Observed at (UTC): 2026-12-25T15:50:17.589Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1819
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T10:44:08.442Z to 2026-12-24T10:44:08.873Z, HTTP 200, SHA-256 7610417164b7c7cdd23bff60d91c03411dd4bccd67d82e8c249b84747df8ee0e
+Page 2: 2026-12-24T10:44:08.876Z to 2026-12-24T10:44:09.194Z, HTTP 200, SHA-256 b6e2e9c36acfc2c5fc5131df52093d3df9a224f9c5ceb9fd56e0db77772f8fd3
+Private snapshot SHA-256 (uncompressed): 28c3d2e70e9bd65b0b3715b89e7ce3492d716f65bcab6da754174625919adcc9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1821
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T15:50:16.843Z to 2026-12-25T15:50:17.206Z, HTTP 200, SHA-256 7c3fb6c79589e7807dd060db325f1547a191528a6972d8196a6e84ba5eef137a
+Page 2: 2026-12-25T15:50:17.212Z to 2026-12-25T15:50:17.589Z, HTTP 200, SHA-256 22d796d688c3f6dad178260fefb9730c260af0eafb36a920f8d463411443ad22
+Private snapshot SHA-256 (uncompressed): a1374ab932cfe444b0c581b280949d68233dd738d7ca48af18b4a0638c542185
