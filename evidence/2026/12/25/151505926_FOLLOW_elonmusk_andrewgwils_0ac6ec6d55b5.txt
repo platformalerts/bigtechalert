@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 151505926_FOLLOW_elonmusk_andrewgwils_0ac6ec6d55b5
+Change: FOLLOW (inferred from account IDs)
+Source: @elonmusk (ID 44196397) https://x.com/elonmusk
+Target: @andrewgwils (ID 2800204849) https://x.com/andrewgwils
+X account fields (JSON extract): {"id":"2800204849","name":"Andrew Gordon Wilson","username":"andrewgwils"}
+Observed at (UTC): 2026-12-25T15:15:05.926Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1434
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T15:10:04.435Z to 2026-12-25T15:10:04.840Z, HTTP 200, SHA-256 197c8eb3e1beb5b9bc157ddc6ac1ac75065a0e12b308f6f8ff3ff527eb98ff5d
+Page 2: 2026-12-25T15:10:04.845Z to 2026-12-25T15:10:05.188Z, HTTP 200, SHA-256 339f833f114b74234366ba06b4e2ca24ec2ba80bfd3cee029e891796d93544f0
+Private snapshot SHA-256 (uncompressed): 45387da18625666745efa729c231076ddc6c95db38a7e66e24a26e481fbf15ee
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1435
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T15:15:05.188Z to 2026-12-25T15:15:05.632Z, HTTP 200, SHA-256 9941a7b7800361b8dbf7dc50ce70bb753ced7d53375aee33f74338b46deb1bb5
+Page 2: 2026-12-25T15:15:05.636Z to 2026-12-25T15:15:05.926Z, HTTP 200, SHA-256 224fa1347dc5a513643b4bb9f4e812f22abe6cb65ad917e144bfd5ed368f15df
+Private snapshot SHA-256 (uncompressed): 3096a3ab8172336d31f8bf7b81f8e84897741acaf84b4975bb46d1e0c7f7db2a
