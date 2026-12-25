@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 025432073_FOLLOW_palmerluckey_AustinAyers_c49ed546dea3.txt
+Original SHA-256: 0913e0ac1a2e6280a05d5248412016e2b4a679c5906fad1a6b646e71f63eefa7
+Change: FOLLOW @palmerluckey (ID 294306372) -> @AustinAyers (ID 1468549154960191491)
+Original observation (UTC): 2026-12-25T02:54:32.073Z
+Verified at (UTC): 2026-12-25T03:24:39.975Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T02:54:38.240Z
+Profile response SHA-256: e76d497e0e1156b4015972d029ec30c71c0f4297c939b502bb268d3c3639f2e1
+Latest visible post (UTC): 2026-12-25T02:48:24Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2345
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T03:24:38.762Z to 2026-12-25T03:24:39.195Z, HTTP 200, SHA-256 ba06d211004ce19f58fd189e5b5842b34cb8edb604d75ccb6fe3af048d30b1e2
+Page 2: 2026-12-25T03:24:39.198Z to 2026-12-25T03:24:39.699Z, HTTP 200, SHA-256 c8b29ad742175e4cda9d37b264c7c04d4de52e53650408c902d911b9b639b1d6
+Page 3: 2026-12-25T03:24:39.703Z to 2026-12-25T03:24:39.975Z, HTTP 200, SHA-256 e40ea0c2f1c9407d68d09c0d0ae4988ac9b113bed9b1bf2dcde9cfd10f2b15bc
+Private snapshot SHA-256 (uncompressed): a9e1d6b93ead53b414878d8d36c5b4e71bebbd01cb6773bbd57f5a0f4431b6e4
