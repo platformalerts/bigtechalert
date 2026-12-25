@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 025813085_FOLLOW_willdepue_JamieAA_Again_17c7e5bb27dd.txt
+Original SHA-256: a9c458ff6728db7f4ece14f0460c0f5bf83c34a1a4939970b1bd49e44497041e
+Change: FOLLOW @willdepue (ID 998575387067142144) -> @JamieAA_Again (ID 1597747863328641024)
+Original observation (UTC): 2026-12-25T02:58:13.085Z
+Verified at (UTC): 2026-12-25T03:28:19.869Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T02:58:16.144Z
+Profile response SHA-256: 42544a571c6cd76bb73d5580d08fa3fc9b96433a7e15033469ceee425c81454d
+Latest visible post (UTC): 2026-12-25T01:16:55Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2914
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T03:28:18.789Z to 2026-12-25T03:28:19.139Z, HTTP 200, SHA-256 563feb4401a5e4477e73562517c3eb735f305a1c01884d23268cf8b7bf9dee9d
+Page 2: 2026-12-25T03:28:19.142Z to 2026-12-25T03:28:19.483Z, HTTP 200, SHA-256 8e9102d684c0c1046a1510e33cd458337059d986457f3f8cc65bf8cb61d828f4
+Page 3: 2026-12-25T03:28:19.491Z to 2026-12-25T03:28:19.869Z, HTTP 200, SHA-256 5509ecdacba087bedad18fbd558817607dc107754e9b34b50a2a3711d318f071
+Private snapshot SHA-256 (uncompressed): 70da5253190e921ac942c3f52df1bbc7b22f6c02d23971e514b5e5a11e28f1ba
