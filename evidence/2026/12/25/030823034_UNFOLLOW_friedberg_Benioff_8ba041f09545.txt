@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 030823034_UNFOLLOW_friedberg_Benioff_8ba041f09545
+Change: UNFOLLOW (inferred from account IDs)
+Source: @friedberg (ID 16359535) https://x.com/friedberg
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-25T03:08:23.034Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 990
+GET https://api.twitter.com/2/users/16359535/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T20:45:18.501Z to 2026-12-24T20:45:18.864Z, HTTP 200, SHA-256 d06f7cca80a5b1fc371662375fc3cccd18557b04b30fc80cfe93cadbdc3d6549
+Private snapshot SHA-256 (uncompressed): 1693635c41530517acd8376b44d0b65e3a0936b662845203d4f21b889ab20245
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 989
+GET https://api.twitter.com/2/users/16359535/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T03:08:22.658Z to 2026-12-25T03:08:23.034Z, HTTP 200, SHA-256 cd2f48d6d3c8fd0254a4fd80b2aa6333722b8beb0ff60335068a745e102d8d02
+Private snapshot SHA-256 (uncompressed): 5ad84f3cb32be51d7303a159295e87807467b80f21ee55abb317393bfbcbd8cf
