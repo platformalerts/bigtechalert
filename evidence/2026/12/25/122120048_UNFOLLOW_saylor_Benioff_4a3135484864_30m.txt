@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 122120048_UNFOLLOW_saylor_Benioff_4a3135484864.txt
+Original SHA-256: 991d82a33c6f2363379611b802b1883d1b421e83e1e00f7885275adb2728625c
+Change: UNFOLLOW @saylor (ID 244647486) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-25T12:21:20.048Z
+Verified at (UTC): 2026-12-25T12:51:24.771Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T12:21:28.043Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 810
+GET https://api.twitter.com/2/users/244647486/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T12:51:24.392Z to 2026-12-25T12:51:24.771Z, HTTP 200, SHA-256 fcbabcb8ce836c560e4127e04fc07763d31121b49c82be8209889e9a44b1b3ce
+Private snapshot SHA-256 (uncompressed): 2c2407dd77ffaa8b79a3be1b35d8fd3cc9cab334c8e6130af0711421e3598574
