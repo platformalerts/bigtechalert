@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 215012614_UNFOLLOW_behance_brian_mcdermott_0b826b3e3cc4.txt
+Original SHA-256: 181a2ea6ce8b40014356c99098163a72474e6742636a3b0ba828a64245e369a2
+Change: UNFOLLOW @behance (ID 9313022) -> @brian_mcdermott (ID 23926877)
+Original observation (UTC): 2026-12-25T21:50:12.614Z
+Verified at (UTC): 2026-12-25T22:20:13.486Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-25T21:50:14.321Z
+Profile response SHA-256: 2cb605cf93b65882f8ef18dd7df51050b69c59b1f26f8cc98e9496df3c31fa75
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1099
+GET https://api.twitter.com/2/users/9313022/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T22:20:12.841Z to 2026-12-25T22:20:13.221Z, HTTP 200, SHA-256 db18d0d0ec5902c5917c18432e2b1f2e1b852e81d6dc7148fa86f4810dd73b5b
+Page 2: 2026-12-25T22:20:13.223Z to 2026-12-25T22:20:13.486Z, HTTP 200, SHA-256 450b868ee90e19634b0cad8ad4c9ede61e3407b4bb26c1e63e3cbe3f5f92f991
+Private snapshot SHA-256 (uncompressed): e10f854a4c2ebcf0c16234dbbbfdb4470c64cfa59f6a1f6b04aa132bf81b82e2
