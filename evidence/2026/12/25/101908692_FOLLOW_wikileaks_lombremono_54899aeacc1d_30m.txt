@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 101908692_FOLLOW_wikileaks_lombremono_54899aeacc1d.txt
+Original SHA-256: 5a98731c73954b0f2eab919581566b7bb824e374ccc07e01bd11e9bc75d10ac3
+Change: FOLLOW @wikileaks (ID 16589206) -> @lombremono (ID 68308262)
+Original observation (UTC): 2026-12-25T10:19:08.692Z
+Verified at (UTC): 2026-12-25T10:49:20.683Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T10:19:19.073Z
+Profile response SHA-256: e57bc4743e20d216094808df6b3e325866d964339d790f13db49245abd14f4c3
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6873
+GET https://api.twitter.com/2/users/16589206/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-25T10:49:17.852Z to 2026-12-25T10:49:18.209Z, HTTP 200, SHA-256 208749c1f085a5a08259451318744e6994c76aac267d56071a404af0ee002a3b
+Page 2: 2026-12-25T10:49:18.211Z to 2026-12-25T10:49:18.572Z, HTTP 200, SHA-256 19638b5ab8bca96e9327a5cd8e4c624b55f3df89b927c8ce2d564781f3a57dff
+Page 3: 2026-12-25T10:49:18.577Z to 2026-12-25T10:49:19.016Z, HTTP 200, SHA-256 c7e04847b970a145b45948bdb4e15341b3c81c88249abad93c7342de72e1f700
+Page 4: 2026-12-25T10:49:19.019Z to 2026-12-25T10:49:19.450Z, HTTP 200, SHA-256 85d548223097050fb9ef57e48a3bed923c1d53657263ab44eb9f3105395d07fb
+Page 5: 2026-12-25T10:49:19.454Z to 2026-12-25T10:49:19.841Z, HTTP 200, SHA-256 1abe246c91cb0e0e6b1ba9aa3d25166252f70c26797b718a489e412f6a4802a2
+Page 6: 2026-12-25T10:49:19.849Z to 2026-12-25T10:49:20.287Z, HTTP 200, SHA-256 b05c85aaf4f3313fa3c086c6948b9ca2f5e7b64e7ffbee8d4a5b4e401a1c076a
+Page 7: 2026-12-25T10:49:20.290Z to 2026-12-25T10:49:20.683Z, HTTP 200, SHA-256 6dffaadc0f789fc7c1c4af29f28360cc4ba0a3e7f08cf53c2b7c9c82e47007a5
+Private snapshot SHA-256 (uncompressed): 27adbc201678f755d58c6dadbb4437703ae1ee8f6d3ff8cbab47e699586e4a74
