@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 071409309_UNFOLLOW_alibabagroup_Benioff_0dd9b0e64451
+Change: UNFOLLOW (inferred from account IDs)
+Source: @alibabagroup (ID 2694564780) https://x.com/alibabagroup
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-25T07:14:09.309Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2238
+GET https://api.twitter.com/2/users/2694564780/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T16:38:11.699Z to 2026-12-24T16:38:12.088Z, HTTP 200, SHA-256 93fd9a8ff76095bdf601948f1d799a5442d75455a14264faf8778afb4e5b7569
+Page 2: 2026-12-24T16:38:12.090Z to 2026-12-24T16:38:12.497Z, HTTP 200, SHA-256 0266e626b37a547918b47c6ead763a5605020194e1c0867d6c91d83dad6ea58a
+Page 3: 2026-12-24T16:38:12.499Z to 2026-12-24T16:38:12.772Z, HTTP 200, SHA-256 70036b8ef88b59775db9c4dc7fbbe4dacc7465f68cdedd7b43da04263e2ba846
+Private snapshot SHA-256 (uncompressed): a5dedace2d6cf9cee6d01a848e74139efec4d8df060a783ec8f0c95305fbf629
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2237
+GET https://api.twitter.com/2/users/2694564780/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T07:14:08.302Z to 2026-12-25T07:14:08.687Z, HTTP 200, SHA-256 080f5bc40daa29ca4f5906cbf3d2b9709a8ad69b37eb77567d3db998c860e5ed
+Page 2: 2026-12-25T07:14:08.690Z to 2026-12-25T07:14:09.033Z, HTTP 200, SHA-256 147b63b937c6402b4dd4bd1dd959005afc65ab22bc161dfd0b7083e5f598d363
+Page 3: 2026-12-25T07:14:09.036Z to 2026-12-25T07:14:09.309Z, HTTP 200, SHA-256 dd1002e7a830a668706a245f1ca04665988ece64ccd437cb08ebae2ff594fe8b
+Private snapshot SHA-256 (uncompressed): 5dcccb1971a4d2b1c3ad815ae078e19e6101078f29490cbb4e093584c9b55b9c
