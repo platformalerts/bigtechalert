@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 222521685_FOLLOW_photomatt_WhatMathMeans_8eaa444581a6.txt
+Original SHA-256: ed856b2bed27019564b5ab7a8e419f34a7f1dbc99bce057eaefc6b783da8692d
+Change: FOLLOW @photomatt (ID 13479) -> @WhatMathMeans (ID 2103150365969383424)
+Original observation (UTC): 2026-12-25T22:25:21.685Z
+Verified at (UTC): 2026-12-25T22:55:24.772Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T22:25:25.214Z
+Profile response SHA-256: 6c01a69130fe809abc56dc6b83c12704c6d2ccfba3570d863d66f9fae7aabe16
+Latest visible post (UTC): 2026-12-25T21:12:15Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4784
+GET https://api.twitter.com/2/users/13479/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-25T22:55:22.871Z to 2026-12-25T22:55:23.194Z, HTTP 200, SHA-256 c03d278b4b08b7fadad568bab3fc674c8990c2364ec937cbc64de895e8776bbe
+Page 2: 2026-12-25T22:55:23.197Z to 2026-12-25T22:55:23.601Z, HTTP 200, SHA-256 89131755baebaf4577bfd0283a9858adc73e02dbdf8574448fe65168d759264c
+Page 3: 2026-12-25T22:55:23.608Z to 2026-12-25T22:55:24.034Z, HTTP 200, SHA-256 db290e4705baffedd15584a1c5ddaf0d17ea5866371b7f9f33ce57ed602e3517
+Page 4: 2026-12-25T22:55:24.038Z to 2026-12-25T22:55:24.412Z, HTTP 200, SHA-256 a02b7b9b2781a0a992b7aa937de262bb7701c799d4e310092f4b6017def36809
+Page 5: 2026-12-25T22:55:24.414Z to 2026-12-25T22:55:24.772Z, HTTP 200, SHA-256 af9d1230c5838c1cd4f9d7b2366bcd146a279c5955a029b80e6a5fd4f7ec6867
+Private snapshot SHA-256 (uncompressed): 399da9343822d070ce4caa3115ff89d1b929c84867b44239f0c22e8704f71f2d
