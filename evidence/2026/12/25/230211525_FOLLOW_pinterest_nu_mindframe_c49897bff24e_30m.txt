@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230211525_FOLLOW_pinterest_nu_mindframe_c49897bff24e.txt
+Original SHA-256: 84e4ccda87cbe6ad22219b67d027eb735a55aefc8ea145727e0714854772a74d
+Change: FOLLOW @pinterest (ID 106837463) -> @nu_mindframe (ID 2457979341)
+Original observation (UTC): 2026-12-25T23:02:11.525Z
+Verified at (UTC): 2026-12-25T23:32:15.228Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T23:02:18.101Z
+Profile response SHA-256: 7d5036121f61dfa617bb376feb323fd21da4a97c543967e6f5f366aebc73733f
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 324
+GET https://api.twitter.com/2/users/106837463/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T23:32:14.849Z to 2026-12-25T23:32:15.228Z, HTTP 200, SHA-256 c00c1a5374c1b9d69bc873d14a37d453efaa4df46640c597f7109d9c28fd5463
+Private snapshot SHA-256 (uncompressed): 8a1671549ac58c1775fb8e8df9296c36b92ca25229691d2d4a5a38ded5dc1725
