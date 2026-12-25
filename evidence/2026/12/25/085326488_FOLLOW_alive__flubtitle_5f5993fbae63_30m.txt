@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 085326488_FOLLOW_alive__flubtitle_5f5993fbae63.txt
+Original SHA-256: dad78c2e3fd8050649b6f56a0322a7dd4ea145dc91759170fa048338375ec9b3
+Change: FOLLOW @alive_ (ID 14470738) -> @flubtitle (ID 22228478)
+Original observation (UTC): 2026-12-25T08:53:26.488Z
+Verified at (UTC): 2026-12-25T09:23:34.131Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T08:53:29.091Z
+Profile response SHA-256: a8f26f688fd57335e49e32192d67ffd6a7e6c372967d069b008bbb719826348e
+Latest visible post (UTC): 2026-12-24T20:50:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4556
+GET https://api.twitter.com/2/users/14470738/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-25T09:23:32.097Z to 2026-12-25T09:23:32.510Z, HTTP 200, SHA-256 de32979f7ce402bd24ea2627ce28b27408d1cf944adac125ba210806e512ec11
+Page 2: 2026-12-25T09:23:32.515Z to 2026-12-25T09:23:32.892Z, HTTP 200, SHA-256 777a47d7a0e9a3b250789cc9bca8f87ef7e784e9280f227917fae525988bbfc1
+Page 3: 2026-12-25T09:23:32.904Z to 2026-12-25T09:23:33.359Z, HTTP 200, SHA-256 4b177bb6d68f140e278cbc24b68f04a61ef10536f43fba082cf47593ee0a0c90
+Page 4: 2026-12-25T09:23:33.367Z to 2026-12-25T09:23:33.793Z, HTTP 200, SHA-256 7431ab279a21793cdc467d30d86a1e45bbb78d61e8fc5e5547b496dedf21bf6f
+Page 5: 2026-12-25T09:23:33.801Z to 2026-12-25T09:23:34.131Z, HTTP 200, SHA-256 616dc711637e51f87a7c5953fef00f7b7913b0e0991db420d9dbf07952337790
+Private snapshot SHA-256 (uncompressed): ddfda5da86bef01d5312eb5c30c07685497b214f7ee9f150a2a071e598b38af3
