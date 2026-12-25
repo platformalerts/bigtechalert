@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 155017589_FOLLOW_mcuban_Wulf6Wulf_9be1594809b2.txt
+Original SHA-256: b08de76087295b23fbae325a4931f6706947e96ea01115ce3875b0affeab1e4a
+Change: FOLLOW @mcuban (ID 16228398) -> @Wulf6Wulf (ID 820678023431061504)
+Original observation (UTC): 2026-12-25T15:50:17.589Z
+Verified at (UTC): 2026-12-25T16:20:23.559Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T15:50:28.037Z
+Profile response SHA-256: f158d6a233f15b814dbb938e064d6ce89b3c46541f7368e4b20b1b56fd684e53
+Latest visible post (UTC): 2026-12-25T04:29:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1821
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T16:20:22.838Z to 2026-12-25T16:20:23.181Z, HTTP 200, SHA-256 7c3fb6c79589e7807dd060db325f1547a191528a6972d8196a6e84ba5eef137a
+Page 2: 2026-12-25T16:20:23.183Z to 2026-12-25T16:20:23.559Z, HTTP 200, SHA-256 22d796d688c3f6dad178260fefb9730c260af0eafb36a920f8d463411443ad22
+Private snapshot SHA-256 (uncompressed): 430c8403660ee96c4b1d3bc335a5ee6325fc0c54105b0ddd5a7f4f6268babacd
