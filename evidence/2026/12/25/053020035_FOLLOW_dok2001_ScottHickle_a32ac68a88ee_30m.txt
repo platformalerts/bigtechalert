@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 053020035_FOLLOW_dok2001_ScottHickle_a32ac68a88ee.txt
+Original SHA-256: 52fefffc184ce766e331c10cdb503297313270a93115474b2a0eb55a0703546f
+Change: FOLLOW @dok2001 (ID 34799361) -> @ScottHickle (ID 3420772694)
+Original observation (UTC): 2026-12-25T05:30:20.035Z
+Verified at (UTC): 2026-12-25T06:00:28.871Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T05:30:31.391Z
+Profile response SHA-256: 30f2f320a7ecbaedd6162d7cbf0f610a8065a11c9899c25cfaebb6a4b734888f
+Latest visible post (UTC): 2026-12-25T01:44:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2291
+GET https://api.twitter.com/2/users/34799361/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T06:00:27.837Z to 2026-12-25T06:00:28.239Z, HTTP 200, SHA-256 991c060f95fe00fee79a9be55e5cd1e8f8885735a6b3b5064ca4fbcd09d4ee6c
+Page 2: 2026-12-25T06:00:28.243Z to 2026-12-25T06:00:28.625Z, HTTP 200, SHA-256 9043ccba313379c00e3ff96f17977fb5cc600083124e528143d7be9c9eb6edf3
+Page 3: 2026-12-25T06:00:28.628Z to 2026-12-25T06:00:28.871Z, HTTP 200, SHA-256 26cefbd5dca378b89fcf55bccd0434c3d18318a25ca14c9b7317665130265f56
+Private snapshot SHA-256 (uncompressed): 480a37c5cd3906af464c0b37723020ae4f965288c73226cafd1e39cadf094043
