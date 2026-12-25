@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 012514489_FOLLOW_palmerluckey_CapeCellular_27151bcc7193
+Change: FOLLOW (inferred from account IDs)
+Source: @palmerluckey (ID 294306372) https://x.com/palmerluckey
+Target: @CapeCellular (ID 1758169319903735808) https://x.com/CapeCellular
+X account fields (JSON extract): {"id":"1758169319903735808","name":"Cape","username":"CapeCellular"}
+Observed at (UTC): 2026-12-25T01:25:14.489Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2342
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T11:54:04.852Z to 2026-12-24T11:54:05.242Z, HTTP 200, SHA-256 5b2d74e255d358e9702d526fbc6fe79e4a73c3b4668216e9528dd172426a4435
+Page 2: 2026-12-24T11:54:05.248Z to 2026-12-24T11:54:05.629Z, HTTP 200, SHA-256 86af9b2da98c46fcad4c7820cb8dea7251c98ee740b81a8111cf55b4dcb79a53
+Page 3: 2026-12-24T11:54:05.636Z to 2026-12-24T11:54:05.993Z, HTTP 200, SHA-256 a878b5322268c5a808659ccc13cd7b1a4b326bb80441f0e960b4d983e19f560c
+Private snapshot SHA-256 (uncompressed): 016caadab973712972ae33f39803fc68439961c4f135fd705951d42ba10b95c6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2344
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T01:25:13.474Z to 2026-12-25T01:25:13.822Z, HTTP 200, SHA-256 0ff1c1931a5e6f9369d9bd52f100db11be0b7d2b6eff25054aad4eea92fd5bae
+Page 2: 2026-12-25T01:25:13.825Z to 2026-12-25T01:25:14.199Z, HTTP 200, SHA-256 aafda2eb4b3b43c8c90e0c31d7367c96ca25d7bb5c6ce636f871b4274d1c0310
+Page 3: 2026-12-25T01:25:14.205Z to 2026-12-25T01:25:14.489Z, HTTP 200, SHA-256 eb1cd8b3c63840e528ea24300ab870cc2e6940e20c2374d4161c5faebd826f69
+Private snapshot SHA-256 (uncompressed): 93ec1e75372bdca5e14e5f829b1f6fd3b23439710972698f69c087e50289ed7c
