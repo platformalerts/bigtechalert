@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 024909126_FOLLOW_petersellis_TimSweeneyEpic_a6d20d8f6f57
+Change: FOLLOW (inferred from account IDs)
+Source: @petersellis (ID 15093118) https://x.com/petersellis
+Target: @TimSweeneyEpic (ID 1686323288) https://x.com/TimSweeneyEpic
+X account fields (JSON extract): {"id":"1686323288","name":"Tim Sweeney","username":"TimSweeneyEpic"}
+Observed at (UTC): 2026-12-25T02:49:09.126Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1255
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T14:41:09.111Z to 2026-12-23T14:41:09.527Z, HTTP 200, SHA-256 8b2f4ace234249c0528c443844f560d3bbf6313b58abecc3975d9bf620d0ce94
+Page 2: 2026-12-23T14:41:09.530Z to 2026-12-23T14:41:09.767Z, HTTP 200, SHA-256 d42fefe102471277e49a9e679e90b23bbdccc4fa0483d11454a3ad3997fe9ff9
+Private snapshot SHA-256 (uncompressed): 227dae7a1a6fc8a133bba7a921d4dd8eb1a4a4da915f73d984d458bb025e2596
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1256
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T02:49:08.475Z to 2026-12-25T02:49:08.862Z, HTTP 200, SHA-256 ef920ee4bdc406667ea4da734f48fea54d94f689eb7361e9889014535a7dc167
+Page 2: 2026-12-25T02:49:08.866Z to 2026-12-25T02:49:09.126Z, HTTP 200, SHA-256 10c1df3d33d46fa200e57657264f2530f73b21aede20ceed5ddb7a7bf91f3512
+Private snapshot SHA-256 (uncompressed): 0f61d97c71c70259dcfc1896a71f1e205a48c996e9fb64eff4cbaf01e90301bf
