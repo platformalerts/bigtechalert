@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 122120048_UNFOLLOW_saylor_Benioff_4a3135484864
+Change: UNFOLLOW (inferred from account IDs)
+Source: @saylor (ID 244647486) https://x.com/saylor
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-25T12:21:20.048Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 811
+GET https://api.twitter.com/2/users/244647486/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T02:05:41.137Z to 2026-12-25T02:05:41.552Z, HTTP 200, SHA-256 5062c5f9b643125b12eab3c5ecece96b010a67011946d49a5b05114ce07c7826
+Private snapshot SHA-256 (uncompressed): 32ecbe1c3f30697d0d97c014bf33b1563124cdcb0481d13a03cd71d88fd8a3d8
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 810
+GET https://api.twitter.com/2/users/244647486/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T12:21:19.688Z to 2026-12-25T12:21:20.048Z, HTTP 200, SHA-256 fcbabcb8ce836c560e4127e04fc07763d31121b49c82be8209889e9a44b1b3ce
+Private snapshot SHA-256 (uncompressed): 628b8e6eb31f1752ca604201e219c621db63a7184abf90a5938e29d272fa15b7
