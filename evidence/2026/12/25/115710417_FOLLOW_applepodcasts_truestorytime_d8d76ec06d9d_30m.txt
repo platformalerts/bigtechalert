@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 115710417_FOLLOW_applepodcasts_truestorytime_d8d76ec06d9d.txt
+Original SHA-256: 1d8acaa1b6389d79c170b5ed1b040e0d59c3bec832c5495a80da4db10178ab41
+Change: FOLLOW @applepodcasts (ID 48436234) -> @truestorytime (ID 742186806)
+Original observation (UTC): 2026-12-25T11:57:10.417Z
+Verified at (UTC): 2026-12-25T12:27:15.584Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-25T11:57:13.048Z
+Profile response SHA-256: b757e0498e93c70c8de7500c4db72c38383938c00458299f62a0a45d32cdc1db
+Latest visible post (UTC): 2017-07-13T14:31:58Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1934
+GET https://api.twitter.com/2/users/48436234/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T12:27:14.850Z to 2026-12-25T12:27:15.246Z, HTTP 200, SHA-256 017e0bcf29c56b9b5dc09dcca93eef0256bad387114d112616a1273d20a15ada
+Page 2: 2026-12-25T12:27:15.250Z to 2026-12-25T12:27:15.584Z, HTTP 200, SHA-256 43248fc8df548ce6432f9106268e7d5d4506903de62fd4554b8f423566539a03
+Private snapshot SHA-256 (uncompressed): f5bb090282426e6c872f0db6b6e9c9d46db6996b52e2f15c77aa1b5deb46b41c
