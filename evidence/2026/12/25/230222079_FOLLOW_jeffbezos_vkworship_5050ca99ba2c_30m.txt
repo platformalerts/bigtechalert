@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230222079_FOLLOW_jeffbezos_vkworship_5050ca99ba2c.txt
+Original SHA-256: a0e43f76766c06056e43db4d11eb92ec8e474000890a4d83c68e34a08ee34cc9
+Change: FOLLOW @jeffbezos (ID 15506669) -> @vkworship (ID 995517199870709760)
+Original observation (UTC): 2026-12-25T23:02:22.079Z
+Verified at (UTC): 2026-12-25T23:32:25.916Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T23:02:29.048Z
+Profile response SHA-256: 8d9d073e7bd72389f9421ca4f3781ecb145443dc5e7eb05483838cbb87f1829d
+Latest visible post (UTC): 2026-12-25T15:15:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 653
+GET https://api.twitter.com/2/users/15506669/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T23:32:25.602Z to 2026-12-25T23:32:25.916Z, HTTP 200, SHA-256 8e85006d054295a0b08bf513ee4470776826d7d87bea663257d66753e29d68ea
+Private snapshot SHA-256 (uncompressed): 170d2b902542005b37eed45a60049517ac99f42f6ec75714536437cf68e01c9e
