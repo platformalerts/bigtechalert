@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 055351651_FOLLOW_jackclarksf_manaltdan_e35bb847a8ef.txt
+Original SHA-256: bb41f8ad889107ac1d826ca76a9692d32e5bab9b1ae408bf3df0c58bc6d29e04
+Change: FOLLOW @jackclarksf (ID 86351835) -> @manaltdan (ID 1083770869514678272)
+Original observation (UTC): 2026-12-25T05:53:51.651Z
+Verified at (UTC): 2026-12-25T06:23:57.610Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T05:53:53.459Z
+Profile response SHA-256: 6fd84d5c1b4e75cff1b9b7c55d4476b6e91530ee8a1f88195182dbecfc72cee1
+Latest visible post (UTC): 2026-12-22T22:13:26Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4615
+GET https://api.twitter.com/2/users/86351835/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-25T06:23:55.855Z to 2026-12-25T06:23:56.231Z, HTTP 200, SHA-256 156253135b64d1106edb6d6a8175250b0c3c0ce7fd29bee9e8ff31995544b22a
+Page 2: 2026-12-25T06:23:56.233Z to 2026-12-25T06:23:56.576Z, HTTP 200, SHA-256 2132f7bd4b37c6dc95777b69f86b9332c16f7cee1f65ed5602f1d648195c6987
+Page 3: 2026-12-25T06:23:56.579Z to 2026-12-25T06:23:56.948Z, HTTP 200, SHA-256 ba4c845ff8d56072fc66912fcc2e593ba0dae86c2e409229e80342ef5bbfbd3b
+Page 4: 2026-12-25T06:23:56.950Z to 2026-12-25T06:23:57.328Z, HTTP 200, SHA-256 c3fae31d82f069a79fb21cd68c8c5d6a978d51ff849786b0bcbefd5b3b4662e8
+Page 5: 2026-12-25T06:23:57.331Z to 2026-12-25T06:23:57.610Z, HTTP 200, SHA-256 326efc0a9bb2b13564d66a8fef3645fc5ed9bec866a0ceb481087fa5e7d2d9b2
+Private snapshot SHA-256 (uncompressed): bc5f9be47557efb00a5e35d55db02c0b724b83c36dc3cabb703590c604e669dd
