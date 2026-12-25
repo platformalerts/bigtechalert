@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 141011981_FOLLOW_trq212_sophiex001_4c9f295fb5e0
+Change: FOLLOW (inferred from account IDs)
+Source: @trq212 (ID 352806502) https://x.com/trq212
+Target: @sophiex001 (ID 1678282038237855744) https://x.com/sophiex001
+X account fields (JSON extract): {"id":"1678282038237855744","name":"Sophie Liu","username":"sophiex001"}
+Observed at (UTC): 2026-12-25T14:10:11.981Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2098
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T23:13:13.830Z to 2026-12-24T23:13:14.192Z, HTTP 200, SHA-256 38c23c5d9d9e665d133f011a139b22ed9ab86cf0b3887c4d48500bf452154e22
+Page 2: 2026-12-24T23:13:14.197Z to 2026-12-24T23:13:14.626Z, HTTP 200, SHA-256 83f04ef9390c53c38f8693d643208ebf2386c53a6898e55346d2aa41a040731e
+Page 3: 2026-12-24T23:13:14.635Z to 2026-12-24T23:13:14.887Z, HTTP 200, SHA-256 b3e545e98e431dad1a475c12cfa6953345d5f9f3aec950ecf3cc0ffc2695e77e
+Private snapshot SHA-256 (uncompressed): 4e8d686d77c702c6155a8bae3eacdc12b8cc8673796326ce5c664e945f88f95a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2100
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T14:10:10.808Z to 2026-12-25T14:10:11.211Z, HTTP 200, SHA-256 10a25e4fd2c86c5a7723f43701d9340507c9beb6c0e0549fa8ec4b0798539ff9
+Page 2: 2026-12-25T14:10:11.216Z to 2026-12-25T14:10:11.740Z, HTTP 200, SHA-256 46617f6144748aa089324fe984a0fbe53f98159f56f4d9217ec5843c5d7ead13
+Page 3: 2026-12-25T14:10:11.749Z to 2026-12-25T14:10:11.981Z, HTTP 200, SHA-256 3484f9091109eb80409b09d6db446e4f6ba12756364feaa4395f84f1688bd364
+Private snapshot SHA-256 (uncompressed): 0dbfed2b833cc78434835d1c918b6680212c72831274d6dd2c4eaeff75940f26
