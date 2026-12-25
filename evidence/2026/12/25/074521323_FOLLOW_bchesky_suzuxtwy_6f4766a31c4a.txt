@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 074521323_FOLLOW_bchesky_suzuxtwy_6f4766a31c4a
+Change: FOLLOW (inferred from account IDs)
+Source: @bchesky (ID 12901712) https://x.com/bchesky
+Target: @suzuxtwy (ID 2077851075189919744) https://x.com/suzuxtwy
+X account fields (JSON extract): {"id":"2077851075189919744","name":"⚝","username":"suzuxtwy"}
+Observed at (UTC): 2026-12-25T07:45:21.323Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 156
+GET https://api.twitter.com/2/users/12901712/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T23:37:10.392Z to 2026-12-24T23:37:10.688Z, HTTP 200, SHA-256 df613276165e97b7704f05fc67bb4646cd995d94b11d262cf825eeb8a5888aba
+Private snapshot SHA-256 (uncompressed): 2f2d1506b9666e19f9d17b4a9af795b96055e5c0b64a20444535f7f89046641b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 157
+GET https://api.twitter.com/2/users/12901712/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T07:45:21.095Z to 2026-12-25T07:45:21.323Z, HTTP 200, SHA-256 eae39f203ee09f55df12ddbff03c0ac2a0ef2284afc84709d57c3dae0257b23d
+Private snapshot SHA-256 (uncompressed): b67f69c88addcb99d33a3102ba2c5cf2dadb5e3ed06aa3f8bdef0b4321f60f79
