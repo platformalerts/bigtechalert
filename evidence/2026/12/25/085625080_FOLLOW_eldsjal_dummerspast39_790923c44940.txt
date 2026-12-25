@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 085625080_FOLLOW_eldsjal_dummerspast39_790923c44940
+Change: FOLLOW (inferred from account IDs)
+Source: @eldsjal (ID 11094232) https://x.com/eldsjal
+Target: @dummerspast39 (ID 1823248660601212928) https://x.com/dummerspast39
+X account fields (JSON extract): {"id":"1823248660601212928","name":"Binkg","username":"dummerspast39"}
+Observed at (UTC): 2026-12-25T08:56:25.080Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 970
+GET https://api.twitter.com/2/users/11094232/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T20:40:11.620Z to 2026-12-24T20:40:12.042Z, HTTP 200, SHA-256 6d908ae868277b834600b4f9f6927c42a75fbde0e159c6db015ec9d7708c9cac
+Private snapshot SHA-256 (uncompressed): e303e68df9fe5e2a85c962e9e54199e43c82a43e50603f03f1cb5dfc03c628ee
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 971
+GET https://api.twitter.com/2/users/11094232/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T08:56:24.697Z to 2026-12-25T08:56:25.080Z, HTTP 200, SHA-256 deca8c46f0cd0a75c0e03229854d482a56e20f73aad044da286586fe9ae10004
+Private snapshot SHA-256 (uncompressed): 9a8c3662729a120082080210e219032c292d58a70201f113119df399f6464f2e
