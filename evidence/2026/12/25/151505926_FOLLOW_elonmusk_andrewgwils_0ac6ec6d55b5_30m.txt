@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 151505926_FOLLOW_elonmusk_andrewgwils_0ac6ec6d55b5.txt
+Original SHA-256: a0d0887e9dbcec4f70b369d8c6394bcdb32246fd28c47909e9e933170e4cfceb
+Change: FOLLOW @elonmusk (ID 44196397) -> @andrewgwils (ID 2800204849)
+Original observation (UTC): 2026-12-25T15:15:05.926Z
+Verified at (UTC): 2026-12-25T15:45:17.485Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T15:15:11.072Z
+Profile response SHA-256: f316150b90a8212922793e5e277bbe8313f7f918178f180238728a8b4dc07fec
+Latest visible post (UTC): 2026-12-25T03:47:53Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1435
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T15:45:16.854Z to 2026-12-25T15:45:17.209Z, HTTP 200, SHA-256 9941a7b7800361b8dbf7dc50ce70bb753ced7d53375aee33f74338b46deb1bb5
+Page 2: 2026-12-25T15:45:17.212Z to 2026-12-25T15:45:17.485Z, HTTP 200, SHA-256 224fa1347dc5a513643b4bb9f4e812f22abe6cb65ad917e144bfd5ed368f15df
+Private snapshot SHA-256 (uncompressed): 757d3849483e8f7d111fab3d0d361e018524bdcce196b70766867468e4a6965e
