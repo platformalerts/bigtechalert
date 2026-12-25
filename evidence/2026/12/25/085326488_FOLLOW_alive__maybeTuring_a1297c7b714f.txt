@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 085326488_FOLLOW_alive__maybeTuring_a1297c7b714f
+Change: FOLLOW (inferred from account IDs)
+Source: @alive_ (ID 14470738) https://x.com/alive_
+Target: @maybeTuring (ID 1389961004) https://x.com/maybeTuring
+X account fields (JSON extract): {"id":"1389961004","name":"Yuting D.","username":"maybeTuring"}
+Observed at (UTC): 2026-12-25T08:53:26.488Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4554
+GET https://api.twitter.com/2/users/14470738/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-24T08:08:05.142Z to 2026-12-24T08:08:05.507Z, HTTP 200, SHA-256 f709bfc1353082f4cc762fea4031b938ef3c9b516cb2047d60a4ea34420fde4d
+Page 2: 2026-12-24T08:08:05.510Z to 2026-12-24T08:08:05.889Z, HTTP 200, SHA-256 371f9896e57d400d0c1ea3a1d5ae0f74eb199a6c9e971e0078b9c0bc2ca06b21
+Page 3: 2026-12-24T08:08:05.899Z to 2026-12-24T08:08:06.293Z, HTTP 200, SHA-256 34db1496613c38dd34fb5a9566633d32c60832289403f1f01c82aaf216ec268a
+Page 4: 2026-12-24T08:08:06.297Z to 2026-12-24T08:08:06.824Z, HTTP 200, SHA-256 de948d5807b6839f6c8ca94a2de2b4adfa998c3e8c02f5888abfab81a1bed43a
+Page 5: 2026-12-24T08:08:06.830Z to 2026-12-24T08:08:07.178Z, HTTP 200, SHA-256 d0e284a5b84342783063823a6c5b4e82af0567a2118f467785ff4d9f80d0a779
+Private snapshot SHA-256 (uncompressed): 6709209db8bedd749948ca23d86424bec19b4546c833d6612c7134cf8a281a45
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4556
+GET https://api.twitter.com/2/users/14470738/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-25T08:53:24.637Z to 2026-12-25T08:53:24.982Z, HTTP 200, SHA-256 de32979f7ce402bd24ea2627ce28b27408d1cf944adac125ba210806e512ec11
+Page 2: 2026-12-25T08:53:24.983Z to 2026-12-25T08:53:25.347Z, HTTP 200, SHA-256 777a47d7a0e9a3b250789cc9bca8f87ef7e784e9280f227917fae525988bbfc1
+Page 3: 2026-12-25T08:53:25.358Z to 2026-12-25T08:53:25.758Z, HTTP 200, SHA-256 4b177bb6d68f140e278cbc24b68f04a61ef10536f43fba082cf47593ee0a0c90
+Page 4: 2026-12-25T08:53:25.766Z to 2026-12-25T08:53:26.144Z, HTTP 200, SHA-256 7431ab279a21793cdc467d30d86a1e45bbb78d61e8fc5e5547b496dedf21bf6f
+Page 5: 2026-12-25T08:53:26.147Z to 2026-12-25T08:53:26.488Z, HTTP 200, SHA-256 616dc711637e51f87a7c5953fef00f7b7913b0e0991db420d9dbf07952337790
+Private snapshot SHA-256 (uncompressed): d344dc0b505b6aeff1e96d715c598bf95bdc9ecb52a4375adad4dcec62b5ebdb
