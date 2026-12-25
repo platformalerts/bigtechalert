@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 025106427_FOLLOW_stephengillett_RegimentGG_5466d8f9444c.txt
+Original SHA-256: 11a7f50cdd3fb4d8d38e8b1253c0a44173962b4a7ce078e0adf092921887317d
+Change: FOLLOW @stephengillett (ID 16847211) -> @RegimentGG (ID 888874567732797443)
+Original observation (UTC): 2026-12-25T02:51:06.427Z
+Verified at (UTC): 2026-12-25T03:21:12.439Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T02:51:09.854Z
+Profile response SHA-256: b7d9e2d967afd9bf85342ff5881623d155ca6010962a3d32fd7d974ad4fd0d57
+Latest visible post (UTC): 2026-12-24T21:38:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 964
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T03:21:12.030Z to 2026-12-25T03:21:12.439Z, HTTP 200, SHA-256 c4f20dee60020ecc8e7712e5bcbd76cfc302e96c5507a7e284299f5283645501
+Private snapshot SHA-256 (uncompressed): 299065f587e06f375032114f3da46ea93daef8b9e343221b2c69d9ddc5e8e4a3
