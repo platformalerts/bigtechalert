@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 070613575_FOLLOW_willdepue_blackplasma22_e90ce6a5dc82.txt
+Original SHA-256: 30e4b4a58273b889a28468879892dea76efd50ef9aaa0575fd4a4f29cbcf4e07
+Change: FOLLOW @willdepue (ID 998575387067142144) -> @blackplasma22 (ID 1872432125506641920)
+Original observation (UTC): 2026-12-25T07:06:13.575Z
+Verified at (UTC): 2026-12-25T07:36:24.023Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T07:06:25.235Z
+Profile response SHA-256: a3d29ea0184d75e3b927d899af6aa8fc7bfaf55cfa254edd2392c516cba9e80a
+Latest visible post (UTC): 2026-12-24T22:52:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2914
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T07:36:22.853Z to 2026-12-25T07:36:23.220Z, HTTP 200, SHA-256 f2c453793fd66e4f24f17ba6c36a0bc728f21be868ed71cd234cd840a0867b92
+Page 2: 2026-12-25T07:36:23.222Z to 2026-12-25T07:36:23.626Z, HTTP 200, SHA-256 231987e2fdea7b15874c950b93c33adc9cbf486547eecdc813179c4851525d46
+Page 3: 2026-12-25T07:36:23.632Z to 2026-12-25T07:36:24.023Z, HTTP 200, SHA-256 5509ecdacba087bedad18fbd558817607dc107754e9b34b50a2a3711d318f071
+Private snapshot SHA-256 (uncompressed): c65d02dcb0dfbb3bd9c1f504c7686678523464fed6c9162d6cda138ce95b6bfb
