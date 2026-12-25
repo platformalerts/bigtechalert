@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 093823991_FOLLOW_schingler_mustafasuleyman_ee251d10157e
+Change: FOLLOW (inferred from account IDs)
+Source: @schingler (ID 5387212) https://x.com/schingler
+Target: @mustafasuleyman (ID 2314443930) https://x.com/mustafasuleyman
+X account fields (JSON extract): {"id":"2314443930","name":"Mustafa Suleyman","username":"mustafasuleyman"}
+Observed at (UTC): 2026-12-25T09:38:23.991Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 743
+GET https://api.twitter.com/2/users/5387212/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T01:46:22.784Z to 2026-12-23T01:46:23.126Z, HTTP 200, SHA-256 8530872cfdbb8c1453e5c1ff10429dc4d78723103e3ae28fe6d73a01773123e5
+Private snapshot SHA-256 (uncompressed): 798f989643a82f434d59b7459489b742c880e2e5650f4c7432316d84ecaf4dfb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 744
+GET https://api.twitter.com/2/users/5387212/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T09:38:23.641Z to 2026-12-25T09:38:23.991Z, HTTP 200, SHA-256 4bc5ede806e85954387dd4be0a4cd35b42a5602eb78489987e55f1ac6a6f5609
+Private snapshot SHA-256 (uncompressed): 072c5a6ab4df940d663ac654d4d7982bf730087d4036586dbeba0637cd8dae9d
