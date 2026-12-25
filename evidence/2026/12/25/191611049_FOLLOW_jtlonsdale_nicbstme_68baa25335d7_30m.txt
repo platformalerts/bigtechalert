@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 191611049_FOLLOW_jtlonsdale_nicbstme_68baa25335d7.txt
+Original SHA-256: 121e0b74c9ef8b7b8841e36592e3a644809e84ec56926af8e463a418621daf80
+Change: FOLLOW @jtlonsdale (ID 134321104) -> @nicbstme (ID 1482049781719388165)
+Original observation (UTC): 2026-12-25T19:16:11.049Z
+Verified at (UTC): 2026-12-25T19:46:19.122Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T19:16:21.281Z
+Profile response SHA-256: 263ceb9e456cb574f8cbcba3e07779f1d2231d7ce47e76e2722c38f75600e22d
+Latest visible post (UTC): 2026-12-25T06:05:25Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 538
+GET https://api.twitter.com/2/users/134321104/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T19:46:18.849Z to 2026-12-25T19:46:19.122Z, HTTP 200, SHA-256 fc5b1054717a636cdb7b31088e7fc4ade9824c241216bd7c4851f077fffc5ed4
+Private snapshot SHA-256 (uncompressed): 3d0c7efc388bbe1b5d580a11e954ec23ba79f18d74951b0d210697da7f8c1e20
