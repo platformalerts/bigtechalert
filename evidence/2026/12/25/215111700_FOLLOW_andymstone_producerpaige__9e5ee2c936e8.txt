@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 215111700_FOLLOW_andymstone_producerpaige__9e5ee2c936e8
+Change: FOLLOW (inferred from account IDs)
+Source: @andymstone (ID 40319114) https://x.com/andymstone
+Target: @producerpaige_ (ID 738413918847127552) https://x.com/producerpaige_
+X account fields (JSON extract): {"id":"738413918847127552","name":"Paige Lobdell","username":"producerpaige_"}
+Observed at (UTC): 2026-12-25T21:51:11.700Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1809
+GET https://api.twitter.com/2/users/40319114/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T12:44:11.601Z to 2026-12-24T12:44:12.023Z, HTTP 200, SHA-256 385b997e3b4e3fc54730c03ea5489c685580791a19db12522a10c3feec1c0cdd
+Page 2: 2026-12-24T12:44:12.028Z to 2026-12-24T12:44:12.369Z, HTTP 200, SHA-256 22f8f96cc7d5caa2cf7aecf1c40166bf3a575691695e6b54142680550b6459a4
+Private snapshot SHA-256 (uncompressed): dec327984edade1204c55be8f4143bfcea1ac84e7a227968af60e5091a03ac09
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1810
+GET https://api.twitter.com/2/users/40319114/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T21:51:10.867Z to 2026-12-25T21:51:11.271Z, HTTP 200, SHA-256 ef470b057712383575f6a2d6d320e5e48c18c1c6b28cd52fe513826e49730cdc
+Page 2: 2026-12-25T21:51:11.273Z to 2026-12-25T21:51:11.700Z, HTTP 200, SHA-256 2036d0ba6c1f6714ed6a8262a2144e758131f45c6b0286a50a3cee0a19504a9b
+Private snapshot SHA-256 (uncompressed): 6d2d9dabef124d6a515d70e633abe33fe7d1b628866ed1d4890d6939a071c68f
