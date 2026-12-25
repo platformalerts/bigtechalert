@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 074521323_FOLLOW_bchesky_suzuxtwy_6f4766a31c4a.txt
+Original SHA-256: 5980c0746d4320680095284697a4bb80c57907eac741fb47ff57a0c53879c7fc
+Change: FOLLOW @bchesky (ID 12901712) -> @suzuxtwy (ID 2077851075189919744)
+Original observation (UTC): 2026-12-25T07:45:21.323Z
+Verified at (UTC): 2026-12-25T08:15:24.381Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T07:45:29.057Z
+Profile response SHA-256: 7944d612dc5e66ec9fad04e52af23f51185b17359ed736f476efb67c9630ee80
+Latest visible post (UTC): 2026-12-25T06:11:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 157
+GET https://api.twitter.com/2/users/12901712/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T08:15:24.149Z to 2026-12-25T08:15:24.381Z, HTTP 200, SHA-256 eae39f203ee09f55df12ddbff03c0ac2a0ef2284afc84709d57c3dae0257b23d
+Private snapshot SHA-256 (uncompressed): 3d68441f911bd2eb56876b82a6185ac02cc7d30f6aed3a6372815cb45e34a26b
