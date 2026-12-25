@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 212438502_FOLLOW_bchesky_JAmakis2s_2811f16bc366.txt
+Original SHA-256: d10a56d55745b4ed4886276d113fa39fe995e7766c8a98ac2cb8835aab0a93c5
+Change: FOLLOW @bchesky (ID 12901712) -> @JAmakis2s (ID 1497179094999515139)
+Original observation (UTC): 2026-12-25T21:24:38.502Z
+Verified at (UTC): 2026-12-25T21:54:41.859Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T21:24:41.213Z
+Profile response SHA-256: 9e5513630c5c91fd7cbe2c12100c70bb437027add3ed7d538679f53d02f9bd55
+Latest visible post (UTC): 2026-12-25T19:15:12Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 158
+GET https://api.twitter.com/2/users/12901712/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T21:54:41.608Z to 2026-12-25T21:54:41.859Z, HTTP 200, SHA-256 517a98e1aa82af2dd93fbc0da02bf694d45e36876dd7c0cd565986e54e5c6b51
+Private snapshot SHA-256 (uncompressed): 27c60d9958ab5013568b6b60ba9a1a03741ad19b143e683d30234892263602a3
