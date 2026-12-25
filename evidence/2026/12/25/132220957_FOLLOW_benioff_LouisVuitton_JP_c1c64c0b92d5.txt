@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 132220957_FOLLOW_benioff_LouisVuitton_JP_c1c64c0b92d5
+Change: FOLLOW (inferred from account IDs)
+Source: @benioff (ID 22330739) https://x.com/benioff
+Target: @LouisVuitton_JP (ID 153983303) https://x.com/LouisVuitton_JP
+X account fields (JSON extract): {"id":"153983303","name":"Louis Vuitton Japan","username":"LouisVuitton_JP"}
+Observed at (UTC): 2026-12-25T13:22:20.957Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1585
+GET https://api.twitter.com/2/users/22330739/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T10:23:38.302Z to 2026-12-25T10:23:38.668Z, HTTP 200, SHA-256 d9264ca2963fbf613f10a9a95bef832f059957c7a53a537cc26fa539de34a314
+Page 2: 2026-12-25T10:23:38.670Z to 2026-12-25T10:23:39.034Z, HTTP 200, SHA-256 b200853201f02ec50debb52155a957119cba2a1c85037bf936e923593b869c96
+Private snapshot SHA-256 (uncompressed): 8f4ec89d385b0d8a527b6eca484b43225640298b5ca4e9b5d659ef969301aacb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1586
+GET https://api.twitter.com/2/users/22330739/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T13:22:20.255Z to 2026-12-25T13:22:20.674Z, HTTP 200, SHA-256 addb422f39ae7e94883527231fea5dd5b594ee3317e698bfc43fd8c9927fe7d4
+Page 2: 2026-12-25T13:22:20.678Z to 2026-12-25T13:22:20.957Z, HTTP 200, SHA-256 cabdd2c58fcc6d79ea1bb5ffa73d6a1dfd70c8757cb6afb5ba9bead7a29901b3
+Private snapshot SHA-256 (uncompressed): f32239fabaef7fec621f07d016cba8b2abacc0664ae7e78875a5da37edcb6ce7
