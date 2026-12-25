@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 195811599_FOLLOW_sparker_eniac_20af41304dec
+Change: FOLLOW (inferred from account IDs)
+Source: @sparker (ID 378223565) https://x.com/sparker
+Target: @eniac (ID 223671910) https://x.com/eniac
+X account fields (JSON extract): {"id":"223671910","name":"Nebojsa Radovic","username":"eniac"}
+Observed at (UTC): 2026-12-25T19:58:11.599Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 663
+GET https://api.twitter.com/2/users/378223565/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T12:18:09.268Z to 2026-12-25T12:18:09.606Z, HTTP 200, SHA-256 248b7422e27ec34e3de3fca5f3c8c49c99d6d263eb0cf489d28d2a06552c7900
+Private snapshot SHA-256 (uncompressed): 8045e8c797579a42503f7509585dbdcb6cbbd9de715ff91baed512ef2014671f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 664
+GET https://api.twitter.com/2/users/378223565/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T19:58:11.257Z to 2026-12-25T19:58:11.599Z, HTTP 200, SHA-256 8c4bd78004ee82c79376397e1dffafff28e00842379d784bcebc8e86e6cf7470
+Private snapshot SHA-256 (uncompressed): b0f027dcd1a4862c5730f219b68cc54e797b0a2c9fe3e673da9132c1d1b60f40
