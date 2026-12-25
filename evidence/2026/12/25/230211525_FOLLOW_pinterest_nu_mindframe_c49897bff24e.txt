@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 230211525_FOLLOW_pinterest_nu_mindframe_c49897bff24e
+Change: FOLLOW (inferred from account IDs)
+Source: @pinterest (ID 106837463) https://x.com/pinterest
+Target: @nu_mindframe (ID 2457979341) https://x.com/nu_mindframe
+X account fields (JSON extract): {"id":"2457979341","name":"Youtube: Nu Mindframe🐺△⃒⃘","username":"nu_mindframe"}
+Observed at (UTC): 2026-12-25T23:02:11.525Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 323
+GET https://api.twitter.com/2/users/106837463/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T08:02:04.976Z to 2026-12-25T08:02:05.250Z, HTTP 200, SHA-256 c6f3d51352b9281f8adf4b4895e4a154f74756007d4c06d07b2ba25e02acc3cd
+Private snapshot SHA-256 (uncompressed): 02c9db0aae84d1ad543765f3a6e49c756652b15bc882603c08bd9cde48033df0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 324
+GET https://api.twitter.com/2/users/106837463/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T23:02:11.206Z to 2026-12-25T23:02:11.525Z, HTTP 200, SHA-256 c00c1a5374c1b9d69bc873d14a37d453efaa4df46640c597f7109d9c28fd5463
+Private snapshot SHA-256 (uncompressed): d391468b389b5c59e744978086a501215315c23679930d9e896f734647c70dab
