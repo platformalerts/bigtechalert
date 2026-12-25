@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 191611049_FOLLOW_jtlonsdale_nicbstme_68baa25335d7
+Change: FOLLOW (inferred from account IDs)
+Source: @jtlonsdale (ID 134321104) https://x.com/jtlonsdale
+Target: @nicbstme (ID 1482049781719388165) https://x.com/nicbstme
+X account fields (JSON extract): {"id":"1482049781719388165","name":"Nicolas Bustamante","username":"nicbstme"}
+Observed at (UTC): 2026-12-25T19:16:11.049Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 537
+GET https://api.twitter.com/2/users/134321104/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T13:08:23.240Z to 2026-12-25T13:08:23.633Z, HTTP 200, SHA-256 977c4f21fcc2a9caf3308090f65333d18ff474476299037bfa56ba5f6981c629
+Private snapshot SHA-256 (uncompressed): 1d177fcc05a789c57491038ed5c9d77b89b30581d9ed2421e75beb1bd3601ae8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 538
+GET https://api.twitter.com/2/users/134321104/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T19:16:10.695Z to 2026-12-25T19:16:11.049Z, HTTP 200, SHA-256 fc5b1054717a636cdb7b31088e7fc4ade9824c241216bd7c4851f077fffc5ed4
+Private snapshot SHA-256 (uncompressed): 04d2866bbca0739c6ea8f79d99652c01d11266865a24004222c4ec6ff35c5833
