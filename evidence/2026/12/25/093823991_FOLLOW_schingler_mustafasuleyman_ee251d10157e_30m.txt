@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 093823991_FOLLOW_schingler_mustafasuleyman_ee251d10157e.txt
+Original SHA-256: 77fbfda25b96407eb3c9b865ec1fb4813fe6661c7d2217bb830667b4a6a73a36
+Change: FOLLOW @schingler (ID 5387212) -> @mustafasuleyman (ID 2314443930)
+Original observation (UTC): 2026-12-25T09:38:23.991Z
+Verified at (UTC): 2026-12-25T10:08:33.287Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T09:38:34.026Z
+Profile response SHA-256: 5e2b900af969db233f7a7f38c1acf867082114b5d6e856dd6842e35f86387edb
+Latest visible post (UTC): 2026-12-24T17:09:46Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 744
+GET https://api.twitter.com/2/users/5387212/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T10:08:32.847Z to 2026-12-25T10:08:33.287Z, HTTP 200, SHA-256 4bc5ede806e85954387dd4be0a4cd35b42a5602eb78489987e55f1ac6a6f5609
+Private snapshot SHA-256 (uncompressed): 1def6a3247cb37939ea849f910033c505b135ebb429aa604d619283e8e4ff93b
