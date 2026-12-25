@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 012514489_FOLLOW_palmerluckey_JohnDoyleCape_39686e29e1df.txt
+Original SHA-256: 6ed97ecfd425e7c3bc04b8720929348905b337f0969f3ee8d7d759d4753fa0ed
+Change: FOLLOW @palmerluckey (ID 294306372) -> @JohnDoyleCape (ID 1780791774681997312)
+Original observation (UTC): 2026-12-25T01:25:14.489Z
+Verified at (UTC): 2026-12-25T01:55:18.210Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T01:25:17.761Z
+Profile response SHA-256: 3984e74182a181203ac6465d77891c68407e6abadbc304d4e3215b4a3d260ffd
+Latest visible post (UTC): 2026-08-06T19:24:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2344
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T01:55:17.193Z to 2026-12-25T01:55:17.558Z, HTTP 200, SHA-256 0ff1c1931a5e6f9369d9bd52f100db11be0b7d2b6eff25054aad4eea92fd5bae
+Page 2: 2026-12-25T01:55:17.560Z to 2026-12-25T01:55:17.936Z, HTTP 200, SHA-256 aafda2eb4b3b43c8c90e0c31d7367c96ca25d7bb5c6ce636f871b4274d1c0310
+Page 3: 2026-12-25T01:55:17.943Z to 2026-12-25T01:55:18.210Z, HTTP 200, SHA-256 eb1cd8b3c63840e528ea24300ab870cc2e6940e20c2374d4161c5faebd826f69
+Private snapshot SHA-256 (uncompressed): a4bd03ef44fdf63a7825a8283c2eee1649df62a939c71d33f24f4e56de57ab65
