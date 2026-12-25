@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 174611834_UNFOLLOW_ibab_rgmelko_ddd7743d2044
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ibab (ID 1233216503626924033) https://x.com/ibab
+Target: @rgmelko (ID 595452868) https://x.com/rgmelko
+X account fields (JSON extract): {"id":"595452868","name":"Roger Melko","username":"rgmelko"}
+Observed at (UTC): 2026-12-25T17:46:11.834Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 910
+GET https://api.twitter.com/2/users/1233216503626924033/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T19:43:18.921Z to 2026-12-23T19:43:19.274Z, HTTP 200, SHA-256 868ce97fb7283b082b0145a5aa9bcb72e45fa49b01e8243c6666269126b0e425
+Private snapshot SHA-256 (uncompressed): f810702c6b9b407dd077991c86b78863b739956334f2e19bbf0b3d34f42ddbf6
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 909
+GET https://api.twitter.com/2/users/1233216503626924033/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T17:46:11.488Z to 2026-12-25T17:46:11.834Z, HTTP 200, SHA-256 cc90c9deea587b1049e207f3ba27017522a42012dbd95f3b2a0c33989a2c859c
+Private snapshot SHA-256 (uncompressed): 29d686053670de23226df1e5e92a760727966c26b0e796a4eeb411c383208609
