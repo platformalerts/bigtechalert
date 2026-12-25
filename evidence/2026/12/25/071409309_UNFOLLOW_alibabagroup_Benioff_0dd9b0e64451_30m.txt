@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 071409309_UNFOLLOW_alibabagroup_Benioff_0dd9b0e64451.txt
+Original SHA-256: 83631983a9ccc7770dfacd60e755c9add659257d81ea496d52de71c77e705950
+Change: UNFOLLOW @alibabagroup (ID 2694564780) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-25T07:14:09.309Z
+Verified at (UTC): 2026-12-25T07:44:11.893Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T07:14:11.159Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2237
+GET https://api.twitter.com/2/users/2694564780/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T07:44:10.858Z to 2026-12-25T07:44:11.206Z, HTTP 200, SHA-256 080f5bc40daa29ca4f5906cbf3d2b9709a8ad69b37eb77567d3db998c860e5ed
+Page 2: 2026-12-25T07:44:11.208Z to 2026-12-25T07:44:11.610Z, HTTP 200, SHA-256 147b63b937c6402b4dd4bd1dd959005afc65ab22bc161dfd0b7083e5f598d363
+Page 3: 2026-12-25T07:44:11.613Z to 2026-12-25T07:44:11.893Z, HTTP 200, SHA-256 dd1002e7a830a668706a245f1ca04665988ece64ccd437cb08ebae2ff594fe8b
+Private snapshot SHA-256 (uncompressed): afb85b8eedcc993c6a0c808ea9a947d0aa728d504f7900af120a83bf8dea27d7
