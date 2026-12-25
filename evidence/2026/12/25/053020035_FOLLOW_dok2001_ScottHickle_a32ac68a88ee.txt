@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 053020035_FOLLOW_dok2001_ScottHickle_a32ac68a88ee
+Change: FOLLOW (inferred from account IDs)
+Source: @dok2001 (ID 34799361) https://x.com/dok2001
+Target: @ScottHickle (ID 3420772694) https://x.com/ScottHickle
+X account fields (JSON extract): {"id":"3420772694","name":"Scott Hickle - 🚽👑","username":"ScottHickle"}
+Observed at (UTC): 2026-12-25T05:30:20.035Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2290
+GET https://api.twitter.com/2/users/34799361/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T22:43:20.041Z to 2026-12-24T22:43:20.418Z, HTTP 200, SHA-256 d26d8e89d7d6ede8874ba3a84e4f45dba388c623df41aa3ba802b9cfb2500b79
+Page 2: 2026-12-24T22:43:20.423Z to 2026-12-24T22:43:20.769Z, HTTP 200, SHA-256 28aaa4f7d2aac37b0a99e44e234321dfa1fd35a6c5192429f25b6c2031785ea6
+Page 3: 2026-12-24T22:43:20.774Z to 2026-12-24T22:43:21.047Z, HTTP 200, SHA-256 1cd025cd5f71ddc8d0ec28f1b4c74d9a68ab9046b378aaebe0ca3d4be094c93a
+Private snapshot SHA-256 (uncompressed): b00dcae7a9855f8ed314b829493971ecd57b7892fe0af1d953150af03cf7d550
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2291
+GET https://api.twitter.com/2/users/34799361/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T05:30:18.986Z to 2026-12-25T05:30:19.337Z, HTTP 200, SHA-256 991c060f95fe00fee79a9be55e5cd1e8f8885735a6b3b5064ca4fbcd09d4ee6c
+Page 2: 2026-12-25T05:30:19.339Z to 2026-12-25T05:30:19.755Z, HTTP 200, SHA-256 9043ccba313379c00e3ff96f17977fb5cc600083124e528143d7be9c9eb6edf3
+Page 3: 2026-12-25T05:30:19.758Z to 2026-12-25T05:30:20.035Z, HTTP 200, SHA-256 26cefbd5dca378b89fcf55bccd0434c3d18318a25ca14c9b7317665130265f56
+Private snapshot SHA-256 (uncompressed): 2d2899bd1b3cd6a3899a8ad04272cac842cd0765646abdd2ab5e754057f15c07
