@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 230222079_FOLLOW_jeffbezos_vkworship_5050ca99ba2c
+Change: FOLLOW (inferred from account IDs)
+Source: @jeffbezos (ID 15506669) https://x.com/jeffbezos
+Target: @vkworship (ID 995517199870709760) https://x.com/vkworship
+X account fields (JSON extract): {"id":"995517199870709760","name":"`","username":"vkworship"}
+Observed at (UTC): 2026-12-25T23:02:22.079Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 652
+GET https://api.twitter.com/2/users/15506669/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T09:57:14.443Z to 2026-12-25T09:57:15.031Z, HTTP 200, SHA-256 e29bfd7c9752b17d073618dc0cf4eb68a474b070271902fead8a4c8e54cc3164
+Private snapshot SHA-256 (uncompressed): fa3b1a034ab897d8a3f5669b3dd15bf1d2f95249e5a24d4228f10daa5c287a1e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 653
+GET https://api.twitter.com/2/users/15506669/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T23:02:21.714Z to 2026-12-25T23:02:22.079Z, HTTP 200, SHA-256 8e85006d054295a0b08bf513ee4470776826d7d87bea663257d66753e29d68ea
+Private snapshot SHA-256 (uncompressed): 7b1c22ac2b73e8ac068e4e8c2f509dd0ad278b1972f9590da9c2946244496847
