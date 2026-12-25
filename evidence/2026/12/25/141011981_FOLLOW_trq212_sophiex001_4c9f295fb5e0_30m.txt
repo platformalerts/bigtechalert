@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 141011981_FOLLOW_trq212_sophiex001_4c9f295fb5e0.txt
+Original SHA-256: b554009417368ca44b99cf33584fa72bacfffd1c651a273099bce62526a83b57
+Change: FOLLOW @trq212 (ID 352806502) -> @sophiex001 (ID 1678282038237855744)
+Original observation (UTC): 2026-12-25T14:10:11.981Z
+Verified at (UTC): 2026-12-25T14:40:15.249Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T14:10:18.198Z
+Profile response SHA-256: 9f557911cae7c9d0628d1d263fa0033a41b2b5e078d3cf9901cf569711350ebc
+Latest visible post (UTC): 2026-12-24T22:53:16Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2100
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T14:40:13.991Z to 2026-12-25T14:40:14.477Z, HTTP 200, SHA-256 10a25e4fd2c86c5a7723f43701d9340507c9beb6c0e0549fa8ec4b0798539ff9
+Page 2: 2026-12-25T14:40:14.485Z to 2026-12-25T14:40:14.987Z, HTTP 200, SHA-256 46617f6144748aa089324fe984a0fbe53f98159f56f4d9217ec5843c5d7ead13
+Page 3: 2026-12-25T14:40:14.996Z to 2026-12-25T14:40:15.249Z, HTTP 200, SHA-256 3484f9091109eb80409b09d6db446e4f6ba12756364feaa4395f84f1688bd364
+Private snapshot SHA-256 (uncompressed): 7f6f6377f82b205ca3d1509e165793bba8c6cb371e327a33c5b5c38e3a196c87
