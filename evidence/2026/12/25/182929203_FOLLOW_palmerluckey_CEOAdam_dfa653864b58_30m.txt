@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 182929203_FOLLOW_palmerluckey_CEOAdam_dfa653864b58.txt
+Original SHA-256: 87d4a3462035870e9da3360b65b5b11de3bd724d1574721930ba5d2200b1559e
+Change: FOLLOW @palmerluckey (ID 294306372) -> @CEOAdam (ID 399216451)
+Original observation (UTC): 2026-12-25T18:29:29.203Z
+Verified at (UTC): 2026-12-25T18:59:32.922Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T18:29:40.041Z
+Profile response SHA-256: 82a5aa7bdc0a600f4e1c16ce723982ba27db53929755c201934664efe999548a
+Latest visible post (UTC): 2026-12-24T22:14:40Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2347
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T18:59:31.853Z to 2026-12-25T18:59:32.239Z, HTTP 200, SHA-256 ebcaadf40f993afb8e5fe0f354eda037cf1a9ede093195826db1302b40cf1a23
+Page 2: 2026-12-25T18:59:32.242Z to 2026-12-25T18:59:32.663Z, HTTP 200, SHA-256 19313ec8925bd306fcd29b237d6d61957145910bcffc20140beac99fffe9dd15
+Page 3: 2026-12-25T18:59:32.667Z to 2026-12-25T18:59:32.922Z, HTTP 200, SHA-256 ff5ac4531c2c900d58978d70b03e4f030ea7deea6fa9f2120c69632ec3a1ea46
+Private snapshot SHA-256 (uncompressed): 5beb814be0d7ac222bd42fcc563ef3d22e54fc82763beef35b7e4bf61453b001
