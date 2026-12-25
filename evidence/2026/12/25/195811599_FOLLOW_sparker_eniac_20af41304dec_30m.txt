@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 195811599_FOLLOW_sparker_eniac_20af41304dec.txt
+Original SHA-256: 137124ebe64f5e047f66422bb156694079f64769cbc985020234b34cc1bc4041
+Change: FOLLOW @sparker (ID 378223565) -> @eniac (ID 223671910)
+Original observation (UTC): 2026-12-25T19:58:11.599Z
+Verified at (UTC): 2026-12-25T20:28:23.890Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T19:58:12.090Z
+Profile response SHA-256: 3fec1f3a953411e69ce0de45338c33a023bbe3a7b4f4c1a57b80d09972d9f32e
+Latest visible post (UTC): 2026-12-25T17:56:44Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 664
+GET https://api.twitter.com/2/users/378223565/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T20:28:20.990Z to 2026-12-25T20:28:23.890Z, HTTP 200, SHA-256 8c4bd78004ee82c79376397e1dffafff28e00842379d784bcebc8e86e6cf7470
+Private snapshot SHA-256 (uncompressed): 1f25c045198fa59e6984bed77b617298f29bb65e84f385653e2a93b9f3f42974
