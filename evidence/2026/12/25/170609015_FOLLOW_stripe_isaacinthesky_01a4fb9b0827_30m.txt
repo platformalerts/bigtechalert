@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 170609015_FOLLOW_stripe_isaacinthesky_01a4fb9b0827.txt
+Original SHA-256: 2689aa065d0cca283a25db8d5bfe8cf7222ca4509f116f1123425aa1a021eb72
+Change: FOLLOW @stripe (ID 102812444) -> @isaacinthesky (ID 15626128)
+Original observation (UTC): 2026-12-25T17:06:09.015Z
+Verified at (UTC): 2026-12-25T17:36:14.126Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T17:06:19.605Z
+Profile response SHA-256: 8c9903d8719791f332bc926508e3db5c5bced82fd1d858549608055dfb3f73bf
+Latest visible post (UTC): 2026-12-25T16:07:57Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 560
+GET https://api.twitter.com/2/users/102812444/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T17:36:13.840Z to 2026-12-25T17:36:14.126Z, HTTP 200, SHA-256 8f21ab6766a7e458506a8a0b944fcf6039d8e2fe8ff65dace6838f290892cca7
+Private snapshot SHA-256 (uncompressed): 892b4cedce691b9818dc2705a4cff309c48e00aab427c8775348e66a1d62d210
