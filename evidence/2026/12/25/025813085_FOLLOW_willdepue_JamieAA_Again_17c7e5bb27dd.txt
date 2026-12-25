@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 025813085_FOLLOW_willdepue_JamieAA_Again_17c7e5bb27dd
+Change: FOLLOW (inferred from account IDs)
+Source: @willdepue (ID 998575387067142144) https://x.com/willdepue
+Target: @JamieAA_Again (ID 1597747863328641024) https://x.com/JamieAA_Again
+X account fields (JSON extract): {"id":"1597747863328641024","name":"Jamie Andrews","username":"JamieAA_Again"}
+Observed at (UTC): 2026-12-25T02:58:13.085Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2913
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T09:40:42.836Z to 2026-12-24T09:40:43.183Z, HTTP 200, SHA-256 43b5299c3f48766a61053fd2d51f4a81c914fa50acfe25b6609169020af5b385
+Page 2: 2026-12-24T09:40:43.186Z to 2026-12-24T09:40:43.544Z, HTTP 200, SHA-256 d4fe0bc37273014dfc2fbce92150d3d0e5af85e10ee45041b72cbc4ef10cc433
+Page 3: 2026-12-24T09:40:43.554Z to 2026-12-24T09:40:43.923Z, HTTP 200, SHA-256 f9241880b748a70510be08c4a3ad6fa83d61af47837170070245f92845f016dc
+Private snapshot SHA-256 (uncompressed): 5f48cfe3949fd23e58c7455335ce1b39afaf6c9c1ddf0c53dbe2336378874c57
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2914
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T02:58:11.779Z to 2026-12-25T02:58:12.256Z, HTTP 200, SHA-256 563feb4401a5e4477e73562517c3eb735f305a1c01884d23268cf8b7bf9dee9d
+Page 2: 2026-12-25T02:58:12.259Z to 2026-12-25T02:58:12.740Z, HTTP 200, SHA-256 8e9102d684c0c1046a1510e33cd458337059d986457f3f8cc65bf8cb61d828f4
+Page 3: 2026-12-25T02:58:12.750Z to 2026-12-25T02:58:13.085Z, HTTP 200, SHA-256 5509ecdacba087bedad18fbd558817607dc107754e9b34b50a2a3711d318f071
+Private snapshot SHA-256 (uncompressed): e050e38f04a6e86122647bc8f3b957a579ed05d9deab07541453d85a518d1bb6
