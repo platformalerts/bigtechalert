@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 025106427_FOLLOW_stephengillett_LBCI_NEWS_3ea723874066
+Change: FOLLOW (inferred from account IDs)
+Source: @stephengillett (ID 16847211) https://x.com/stephengillett
+Target: @LBCI_NEWS (ID 295123952) https://x.com/LBCI_NEWS
+X account fields (JSON extract): {"id":"295123952","name":"LBCI Lebanon News","username":"LBCI_NEWS"}
+Observed at (UTC): 2026-12-25T02:51:06.427Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 962
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T20:27:05.465Z to 2026-12-24T20:27:05.854Z, HTTP 200, SHA-256 6d32e9fcfd046afc460ad458a901c5dbbd4ed718866686906432ac1c6899d313
+Private snapshot SHA-256 (uncompressed): 0e5f33b328e9ab4d900e615d28aecb90c70498c40c5ce8e7816dbe1db4e231b1
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 964
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T02:51:06.024Z to 2026-12-25T02:51:06.427Z, HTTP 200, SHA-256 c4f20dee60020ecc8e7712e5bcbd76cfc302e96c5507a7e284299f5283645501
+Private snapshot SHA-256 (uncompressed): 224a2969df1807d0a7c30c39381eac5145716a81fd7dabddf99816aaee1f08b5
