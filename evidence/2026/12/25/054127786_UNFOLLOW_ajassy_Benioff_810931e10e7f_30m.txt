@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 054127786_UNFOLLOW_ajassy_Benioff_810931e10e7f.txt
+Original SHA-256: cbd8a8605ff22143415363accfeef1b25e7da04a86cb7d05590b7a6069198467
+Change: UNFOLLOW @ajassy (ID 26389359) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-25T05:41:27.786Z
+Verified at (UTC): 2026-12-25T06:11:31.089Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T05:41:36.070Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 286
+GET https://api.twitter.com/2/users/26389359/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T06:11:30.847Z to 2026-12-25T06:11:31.089Z, HTTP 200, SHA-256 e57656c80d7ee3097623149fbff714c13cb8ac172012fc4c9b8dfbb2ce22d84c
+Private snapshot SHA-256 (uncompressed): 6040faab0945ee728d02b9f6bed6ec79b62e3501c7380cff2072b562d6251179
