@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 103145288_FOLLOW_palmerluckey_phi16__cbeff2a3ced5.txt
+Original SHA-256: a1381c776d817238dd7c905c4ed42f9a0e91e80d0252dd1ca7048a2bcb6896d6
+Change: FOLLOW @palmerluckey (ID 294306372) -> @phi16_ (ID 2164552933)
+Original observation (UTC): 2026-12-25T10:31:45.288Z
+Verified at (UTC): 2026-12-25T11:01:53.358Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T10:31:47.050Z
+Profile response SHA-256: 5bc5ddeecdf65e8895e6135e72c36af85e7e13c606f309e3e52406b0a69e84c4
+Latest visible post (UTC): 2026-10-22T11:52:22Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2346
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T11:01:51.856Z to 2026-12-25T11:01:52.384Z, HTTP 200, SHA-256 ba06d211004ce19f58fd189e5b5842b34cb8edb604d75ccb6fe3af048d30b1e2
+Page 2: 2026-12-25T11:01:52.387Z to 2026-12-25T11:01:53.084Z, HTTP 200, SHA-256 78ec9d42dd494ffe46c8515193e681ccb1187b6cc7e65a3d955559c492728536
+Page 3: 2026-12-25T11:01:53.086Z to 2026-12-25T11:01:53.358Z, HTTP 200, SHA-256 0ac8962116ebfb4db4830cbab6fece877e66ba954d10c57ad9c643dbe35ca363
+Private snapshot SHA-256 (uncompressed): cfc743fab2bcd331f3a73ca446f27052384d2b1b873a4df96372ddf7aff710c8
