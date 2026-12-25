@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 132220957_FOLLOW_benioff_LouisVuitton_JP_c1c64c0b92d5.txt
+Original SHA-256: c3bcf262fe8bc052a60ef62cbefef3fd418868c590b43d82aaeaa8b004e7794b
+Change: FOLLOW @benioff (ID 22330739) -> @LouisVuitton_JP (ID 153983303)
+Original observation (UTC): 2026-12-25T13:22:20.957Z
+Verified at (UTC): 2026-12-25T13:52:27.501Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T13:22:29.081Z
+Profile response SHA-256: a35e0d6603f548f1104740d8cc829fcf16e99b783115e20954d9217bdbdb759e
+Latest visible post (UTC): 2026-12-25T09:17:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1586
+GET https://api.twitter.com/2/users/22330739/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T13:52:26.838Z to 2026-12-25T13:52:27.193Z, HTTP 200, SHA-256 addb422f39ae7e94883527231fea5dd5b594ee3317e698bfc43fd8c9927fe7d4
+Page 2: 2026-12-25T13:52:27.194Z to 2026-12-25T13:52:27.501Z, HTTP 200, SHA-256 cabdd2c58fcc6d79ea1bb5ffa73d6a1dfd70c8757cb6afb5ba9bead7a29901b3
+Private snapshot SHA-256 (uncompressed): 5c9c3d3d95697f82d7f816a5c58fa8a3dcfa8afd8e0346a8a94753db4e7c4a7f
