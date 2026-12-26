@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 042535402_UNFOLLOW_alexolegimas_addyosmani_de6e6add00a9
+Change: UNFOLLOW (inferred from account IDs)
+Source: @alexolegimas (ID 1761533439566639105) https://x.com/alexolegimas
+Target: @addyosmani (ID 35432643) https://x.com/addyosmani
+X account fields (JSON extract): {"id":"35432643","name":"Addy Osmani","username":"addyosmani"}
+Observed at (UTC): 2026-12-26T04:25:35.402Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2191
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T08:39:08.243Z to 2026-12-25T08:39:08.634Z, HTTP 200, SHA-256 05e5d3933f449701aac38d1c752117c1db19a0e3efed30e3c7689b49de9956ac
+Page 2: 2026-12-25T08:39:08.641Z to 2026-12-25T08:39:09.006Z, HTTP 200, SHA-256 6071ae0f57d36fab839437a1f292af29f037115946e50e5aa5318dcf75740c18
+Page 3: 2026-12-25T08:39:09.013Z to 2026-12-25T08:39:09.262Z, HTTP 200, SHA-256 0831528dbfb74c289957e74ec9872a1ee5007ba8bc3e26cc90593aae2348532c
+Private snapshot SHA-256 (uncompressed): 8d948f734c0300fe4c7e40d14e58fbdcdf33cfa2e3571d7b802c477734821d9f
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2190
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T04:25:34.381Z to 2026-12-26T04:25:34.775Z, HTTP 200, SHA-256 d4014905eb1745d391a93afaeb832b12677146b69ef1d5e04a009096f7ac1876
+Page 2: 2026-12-26T04:25:34.777Z to 2026-12-26T04:25:35.139Z, HTTP 200, SHA-256 8090a217930fdf66d58ee2a24f05dac9e79c406dde11c5cd9685be5ab84dfc74
+Page 3: 2026-12-26T04:25:35.145Z to 2026-12-26T04:25:35.402Z, HTTP 200, SHA-256 649366b628dd6aeaa30e3c533f5b72ab2eb2c4d413b05622f26c3b696ab811ce
+Private snapshot SHA-256 (uncompressed): d1f28f0a554591eb7b80a19e8e8cee57a8e8f7656373e4d6fefb37bc9e0ea23d
