@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 051152952_FOLLOW_ibab_davemorin_b2caf9024cc5
+Change: FOLLOW (inferred from account IDs)
+Source: @ibab (ID 1233216503626924033) https://x.com/ibab
+Target: @davemorin (ID 3475) https://x.com/davemorin
+X account fields (JSON extract): {"id":"3475","name":"Dave Morin","username":"davemorin"}
+Observed at (UTC): 2026-12-26T05:11:52.952Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 909
+GET https://api.twitter.com/2/users/1233216503626924033/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T01:31:04.648Z to 2026-12-26T01:31:05.055Z, HTTP 200, SHA-256 cc90c9deea587b1049e207f3ba27017522a42012dbd95f3b2a0c33989a2c859c
+Private snapshot SHA-256 (uncompressed): 839d77161f4c28b2a8c3c8327b77168ceee651837ce3fe96c9ee2f6a888a9faf
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 910
+GET https://api.twitter.com/2/users/1233216503626924033/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T05:11:52.605Z to 2026-12-26T05:11:52.952Z, HTTP 200, SHA-256 a60d3127bacbf7d17c478f9bf6af52e2232d485a7cb0be4d1dbcdda09c599de3
+Private snapshot SHA-256 (uncompressed): 6d36f28a1047c993942ccb45e59c734078dbfd727916e6644b387ed6613f0b81
