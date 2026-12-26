@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024511114_FOLLOW_elonmusk_maciekmikula_ae5e5a498677.txt
+Original SHA-256: 72d5b8af8f9f52f471e23b4bd21c682b8fa741a30ca1349a70f6a9b39a00ef9d
+Change: FOLLOW @elonmusk (ID 44196397) -> @maciekmikula (ID 1399043732205363204)
+Original observation (UTC): 2026-12-26T02:45:11.114Z
+Verified at (UTC): 2026-12-26T03:15:13.984Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T02:45:18.031Z
+Profile response SHA-256: 0c21829bd7e54641aa886ce192b640414a4289b72993104736ea5edbf329904e
+Latest visible post (UTC): 2026-12-25T21:52:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1437
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T03:15:13.312Z to 2026-12-26T03:15:13.704Z, HTTP 200, SHA-256 f0b1f7370171b015043611caf3d1711d992e35734e476b128a7a3e6c887975c3
+Page 2: 2026-12-26T03:15:13.707Z to 2026-12-26T03:15:13.984Z, HTTP 200, SHA-256 bf7f84b441837df66e2fbf87b12250e54759fd0226b8a32a50e3a307c9f7bc15
+Private snapshot SHA-256 (uncompressed): e1ec2d68962bc8774f8814ac53be350c3d13b39fcb88c095d7584093026331e1
