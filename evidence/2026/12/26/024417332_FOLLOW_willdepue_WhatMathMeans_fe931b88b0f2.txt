@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 024417332_FOLLOW_willdepue_WhatMathMeans_fe931b88b0f2
+Change: FOLLOW (inferred from account IDs)
+Source: @willdepue (ID 998575387067142144) https://x.com/willdepue
+Target: @WhatMathMeans (ID 2103150365969383424) https://x.com/WhatMathMeans
+X account fields (JSON extract): {"id":"2103150365969383424","name":"Ryan Hendrix","username":"WhatMathMeans"}
+Observed at (UTC): 2026-12-26T02:44:17.332Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2914
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T07:06:12.120Z to 2026-12-25T07:06:12.493Z, HTTP 200, SHA-256 f2c453793fd66e4f24f17ba6c36a0bc728f21be868ed71cd234cd840a0867b92
+Page 2: 2026-12-25T07:06:12.499Z to 2026-12-25T07:06:13.156Z, HTTP 200, SHA-256 231987e2fdea7b15874c950b93c33adc9cbf486547eecdc813179c4851525d46
+Page 3: 2026-12-25T07:06:13.162Z to 2026-12-25T07:06:13.575Z, HTTP 200, SHA-256 5509ecdacba087bedad18fbd558817607dc107754e9b34b50a2a3711d318f071
+Private snapshot SHA-256 (uncompressed): 4e8c0dc5eed5335f4019047f353d4cd6ca7bfae1c557eaf3af7937365e6312d4
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2919
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T02:44:16.140Z to 2026-12-26T02:44:16.558Z, HTTP 200, SHA-256 6695b2a04814f78c802566ffb3977fb4ba67e47e19fad02f314b844292475c4d
+Page 2: 2026-12-26T02:44:16.562Z to 2026-12-26T02:44:16.937Z, HTTP 200, SHA-256 cc0474fe7b7fc7cc3c7d55aedcfd8925aed206f3566d507e22ff298194f22d1d
+Page 3: 2026-12-26T02:44:16.947Z to 2026-12-26T02:44:17.332Z, HTTP 200, SHA-256 e305df17fa37c74b577024679af30b7df9efc700e9c9a81b1656f6d363d01524
+Private snapshot SHA-256 (uncompressed): c24d7057a7d1488adbff4b519052d16372f1d9a58babd8e0873835532f89e719
