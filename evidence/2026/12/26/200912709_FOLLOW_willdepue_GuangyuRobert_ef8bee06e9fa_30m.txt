@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200912709_FOLLOW_willdepue_GuangyuRobert_ef8bee06e9fa.txt
+Original SHA-256: af01afe7ec55cabb50b028788c376f5c693918cfdb08bc30a92e2d96ad590f9d
+Change: FOLLOW @willdepue (ID 998575387067142144) -> @GuangyuRobert (ID 1084928033935540227)
+Original observation (UTC): 2026-12-26T20:09:12.709Z
+Verified at (UTC): 2026-12-26T20:39:18.037Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T20:09:14.064Z
+Profile response SHA-256: 9ab65d3a752b348cfac0643fe675f03c11d057d254f641ceb0343cdb4b24a40d
+Latest visible post (UTC): 2026-12-26T18:54:27Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2920
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T20:39:16.850Z to 2026-12-26T20:39:17.288Z, HTTP 200, SHA-256 17ce63edeb0f34c22313e82727929f02516092f4374e9a58fde99b790cbadc77
+Page 2: 2026-12-26T20:39:17.292Z to 2026-12-26T20:39:17.628Z, HTTP 200, SHA-256 fa18fb8ba96eb17bbb5a30115c0ce648b059a82b936af173871ad63b22e030e4
+Page 3: 2026-12-26T20:39:17.632Z to 2026-12-26T20:39:18.037Z, HTTP 200, SHA-256 17eab44dd190e7ca3d6d7959641013f83852edbcd2c72a795cc17ece55e87960
+Private snapshot SHA-256 (uncompressed): 33f06eef4d353396c7d42ee1a677a20f595671034bad40019ac745d12da254d5
