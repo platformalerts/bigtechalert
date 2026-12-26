@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 205426041_FOLLOW_jmusk_theotarr__85658d1542b7.txt
+Original SHA-256: 1693030b2a37b175e147bf93fb65f7c816cdc156a1dfc88d789d3ec92bbb69c3
+Change: FOLLOW @jmusk (ID 1845238708779483138) -> @theotarr_ (ID 1486881741549838337)
+Original observation (UTC): 2026-12-26T20:54:26.041Z
+Verified at (UTC): 2026-12-26T21:24:31.450Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T20:54:32.903Z
+Profile response SHA-256: 27249e91a9185bb4bed024ff98e4ed41ae9d7eb941a623fc26a5cc60f012e122
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 512
+GET https://api.twitter.com/2/users/1845238708779483138/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T21:24:31.096Z to 2026-12-26T21:24:31.450Z, HTTP 200, SHA-256 c9ca201cb5497f854ebea52a70d849500c8f90496bb43b9ead5851820438acbf
+Private snapshot SHA-256 (uncompressed): 57fcd56d2b82c4c2d3db104899ca74b763b0ee4a1769795a46f9b4d4faa00d63
