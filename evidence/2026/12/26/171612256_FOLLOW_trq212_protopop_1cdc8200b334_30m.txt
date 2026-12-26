@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 171612256_FOLLOW_trq212_protopop_1cdc8200b334.txt
+Original SHA-256: 7e3b19484d71179efa8bfda0c04ae31241bc8f44732131eb822062ab3cfcccbf
+Change: FOLLOW @trq212 (ID 352806502) -> @protopop (ID 20962853)
+Original observation (UTC): 2026-12-26T17:16:12.256Z
+Verified at (UTC): 2026-12-26T17:46:16.967Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T17:16:22.075Z
+Profile response SHA-256: 7eb62b81be24f2736f49ce03f40762970a10b314520943f8362425cb54bde7d9
+Latest visible post (UTC): 2026-12-19T20:46:12Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2103
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T17:46:15.859Z to 2026-12-26T17:46:16.307Z, HTTP 200, SHA-256 d357da8e837d2b272c1edeb7227b43c81ec7749a9ab576726f7254b1cb812cfe
+Page 2: 2026-12-26T17:46:16.309Z to 2026-12-26T17:46:16.660Z, HTTP 200, SHA-256 76f611c8f7c750a771ab3dd4fac5394394c5b99c15c266cce93a43e967758b6b
+Page 3: 2026-12-26T17:46:16.665Z to 2026-12-26T17:46:16.967Z, HTTP 200, SHA-256 27aa879f81b9e3389062adb14f5871807b7af35df693719f2d7932c13fd68fb7
+Private snapshot SHA-256 (uncompressed): 57bec2137f00fc3b4131482f1a84825670ae634f6a89178641dafaad3401983a
