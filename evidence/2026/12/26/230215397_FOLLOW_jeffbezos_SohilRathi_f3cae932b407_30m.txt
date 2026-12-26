@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230215397_FOLLOW_jeffbezos_SohilRathi_f3cae932b407.txt
+Original SHA-256: 30ed843a08c087fab226d181d70f7b4f7532d679c20ef97399a9277d3058ffa8
+Change: FOLLOW @jeffbezos (ID 15506669) -> @SohilRathi (ID 1758000523033411584)
+Original observation (UTC): 2026-12-26T23:02:15.397Z
+Verified at (UTC): 2026-12-26T23:32:22.212Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T23:02:21.617Z
+Profile response SHA-256: 89de2cbab7d7080940f8b2bd368df27435c2417953c80a71f89c90e1c5253ef4
+Latest visible post (UTC): 2026-12-26T20:59:24Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 654
+GET https://api.twitter.com/2/users/15506669/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T23:32:21.851Z to 2026-12-26T23:32:22.212Z, HTTP 200, SHA-256 1c6322aee57e2e2ea19b807281519f11e5667feedb89b6d5c1562be747efcd16
+Private snapshot SHA-256 (uncompressed): 0eb18c5efd22656b176504e6b7f02bec7c01dd15470e1e09f8812ebdd044e7d9
