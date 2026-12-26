@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 023211161_FOLLOW_drewhouston_jacobli99_5443b895d95e
+Change: FOLLOW (inferred from account IDs)
+Source: @drewhouston (ID 14225267) https://x.com/drewhouston
+Target: @jacobli99 (ID 1308959250169774083) https://x.com/jacobli99
+X account fields (JSON extract): {"id":"1308959250169774083","name":"Jacob X. Li","username":"jacobli99"}
+Observed at (UTC): 2026-12-26T02:32:11.161Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1489
+GET https://api.twitter.com/2/users/14225267/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T19:47:08.962Z to 2026-12-24T19:47:09.327Z, HTTP 200, SHA-256 b08d65fce5d23442fc1ed48d46e9786f6f4be5839c69798e1b5689a172221ea7
+Page 2: 2026-12-24T19:47:09.332Z to 2026-12-24T19:47:09.685Z, HTTP 200, SHA-256 6ac170d0f6db9dac6a27310eaf8be963c18f43d7a946b94ec68c5177402fe1d1
+Private snapshot SHA-256 (uncompressed): d610bbd0c093f95f05ee1452e20258f4c41c24c877bbf74ff13d7e8ceacc82c5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1490
+GET https://api.twitter.com/2/users/14225267/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T02:32:10.468Z to 2026-12-26T02:32:10.872Z, HTTP 200, SHA-256 52640cb23315cac362e2384c88debbb382262112ac8149a2c6b6dfa148192f96
+Page 2: 2026-12-26T02:32:10.876Z to 2026-12-26T02:32:11.161Z, HTTP 200, SHA-256 7b3a7a67f36aecacd08af4d3354e68c5881132a7aa790ccff50420d5e7f71155
+Private snapshot SHA-256 (uncompressed): 42fafee21c0aa96b8e5f78013f47c72add5fc3911af44fa24c5097b78397cb85
