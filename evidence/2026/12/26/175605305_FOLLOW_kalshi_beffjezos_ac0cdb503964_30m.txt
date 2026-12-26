@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 175605305_FOLLOW_kalshi_beffjezos_ac0cdb503964.txt
+Original SHA-256: 4cd7d9cc08055713ed94e1dc1028f89836d839c3ecbc68c60ddce2ef931c2525
+Change: FOLLOW @kalshi (ID 1071484733543079936) -> @beffjezos (ID 1556550048862928898)
+Original observation (UTC): 2026-12-26T17:56:05.305Z
+Verified at (UTC): 2026-12-26T18:26:09.585Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T17:56:12.532Z
+Profile response SHA-256: 64350dda271123102cd8548f998e47580a7d88c4dffc2bd469e32c7e92ca84a8
+Latest visible post (UTC): 2026-12-26T14:33:08Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1987
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T18:26:08.851Z to 2026-12-26T18:26:09.214Z, HTTP 200, SHA-256 34b002bafac5f5f53656d8325d4d8d27545f3837ff32bfaba5fd9cbb0ec90cfe
+Page 2: 2026-12-26T18:26:09.217Z to 2026-12-26T18:26:09.585Z, HTTP 200, SHA-256 edca5793af32d7d602492b3bdf6226cc026e083104a2d6753ed91e11ceab17fb
+Private snapshot SHA-256 (uncompressed): 6f113b0476cc24f46c4f2032f8fd9feebbce79d8930783acbb838b002e3db39c
