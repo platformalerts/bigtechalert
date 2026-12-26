@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 113028840_FOLLOW_paoloardoino_luigidemeo_17b2f56cbadd
+Change: FOLLOW (inferred from account IDs)
+Source: @paoloardoino (ID 109404961) https://x.com/paoloardoino
+Target: @luigidemeo (ID 131207665) https://x.com/luigidemeo
+X account fields (JSON extract): {"id":"131207665","name":"Luigi D'Onorio DeMeo","username":"luigidemeo"}
+Observed at (UTC): 2026-12-26T11:30:28.840Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 909
+GET https://api.twitter.com/2/users/109404961/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T10:38:25.903Z to 2026-12-25T10:38:26.283Z, HTTP 200, SHA-256 bca0d4188acd6db7ddf67acd252fce199b30b3e414c0665081e02d6b7bd4242d
+Private snapshot SHA-256 (uncompressed): fcf82eadcc61ea1dfc18397040666cb8382bb483612adbeb815a0985ee010f27
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 910
+GET https://api.twitter.com/2/users/109404961/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T11:30:28.463Z to 2026-12-26T11:30:28.840Z, HTTP 200, SHA-256 7dc6962f2ee7fa99d6d1112869a82bd86ab6f6d37f07cfae2a8c8f10360e392a
+Private snapshot SHA-256 (uncompressed): 239d7cce00d4bc314580639dc981bdb04ddfcbf78274b82a1931ba99591e1dd2
