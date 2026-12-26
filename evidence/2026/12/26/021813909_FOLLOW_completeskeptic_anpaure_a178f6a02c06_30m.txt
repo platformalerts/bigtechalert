@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 021813909_FOLLOW_completeskeptic_anpaure_a178f6a02c06.txt
+Original SHA-256: 2a9ce6a86e3c3f4d2a455f7e3df59e5b01a19e09aadca35e2bb751c1d24c0553
+Change: FOLLOW @completeskeptic (ID 2867689615) -> @anpaure (ID 1689579219011956736)
+Original observation (UTC): 2026-12-26T02:18:13.909Z
+Verified at (UTC): 2026-12-26T02:48:19.458Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T02:18:16.801Z
+Profile response SHA-256: 64fd1c679995e3f79f70d5f9204c763639fb764d1cfcc721de7bcd4bd6e5fc85
+Latest visible post (UTC): 2026-12-25T15:13:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 82
+GET https://api.twitter.com/2/users/2867689615/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T02:48:19.233Z to 2026-12-26T02:48:19.458Z, HTTP 200, SHA-256 dde5217582c04b5cd78b5bae60f1a3391ddfcc83570294806112992f0b46cabe
+Private snapshot SHA-256 (uncompressed): c1a43552a1c55381168a78ab13393ea1b8fd1932cb330a1d65b5956e19f731c9
