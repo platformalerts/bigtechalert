@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 024949546_UNFOLLOW_ibmresearch_englebertv_42c87679d4cc
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ibmresearch (ID 16319797) https://x.com/ibmresearch
+Target: @englebertv (ID 298759262) https://x.com/englebertv
+X account fields (JSON extract): {"id":"298759262","name":"Vincent Englebert","username":"englebertv"}
+Observed at (UTC): 2026-12-26T02:49:49.546Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1084
+GET https://api.twitter.com/2/users/16319797/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T22:24:23.318Z to 2026-12-25T22:24:23.783Z, HTTP 200, SHA-256 b2275dde44128496ec618d278a71e993ec9468bdca99230434401ffc7eb67925
+Page 2: 2026-12-25T22:24:23.784Z to 2026-12-25T22:24:24.029Z, HTTP 200, SHA-256 8a6b0fb48ad53fbf4a28534a983aad8127bf353ee9db1ad1004c71bef0e236bb
+Private snapshot SHA-256 (uncompressed): af80a553b5c78391d8df559c2e5b704d559c00471789465d9bdae20143df13c2
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1083
+GET https://api.twitter.com/2/users/16319797/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T02:49:48.924Z to 2026-12-26T02:49:49.319Z, HTTP 200, SHA-256 74d534323796b9a6ae511b21343e665961198b71b24268fe088d7adb0481171b
+Page 2: 2026-12-26T02:49:49.321Z to 2026-12-26T02:49:49.546Z, HTTP 200, SHA-256 e31a5d5b3da1d563fbacbab477dfe05dcbb995fbf2d1a63100633ebe7ad81519
+Private snapshot SHA-256 (uncompressed): 98e49b67da97d083deda5224f93574a6245e4e1cc045717f9a240c91f73c5769
