@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 233012263_FOLLOW_poteto_maciekmikula_d6b5f69b17ca
+Change: FOLLOW (inferred from account IDs)
+Source: @poteto (ID 2832427459) https://x.com/poteto
+Target: @maciekmikula (ID 1399043732205363204) https://x.com/maciekmikula
+X account fields (JSON extract): {"id":"1399043732205363204","name":"Maciej Mikuła","username":"maciekmikula"}
+Observed at (UTC): 2026-12-26T23:30:12.263Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 911
+GET https://api.twitter.com/2/users/2832427459/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T16:41:28.232Z to 2026-12-26T16:41:28.865Z, HTTP 200, SHA-256 121acead6a1e29659d23929dd6c670edbd2147e1a45309b19850a256b831caf0
+Private snapshot SHA-256 (uncompressed): 15fb5af67aae936195547d6081f7253ba410bbfc304f01999dd318ca378f6fba
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 911
+GET https://api.twitter.com/2/users/2832427459/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T23:30:11.904Z to 2026-12-26T23:30:12.263Z, HTTP 200, SHA-256 eec7fda2383a1436679116d786c2b8e0ee01c754211b6d5169c16dbb27d101ed
+Private snapshot SHA-256 (uncompressed): ca89bb8b9693dc66e4b0267d35abab464b91ae9903f346034c16ff70e9329d49
