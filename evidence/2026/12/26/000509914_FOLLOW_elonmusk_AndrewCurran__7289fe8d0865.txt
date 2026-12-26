@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 000509914_FOLLOW_elonmusk_AndrewCurran__7289fe8d0865
+Change: FOLLOW (inferred from account IDs)
+Source: @elonmusk (ID 44196397) https://x.com/elonmusk
+Target: @AndrewCurran_ (ID 1538525334781370368) https://x.com/AndrewCurran_
+X account fields (JSON extract): {"id":"1538525334781370368","name":"Andrew Curran","username":"AndrewCurran_"}
+Observed at (UTC): 2026-12-26T00:05:09.914Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1435
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T00:00:10.197Z to 2026-12-26T00:00:10.616Z, HTTP 200, SHA-256 9941a7b7800361b8dbf7dc50ce70bb753ced7d53375aee33f74338b46deb1bb5
+Page 2: 2026-12-26T00:00:10.619Z to 2026-12-26T00:00:10.928Z, HTTP 200, SHA-256 224fa1347dc5a513643b4bb9f4e812f22abe6cb65ad917e144bfd5ed368f15df
+Private snapshot SHA-256 (uncompressed): 07c0682a562fc138576bd9dd3bd1f0d25083e60845fbd44a7b4857cf557caaec
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1436
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T00:05:09.154Z to 2026-12-26T00:05:09.578Z, HTTP 200, SHA-256 cee1253792f83f3bc75c2dda221adf8ab1a11f59924561c8673affe74e905972
+Page 2: 2026-12-26T00:05:09.581Z to 2026-12-26T00:05:09.914Z, HTTP 200, SHA-256 3977fe1b909a0c692213d1cea2f51d62dba6c442cc928f9b1680a17036edfdfe
+Private snapshot SHA-256 (uncompressed): e6b57d9bba50cf59cf4b513e7693c9f76d151a0ff7c41dafb796278438815133
