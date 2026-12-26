@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 204811195_UNFOLLOW_mcuban_TDCanes_b850beabc700
+Change: UNFOLLOW (inferred from account IDs)
+Source: @mcuban (ID 16228398) https://x.com/mcuban
+Target: @TDCanes (ID 951580019968675840) https://x.com/TDCanes
+X account fields (JSON extract): {"id":"951580019968675840","name":"Tom Dundon","username":"TDCanes"}
+Observed at (UTC): 2026-12-26T20:48:11.195Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1828
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T13:10:07.041Z to 2026-12-26T13:10:07.482Z, HTTP 200, SHA-256 7f05aa30940b98c9bf1e695edfb2f96c1b0ca9378af27d891c63da0d0d0378ee
+Page 2: 2026-12-26T13:10:07.485Z to 2026-12-26T13:10:07.836Z, HTTP 200, SHA-256 43514de11008a15fe38510dc3815ec7c369a6dcc57ec59ba090902805bedf2dc
+Private snapshot SHA-256 (uncompressed): dde062b3224a3d2780c2d24463d1191b35f04dab6bd08c5596f70d4aa6fa771a
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1827
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T20:48:10.469Z to 2026-12-26T20:48:10.870Z, HTTP 200, SHA-256 3f315fdeb8b7435920bb2f7d76dd463b4ed456bddf04f34c25526bba198adfda
+Page 2: 2026-12-26T20:48:10.873Z to 2026-12-26T20:48:11.195Z, HTTP 200, SHA-256 d6a2e6b2d8db266283626ff2e8e4e21fe264db71d66c02cdc21201f7226838ec
+Private snapshot SHA-256 (uncompressed): 5bed51ebdd7794988cba1d1c886075a64f0ea506e03abbc94d4892c84f424ae0
