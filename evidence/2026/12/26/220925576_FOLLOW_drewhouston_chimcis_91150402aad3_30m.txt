@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 220925576_FOLLOW_drewhouston_chimcis_91150402aad3.txt
+Original SHA-256: 68a68f2076533fbca617182c45ba6aee64e51e95d5ee08f3d1420c57aa903d18
+Change: FOLLOW @drewhouston (ID 14225267) -> @chimcis (ID 1896691262595440640)
+Original observation (UTC): 2026-12-26T22:09:25.576Z
+Verified at (UTC): 2026-12-26T22:39:29.533Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T22:09:30.177Z
+Profile response SHA-256: 9c3035000491cfe7767404d6b9e5d7edda2d4dbc808f207a446c813cf2646c37
+Latest visible post (UTC): 2026-12-26T21:45:15Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1491
+GET https://api.twitter.com/2/users/14225267/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T22:39:28.842Z to 2026-12-26T22:39:29.184Z, HTTP 200, SHA-256 5719486e706a1bd664c171beb99147bac874ddc491699b2b0d3600825068ddc0
+Page 2: 2026-12-26T22:39:29.189Z to 2026-12-26T22:39:29.533Z, HTTP 200, SHA-256 9fba4731dc6076bdb58b846ef77cc1bd52cb0c08d4746d51ef749d115f96b690
+Private snapshot SHA-256 (uncompressed): b306ca583939268aa50ccbfeb824292f4c238ecd59fbe3a5726b61595a322e63
