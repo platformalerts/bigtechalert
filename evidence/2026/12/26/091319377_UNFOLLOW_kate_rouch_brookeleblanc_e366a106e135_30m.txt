@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 091319377_UNFOLLOW_kate_rouch_brookeleblanc_e366a106e135.txt
+Original SHA-256: 3852b20fa99cb5f3301ad23c65950f1b028af593c389f03990b3dcdf9b0e74d7
+Change: UNFOLLOW @kate_rouch (ID 2462442644) -> @brookeleblanc (ID 331382754)
+Original observation (UTC): 2026-12-26T09:13:19.377Z
+Verified at (UTC): 2026-12-26T09:43:23.953Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-26T09:13:29.197Z
+Profile response SHA-256: b4289473c623c8bac7d62d959f4147eb4e0c8182c8022a1e975b2a17294905ea
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2949
+GET https://api.twitter.com/2/users/2462442644/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T09:43:22.849Z to 2026-12-26T09:43:23.219Z, HTTP 200, SHA-256 8cf5ad1681b6d50b05d267590ebd1f612e6964d03519111c433f20a55f073655
+Page 2: 2026-12-26T09:43:23.222Z to 2026-12-26T09:43:23.609Z, HTTP 200, SHA-256 0c4c32057b694b8d41cc3d605df7fa8f29e9680aeda6d3e3f141af4dba7e5c2f
+Page 3: 2026-12-26T09:43:23.615Z to 2026-12-26T09:43:23.953Z, HTTP 200, SHA-256 21fc75dbdc10ce6e4dd402f581631afb39a8d307b895375634b9f93285a7526d
+Private snapshot SHA-256 (uncompressed): 83d1b98ac151fa8ed5e1ecdb3630a6e7392fc36bbe7c7ccfb9fa7e0bbd3362ed
