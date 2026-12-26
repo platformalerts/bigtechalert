@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 102643316_FOLLOW_npew_zachrash_4bc758f16bb7
+Change: FOLLOW (inferred from account IDs)
+Source: @npew (ID 134318947) https://x.com/npew
+Target: @zachrash (ID 958438268613230592) https://x.com/zachrash
+X account fields (JSON extract): {"id":"958438268613230592","name":"Zach Rash","username":"zachrash"}
+Observed at (UTC): 2026-12-26T10:26:43.316Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 988
+GET https://api.twitter.com/2/users/134318947/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T21:39:05.077Z to 2026-12-25T21:39:05.520Z, HTTP 200, SHA-256 2e693a98eb206ec2c952252de6746eb39357ba6e73f993550be6e700bd4704de
+Private snapshot SHA-256 (uncompressed): ad6796329f08ecb878cf6dffdc173d6a921ec1deafa8df612f54f1346747b109
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 989
+GET https://api.twitter.com/2/users/134318947/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T10:26:42.892Z to 2026-12-26T10:26:43.316Z, HTTP 200, SHA-256 05fa3001d34a96220d00acff6e52050d1862c6ac8ef77843a5328a0547d6d759
+Private snapshot SHA-256 (uncompressed): f5278cc9ffc46cf560a270009a71f6b5cf250d395fb4347aea8d98dc717a703f
