@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 040411451_FOLLOW_bindureddy_AIAdsApps_5297ce1246c8
+Change: FOLLOW (inferred from account IDs)
+Source: @bindureddy (ID 6398252) https://x.com/bindureddy
+Target: @AIAdsApps (ID 1876876869192015872) https://x.com/AIAdsApps
+X account fields (JSON extract): {"id":"1876876869192015872","name":"AI, Ads & Apps ","username":"AIAdsApps"}
+Observed at (UTC): 2026-12-26T04:04:11.451Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 309
+GET https://api.twitter.com/2/users/6398252/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T13:10:08.619Z to 2026-12-25T13:10:08.887Z, HTTP 200, SHA-256 ebf78279b51f488c6bd342873306abbce9f3d5952b7294ffc412bd30028f4773
+Private snapshot SHA-256 (uncompressed): 0d47c0f7e4caaff2210f39126b4e4bcd5741bae1f80331d65ac9280d1fe182e3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 310
+GET https://api.twitter.com/2/users/6398252/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T04:04:11.158Z to 2026-12-26T04:04:11.451Z, HTTP 200, SHA-256 80d027832b5486b788bfc3cbf3c4f0fa70d9d056bca1d645acdcd616bb619842
+Private snapshot SHA-256 (uncompressed): 5e9b46b8a172eaacb3d472566f4b8af562e6f1a3ec7c2b15145f622e689315a2
