@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 205426041_FOLLOW_jmusk_theotarr__85658d1542b7
+Change: FOLLOW (inferred from account IDs)
+Source: @jmusk (ID 1845238708779483138) https://x.com/jmusk
+Target: @theotarr_ (ID 1486881741549838337) https://x.com/theotarr_
+X account fields (JSON extract): {"id":"1486881741549838337","name":"Theo Tarr","username":"theotarr_"}
+Observed at (UTC): 2026-12-26T20:54:26.041Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 511
+GET https://api.twitter.com/2/users/1845238708779483138/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T08:40:36.134Z to 2026-12-26T08:40:36.403Z, HTTP 200, SHA-256 78a68444cb256f9a4be59cfaa6851004a1135ab12483f0e0e551053bfc1adcb1
+Private snapshot SHA-256 (uncompressed): 5d586dad80661fa828dec65beec1cea94ca5563be06c034bf3bc701464b55613
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 512
+GET https://api.twitter.com/2/users/1845238708779483138/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T20:54:25.744Z to 2026-12-26T20:54:26.041Z, HTTP 200, SHA-256 096624225a60e7cc85533046950aca736696d5f73c9a6aadaef6cadc77851279
+Private snapshot SHA-256 (uncompressed): 1f1ba141dc8666797d01a972e53350898ef214cea0def29a8dec5abf16cabd29
