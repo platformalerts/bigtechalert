@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 105325614_FOLLOW_timsweeneyepic_malerart_7_a5969e40478c
+Change: FOLLOW (inferred from account IDs)
+Source: @timsweeneyepic (ID 1686323288) https://x.com/timsweeneyepic
+Target: @malerart_7 (ID 2058543122427297793) https://x.com/malerart_7
+X account fields (JSON extract): {"id":"2058543122427297793","name":"Maler Art 🎨","username":"malerart_7"}
+Observed at (UTC): 2026-12-26T10:53:25.614Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1280
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T03:27:16.752Z to 2026-12-26T03:27:17.221Z, HTTP 200, SHA-256 5ac3f8f6523d34a7ee74f3aae1f3a7570128d06f94ea6f212187e076e921e7da
+Page 2: 2026-12-26T03:27:17.227Z to 2026-12-26T03:27:17.479Z, HTTP 200, SHA-256 dec1c56b64f513d72a88ca9b14a6a960a60ff1269db4032f510001ff26bf72f9
+Private snapshot SHA-256 (uncompressed): 0ce008e7b37489f3ee5d0fef0f6b96c3de3d97949b9a8d55ae478ca34fa8f2cb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1281
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T10:53:25.023Z to 2026-12-26T10:53:25.362Z, HTTP 200, SHA-256 52bfcd20b4c2d6b192375bf901fed64a21f2b1890b85981d46150abdf2acc782
+Page 2: 2026-12-26T10:53:25.365Z to 2026-12-26T10:53:25.614Z, HTTP 200, SHA-256 d6a52ead9c13acd604556d770fd49c78933cfea1c01e5dd0971ad4b63032283d
+Private snapshot SHA-256 (uncompressed): 0c9891d4d101415c01ae20742172eff2ec7bedeac0659b0dadfafdf6d6634e0f
