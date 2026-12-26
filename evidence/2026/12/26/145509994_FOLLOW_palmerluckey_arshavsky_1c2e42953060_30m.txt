@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 145509994_FOLLOW_palmerluckey_arshavsky_1c2e42953060.txt
+Original SHA-256: 94b64f11edb6a8f98bd977dcb324ae99ee82099a3e08102a1ee570ebd39c2372
+Change: FOLLOW @palmerluckey (ID 294306372) -> @arshavsky (ID 1417538155)
+Original observation (UTC): 2026-12-26T14:55:09.994Z
+Verified at (UTC): 2026-12-26T15:25:16.918Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T14:55:15.574Z
+Profile response SHA-256: 8aadd0ee696b36c8e8c5991f038927fd795d8ec4a8aadccbda2dfa0b7c8544ca
+Latest visible post (UTC): 2026-12-26T01:50:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2350
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T15:25:15.826Z to 2026-12-26T15:25:16.198Z, HTTP 200, SHA-256 29a8c943de22dd3f7a72ea1c4d2d9417a6e43743f76d922e593b8834b9135bcb
+Page 2: 2026-12-26T15:25:16.202Z to 2026-12-26T15:25:16.635Z, HTTP 200, SHA-256 f3611bab88017e776b78b72d67fe9e35e3942aa8e4252bbb4b0e3a694a8e986d
+Page 3: 2026-12-26T15:25:16.643Z to 2026-12-26T15:25:16.918Z, HTTP 200, SHA-256 a3fd10d5ca599ff9abad6994011ee1ea161b3ff145311290949d8156ad9cab0a
+Private snapshot SHA-256 (uncompressed): 659bc552299bf46171d73c1988b6c88975652d387e6f240c2592bd511f322aa3
