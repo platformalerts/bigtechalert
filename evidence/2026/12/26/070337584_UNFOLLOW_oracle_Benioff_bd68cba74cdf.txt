@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 070337584_UNFOLLOW_oracle_Benioff_bd68cba74cdf
+Change: UNFOLLOW (inferred from account IDs)
+Source: @oracle (ID 809273) https://x.com/oracle
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-26T07:03:37.584Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 788
+GET https://api.twitter.com/2/users/809273/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T22:14:18.876Z to 2026-12-25T22:14:19.279Z, HTTP 200, SHA-256 3dbe494bdceb15dfd45b187e39527d712504bc6bf5faa060dbded3ecc5d8a30f
+Private snapshot SHA-256 (uncompressed): 3c28791f1d891588e1966d8b8d8fea3dddb4d03879b62f9bd8e3f32a1c880217
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 787
+GET https://api.twitter.com/2/users/809273/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T07:03:37.257Z to 2026-12-26T07:03:37.584Z, HTTP 200, SHA-256 56a92e1e7e421caad378fcbe31f8a012772fe9d1f125ee6ac6a873ce7b151a72
+Private snapshot SHA-256 (uncompressed): 85c2bacfc8a07b24398d4365bdec4458ed1777acd8659142d5c8b50f2ee4ab9a
