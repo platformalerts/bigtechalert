@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 030915498_UNFOLLOW_palmerluckey_Benioff_23b024f0a9c0
+Change: UNFOLLOW (inferred from account IDs)
+Source: @palmerluckey (ID 294306372) https://x.com/palmerluckey
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-26T03:09:15.498Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2347
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T18:29:28.195Z to 2026-12-25T18:29:28.581Z, HTTP 200, SHA-256 ebcaadf40f993afb8e5fe0f354eda037cf1a9ede093195826db1302b40cf1a23
+Page 2: 2026-12-25T18:29:28.584Z to 2026-12-25T18:29:28.948Z, HTTP 200, SHA-256 19313ec8925bd306fcd29b237d6d61957145910bcffc20140beac99fffe9dd15
+Page 3: 2026-12-25T18:29:28.952Z to 2026-12-25T18:29:29.203Z, HTTP 200, SHA-256 ff5ac4531c2c900d58978d70b03e4f030ea7deea6fa9f2120c69632ec3a1ea46
+Private snapshot SHA-256 (uncompressed): c1575d915feffff251be4a83130a1882a5f73c5a8f7ab4dcdaf10bbcc964d90c
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2348
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T03:09:14.354Z to 2026-12-26T03:09:14.836Z, HTTP 200, SHA-256 15a9e766211f30ebc8d185f83b92bc4409152f961696903d4bf2907a1a36f197
+Page 2: 2026-12-26T03:09:14.838Z to 2026-12-26T03:09:15.220Z, HTTP 200, SHA-256 1b8d9299b5206c466ffdd41068935b148d184b11bd491c536c9e536dd4b8e3c6
+Page 3: 2026-12-26T03:09:15.224Z to 2026-12-26T03:09:15.498Z, HTTP 200, SHA-256 40ac778bfd3d6178fdd20a038f86166d12190a7e73c232d6e9fd9cb91e70dac2
+Private snapshot SHA-256 (uncompressed): 66d4426c375fc1cf3fe7e07a71be0f5c99290f5be4531d519fdb6cb8ee5560d2
