@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 102643316_FOLLOW_npew_zachrash_4bc758f16bb7.txt
+Original SHA-256: cacb29a8e64253a137418baef8a85389dd7b81f423f9b9e28043503054481390
+Change: FOLLOW @npew (ID 134318947) -> @zachrash (ID 958438268613230592)
+Original observation (UTC): 2026-12-26T10:26:43.316Z
+Verified at (UTC): 2026-12-26T10:56:50.213Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T10:26:44.055Z
+Profile response SHA-256: 17b383a50b763a4fe35a9a07659aaf53eb1a57c1ecbe5d3f90d1107e2b9222f0
+Latest visible post (UTC): 2026-12-26T02:25:48Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 989
+GET https://api.twitter.com/2/users/134318947/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T10:56:49.860Z to 2026-12-26T10:56:50.213Z, HTTP 200, SHA-256 05fa3001d34a96220d00acff6e52050d1862c6ac8ef77843a5328a0547d6d759
+Private snapshot SHA-256 (uncompressed): c98d5a40cf9a05c4794c762176349170081beee80aba386a862219b9d5932460
