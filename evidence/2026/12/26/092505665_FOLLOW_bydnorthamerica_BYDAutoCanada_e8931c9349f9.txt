@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 092505665_FOLLOW_bydnorthamerica_BYDAutoCanada_e8931c9349f9
+Change: FOLLOW (inferred from account IDs)
+Source: @bydnorthamerica (ID 1653867783657250816) https://x.com/bydnorthamerica
+Target: @BYDAutoCanada (ID 1782933060268470272) https://x.com/BYDAutoCanada
+X account fields (JSON extract): {"id":"1782933060268470272","name":"BYDAutoCanada","username":"BYDAutoCanada"}
+Observed at (UTC): 2026-12-26T09:25:05.665Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 112
+GET https://api.twitter.com/2/users/1653867783657250816/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T15:07:15.436Z to 2026-12-25T15:07:15.747Z, HTTP 200, SHA-256 85a82525adc631436edcef88ba102c6b59632529588d0c08f507836d583b33f3
+Private snapshot SHA-256 (uncompressed): b75929a8e698fead8b813f274df399aadfa136605aac36a5abee09cfde129d10
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 113
+GET https://api.twitter.com/2/users/1653867783657250816/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T09:25:05.422Z to 2026-12-26T09:25:05.665Z, HTTP 200, SHA-256 462926e41c58c83f2596b4fed508b957f8a46596b52c46e3f0842e54c48ee00b
+Private snapshot SHA-256 (uncompressed): d6f8b30a7d334c77796e4ffdd87f6d5a610116ef437aca5333b3df176c000301
