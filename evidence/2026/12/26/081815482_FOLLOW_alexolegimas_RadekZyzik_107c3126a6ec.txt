@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 081815482_FOLLOW_alexolegimas_RadekZyzik_107c3126a6ec
+Change: FOLLOW (inferred from account IDs)
+Source: @alexolegimas (ID 1761533439566639105) https://x.com/alexolegimas
+Target: @RadekZyzik (ID 1938490717) https://x.com/RadekZyzik
+X account fields (JSON extract): {"id":"1938490717","name":"Radek Zyzik 🎓📚🇵🇱🇪🇺","username":"RadekZyzik"}
+Observed at (UTC): 2026-12-26T08:18:15.482Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2190
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T06:39:22.896Z to 2026-12-26T06:39:23.408Z, HTTP 200, SHA-256 d4014905eb1745d391a93afaeb832b12677146b69ef1d5e04a009096f7ac1876
+Page 2: 2026-12-26T06:39:23.412Z to 2026-12-26T06:39:23.789Z, HTTP 200, SHA-256 8090a217930fdf66d58ee2a24f05dac9e79c406dde11c5cd9685be5ab84dfc74
+Page 3: 2026-12-26T06:39:23.793Z to 2026-12-26T06:39:24.049Z, HTTP 200, SHA-256 649366b628dd6aeaa30e3c533f5b72ab2eb2c4d413b05622f26c3b696ab811ce
+Private snapshot SHA-256 (uncompressed): a43e7d1b470b003bed7b6ca8f1351ec2f1e5aa3e5eb814733c4d3b1cd706c9ba
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2191
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T08:18:14.490Z to 2026-12-26T08:18:14.836Z, HTTP 200, SHA-256 d4014905eb1745d391a93afaeb832b12677146b69ef1d5e04a009096f7ac1876
+Page 2: 2026-12-26T08:18:14.838Z to 2026-12-26T08:18:15.195Z, HTTP 200, SHA-256 8042d5da8265bd9df100939488e34812ca1ebc6de533a013702f0d0e363d281b
+Page 3: 2026-12-26T08:18:15.199Z to 2026-12-26T08:18:15.482Z, HTTP 200, SHA-256 0831528dbfb74c289957e74ec9872a1ee5007ba8bc3e26cc90593aae2348532c
+Private snapshot SHA-256 (uncompressed): 59e4ad1efa3ff21a42c140d7ede17806ccb26b3f40b1411d4b85b7a42204e217
