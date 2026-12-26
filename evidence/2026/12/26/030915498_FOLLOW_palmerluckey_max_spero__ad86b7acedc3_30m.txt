@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 030915498_FOLLOW_palmerluckey_max_spero__ad86b7acedc3.txt
+Original SHA-256: 5e68a5d4de9e73d5c7b0e7017f3b31de75cfdc4232675e8ef40bccef688de381
+Change: FOLLOW @palmerluckey (ID 294306372) -> @max_spero_ (ID 1618116703996502016)
+Original observation (UTC): 2026-12-26T03:09:15.498Z
+Verified at (UTC): 2026-12-26T03:39:22.983Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T03:09:18.417Z
+Profile response SHA-256: d19dbc8903c30b17f0cf63e5b26b75a809bdcaeef1c1b6394d8821179d976c37
+Latest visible post (UTC): 2026-12-25T23:15:06Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2348
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T03:39:21.892Z to 2026-12-26T03:39:22.300Z, HTTP 200, SHA-256 15a9e766211f30ebc8d185f83b92bc4409152f961696903d4bf2907a1a36f197
+Page 2: 2026-12-26T03:39:22.303Z to 2026-12-26T03:39:22.687Z, HTTP 200, SHA-256 1b8d9299b5206c466ffdd41068935b148d184b11bd491c536c9e536dd4b8e3c6
+Page 3: 2026-12-26T03:39:22.696Z to 2026-12-26T03:39:22.983Z, HTTP 200, SHA-256 40ac778bfd3d6178fdd20a038f86166d12190a7e73c232d6e9fd9cb91e70dac2
+Private snapshot SHA-256 (uncompressed): f3c86416664801f697c46f8f2bf26b84a53a80af83d126f14ca15558456d12cc
