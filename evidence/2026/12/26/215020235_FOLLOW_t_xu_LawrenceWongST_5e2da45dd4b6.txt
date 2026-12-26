@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 215020235_FOLLOW_t_xu_LawrenceWongST_5e2da45dd4b6
+Change: FOLLOW (inferred from account IDs)
+Source: @t_xu (ID 39055217) https://x.com/t_xu
+Target: @LawrenceWongST (ID 282161299) https://x.com/LawrenceWongST
+X account fields (JSON extract): {"id":"282161299","name":"Lawrence Wong","username":"LawrenceWongST"}
+Observed at (UTC): 2026-12-26T21:50:20.235Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 448
+GET https://api.twitter.com/2/users/39055217/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T07:38:22.887Z to 2026-12-25T07:38:23.173Z, HTTP 200, SHA-256 39e82bcdc06fabd0ef33da01b91892a4fc6f8f613eaf65ad406f9509eadba608
+Private snapshot SHA-256 (uncompressed): 8311e923ae44dbabc32e4e7a726f270d60164cce4520a71140d26b5273f49e4b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 449
+GET https://api.twitter.com/2/users/39055217/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T21:50:19.912Z to 2026-12-26T21:50:20.235Z, HTTP 200, SHA-256 566b2453bc6af7f682ccc2007f9feb199c451e882a65b6a5f1865696f9ab47d1
+Private snapshot SHA-256 (uncompressed): 1993b2ab464ae59781890edce1a12eb851fd0489e516c55b911aa493d70ad5a6
