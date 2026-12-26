@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 145509994_FOLLOW_palmerluckey_arshavsky_1c2e42953060
+Change: FOLLOW (inferred from account IDs)
+Source: @palmerluckey (ID 294306372) https://x.com/palmerluckey
+Target: @arshavsky (ID 1417538155) https://x.com/arshavsky
+X account fields (JSON extract): {"id":"1417538155","name":"Max Arshavsky","username":"arshavsky"}
+Observed at (UTC): 2026-12-26T14:55:09.994Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2348
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T06:35:29.929Z to 2026-12-26T06:35:30.310Z, HTTP 200, SHA-256 15a9e766211f30ebc8d185f83b92bc4409152f961696903d4bf2907a1a36f197
+Page 2: 2026-12-26T06:35:30.313Z to 2026-12-26T06:35:30.674Z, HTTP 200, SHA-256 1b8d9299b5206c466ffdd41068935b148d184b11bd491c536c9e536dd4b8e3c6
+Page 3: 2026-12-26T06:35:30.676Z to 2026-12-26T06:35:31.076Z, HTTP 200, SHA-256 40ac778bfd3d6178fdd20a038f86166d12190a7e73c232d6e9fd9cb91e70dac2
+Private snapshot SHA-256 (uncompressed): 1ec596947e2d909bff583a5fa956dcea0306f9aa05d63cead870096ba2c9cb8d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2350
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T14:55:08.706Z to 2026-12-26T14:55:09.262Z, HTTP 200, SHA-256 29a8c943de22dd3f7a72ea1c4d2d9417a6e43743f76d922e593b8834b9135bcb
+Page 2: 2026-12-26T14:55:09.266Z to 2026-12-26T14:55:09.646Z, HTTP 200, SHA-256 f3611bab88017e776b78b72d67fe9e35e3942aa8e4252bbb4b0e3a694a8e986d
+Page 3: 2026-12-26T14:55:09.657Z to 2026-12-26T14:55:09.994Z, HTTP 200, SHA-256 a3fd10d5ca599ff9abad6994011ee1ea161b3ff145311290949d8156ad9cab0a
+Private snapshot SHA-256 (uncompressed): 7e16222c382d20f3993a5aaa63624e42260f170545eb6c8aa2cb9a4f8d108800
