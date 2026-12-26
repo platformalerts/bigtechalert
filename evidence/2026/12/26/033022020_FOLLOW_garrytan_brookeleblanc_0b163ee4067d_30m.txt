@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 033022020_FOLLOW_garrytan_brookeleblanc_0b163ee4067d.txt
+Original SHA-256: bc7dabea393ef348b88194c4ea985145fa950062d863c679278aee92fd46b4d1
+Change: FOLLOW @garrytan (ID 11768582) -> @brookeleblanc (ID 331382754)
+Original observation (UTC): 2026-12-26T03:30:22.020Z
+Verified at (UTC): 2026-12-26T04:00:25.520Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T03:30:27.274Z
+Profile response SHA-256: 215b4b0261889af2744630658f23b07ac9c0a3c7fbfb518b70277ea5ef0871af
+Latest visible post (UTC): 2026-10-29T22:58:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5731
+GET https://api.twitter.com/2/users/11768582/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-26T04:00:22.859Z to 2026-12-26T04:00:23.280Z, HTTP 200, SHA-256 d3a34907c311aca3b5e771e87253724b30be6f9bfbeddfe91dcfd82d9ccf785a
+Page 2: 2026-12-26T04:00:23.283Z to 2026-12-26T04:00:23.793Z, HTTP 200, SHA-256 cca83b358255b33c62da48369e609fad4bc2c7481c34e07eb0daa4ac99414083
+Page 3: 2026-12-26T04:00:23.802Z to 2026-12-26T04:00:24.360Z, HTTP 200, SHA-256 3e4ebc61c4beb9393f200f0de326b553c0e5b88e493e55b59c05e7611cbfced5
+Page 4: 2026-12-26T04:00:24.362Z to 2026-12-26T04:00:24.741Z, HTTP 200, SHA-256 e3d21d253b88a4c3aa7d64766fe0ffda9d4d398d8416dddc8da6b0ee6b935025
+Page 5: 2026-12-26T04:00:24.750Z to 2026-12-26T04:00:25.186Z, HTTP 200, SHA-256 ae15d2e67fd1ea30fddb54b8ca7b80ed19bc2c73145ea3cff8831194911cb8dd
+Page 6: 2026-12-26T04:00:25.190Z to 2026-12-26T04:00:25.520Z, HTTP 200, SHA-256 3bb815b4d96d108a863f42484ff01375e94dd1ebfdfe57c20a773dda4d9e66cc
+Private snapshot SHA-256 (uncompressed): a50a4faecdb325db6a2023e5f54d39de02b06c3fe06b522dce1691595e9ceec6
