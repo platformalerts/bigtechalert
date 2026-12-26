@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 105325614_FOLLOW_timsweeneyepic_malerart_7_a5969e40478c.txt
+Original SHA-256: 839488c3f1f22d7723f916e2e480433d66546a2a169b1ef416e1e7cf01f69212
+Change: FOLLOW @timsweeneyepic (ID 1686323288) -> @malerart_7 (ID 2058543122427297793)
+Original observation (UTC): 2026-12-26T10:53:25.614Z
+Verified at (UTC): 2026-12-26T11:23:27.481Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T10:53:36.048Z
+Profile response SHA-256: c1df558a459659d44b8a5ec2190ff3f64007767e0c5be226b104a70eff1a6241
+Latest visible post (UTC): 2026-12-26T10:51:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1281
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T11:23:26.848Z to 2026-12-26T11:23:27.216Z, HTTP 200, SHA-256 52bfcd20b4c2d6b192375bf901fed64a21f2b1890b85981d46150abdf2acc782
+Page 2: 2026-12-26T11:23:27.219Z to 2026-12-26T11:23:27.481Z, HTTP 200, SHA-256 d6a52ead9c13acd604556d770fd49c78933cfea1c01e5dd0971ad4b63032283d
+Private snapshot SHA-256 (uncompressed): 32511f9d97a954323f670146508038e1d098f660b5e3998abe83c93b2e3adb2a
