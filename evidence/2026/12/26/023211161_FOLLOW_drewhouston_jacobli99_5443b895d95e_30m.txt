@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 023211161_FOLLOW_drewhouston_jacobli99_5443b895d95e.txt
+Original SHA-256: 6bd8e4d7b4e181dbe622a2d19d86b81d54fcbe74acba78725040158a50977cc6
+Change: FOLLOW @drewhouston (ID 14225267) -> @jacobli99 (ID 1308959250169774083)
+Original observation (UTC): 2026-12-26T02:32:11.161Z
+Verified at (UTC): 2026-12-26T03:02:14.248Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T02:32:22.089Z
+Profile response SHA-256: e79a056bf57d612dd516ce9a7a7efe742e284df9fb936e3d12df4e7f1d4e0487
+Latest visible post (UTC): 2026-12-25T23:39:19Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1490
+GET https://api.twitter.com/2/users/14225267/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T03:02:13.482Z to 2026-12-26T03:02:13.940Z, HTTP 200, SHA-256 52640cb23315cac362e2384c88debbb382262112ac8149a2c6b6dfa148192f96
+Page 2: 2026-12-26T03:02:13.943Z to 2026-12-26T03:02:14.248Z, HTTP 200, SHA-256 7b3a7a67f36aecacd08af4d3354e68c5881132a7aa790ccff50420d5e7f71155
+Private snapshot SHA-256 (uncompressed): a31f33acabd303e3cafb8ad22dc7093df78144e19a3c8ffdf3a57d4356b346a8
