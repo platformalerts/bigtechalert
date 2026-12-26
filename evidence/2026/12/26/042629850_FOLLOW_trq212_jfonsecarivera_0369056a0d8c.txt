@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 042629850_FOLLOW_trq212_jfonsecarivera_0369056a0d8c
+Change: FOLLOW (inferred from account IDs)
+Source: @trq212 (ID 352806502) https://x.com/trq212
+Target: @jfonsecarivera (ID 1495116577179639812) https://x.com/jfonsecarivera
+X account fields (JSON extract): {"id":"1495116577179639812","name":"josh :)","username":"jfonsecarivera"}
+Observed at (UTC): 2026-12-26T04:26:29.850Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2100
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T23:00:24.897Z to 2026-12-25T23:00:25.248Z, HTTP 200, SHA-256 10a25e4fd2c86c5a7723f43701d9340507c9beb6c0e0549fa8ec4b0798539ff9
+Page 2: 2026-12-25T23:00:25.251Z to 2026-12-25T23:00:25.699Z, HTTP 200, SHA-256 404a4a69842080ec9b02260994f06046bf0e4b6694a5b99fe458f6973135a07e
+Page 3: 2026-12-25T23:00:25.704Z to 2026-12-25T23:00:25.944Z, HTTP 200, SHA-256 3484f9091109eb80409b09d6db446e4f6ba12756364feaa4395f84f1688bd364
+Private snapshot SHA-256 (uncompressed): 0bac7cf900fd177a6331957a820bf9b670fbd20376ec2a8af42bc4b89c40ca0b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2101
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T04:26:28.409Z to 2026-12-26T04:26:29.140Z, HTTP 200, SHA-256 52288aac2fd505bb5eddc80494b800f5e69f11079c5bc27160701a97431e8c00
+Page 2: 2026-12-26T04:26:29.146Z to 2026-12-26T04:26:29.578Z, HTTP 200, SHA-256 25ea5e1ae7c4cb35c402173e0bf12b1be051fde987ff1f5c1cf1a1319037af50
+Page 3: 2026-12-26T04:26:29.585Z to 2026-12-26T04:26:29.850Z, HTTP 200, SHA-256 a6e6d6c0f9e740632b961a5a187371232a8e2a975efded4693fc01479a385001
+Private snapshot SHA-256 (uncompressed): da1564ef036ea8224d9069cfd4fc759bbd0a11c4cedd01a8b9f7acdde0a0963f
