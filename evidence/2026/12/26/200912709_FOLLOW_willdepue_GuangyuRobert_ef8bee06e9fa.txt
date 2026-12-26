@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 200912709_FOLLOW_willdepue_GuangyuRobert_ef8bee06e9fa
+Change: FOLLOW (inferred from account IDs)
+Source: @willdepue (ID 998575387067142144) https://x.com/willdepue
+Target: @GuangyuRobert (ID 1084928033935540227) https://x.com/GuangyuRobert
+X account fields (JSON extract): {"id":"1084928033935540227","name":"Robert Yang","username":"GuangyuRobert"}
+Observed at (UTC): 2026-12-26T20:09:12.709Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2918
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T15:36:20.612Z to 2026-12-26T15:36:20.974Z, HTTP 200, SHA-256 ecbc20301d0002801d8a70c7bc7308f18dd43e7b126f480aa6a32ab9ffe412aa
+Page 2: 2026-12-26T15:36:20.983Z to 2026-12-26T15:36:21.402Z, HTTP 200, SHA-256 cc0474fe7b7fc7cc3c7d55aedcfd8925aed206f3566d507e22ff298194f22d1d
+Page 3: 2026-12-26T15:36:21.408Z to 2026-12-26T15:36:21.798Z, HTTP 200, SHA-256 c0e5661c9412b8d8dc06f4b8280d22508d72feba0e430883c0ada96c8f3b3a94
+Private snapshot SHA-256 (uncompressed): cc1c3284d541eb7b9eb53058ce3c05cd1a8619703cdc29980eb78136811ac8f6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2920
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T20:09:11.620Z to 2026-12-26T20:09:11.987Z, HTTP 200, SHA-256 31180294065af6a6b46a81e50f9a4cf8a03f51d00db3009c745855573f8238b2
+Page 2: 2026-12-26T20:09:11.989Z to 2026-12-26T20:09:12.346Z, HTTP 200, SHA-256 fa18fb8ba96eb17bbb5a30115c0ce648b059a82b936af173871ad63b22e030e4
+Page 3: 2026-12-26T20:09:12.351Z to 2026-12-26T20:09:12.709Z, HTTP 200, SHA-256 17eab44dd190e7ca3d6d7959641013f83852edbcd2c72a795cc17ece55e87960
+Private snapshot SHA-256 (uncompressed): 88349c582b4ebe9f43ad9bfc829bf7a802016d4936a6e7f80572342a038cac31
