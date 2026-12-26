@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 165915489_FOLLOW_michaelnicollsx_mattyp_abbdf61a08aa
+Change: FOLLOW (inferred from account IDs)
+Source: @michaelnicollsx (ID 1745904877283442688) https://x.com/michaelnicollsx
+Target: @mattyp (ID 1518984544421965824) https://x.com/mattyp
+X account fields (JSON extract): {"id":"1518984544421965824","name":"matt palmer","username":"mattyp"}
+Observed at (UTC): 2026-12-26T16:59:15.489Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 220
+GET https://api.twitter.com/2/users/1745904877283442688/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T16:53:19.424Z to 2026-12-25T16:53:19.726Z, HTTP 200, SHA-256 77c1530734e0997518d346825b5eafb0591a2e3b98590cee88e72798d379732a
+Private snapshot SHA-256 (uncompressed): b6abf193b6b6eae713a26327629dab22762f77bd9d6df107bd7d96dc8a40ba66
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 221
+GET https://api.twitter.com/2/users/1745904877283442688/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T16:59:15.211Z to 2026-12-26T16:59:15.489Z, HTTP 200, SHA-256 4b0825fd740db2cced3bc4c50337bc7d43bc3fb213e3141ede79e925d7f85a0a
+Private snapshot SHA-256 (uncompressed): 47e16b71a6488fd056ecfc98f4a5d8fcb267e001995d70b327384bc9c2986b57
