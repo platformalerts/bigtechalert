@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 230522350_FOLLOW_npew_pthangeda__b402da667366
+Change: FOLLOW (inferred from account IDs)
+Source: @npew (ID 134318947) https://x.com/npew
+Target: @pthangeda_ (ID 1388649196195139587) https://x.com/pthangeda_
+X account fields (JSON extract): {"id":"1388649196195139587","name":"Pranay Thangeda","username":"pthangeda_"}
+Observed at (UTC): 2026-12-26T23:05:22.350Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 989
+GET https://api.twitter.com/2/users/134318947/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T10:26:42.892Z to 2026-12-26T10:26:43.316Z, HTTP 200, SHA-256 05fa3001d34a96220d00acff6e52050d1862c6ac8ef77843a5328a0547d6d759
+Private snapshot SHA-256 (uncompressed): f5278cc9ffc46cf560a270009a71f6b5cf250d395fb4347aea8d98dc717a703f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 990
+GET https://api.twitter.com/2/users/134318947/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T23:05:21.873Z to 2026-12-26T23:05:22.350Z, HTTP 200, SHA-256 47ad900d5b9a1b8d4421b986c165129b5c30005cb4abde097086e4759b7564d8
+Private snapshot SHA-256 (uncompressed): 87cf53a435c07e73b5aa45b3f21f3f28d56f31dfb71136cf89d6b7604aab0a7f
