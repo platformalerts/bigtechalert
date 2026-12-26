@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 073438288_FOLLOW_brian_armstrong_250YearsAgoLive_6efef62c191a
+Change: FOLLOW (inferred from account IDs)
+Source: @brian_armstrong (ID 14379660) https://x.com/brian_armstrong
+Target: @250YearsAgoLive (ID 1869186114646421504) https://x.com/250YearsAgoLive
+X account fields (JSON extract): {"id":"1869186114646421504","name":"1776 Live","username":"250YearsAgoLive"}
+Observed at (UTC): 2026-12-26T07:34:38.288Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 847
+GET https://api.twitter.com/2/users/14379660/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T14:58:09.273Z to 2026-12-25T14:58:09.612Z, HTTP 200, SHA-256 3923ec52b8d0025583d814ad01cbcae99fe7980f25253645516b040931756983
+Private snapshot SHA-256 (uncompressed): c053fb65367a85778de86b0ae1ee4cd9977cff59e6afa2888bd122c714a86f9c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 848
+GET https://api.twitter.com/2/users/14379660/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T07:34:37.968Z to 2026-12-26T07:34:38.288Z, HTTP 200, SHA-256 ccd5121fe8264b1114aceb089c564cbfc73b303960afddbb0867504943c252b6
+Private snapshot SHA-256 (uncompressed): b9f7563951589ed8cc15f04115d52b0f52b36e73db25bd7689ef54c208e237aa
