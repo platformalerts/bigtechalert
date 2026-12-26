@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 175605305_FOLLOW_kalshi_beffjezos_ac0cdb503964
+Change: FOLLOW (inferred from account IDs)
+Source: @kalshi (ID 1071484733543079936) https://x.com/kalshi
+Target: @beffjezos (ID 1556550048862928898) https://x.com/beffjezos
+X account fields (JSON extract): {"id":"1556550048862928898","name":"Beff","username":"beffjezos"}
+Observed at (UTC): 2026-12-26T17:56:05.305Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1986
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T11:13:47.422Z to 2026-12-25T11:13:47.859Z, HTTP 200, SHA-256 658a44af80f0b73999aa4705c3bc3a01ff156635842f7217eed3df63cdf2d1b8
+Page 2: 2026-12-25T11:13:47.864Z to 2026-12-25T11:13:48.276Z, HTTP 200, SHA-256 bbc23374ae195ccfef548dd2a698d4c023c358d907772218ebfd52b578fd1bc3
+Private snapshot SHA-256 (uncompressed): 6e2b8661ccf7a043774296635a8bcbece2cb77e25a45ac745b65f27e4fbd1d6e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1987
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T17:56:04.450Z to 2026-12-26T17:56:04.880Z, HTTP 200, SHA-256 34b002bafac5f5f53656d8325d4d8d27545f3837ff32bfaba5fd9cbb0ec90cfe
+Page 2: 2026-12-26T17:56:04.883Z to 2026-12-26T17:56:05.305Z, HTTP 200, SHA-256 edca5793af32d7d602492b3bdf6226cc026e083104a2d6753ed91e11ceab17fb
+Private snapshot SHA-256 (uncompressed): 1e020bab4485b7fab4031019d9de74a97430308d4bb5554baa5c5a8a637dffb4
