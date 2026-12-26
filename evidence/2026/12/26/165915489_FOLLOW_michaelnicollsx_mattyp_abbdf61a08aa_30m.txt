@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 165915489_FOLLOW_michaelnicollsx_mattyp_abbdf61a08aa.txt
+Original SHA-256: 289bbb4ade7d546241b0cd4a2b631eb78b8db65b95c9d8dc8f339e3d56b07048
+Change: FOLLOW @michaelnicollsx (ID 1745904877283442688) -> @mattyp (ID 1518984544421965824)
+Original observation (UTC): 2026-12-26T16:59:15.489Z
+Verified at (UTC): 2026-12-26T17:29:20.132Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T16:59:17.888Z
+Profile response SHA-256: 713979c482bcac1bd2045087f82236c8d50628d87cf24a203746b923d88cbdd4
+Latest visible post (UTC): 2026-12-26T16:52:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 221
+GET https://api.twitter.com/2/users/1745904877283442688/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T17:29:19.848Z to 2026-12-26T17:29:20.132Z, HTTP 200, SHA-256 4b0825fd740db2cced3bc4c50337bc7d43bc3fb213e3141ede79e925d7f85a0a
+Private snapshot SHA-256 (uncompressed): 3512418606f5a1f5cc87a12b9f5396239e0b56deec42277987c22c7bc53b7e50
