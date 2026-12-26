@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 132524071_FOLLOW_chrispark_daveschatz_a3050f1b54ba.txt
+Original SHA-256: cb4c168e015cbb9b208fee2a18eee866f7f5f444978496487cb0d21ed7bf8e5a
+Change: FOLLOW @chrispark (ID 2533341854) -> @daveschatz (ID 17468331)
+Original observation (UTC): 2026-12-26T13:25:24.071Z
+Verified at (UTC): 2026-12-26T13:55:25.711Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T13:25:25.596Z
+Profile response SHA-256: ae50826fac5c32ddc05d68319ccb85c82a28e41319b9950b8e100cd6d85174f8
+Latest visible post (UTC): 2026-12-26T04:48:57Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1998
+GET https://api.twitter.com/2/users/2533341854/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T13:55:24.863Z to 2026-12-26T13:55:25.273Z, HTTP 200, SHA-256 1a0b537665296b7fc04b9b51779887fc0a10cb4fe06195114e521613b7f0be7b
+Page 2: 2026-12-26T13:55:25.276Z to 2026-12-26T13:55:25.711Z, HTTP 200, SHA-256 40d1ba089cbb90e26a30c05595599dba72f824bda51bc1158f3704d693e26cf9
+Private snapshot SHA-256 (uncompressed): 58965ababa72c3f832b79d34ea3a60cc8ba0fcc7f31bb41fb6dcc8ce8d294d15
