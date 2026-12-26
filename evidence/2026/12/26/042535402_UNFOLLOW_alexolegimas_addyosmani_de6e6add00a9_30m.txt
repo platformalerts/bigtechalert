@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 042535402_UNFOLLOW_alexolegimas_addyosmani_de6e6add00a9.txt
+Original SHA-256: aca32e3186be7884033b16092b32ad2b077e508f6ffd7cf58f6a7341ff0d6408
+Change: UNFOLLOW @alexolegimas (ID 1761533439566639105) -> @addyosmani (ID 35432643)
+Original observation (UTC): 2026-12-26T04:25:35.402Z
+Verified at (UTC): 2026-12-26T04:55:37.987Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T04:25:39.124Z
+Profile response SHA-256: 14513516954f0163b245f286e3c28ca086d99f993b15179147acbfb2c4acf266
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2190
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T04:55:36.840Z to 2026-12-26T04:55:37.354Z, HTTP 200, SHA-256 d4014905eb1745d391a93afaeb832b12677146b69ef1d5e04a009096f7ac1876
+Page 2: 2026-12-26T04:55:37.356Z to 2026-12-26T04:55:37.739Z, HTTP 200, SHA-256 8090a217930fdf66d58ee2a24f05dac9e79c406dde11c5cd9685be5ab84dfc74
+Page 3: 2026-12-26T04:55:37.743Z to 2026-12-26T04:55:37.987Z, HTTP 200, SHA-256 649366b628dd6aeaa30e3c533f5b72ab2eb2c4d413b05622f26c3b696ab811ce
+Private snapshot SHA-256 (uncompressed): 85abeb4eb2e98500e2020c6eec164602629c009d40a4ae3421dae2d5e4835cc0
