@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 234858811_FOLLOW_kevinweil_hesspresso__fc1fa3d4f3a3
+Change: FOLLOW (inferred from account IDs)
+Source: @kevinweil (ID 3452911) https://x.com/kevinweil
+Target: @hesspresso_ (ID 803780480449462273) https://x.com/hesspresso_
+X account fields (JSON extract): {"id":"803780480449462273","name":"Sarah Hess","username":"hesspresso_"}
+Observed at (UTC): 2026-12-26T23:48:58.811Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2769
+GET https://api.twitter.com/2/users/3452911/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T00:03:21.372Z to 2026-12-26T00:03:21.750Z, HTTP 200, SHA-256 d3ad8cfbd6c4f4d6d7eb70b3b86d8f383c3355af91e523c1932b6c8dd65ecb2c
+Page 2: 2026-12-26T00:03:21.752Z to 2026-12-26T00:03:22.102Z, HTTP 200, SHA-256 0585f1b8bd40c18251fdbf840634e54ef3cb380f754c1a446034ee67806eb7e4
+Page 3: 2026-12-26T00:03:22.104Z to 2026-12-26T00:03:22.537Z, HTTP 200, SHA-256 8a060988eb57c0b7b07d26034ff82b012abe495c66b09d70f587bc6d9d9144f2
+Private snapshot SHA-256 (uncompressed): 7a5968906b84f4e68f84b029e82542ed1779962a2b5fb6d1aa15562af6b2e1ef
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2771
+GET https://api.twitter.com/2/users/3452911/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T23:48:57.721Z to 2026-12-26T23:48:58.092Z, HTTP 200, SHA-256 d7fc01213b60a67325b1944eef800e52a58c4ec9d4590e4a81e3c48b2887b423
+Page 2: 2026-12-26T23:48:58.095Z to 2026-12-26T23:48:58.512Z, HTTP 200, SHA-256 305bde5f857a05a73d2a7d2c9b18b9ba2035e8ce7a887500f3e339216308b182
+Page 3: 2026-12-26T23:48:58.514Z to 2026-12-26T23:48:58.811Z, HTTP 200, SHA-256 e7143a57efe5910bdb11fbe239f7e002c307a9335b949d17d8703bd7df693b59
+Private snapshot SHA-256 (uncompressed): b1d761406429738ecf9e458c1f8745e388563d63486f7bdb621b935eeb0c47a1
