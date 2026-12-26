@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 163109922_FOLLOW_baglino_parisingh_fe5a61d555b5
+Change: FOLLOW (inferred from account IDs)
+Source: @baglino (ID 17066733) https://x.com/baglino
+Target: @parisingh (ID 30629058) https://x.com/parisingh
+X account fields (JSON extract): {"id":"30629058","name":"Pari Singh","username":"parisingh"}
+Observed at (UTC): 2026-12-26T16:31:09.922Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 83
+GET https://api.twitter.com/2/users/17066733/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T10:34:26.583Z to 2026-12-26T10:34:26.833Z, HTTP 200, SHA-256 fe5429454bf7a721a3205c7d53b5b884b1464121811e6be536b6004fb84ed4ac
+Private snapshot SHA-256 (uncompressed): 0570bc5c734713fb96005b01f427a3450a2c741659c243c2a5862f16c9af572e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 84
+GET https://api.twitter.com/2/users/17066733/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T16:31:09.638Z to 2026-12-26T16:31:09.922Z, HTTP 200, SHA-256 2de281ca0f092026619bc0e78d84e5f399cc67998c5c729dcdad9b613074cafa
+Private snapshot SHA-256 (uncompressed): cf71fb97de64e788b2065396ce8f7f4d2a29f54ddb10ad0e8881d1ff2775b23c
