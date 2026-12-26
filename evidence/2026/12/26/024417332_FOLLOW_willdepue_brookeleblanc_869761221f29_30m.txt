@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024417332_FOLLOW_willdepue_brookeleblanc_869761221f29.txt
+Original SHA-256: 577ff49f65242ddab0b1b91e8db1137fe8c9685d24983547078cefcd331f06e3
+Change: FOLLOW @willdepue (ID 998575387067142144) -> @brookeleblanc (ID 331382754)
+Original observation (UTC): 2026-12-26T02:44:17.332Z
+Verified at (UTC): 2026-12-26T03:14:27.534Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T02:44:25.133Z
+Profile response SHA-256: 215b4b0261889af2744630658f23b07ac9c0a3c7fbfb518b70277ea5ef0871af
+Latest visible post (UTC): 2026-10-29T22:58:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2919
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T03:14:26.288Z to 2026-12-26T03:14:26.697Z, HTTP 200, SHA-256 6695b2a04814f78c802566ffb3977fb4ba67e47e19fad02f314b844292475c4d
+Page 2: 2026-12-26T03:14:26.699Z to 2026-12-26T03:14:27.162Z, HTTP 200, SHA-256 cc0474fe7b7fc7cc3c7d55aedcfd8925aed206f3566d507e22ff298194f22d1d
+Page 3: 2026-12-26T03:14:27.172Z to 2026-12-26T03:14:27.534Z, HTTP 200, SHA-256 e305df17fa37c74b577024679af30b7df9efc700e9c9a81b1656f6d363d01524
+Private snapshot SHA-256 (uncompressed): 464c0987057d108c346b34488ec84245e4818d453f63551010cb38172d7d5c05
