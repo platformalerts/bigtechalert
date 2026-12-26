@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 220925576_FOLLOW_drewhouston_chimcis_91150402aad3
+Change: FOLLOW (inferred from account IDs)
+Source: @drewhouston (ID 14225267) https://x.com/drewhouston
+Target: @chimcis (ID 1896691262595440640) https://x.com/chimcis
+X account fields (JSON extract): {"id":"1896691262595440640","name":"chi","username":"chimcis"}
+Observed at (UTC): 2026-12-26T22:09:25.576Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1490
+GET https://api.twitter.com/2/users/14225267/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T02:32:10.468Z to 2026-12-26T02:32:10.872Z, HTTP 200, SHA-256 52640cb23315cac362e2384c88debbb382262112ac8149a2c6b6dfa148192f96
+Page 2: 2026-12-26T02:32:10.876Z to 2026-12-26T02:32:11.161Z, HTTP 200, SHA-256 7b3a7a67f36aecacd08af4d3354e68c5881132a7aa790ccff50420d5e7f71155
+Private snapshot SHA-256 (uncompressed): 42fafee21c0aa96b8e5f78013f47c72add5fc3911af44fa24c5097b78397cb85
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1491
+GET https://api.twitter.com/2/users/14225267/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T22:09:24.892Z to 2026-12-26T22:09:25.269Z, HTTP 200, SHA-256 5719486e706a1bd664c171beb99147bac874ddc491699b2b0d3600825068ddc0
+Page 2: 2026-12-26T22:09:25.271Z to 2026-12-26T22:09:25.576Z, HTTP 200, SHA-256 9fba4731dc6076bdb58b846ef77cc1bd52cb0c08d4746d51ef749d115f96b690
+Private snapshot SHA-256 (uncompressed): 6a410b1ae0ea803e4ba9c90a80dfc3c9908a0583a24fd6c47bd8f8ba3ce9990a
