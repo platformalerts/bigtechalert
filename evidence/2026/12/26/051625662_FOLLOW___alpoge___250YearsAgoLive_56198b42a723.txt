@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 051625662_FOLLOW___alpoge___250YearsAgoLive_56198b42a723
+Change: FOLLOW (inferred from account IDs)
+Source: @__alpoge__ (ID 1824947668763992064) https://x.com/__alpoge__
+Target: @250YearsAgoLive (ID 1869186114646421504) https://x.com/250YearsAgoLive
+X account fields (JSON extract): {"id":"1869186114646421504","name":"1776 Live","username":"250YearsAgoLive"}
+Observed at (UTC): 2026-12-26T05:16:25.662Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 262
+GET https://api.twitter.com/2/users/1824947668763992064/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T14:05:18.821Z to 2026-12-25T14:05:19.106Z, HTTP 200, SHA-256 074cfeddf0f683260a4e101ddceddcc747bec405b0ead551f9438430a61c04ea
+Private snapshot SHA-256 (uncompressed): f2380cd0ba81aff1a12f0dbe5733bf8c0b642b66aba32f6adc7f7e8c5bc86feb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 263
+GET https://api.twitter.com/2/users/1824947668763992064/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T05:16:25.338Z to 2026-12-26T05:16:25.662Z, HTTP 200, SHA-256 452f7d5eec1c426e9c03dcafbec736d1e1350bd1a1b562d72089a045854847c5
+Private snapshot SHA-256 (uncompressed): c76590de8c5b22c30c0c92791b62c1c384d3a0f6def9dddfe8238a912997cae3
