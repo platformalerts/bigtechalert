@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 081815482_FOLLOW_alexolegimas_RadekZyzik_107c3126a6ec.txt
+Original SHA-256: 879f4e634b102bd85dfec9de829e0066fb8ca25d4ff1a2d7232c58d86c1bdd9a
+Change: FOLLOW @alexolegimas (ID 1761533439566639105) -> @RadekZyzik (ID 1938490717)
+Original observation (UTC): 2026-12-26T08:18:15.482Z
+Verified at (UTC): 2026-12-26T08:48:17.876Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T08:18:22.390Z
+Profile response SHA-256: 8a9c8262269efa5908d32f7f382a147179474e780da8e9d7f68525a87427e354
+Latest visible post (UTC): 2026-12-15T20:13:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2191
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T08:48:16.889Z to 2026-12-26T08:48:17.261Z, HTTP 200, SHA-256 d4014905eb1745d391a93afaeb832b12677146b69ef1d5e04a009096f7ac1876
+Page 2: 2026-12-26T08:48:17.263Z to 2026-12-26T08:48:17.617Z, HTTP 200, SHA-256 8042d5da8265bd9df100939488e34812ca1ebc6de533a013702f0d0e363d281b
+Page 3: 2026-12-26T08:48:17.619Z to 2026-12-26T08:48:17.876Z, HTTP 200, SHA-256 0831528dbfb74c289957e74ec9872a1ee5007ba8bc3e26cc90593aae2348532c
+Private snapshot SHA-256 (uncompressed): a9b86cb0ad95bda8a9f9295b7d53c7b7a4b907a3abd58a48ece1860fd0dcbf3e
