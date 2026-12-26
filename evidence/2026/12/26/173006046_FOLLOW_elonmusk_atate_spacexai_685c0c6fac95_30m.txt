@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 173006046_FOLLOW_elonmusk_atate_spacexai_685c0c6fac95.txt
+Original SHA-256: b8da194a7d2d6ec70cc382a7481e80efaf2eba2e9353b7a2516818a7daf35f69
+Change: FOLLOW @elonmusk (ID 44196397) -> @atate_spacexai (ID 2052926842483720192)
+Original observation (UTC): 2026-12-26T17:30:06.046Z
+Verified at (UTC): 2026-12-26T18:00:10.550Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T17:30:14.087Z
+Profile response SHA-256: 78f94e5d394f4a9545df515dd0feaa1f8d72152c96611c89f5ad0d18a12f1d4c
+Latest visible post (UTC): 2026-12-26T16:25:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1438
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T18:00:09.840Z to 2026-12-26T18:00:10.238Z, HTTP 200, SHA-256 f1f2b6b35911820ee92ace71824e8a5632101f3bb7de67dbe43d0144d32c3794
+Page 2: 2026-12-26T18:00:10.244Z to 2026-12-26T18:00:10.550Z, HTTP 200, SHA-256 eea580f7760f13c858dddfa1eecada6b7911eedc56a469e61a5e4fe980ea490c
+Private snapshot SHA-256 (uncompressed): 6c8988e179e77ee6e890757bf8c2235115406eca776c85a72033a2a72c91345a
