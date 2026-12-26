@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 021813909_FOLLOW_completeskeptic_anpaure_a178f6a02c06
+Change: FOLLOW (inferred from account IDs)
+Source: @completeskeptic (ID 2867689615) https://x.com/completeskeptic
+Target: @anpaure (ID 1689579219011956736) https://x.com/anpaure
+X account fields (JSON extract): {"id":"1689579219011956736","name":"anpaure","username":"anpaure"}
+Observed at (UTC): 2026-12-26T02:18:13.909Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 81
+GET https://api.twitter.com/2/users/2867689615/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T21:15:06.207Z to 2026-12-24T21:15:06.460Z, HTTP 200, SHA-256 d4eb1aaa5f0361411f5d4ffd88595f3006a803170dbf3d3b56c5fec029160574
+Private snapshot SHA-256 (uncompressed): 2a6cad7f09ace3522289f187ad9c42befdd0dd14d2a037f86926c0af386ee453
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 82
+GET https://api.twitter.com/2/users/2867689615/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T02:18:13.577Z to 2026-12-26T02:18:13.909Z, HTTP 200, SHA-256 dde5217582c04b5cd78b5bae60f1a3391ddfcc83570294806112992f0b46cabe
+Private snapshot SHA-256 (uncompressed): 0421ab4b7d43c8d199d240a22f24ed73e90b009970fcfd59ca6d410a28d098fe
