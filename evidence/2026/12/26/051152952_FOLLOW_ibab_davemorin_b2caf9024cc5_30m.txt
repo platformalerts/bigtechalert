@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 051152952_FOLLOW_ibab_davemorin_b2caf9024cc5.txt
+Original SHA-256: 6a4abe63a5f47dec1af9696d249fa53db5788667f688e10aa295a23b2d625293
+Change: FOLLOW @ibab (ID 1233216503626924033) -> @davemorin (ID 3475)
+Original observation (UTC): 2026-12-26T05:11:52.952Z
+Verified at (UTC): 2026-12-26T05:42:03.443Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T05:12:04.184Z
+Profile response SHA-256: ae6abba7800cda88023e8975f760611a81e4fa03de0cae8fa6d5158f621f66ff
+Latest visible post (UTC): 2026-12-24T21:37:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 910
+GET https://api.twitter.com/2/users/1233216503626924033/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T05:42:03.026Z to 2026-12-26T05:42:03.443Z, HTTP 200, SHA-256 a60d3127bacbf7d17c478f9bf6af52e2232d485a7cb0be4d1dbcdda09c599de3
+Private snapshot SHA-256 (uncompressed): c7f213e6e9ef5be7688fe2cf0f463275f7b2679a22c99c81f27953b62b00abf7
