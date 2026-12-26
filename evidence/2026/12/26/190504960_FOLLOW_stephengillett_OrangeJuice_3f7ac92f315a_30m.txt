@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190504960_FOLLOW_stephengillett_OrangeJuice_3f7ac92f315a.txt
+Original SHA-256: b7c0d99035474f77a53ddaebc1600ca364dc960637cfc78d1f489a30499a5341
+Change: FOLLOW @stephengillett (ID 16847211) -> @OrangeJuice (ID 723253387089694720)
+Original observation (UTC): 2026-12-26T19:05:04.960Z
+Verified at (UTC): 2026-12-26T19:35:15.448Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T19:05:11.321Z
+Profile response SHA-256: 3f5fc790f5310c8738d0946f390747da9008fbfd944068d52f2d9f4bb8906c0e
+Latest visible post (UTC): 2026-12-26T18:34:19Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 965
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T19:35:14.975Z to 2026-12-26T19:35:15.448Z, HTTP 200, SHA-256 8a48e1196cf3e183ea1d4e031adfcbab98208e0e3d26a4f1eec92df42b1078bb
+Private snapshot SHA-256 (uncompressed): 0e35d6d99957e4d172533dc7f1186c60f9636500d10f3ba21f10fe55cc5d1d25
