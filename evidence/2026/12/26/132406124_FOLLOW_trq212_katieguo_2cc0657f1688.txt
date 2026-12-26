@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 132406124_FOLLOW_trq212_katieguo_2cc0657f1688
+Change: FOLLOW (inferred from account IDs)
+Source: @trq212 (ID 352806502) https://x.com/trq212
+Target: @katieguo (ID 35968320) https://x.com/katieguo
+X account fields (JSON extract): {"id":"35968320","name":"Katie","username":"katieguo"}
+Observed at (UTC): 2026-12-26T13:24:06.124Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2101
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T04:26:28.409Z to 2026-12-26T04:26:29.140Z, HTTP 200, SHA-256 52288aac2fd505bb5eddc80494b800f5e69f11079c5bc27160701a97431e8c00
+Page 2: 2026-12-26T04:26:29.146Z to 2026-12-26T04:26:29.578Z, HTTP 200, SHA-256 25ea5e1ae7c4cb35c402173e0bf12b1be051fde987ff1f5c1cf1a1319037af50
+Page 3: 2026-12-26T04:26:29.585Z to 2026-12-26T04:26:29.850Z, HTTP 200, SHA-256 a6e6d6c0f9e740632b961a5a187371232a8e2a975efded4693fc01479a385001
+Private snapshot SHA-256 (uncompressed): da1564ef036ea8224d9069cfd4fc759bbd0a11c4cedd01a8b9f7acdde0a0963f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2102
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T13:24:05.076Z to 2026-12-26T13:24:05.423Z, HTTP 200, SHA-256 d357da8e837d2b272c1edeb7227b43c81ec7749a9ab576726f7254b1cb812cfe
+Page 2: 2026-12-26T13:24:05.428Z to 2026-12-26T13:24:05.862Z, HTTP 200, SHA-256 60462acd2588a9d795685bddf3e1b7ec390646bf2f4187f1bd90a95707d6389c
+Page 3: 2026-12-26T13:24:05.870Z to 2026-12-26T13:24:06.124Z, HTTP 200, SHA-256 aa3681f19b0ca9545291abcebb1f87620b80cd838b8f5997d61a494420fcaff9
+Private snapshot SHA-256 (uncompressed): 80235c33a5df836213739f9753a73e1f79c24f3da64b067cbbc140dcf8b26f71
