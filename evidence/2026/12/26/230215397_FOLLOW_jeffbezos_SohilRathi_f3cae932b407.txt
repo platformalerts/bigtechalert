@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 230215397_FOLLOW_jeffbezos_SohilRathi_f3cae932b407
+Change: FOLLOW (inferred from account IDs)
+Source: @jeffbezos (ID 15506669) https://x.com/jeffbezos
+Target: @SohilRathi (ID 1758000523033411584) https://x.com/SohilRathi
+X account fields (JSON extract): {"id":"1758000523033411584","name":"Sohil","username":"SohilRathi"}
+Observed at (UTC): 2026-12-26T23:02:15.397Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 653
+GET https://api.twitter.com/2/users/15506669/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T15:42:08.393Z to 2026-12-26T15:42:08.708Z, HTTP 200, SHA-256 065fe9fecfa2f989af64c64157afdee284d5fd172112198a642c9f967af52439
+Private snapshot SHA-256 (uncompressed): cc9fc754c5538916775e8c1d8b2452ba72a6498fabd142c5cf71e34eeb250807
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 654
+GET https://api.twitter.com/2/users/15506669/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T23:02:15.084Z to 2026-12-26T23:02:15.397Z, HTTP 200, SHA-256 20a189647f035b1858a17a54a65b922145df4d5b99bcdc7af509b00379dba00d
+Private snapshot SHA-256 (uncompressed): d6e06d1d1c72eb363af4dc6e9326765661427e767729654f53dfb524cc0954f8
