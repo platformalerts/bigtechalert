@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 173006046_FOLLOW_elonmusk_atate_spacexai_685c0c6fac95
+Change: FOLLOW (inferred from account IDs)
+Source: @elonmusk (ID 44196397) https://x.com/elonmusk
+Target: @atate_spacexai (ID 2052926842483720192) https://x.com/atate_spacexai
+X account fields (JSON extract): {"id":"2052926842483720192","name":"Akshay Tate","username":"atate_spacexai"}
+Observed at (UTC): 2026-12-26T17:30:06.046Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1437
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T17:25:05.070Z to 2026-12-26T17:25:05.473Z, HTTP 200, SHA-256 f0b1f7370171b015043611caf3d1711d992e35734e476b128a7a3e6c887975c3
+Page 2: 2026-12-26T17:25:05.477Z to 2026-12-26T17:25:05.865Z, HTTP 200, SHA-256 bf7f84b441837df66e2fbf87b12250e54759fd0226b8a32a50e3a307c9f7bc15
+Private snapshot SHA-256 (uncompressed): c2cf13e212ec9e32ced85972ae1df8b173b730b37ac90172c4e015659e39f3f4
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1438
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T17:30:05.349Z to 2026-12-26T17:30:05.746Z, HTTP 200, SHA-256 f1f2b6b35911820ee92ace71824e8a5632101f3bb7de67dbe43d0144d32c3794
+Page 2: 2026-12-26T17:30:05.750Z to 2026-12-26T17:30:06.046Z, HTTP 200, SHA-256 eea580f7760f13c858dddfa1eecada6b7911eedc56a469e61a5e4fe980ea490c
+Private snapshot SHA-256 (uncompressed): d03c0b0bfffb00779fa4991ac804132a263fc8ccc15a196f727950f4677d11c2
