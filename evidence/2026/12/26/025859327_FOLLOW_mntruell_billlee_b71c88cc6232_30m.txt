@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 025859327_FOLLOW_mntruell_billlee_b71c88cc6232.txt
+Original SHA-256: 4870a15e1b6f56b2164dec004a3aefff2cd347ad376fded6ee389ff1d7737d46
+Change: FOLLOW @mntruell (ID 2755860644) -> @billlee (ID 692023)
+Original observation (UTC): 2026-12-26T02:58:59.327Z
+Verified at (UTC): 2026-12-26T03:29:07.512Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T02:59:04.464Z
+Profile response SHA-256: 0758117bce605ac10a65abb3df6bf6cac3e49af2e3cc61886e0052b7e8e9f452
+Latest visible post (UTC): 2026-12-25T18:31:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 971
+GET https://api.twitter.com/2/users/2755860644/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T03:29:07.079Z to 2026-12-26T03:29:07.512Z, HTTP 200, SHA-256 508bfe429d8f600325d7d306c8cb9ec2b770424c00262aeb68d6d369ee8ee22d
+Private snapshot SHA-256 (uncompressed): c2041d6ca1d509a11362b0151b285cc16232c1dc5e29993547bd395825f6967e
