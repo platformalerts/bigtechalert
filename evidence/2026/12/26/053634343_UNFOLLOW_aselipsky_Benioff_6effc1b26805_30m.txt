@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 053634343_UNFOLLOW_aselipsky_Benioff_6effc1b26805.txt
+Original SHA-256: 9b060307036f3027ff990d83b2c6166ee5f6f64edb29bd3f69cd7d2a672b97b8
+Change: UNFOLLOW @aselipsky (ID 81877443) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-26T05:36:34.343Z
+Verified at (UTC): 2026-12-26T06:06:37.093Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T05:36:40.592Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 152
+GET https://api.twitter.com/2/users/81877443/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T06:06:36.853Z to 2026-12-26T06:06:37.093Z, HTTP 200, SHA-256 322f5de92aea48cae733820063a7206c148c5e6dfa10116600929222a46fc0c6
+Private snapshot SHA-256 (uncompressed): 9d717925a5bc4917b367044264a6da40afff8d91c59283cf2033fb454736b372
