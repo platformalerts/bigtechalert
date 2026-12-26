@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 000509914_FOLLOW_elonmusk_AndrewCurran__7289fe8d0865.txt
+Original SHA-256: 7b1bf94dfab97b29d754753678483cb7be76331b6ab4bbe1eeb2b32ff64d9f7a
+Change: FOLLOW @elonmusk (ID 44196397) -> @AndrewCurran_ (ID 1538525334781370368)
+Original observation (UTC): 2026-12-26T00:05:09.914Z
+Verified at (UTC): 2026-12-26T00:35:15.665Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T00:05:16.152Z
+Profile response SHA-256: 42f0616c96b3fce3509192bbaa6b6d3b624bcf7f424fb7b22f6e82ab0bd4236a
+Latest visible post (UTC): 2026-12-25T23:20:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1436
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T00:35:14.868Z to 2026-12-26T00:35:15.344Z, HTTP 200, SHA-256 cee1253792f83f3bc75c2dda221adf8ab1a11f59924561c8673affe74e905972
+Page 2: 2026-12-26T00:35:15.348Z to 2026-12-26T00:35:15.665Z, HTTP 200, SHA-256 3977fe1b909a0c692213d1cea2f51d62dba6c442cc928f9b1680a17036edfdfe
+Private snapshot SHA-256 (uncompressed): 1dcacfbd8307ce5f0741d9d3582b600d7945e9766fa7354bc7d4fc7ba39b8174
