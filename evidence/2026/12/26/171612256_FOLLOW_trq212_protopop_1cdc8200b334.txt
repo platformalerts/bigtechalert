@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 171612256_FOLLOW_trq212_protopop_1cdc8200b334
+Change: FOLLOW (inferred from account IDs)
+Source: @trq212 (ID 352806502) https://x.com/trq212
+Target: @protopop (ID 20962853) https://x.com/protopop
+X account fields (JSON extract): {"id":"20962853","name":"Protopop Games","username":"protopop"}
+Observed at (UTC): 2026-12-26T17:16:12.256Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2102
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T13:24:05.076Z to 2026-12-26T13:24:05.423Z, HTTP 200, SHA-256 d357da8e837d2b272c1edeb7227b43c81ec7749a9ab576726f7254b1cb812cfe
+Page 2: 2026-12-26T13:24:05.428Z to 2026-12-26T13:24:05.862Z, HTTP 200, SHA-256 60462acd2588a9d795685bddf3e1b7ec390646bf2f4187f1bd90a95707d6389c
+Page 3: 2026-12-26T13:24:05.870Z to 2026-12-26T13:24:06.124Z, HTTP 200, SHA-256 aa3681f19b0ca9545291abcebb1f87620b80cd838b8f5997d61a494420fcaff9
+Private snapshot SHA-256 (uncompressed): 80235c33a5df836213739f9753a73e1f79c24f3da64b067cbbc140dcf8b26f71
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2103
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T17:16:11.168Z to 2026-12-26T17:16:11.533Z, HTTP 200, SHA-256 d357da8e837d2b272c1edeb7227b43c81ec7749a9ab576726f7254b1cb812cfe
+Page 2: 2026-12-26T17:16:11.535Z to 2026-12-26T17:16:11.973Z, HTTP 200, SHA-256 76f611c8f7c750a771ab3dd4fac5394394c5b99c15c266cce93a43e967758b6b
+Page 3: 2026-12-26T17:16:11.981Z to 2026-12-26T17:16:12.256Z, HTTP 200, SHA-256 27aa879f81b9e3389062adb14f5871807b7af35df693719f2d7932c13fd68fb7
+Private snapshot SHA-256 (uncompressed): ee63248346f32fdcda5d460ed536904b5519c05005258636a96a83d5295310ba
