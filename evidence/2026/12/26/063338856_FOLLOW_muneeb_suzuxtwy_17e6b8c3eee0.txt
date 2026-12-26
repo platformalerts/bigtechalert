@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 063338856_FOLLOW_muneeb_suzuxtwy_17e6b8c3eee0
+Change: FOLLOW (inferred from account IDs)
+Source: @muneeb (ID 14110443) https://x.com/muneeb
+Target: @suzuxtwy (ID 2077851075189919744) https://x.com/suzuxtwy
+X account fields (JSON extract): {"id":"2077851075189919744","name":"⚝","username":"suzuxtwy"}
+Observed at (UTC): 2026-12-26T06:33:38.856Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 633
+GET https://api.twitter.com/2/users/14110443/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T04:15:26.517Z to 2026-12-24T04:15:26.844Z, HTTP 200, SHA-256 e43c5f940ff4fa46b3a027d0fae51adb5d8f3e303a34d0eec9d9f01819d77b7f
+Private snapshot SHA-256 (uncompressed): e02c5994636983e0a7a46fdadd4303e5d9dfd646d0ef2354491ef83952cdd327
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 634
+GET https://api.twitter.com/2/users/14110443/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T06:33:38.367Z to 2026-12-26T06:33:38.856Z, HTTP 200, SHA-256 7591ca17d1fe333bc885e3b539bcd96f6ee0c5447fbb43b315b512cd565b257e
+Private snapshot SHA-256 (uncompressed): 42bffcbad58432de27962bbe217545ad8cd4a54d109e6d540f2853cadbfdea7f
