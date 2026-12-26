@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 032116208_FOLLOW_initialized_brookeleblanc_609c9270fb21.txt
+Original SHA-256: b7b0fafc64893d438bd6b6946e27ee656d513abff5d5f512e96d009d8346d82c
+Change: FOLLOW @initialized (ID 738803172991373312) -> @brookeleblanc (ID 331382754)
+Original observation (UTC): 2026-12-26T03:21:16.208Z
+Verified at (UTC): 2026-12-26T03:51:25.573Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T03:21:23.059Z
+Profile response SHA-256: 215b4b0261889af2744630658f23b07ac9c0a3c7fbfb518b70277ea5ef0871af
+Latest visible post (UTC): 2026-10-29T22:58:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1213
+GET https://api.twitter.com/2/users/738803172991373312/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T03:51:24.887Z to 2026-12-26T03:51:25.338Z, HTTP 200, SHA-256 1920f01d2068519bc5b25f54f1aa6458e7a80a1d388dce10e6847803aed9c4d6
+Page 2: 2026-12-26T03:51:25.341Z to 2026-12-26T03:51:25.573Z, HTTP 200, SHA-256 c6f2d7fea7ccbab644de91d62dbcd1fc7f61b397f11651cc3dce7204b62e06b3
+Private snapshot SHA-256 (uncompressed): 90459800f12fbcd77773ae76c17f1155ead7838413fb81ec4c2ee119f0c624f9
