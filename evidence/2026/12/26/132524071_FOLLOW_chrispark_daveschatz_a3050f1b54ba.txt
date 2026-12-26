@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 132524071_FOLLOW_chrispark_daveschatz_a3050f1b54ba
+Change: FOLLOW (inferred from account IDs)
+Source: @chrispark (ID 2533341854) https://x.com/chrispark
+Target: @daveschatz (ID 17468331) https://x.com/daveschatz
+X account fields (JSON extract): {"id":"17468331","name":"Dave Schatz","username":"daveschatz"}
+Observed at (UTC): 2026-12-26T13:25:24.071Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1997
+GET https://api.twitter.com/2/users/2533341854/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T06:31:05.824Z to 2026-12-26T06:31:06.228Z, HTTP 200, SHA-256 7c81d3ade81bcf88dc543a09ccc9853b88f33ad842787cd4066cfb4356445705
+Page 2: 2026-12-26T06:31:06.233Z to 2026-12-26T06:31:06.578Z, HTTP 200, SHA-256 3404f2410a76a79a557489e979a8561f2e4100d88e656784ccd2e0884736a497
+Private snapshot SHA-256 (uncompressed): e66438610cebcee62b323bd7f9dd1f40974e521ab31fe9da1189dca06451f3be
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1998
+GET https://api.twitter.com/2/users/2533341854/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T13:25:23.303Z to 2026-12-26T13:25:23.656Z, HTTP 200, SHA-256 3f0b42bac68ffd667656c8cacfa95fe9ad8d07fb01f7b8343c9a81486fa5b8b0
+Page 2: 2026-12-26T13:25:23.661Z to 2026-12-26T13:25:24.071Z, HTTP 200, SHA-256 40d1ba089cbb90e26a30c05595599dba72f824bda51bc1158f3704d693e26cf9
+Private snapshot SHA-256 (uncompressed): 669405a64a1fbdbffc0b578e87b553a14d7a976e73bf5ee4db602301fea69c5d
