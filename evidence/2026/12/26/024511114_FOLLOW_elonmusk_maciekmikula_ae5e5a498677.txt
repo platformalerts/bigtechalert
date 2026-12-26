@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 024511114_FOLLOW_elonmusk_maciekmikula_ae5e5a498677
+Change: FOLLOW (inferred from account IDs)
+Source: @elonmusk (ID 44196397) https://x.com/elonmusk
+Target: @maciekmikula (ID 1399043732205363204) https://x.com/maciekmikula
+X account fields (JSON extract): {"id":"1399043732205363204","name":"Maciej Mikuła","username":"maciekmikula"}
+Observed at (UTC): 2026-12-26T02:45:11.114Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1436
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T02:40:05.805Z to 2026-12-26T02:40:06.274Z, HTTP 200, SHA-256 cee1253792f83f3bc75c2dda221adf8ab1a11f59924561c8673affe74e905972
+Page 2: 2026-12-26T02:40:06.278Z to 2026-12-26T02:40:06.575Z, HTTP 200, SHA-256 3977fe1b909a0c692213d1cea2f51d62dba6c442cc928f9b1680a17036edfdfe
+Private snapshot SHA-256 (uncompressed): f02d7561313f77bb11d064cdfbd638f8533476fbe8c407deff56b4bb67658a9a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1437
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T02:45:10.406Z to 2026-12-26T02:45:10.780Z, HTTP 200, SHA-256 f0b1f7370171b015043611caf3d1711d992e35734e476b128a7a3e6c887975c3
+Page 2: 2026-12-26T02:45:10.786Z to 2026-12-26T02:45:11.114Z, HTTP 200, SHA-256 bf7f84b441837df66e2fbf87b12250e54759fd0226b8a32a50e3a307c9f7bc15
+Private snapshot SHA-256 (uncompressed): 385bc451edda97e4834a54677e1a9163c53da7663de84775e76062050107308b
