@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 181119710_FOLLOW_timsweeneyepic_hanuljeon95_799a79ea2830.txt
+Original SHA-256: cf57ffbf46c8791d1b6e8a6cd973783e6dc7c7621dce74ddbfd5ca438359631b
+Change: FOLLOW @timsweeneyepic (ID 1686323288) -> @hanuljeon95 (ID 855459619593834496)
+Original observation (UTC): 2026-12-26T18:11:19.710Z
+Verified at (UTC): 2026-12-26T18:41:29.670Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T18:11:24.337Z
+Profile response SHA-256: c09faf721b4b4cb175f615701dc38e39bf916a6f02b9483b72082a69780bb1a3
+Latest visible post (UTC): 2026-12-26T17:50:12Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1282
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T18:41:29.019Z to 2026-12-26T18:41:29.402Z, HTTP 200, SHA-256 8bf3ccef34aaa6d75eb4257d56f8132119a8987e143474c04cfe5f508432794f
+Page 2: 2026-12-26T18:41:29.404Z to 2026-12-26T18:41:29.670Z, HTTP 200, SHA-256 93c4f14551ea4e9055b1f5dbb4142a0fcf1f85b5ab84e7109d416891043e35ff
+Private snapshot SHA-256 (uncompressed): 16ce7b7dc6c0d383d2e3e8b5e2e8de35a5ced08f20fc1badff7083e685584be3
