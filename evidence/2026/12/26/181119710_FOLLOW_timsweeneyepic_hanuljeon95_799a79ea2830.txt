@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 181119710_FOLLOW_timsweeneyepic_hanuljeon95_799a79ea2830
+Change: FOLLOW (inferred from account IDs)
+Source: @timsweeneyepic (ID 1686323288) https://x.com/timsweeneyepic
+Target: @hanuljeon95 (ID 855459619593834496) https://x.com/hanuljeon95
+X account fields (JSON extract): {"id":"855459619593834496","name":"Hanul Jeon","username":"hanuljeon95"}
+Observed at (UTC): 2026-12-26T18:11:19.710Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1281
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T10:53:25.023Z to 2026-12-26T10:53:25.362Z, HTTP 200, SHA-256 52bfcd20b4c2d6b192375bf901fed64a21f2b1890b85981d46150abdf2acc782
+Page 2: 2026-12-26T10:53:25.365Z to 2026-12-26T10:53:25.614Z, HTTP 200, SHA-256 d6a52ead9c13acd604556d770fd49c78933cfea1c01e5dd0971ad4b63032283d
+Private snapshot SHA-256 (uncompressed): 0c9891d4d101415c01ae20742172eff2ec7bedeac0659b0dadfafdf6d6634e0f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1282
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T18:11:19.015Z to 2026-12-26T18:11:19.432Z, HTTP 200, SHA-256 8bf3ccef34aaa6d75eb4257d56f8132119a8987e143474c04cfe5f508432794f
+Page 2: 2026-12-26T18:11:19.437Z to 2026-12-26T18:11:19.710Z, HTTP 200, SHA-256 93c4f14551ea4e9055b1f5dbb4142a0fcf1f85b5ab84e7109d416891043e35ff
+Private snapshot SHA-256 (uncompressed): 092afd5049a243ddc398aa9216b7bb5c766df2d7ff9234fa52cb51a1ad1a7b1c
