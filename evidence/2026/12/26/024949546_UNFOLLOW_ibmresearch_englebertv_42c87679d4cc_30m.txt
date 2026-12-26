@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024949546_UNFOLLOW_ibmresearch_englebertv_42c87679d4cc.txt
+Original SHA-256: 19f5bbc4a2792faeb92700f4d7b1ed89d93d04560fc8580487c0531719eb1f89
+Change: UNFOLLOW @ibmresearch (ID 16319797) -> @englebertv (ID 298759262)
+Original observation (UTC): 2026-12-26T02:49:49.546Z
+Verified at (UTC): 2026-12-26T03:19:58.554Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T02:49:57.026Z
+Profile response SHA-256: ea83fa858649fe3c98a5ad64ecbf9086505a496bd5ab56c787354068d663e9f6
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1083
+GET https://api.twitter.com/2/users/16319797/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T03:19:57.862Z to 2026-12-26T03:19:58.322Z, HTTP 200, SHA-256 74d534323796b9a6ae511b21343e665961198b71b24268fe088d7adb0481171b
+Page 2: 2026-12-26T03:19:58.324Z to 2026-12-26T03:19:58.554Z, HTTP 200, SHA-256 e31a5d5b3da1d563fbacbab477dfe05dcbb995fbf2d1a63100633ebe7ad81519
+Private snapshot SHA-256 (uncompressed): 6f761a1e841344d5d6926dfc20caf9e8347918dfe0624be009e5c53dc67f2b83
