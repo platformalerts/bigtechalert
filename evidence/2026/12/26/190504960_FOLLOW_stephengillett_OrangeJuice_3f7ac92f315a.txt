@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 190504960_FOLLOW_stephengillett_OrangeJuice_3f7ac92f315a
+Change: FOLLOW (inferred from account IDs)
+Source: @stephengillett (ID 16847211) https://x.com/stephengillett
+Target: @OrangeJuice (ID 723253387089694720) https://x.com/OrangeJuice
+X account fields (JSON extract): {"id":"723253387089694720","name":"OJ","username":"OrangeJuice"}
+Observed at (UTC): 2026-12-26T19:05:04.960Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 964
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T09:29:35.230Z to 2026-12-26T09:29:35.545Z, HTTP 200, SHA-256 c4f20dee60020ecc8e7712e5bcbd76cfc302e96c5507a7e284299f5283645501
+Private snapshot SHA-256 (uncompressed): 882a534e279f9b71e894944e8d6d2ef5c161269f78697b4a9409454e457f5f69
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 965
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T19:05:04.550Z to 2026-12-26T19:05:04.960Z, HTTP 200, SHA-256 8a48e1196cf3e183ea1d4e031adfcbab98208e0e3d26a4f1eec92df42b1078bb
+Private snapshot SHA-256 (uncompressed): 081825270eb1ea81a4d2ddb40c7c433a1c3ac3258999f7eef804292de5d3f450
