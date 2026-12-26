@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 223224706_FOLLOW_sparker_ThisathKR_382412885f4b
+Change: FOLLOW (inferred from account IDs)
+Source: @sparker (ID 378223565) https://x.com/sparker
+Target: @ThisathKR (ID 1781242862362882048) https://x.com/ThisathKR
+X account fields (JSON extract): {"id":"1781242862362882048","name":"Thisath","username":"ThisathKR"}
+Observed at (UTC): 2026-12-26T22:32:24.706Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 664
+GET https://api.twitter.com/2/users/378223565/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T15:58:08.764Z to 2026-12-26T15:58:09.057Z, HTTP 200, SHA-256 8c4bd78004ee82c79376397e1dffafff28e00842379d784bcebc8e86e6cf7470
+Private snapshot SHA-256 (uncompressed): c7daa95456f356cf410cf1c3cfba2532c060a6a7b2e653791c3edb8611aea84d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 665
+GET https://api.twitter.com/2/users/378223565/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T22:32:24.384Z to 2026-12-26T22:32:24.706Z, HTTP 200, SHA-256 ba9264446051afcef96afa5fa6ed03f7e61e6e58c83231261ce86303984497fe
+Private snapshot SHA-256 (uncompressed): 98c7627b590330f63548801a2c64a3b4d7c1c22667f69a007088c31ccc99958e
