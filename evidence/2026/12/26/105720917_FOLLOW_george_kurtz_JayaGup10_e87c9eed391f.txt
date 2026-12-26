@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 105720917_FOLLOW_george_kurtz_JayaGup10_e87c9eed391f
+Change: FOLLOW (inferred from account IDs)
+Source: @george_kurtz (ID 9674292) https://x.com/george_kurtz
+Target: @JayaGup10 (ID 1483261620377862147) https://x.com/JayaGup10
+X account fields (JSON extract): {"id":"1483261620377862147","name":"Jaya Gupta","username":"JayaGup10"}
+Observed at (UTC): 2026-12-26T10:57:20.917Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 469
+GET https://api.twitter.com/2/users/9674292/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T10:40:19.389Z to 2026-12-25T10:40:19.645Z, HTTP 200, SHA-256 4f8eb1d1c0db353481c8e3c5b295c6a76aebd675a800f666624a1433db1e638b
+Private snapshot SHA-256 (uncompressed): b76ebef53d157b50da6ea663409035f3fd5b8c14f3e681808e88c0c7dde70519
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 470
+GET https://api.twitter.com/2/users/9674292/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T10:57:20.612Z to 2026-12-26T10:57:20.917Z, HTTP 200, SHA-256 583119f17298bf228a279c732c80fd8de1111b1615e6977eb90938d1b87d1b37
+Private snapshot SHA-256 (uncompressed): 3bf6a259815a54e559b24910d4929ec18e0cf27295541841228b717a811f0de9
