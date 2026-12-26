@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 221407900_FOLLOW_jesselyu_cats_juice_04a2ad356ec7.txt
+Original SHA-256: da443b340d0daca2aebd5f4d0f0fd52588654facaae9a789975f85346a458467
+Change: FOLLOW @jesselyu (ID 1454334880679010309) -> @cats_juice (ID 1633640506059292673)
+Original observation (UTC): 2026-12-26T22:14:07.900Z
+Verified at (UTC): 2026-12-26T22:44:19.148Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T22:14:09.283Z
+Profile response SHA-256: 6201ede768965da515034e79eb40605511dc2716e1ff779f04ca5b55332a91cd
+Latest visible post (UTC): 2026-12-26T17:00:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 471
+GET https://api.twitter.com/2/users/1454334880679010309/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T22:44:18.858Z to 2026-12-26T22:44:19.148Z, HTTP 200, SHA-256 546082ef44e5e1d275e5b660df3e0499cfbd39c72cc420602d6ad228f3366a38
+Private snapshot SHA-256 (uncompressed): bb0905d7069ec8ddd512267625202b6a3150b8715986e849389d9c6a92522d31
