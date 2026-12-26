@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 070337584_UNFOLLOW_oracle_Benioff_bd68cba74cdf.txt
+Original SHA-256: ccc9a9c36a930263c006ffc95dbb4574393f1f2613c2d5b5c3e83d2d62ab3e61
+Change: UNFOLLOW @oracle (ID 809273) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-26T07:03:37.584Z
+Verified at (UTC): 2026-12-26T07:33:43.222Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T07:03:42.504Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 787
+GET https://api.twitter.com/2/users/809273/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T07:33:42.846Z to 2026-12-26T07:33:43.222Z, HTTP 200, SHA-256 56a92e1e7e421caad378fcbe31f8a012772fe9d1f125ee6ac6a873ce7b151a72
+Private snapshot SHA-256 (uncompressed): 6b192c1107d0b387fc6a0e3099ed3bf049377b0fb7311b619ed302a77c0fdfb4
