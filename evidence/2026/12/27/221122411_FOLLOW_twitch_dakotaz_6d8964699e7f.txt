@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 221122411_FOLLOW_twitch_dakotaz_6d8964699e7f
+Change: FOLLOW (inferred from account IDs)
+Source: @twitch (ID 309366491) https://x.com/twitch
+Target: @dakotaz (ID 1117931702) https://x.com/dakotaz
+X account fields (JSON extract): {"id":"1117931702","name":"Dakotaz","username":"dakotaz"}
+Observed at (UTC): 2026-12-27T22:11:22.411Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1136
+GET https://api.twitter.com/2/users/309366491/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T09:00:52.518Z to 2026-12-27T09:00:52.889Z, HTTP 200, SHA-256 4a9bea571f2f02fc022fb170e3c5db513de1fb4d693e80cbbc4337ffb055a6b7
+Page 2: 2026-12-27T09:00:52.893Z to 2026-12-27T09:00:53.141Z, HTTP 200, SHA-256 ee01d57d0b8f0e8066c95d875917a1b03ff234296c34a8fc8ed9a6d1771ddbfc
+Private snapshot SHA-256 (uncompressed): caf05da72db43d13f6c859482405e819376d6589be034b70bd32a8e84ebea4e6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1136
+GET https://api.twitter.com/2/users/309366491/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T22:11:21.803Z to 2026-12-27T22:11:22.161Z, HTTP 200, SHA-256 8e0fc7c92a576cd86eb43090cc635fa6bc7afeb0288a2410e1ca1116c1e9a23b
+Page 2: 2026-12-27T22:11:22.163Z to 2026-12-27T22:11:22.411Z, HTTP 200, SHA-256 ee01d57d0b8f0e8066c95d875917a1b03ff234296c34a8fc8ed9a6d1771ddbfc
+Private snapshot SHA-256 (uncompressed): 146e3c0a07863d855ec571e332123dd05d02888345064a875707299b6269d585
