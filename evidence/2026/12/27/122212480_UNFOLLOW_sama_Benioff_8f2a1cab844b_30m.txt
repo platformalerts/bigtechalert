@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 122212480_UNFOLLOW_sama_Benioff_8f2a1cab844b.txt
+Original SHA-256: 413c0642d310ce5b8de9883fb0ed703098d814be09395b0df73779c26f86af59
+Change: UNFOLLOW @sama (ID 1605) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-27T12:22:12.480Z
+Verified at (UTC): 2026-12-27T12:52:16.510Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T12:22:16.096Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1036
+GET https://api.twitter.com/2/users/1605/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T12:52:15.869Z to 2026-12-27T12:52:16.292Z, HTTP 200, SHA-256 b80657082fff0f72d58b825842c84c837f55546ab58ca97b4841aa8c1f907b29
+Page 2: 2026-12-27T12:52:16.296Z to 2026-12-27T12:52:16.510Z, HTTP 200, SHA-256 4c2a56494a978e29f220e1fa8cdc7e3256c537b52f4b75fb57877bd5de67d331
+Private snapshot SHA-256 (uncompressed): 05987ce7ff7d9fb11d9ec34bf8a1a161671061b86dc7b9948d7dd376149e767b
