@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 155912240_UNFOLLOW_sbf_ftx_TVRN20_54b58a70721a.txt
+Original SHA-256: c92b25bd38c1e5ca0c5bf09352048169520c852cea33200108faff8a0fc92244
+Change: UNFOLLOW @sbf_ftx (ID 1110877798820777986) -> @TVRN20 (ID 1441382920359489536)
+Original observation (UTC): 2026-12-27T15:59:12.240Z
+Verified at (UTC): 2026-12-27T16:29:21.012Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-27T15:59:21.499Z
+Profile response SHA-256: de9bfc864d05a9052f455c7821c0c7c4e1b314676df94e380a3a4bb179e9544b
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3409
+GET https://api.twitter.com/2/users/1110877798820777986/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T16:29:19.265Z to 2026-12-27T16:29:19.784Z, HTTP 200, SHA-256 d85587f4fc006b50dda756505897535c61be2a712df29eebeb51a5a2998092b2
+Page 2: 2026-12-27T16:29:19.786Z to 2026-12-27T16:29:20.184Z, HTTP 200, SHA-256 f0c12e5088d5a4c719fc809414cb3f8bf674d48a5e87b82909667dd3ae7b6cd3
+Page 3: 2026-12-27T16:29:20.189Z to 2026-12-27T16:29:20.699Z, HTTP 200, SHA-256 f15b735603c55daab37600feccb5535c4f66b1b8953332a37cdb6e0a94def0b4
+Page 4: 2026-12-27T16:29:20.705Z to 2026-12-27T16:29:21.012Z, HTTP 200, SHA-256 08c78e0e842d9c499379753b546f07daa048288192254a6ceb5c52d565a507be
+Private snapshot SHA-256 (uncompressed): c0672e613fcca9910e0f3181c19b6090cc36cbc0824ccb5389a3d075a2f7ca84
