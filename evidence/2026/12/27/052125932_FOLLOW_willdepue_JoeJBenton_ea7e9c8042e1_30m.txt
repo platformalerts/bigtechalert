@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 052125932_FOLLOW_willdepue_JoeJBenton_ea7e9c8042e1.txt
+Original SHA-256: 4e298c2af23b23ec128737a6e2efb1df53a31033239c471ae1291485269cdcfc
+Change: FOLLOW @willdepue (ID 998575387067142144) -> @JoeJBenton (ID 830417292269862912)
+Original observation (UTC): 2026-12-27T05:21:25.932Z
+Verified at (UTC): 2026-12-27T05:51:35.977Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T05:21:31.146Z
+Profile response SHA-256: 98d849f1897331acad05d888244b3a5ad85f73e12733a5fcd9128c33e28050cc
+Latest visible post (UTC): 2026-12-18T21:49:16Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2921
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T05:51:34.854Z to 2026-12-27T05:51:35.229Z, HTTP 200, SHA-256 c13f0857ce3937e67649a90c1fb52983cda48007767eefaaec12cb7f049e9349
+Page 2: 2026-12-27T05:51:35.233Z to 2026-12-27T05:51:35.627Z, HTTP 200, SHA-256 2a83f0781e8272fa8312712ee159ebafa499ff16d60228459d528b20b7c35934
+Page 3: 2026-12-27T05:51:35.636Z to 2026-12-27T05:51:35.977Z, HTTP 200, SHA-256 f3b78fe56bcb58231e0ef2d8e73a0f79ae33ce2afa4ab7f84f964222519726dc
+Private snapshot SHA-256 (uncompressed): f03dcc546e5162a19fcf02efc4a9c627fe50d7baada183ac5866cd4200f1209e
