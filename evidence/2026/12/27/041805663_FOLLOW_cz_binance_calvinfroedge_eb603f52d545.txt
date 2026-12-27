@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 041805663_FOLLOW_cz_binance_calvinfroedge_eb603f52d545
+Change: FOLLOW (inferred from account IDs)
+Source: @cz_binance (ID 902926941413453824) https://x.com/cz_binance
+Target: @calvinfroedge (ID 1183775406018695168) https://x.com/calvinfroedge
+X account fields (JSON extract): {"id":"1183775406018695168","name":"🏴‍☠️","username":"calvinfroedge"}
+Observed at (UTC): 2026-12-27T04:18:05.663Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1282
+GET https://api.twitter.com/2/users/902926941413453824/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T19:42:22.194Z to 2026-12-26T19:42:22.568Z, HTTP 200, SHA-256 913444778eaf69fbbd6f4545fb9866a206018bdb365a7801d7b6c91aede17280
+Page 2: 2026-12-26T19:42:22.571Z to 2026-12-26T19:42:22.866Z, HTTP 200, SHA-256 85b2849a5c64c8943d06506fd11362674fdf529a1c25ea38f68877cd665642f8
+Private snapshot SHA-256 (uncompressed): c4f7d9c03a6a2e129921d637bf1f5cf3278a8f3bb617a9d1f6d0d929270d414e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1284
+GET https://api.twitter.com/2/users/902926941413453824/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T04:18:04.891Z to 2026-12-27T04:18:05.374Z, HTTP 200, SHA-256 7dca01d78567e001c2e87177df76da2a35bff1c5876a8413211d47bfa94505f8
+Page 2: 2026-12-27T04:18:05.379Z to 2026-12-27T04:18:05.663Z, HTTP 200, SHA-256 19df4ec5ae352731e73328e6d76ce488399108a353d97f74f3042d8a9a6738a9
+Private snapshot SHA-256 (uncompressed): 5686c9dde30fdfac70d6b5b58e18a460984acb63ccd240557397fd4fd3c64a58
