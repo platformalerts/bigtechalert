@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 233012263_UNFOLLOW_poteto_rgbcolor_4b7078012e8a.txt
+Original SHA-256: 9160e7067602e192939b07ff057d0bdb87accb265e70f8d258e667728376e065
+Change: UNFOLLOW @poteto (ID 2832427459) -> @rgbcolor (ID 16846658)
+Original observation (UTC): 2026-12-26T23:30:12.263Z
+Verified at (UTC): 2026-12-27T00:00:16.423Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T23:30:13.187Z
+Profile response SHA-256: e4499b30bd508460c365ad38d762dd361953aa3da1d64a127df2dc1f87422781
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 911
+GET https://api.twitter.com/2/users/2832427459/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T00:00:16.051Z to 2026-12-27T00:00:16.423Z, HTTP 200, SHA-256 eec7fda2383a1436679116d786c2b8e0ee01c754211b6d5169c16dbb27d101ed
+Private snapshot SHA-256 (uncompressed): c3c6832e822869dc602b40718980ef76fdd916df463cd18140eeb0c9ca297f95
