@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 123119837_FOLLOW_zizhpan_Ronny_MiniMax_df051ff2a136
+Change: FOLLOW (inferred from account IDs)
+Source: @zizhpan (ID 1496348031494819842) https://x.com/zizhpan
+Target: @Ronny_MiniMax (ID 1902919415928328192) https://x.com/Ronny_MiniMax
+X account fields (JSON extract): {"id":"1902919415928328192","name":"RonnyHe","username":"Ronny_MiniMax"}
+Observed at (UTC): 2026-12-27T12:31:19.837Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1087
+GET https://api.twitter.com/2/users/1496348031494819842/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T02:08:06.394Z to 2026-12-26T02:08:06.808Z, HTTP 200, SHA-256 ace4047aeb633e9ad4165a75006e72b4c2fc034cce7958ba446d31aa0539c4de
+Page 2: 2026-12-26T02:08:06.811Z to 2026-12-26T02:08:07.039Z, HTTP 200, SHA-256 7e604c3c677245aef1ceac0995df35c91ff033d485abba01e802613432080a0d
+Private snapshot SHA-256 (uncompressed): bdf64b8f2d8ca12084b4efbea5d71e4a4d8200df1651a25cee090c7e2d318dcb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1088
+GET https://api.twitter.com/2/users/1496348031494819842/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T12:31:19.193Z to 2026-12-27T12:31:19.566Z, HTTP 200, SHA-256 459fcebfbd4bd5601b6caf5e4e0d8190b038e91220c757299cc74a84862d411b
+Page 2: 2026-12-27T12:31:19.571Z to 2026-12-27T12:31:19.837Z, HTTP 200, SHA-256 9eeb25cbf40efb9da92e572081d9c80989e9c52b97c9cdc855da7035a4eb9bf2
+Private snapshot SHA-256 (uncompressed): 27ee8e86a07f03d835d0f5f251710e69c63e3ce7dc5f65082ef1ff310c92afbd
