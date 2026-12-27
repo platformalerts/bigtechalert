@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 093813071_UNFOLLOW_pdhsu_graciouswoodsy_4b7c87bcc447
+Change: UNFOLLOW (inferred from account IDs)
+Source: @pdhsu (ID 24828810) https://x.com/pdhsu
+Target: @graciouswoodsy (ID 1108424067437084672) https://x.com/graciouswoodsy
+X account fields (JSON extract): {"id":"1108424067437084672","name":"grace","username":"graciouswoodsy"}
+Observed at (UTC): 2026-12-27T09:38:13.071Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3333
+GET https://api.twitter.com/2/users/24828810/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-26T04:09:59.937Z to 2026-12-26T04:10:00.462Z, HTTP 200, SHA-256 7a8d9307e4e5336c8d00d456d6adf78abe7e03f4fcc7290ee8e1144092c6019b
+Page 2: 2026-12-26T04:10:00.468Z to 2026-12-26T04:10:00.876Z, HTTP 200, SHA-256 ed0a6a7a2c7e39c49c41befecbdcf4776aef0b364f31a92f6333d1d07fa7526c
+Page 3: 2026-12-26T04:10:00.881Z to 2026-12-26T04:10:01.216Z, HTTP 200, SHA-256 74b4be7187e83a1cb923765d9586b8f0a8f5ff2b2864859fc5b70323797fa915
+Page 4: 2026-12-26T04:10:01.220Z to 2026-12-26T04:10:01.533Z, HTTP 200, SHA-256 d28e4431a31befada62ac04a498e31e7a288b3e9b3875d6ae363d08de5b86bc6
+Private snapshot SHA-256 (uncompressed): 1b9132b700e932601c1a66cf5a508f91942c0534a7bf2de6485425836574dd39
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3332
+GET https://api.twitter.com/2/users/24828810/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T09:38:11.327Z to 2026-12-27T09:38:11.746Z, HTTP 200, SHA-256 602df9337ea8424bcf795dbdce56770de62476dd4a31853f768edb53679a9836
+Page 2: 2026-12-27T09:38:11.752Z to 2026-12-27T09:38:12.364Z, HTTP 200, SHA-256 a683510455c5dd8b75bc081a9349fa028b357d91af1d6d5ef9d59dd3b71e5552
+Page 3: 2026-12-27T09:38:12.371Z to 2026-12-27T09:38:12.725Z, HTTP 200, SHA-256 b497f85e2e85e015d99e5b4a69a1557bbfc1171c0948ab6f4102751fb76d1e95
+Page 4: 2026-12-27T09:38:12.731Z to 2026-12-27T09:38:13.071Z, HTTP 200, SHA-256 cc6e5f6bdff06b156bc0b1ab1f0963e94658da2412ce5ed4cf0773307319e0e2
+Private snapshot SHA-256 (uncompressed): 83b5ce859f4d12858502b6193226655e5a841352fa27ea438610c68486e4528f
