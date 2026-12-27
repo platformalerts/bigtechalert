@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 195513095_FOLLOW_palmerluckey_RepStefanik_07b5822f52aa
+Change: FOLLOW (inferred from account IDs)
+Source: @palmerluckey (ID 294306372) https://x.com/palmerluckey
+Target: @RepStefanik (ID 2962813893) https://x.com/RepStefanik
+X account fields (JSON extract): {"id":"2962813893","name":"Rep. Elise Stefanik","username":"RepStefanik"}
+Observed at (UTC): 2026-12-27T19:55:13.095Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2353
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T11:09:21.163Z to 2026-12-27T11:09:21.540Z, HTTP 200, SHA-256 c863db6dc8511da56f5ff0dcc2c8bb219beb0691de7d760d5c961b5d395a7a82
+Page 2: 2026-12-27T11:09:21.547Z to 2026-12-27T11:09:21.954Z, HTTP 200, SHA-256 7d776d4a135d38f19c3f550cb126733ccafe21d541ec209264b9780a384f1714
+Page 3: 2026-12-27T11:09:21.962Z to 2026-12-27T11:09:22.251Z, HTTP 200, SHA-256 b5bc1a00687708258bdee055f3cb2c3f5f3b4f721cc291d42c2b85780fee6cef
+Private snapshot SHA-256 (uncompressed): 84bb85df8a1250a1fc017bc1de28a38169ed7dcadce371656b4671e0ccb03a50
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2354
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T19:55:11.801Z to 2026-12-27T19:55:12.333Z, HTTP 200, SHA-256 c863db6dc8511da56f5ff0dcc2c8bb219beb0691de7d760d5c961b5d395a7a82
+Page 2: 2026-12-27T19:55:12.335Z to 2026-12-27T19:55:12.790Z, HTTP 200, SHA-256 149a824e85f9d6b4854ca7d730800ab7d6c80a232a12be75e59bd5bb63e26d24
+Page 3: 2026-12-27T19:55:12.798Z to 2026-12-27T19:55:13.095Z, HTTP 200, SHA-256 d5abd9591f58c2f3a79f948e7520557c4d558f6d431a9978d110949b4dea684b
+Private snapshot SHA-256 (uncompressed): 411790277025b9204f585a31ce19614ca4862f7f21b22ea50cb65be912300a86
