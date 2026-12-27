@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 193220354_FOLLOW_jimkxa_desirecode__a7df67a5bb8c
+Change: FOLLOW (inferred from account IDs)
+Source: @jimkxa (ID 2596655520) https://x.com/jimkxa
+Target: @desirecode_ (ID 1738880158675927040) https://x.com/desirecode_
+X account fields (JSON extract): {"id":"1738880158675927040","name":"𝘿𝙚𝙨𝙞𝙧𝙚 𝘾𝙤𝙙𝙚","username":"desirecode_"}
+Observed at (UTC): 2026-12-27T19:32:20.354Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 175
+GET https://api.twitter.com/2/users/2596655520/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T00:26:33.856Z to 2026-12-26T00:26:34.148Z, HTTP 200, SHA-256 a9f596497a5737926729db28ceff7a982702693c39358b83a99292e7f536726e
+Private snapshot SHA-256 (uncompressed): 0a251f41c675dfbde49ad040e1214c666f64ab719b9d95ea1c4b2a13da22b726
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 176
+GET https://api.twitter.com/2/users/2596655520/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T19:32:20.087Z to 2026-12-27T19:32:20.354Z, HTTP 200, SHA-256 cae34f0dd493e30c282374bc717be1580baef3d6ede009def3745c240b20fc4b
+Private snapshot SHA-256 (uncompressed): e01aebaa91b0097198f6ed70543e0eb4c6283622989c71b4e913343729870d2b
