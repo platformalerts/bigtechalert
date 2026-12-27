@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 005054725_FOLLOW_kate_rouch_thymus1022_b2693d453413.txt
+Original SHA-256: dc18969f5cca0d67289e8379c7b96f1f7d982b4ca62091ad32976aaa6fa5242b
+Change: FOLLOW @kate_rouch (ID 2462442644) -> @thymus1022 (ID 1488769855863939073)
+Original observation (UTC): 2026-12-27T00:50:54.725Z
+Verified at (UTC): 2026-12-27T01:21:00.011Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T00:51:01.089Z
+Profile response SHA-256: 9d3cadfa23799bc791acf71691c2a579ee15c2f77897c6ed13602a29d1b3af92
+Latest visible post (UTC): 2026-12-26T23:42:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2950
+GET https://api.twitter.com/2/users/2462442644/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T01:20:58.840Z to 2026-12-27T01:20:59.158Z, HTTP 200, SHA-256 dfda9ae727d4ffe1c4309a0d93589465ee87f9ad4ac143d987f2db66b1322e16
+Page 2: 2026-12-27T01:20:59.160Z to 2026-12-27T01:20:59.612Z, HTTP 200, SHA-256 03dd51abb17c483233099afa1ff5e646c88ed9a360f0dbc3502ae644c67443fb
+Page 3: 2026-12-27T01:20:59.615Z to 2026-12-27T01:21:00.011Z, HTTP 200, SHA-256 7acd6c9c61721a39c58e97de1990ca692c83be3714a481e04f14613f690eca8c
+Private snapshot SHA-256 (uncompressed): 6aac13cd46959bb71b844bd759058356f6fbc42306d978a121ab93ad4b4a9dfe
