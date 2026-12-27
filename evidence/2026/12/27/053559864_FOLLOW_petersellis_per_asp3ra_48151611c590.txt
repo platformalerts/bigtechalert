@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 053559864_FOLLOW_petersellis_per_asp3ra_48151611c590
+Change: FOLLOW (inferred from account IDs)
+Source: @petersellis (ID 15093118) https://x.com/petersellis
+Target: @per_asp3ra (ID 1683967125935865857) https://x.com/per_asp3ra
+X account fields (JSON extract): {"id":"1683967125935865857","name":"Billy Evans","username":"per_asp3ra"}
+Observed at (UTC): 2026-12-27T05:35:59.864Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1256
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T00:37:47.703Z to 2026-12-27T00:37:48.104Z, HTTP 200, SHA-256 946360c1e8555767a3e5a374d40f10089fe9126b932abd676738f002549d8354
+Page 2: 2026-12-27T00:37:48.109Z to 2026-12-27T00:37:48.402Z, HTTP 200, SHA-256 a79213887477f1edf6aa01278c681249615a54e2cd4bc73e2e348df520a43382
+Private snapshot SHA-256 (uncompressed): 6acb62843eb203b25303545e81973a1a7be43686e553e14e1fecd34a6d050a67
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1257
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T05:35:59.209Z to 2026-12-27T05:35:59.605Z, HTTP 200, SHA-256 64a76432f100c1ef3d4c1c59aed67ce03b6ff5b18872d50b01b56d51d8c50ca0
+Page 2: 2026-12-27T05:35:59.610Z to 2026-12-27T05:35:59.864Z, HTTP 200, SHA-256 4d2efc540c367dec1a047143d9f9da5279e82c48bc0b0b9f3706783d0c3a58d0
+Private snapshot SHA-256 (uncompressed): c01b338272356b9f0cb0ee64724457caca291676184bcb9610b27b4f781cd59d
