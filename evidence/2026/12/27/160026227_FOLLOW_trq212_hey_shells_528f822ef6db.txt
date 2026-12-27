@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 160026227_FOLLOW_trq212_hey_shells_528f822ef6db
+Change: FOLLOW (inferred from account IDs)
+Source: @trq212 (ID 352806502) https://x.com/trq212
+Target: @hey_shells (ID 423031353) https://x.com/hey_shells
+X account fields (JSON extract): {"id":"423031353","name":"Shelley","username":"hey_shells"}
+Observed at (UTC): 2026-12-27T16:00:26.227Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2103
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T20:54:17.480Z to 2026-12-26T20:54:17.924Z, HTTP 200, SHA-256 fceee1e0a66b9a8bb663075f97a03f84b4ad2df9d35f00382d61a451f51ec9fb
+Page 2: 2026-12-26T20:54:17.932Z to 2026-12-26T20:54:18.436Z, HTTP 200, SHA-256 76f611c8f7c750a771ab3dd4fac5394394c5b99c15c266cce93a43e967758b6b
+Page 3: 2026-12-26T20:54:18.445Z to 2026-12-26T20:54:18.708Z, HTTP 200, SHA-256 27aa879f81b9e3389062adb14f5871807b7af35df693719f2d7932c13fd68fb7
+Private snapshot SHA-256 (uncompressed): bb5dcd8646c9ae2f4bea608ed1c86b53c97cf7ff61430482f57f060b7e7489e8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2104
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T16:00:25.172Z to 2026-12-27T16:00:25.575Z, HTTP 200, SHA-256 88403c0a30f92a3206cc6c802b9cd0c48ab88521c5e2f2a2b581e12d31eb8ec0
+Page 2: 2026-12-27T16:00:25.578Z to 2026-12-27T16:00:25.977Z, HTTP 200, SHA-256 6f330fc9e1b8346981c432621f61bea498e100dcd3efb685fde2947cecb47b1b
+Page 3: 2026-12-27T16:00:25.980Z to 2026-12-27T16:00:26.227Z, HTTP 200, SHA-256 b2651726e28142c82c7cd6b254ad11b96187802b6483e0e03de432a6d0f72041
+Private snapshot SHA-256 (uncompressed): e533cfa6f02480f58cce9551b5ecac9468302c98481696a3113403874e512860
