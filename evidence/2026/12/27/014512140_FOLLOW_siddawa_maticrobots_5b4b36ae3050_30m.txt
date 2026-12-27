@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 014512140_FOLLOW_siddawa_maticrobots_5b4b36ae3050.txt
+Original SHA-256: 50955ed9c02533787035a4ccebdde68068bbdb029cc918151ace2eea4ab1cd5d
+Change: FOLLOW @siddawa (ID 122439711) -> @maticrobots (ID 1703924492823842816)
+Original observation (UTC): 2026-12-27T01:45:12.140Z
+Verified at (UTC): 2026-12-27T02:15:15.237Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T01:45:19.100Z
+Profile response SHA-256: f5c30f5ec2d35676ea59b5fb3deaa63a3d87280313a37f62124b0667183ced81
+Latest visible post (UTC): 2026-12-26T21:12:05Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 769
+GET https://api.twitter.com/2/users/122439711/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T02:15:14.853Z to 2026-12-27T02:15:15.237Z, HTTP 200, SHA-256 23781d9e5923bd389c5ca6da42d24d0bacd9ed54dfa254e80e85b98ff8a4960d
+Private snapshot SHA-256 (uncompressed): 8b6d912c76521b260996f3190d483a5e9105f0cb5d74e17f00cfd7608b0fa5d0
