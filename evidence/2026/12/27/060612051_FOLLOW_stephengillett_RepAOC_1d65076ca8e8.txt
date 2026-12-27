@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 060612051_FOLLOW_stephengillett_RepAOC_1d65076ca8e8
+Change: FOLLOW (inferred from account IDs)
+Source: @stephengillett (ID 16847211) https://x.com/stephengillett
+Target: @RepAOC (ID 1079104563280527364) https://x.com/RepAOC
+X account fields (JSON extract): {"id":"1079104563280527364","name":"Rep. Alexandria Ocasio-Cortez","username":"RepAOC"}
+Observed at (UTC): 2026-12-27T06:06:12.051Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 965
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T21:04:08.680Z to 2026-12-26T21:04:09.061Z, HTTP 200, SHA-256 8a48e1196cf3e183ea1d4e031adfcbab98208e0e3d26a4f1eec92df42b1078bb
+Private snapshot SHA-256 (uncompressed): b02e5a31b00dbca18efbde608713d6e75208546787395c29610ef6370d85ce03
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 966
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T06:06:11.535Z to 2026-12-27T06:06:12.051Z, HTTP 200, SHA-256 f56b63d855a5470cc2f4ed642623fa6f8815965a099ca13a8aa80706d5887c1f
+Private snapshot SHA-256 (uncompressed): 97a2f006b9c1c352cd0991f1fe5c974cfc12056a2d3fdf10e58da91d07ea4403
