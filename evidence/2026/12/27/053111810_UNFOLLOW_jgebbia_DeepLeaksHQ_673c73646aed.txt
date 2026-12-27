@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 053111810_UNFOLLOW_jgebbia_DeepLeaksHQ_673c73646aed
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jgebbia (ID 11417802) https://x.com/jgebbia
+Target: @DeepLeaksHQ (ID 2051621646507884544) https://x.com/DeepLeaksHQ
+X account fields (JSON extract): {"id":"2051621646507884544","name":"Deep Leaks","username":"DeepLeaksHQ"}
+Observed at (UTC): 2026-12-27T05:31:11.810Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1504
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T19:54:15.177Z to 2026-12-26T19:54:15.557Z, HTTP 200, SHA-256 4e4252b592cbc9967be5cd81a97b7dc1bb9d2bc0683db3c9136a56624e3af103
+Page 2: 2026-12-26T19:54:15.560Z to 2026-12-26T19:54:15.849Z, HTTP 200, SHA-256 ca463e2ca53e9e0a801878e9d502b831bae40312e05f4aefd0cbce3105fc32e0
+Private snapshot SHA-256 (uncompressed): 42c7fa56b84ddcc1347bad8c9c486f195d120b5ea6b5629f80d5bea5074e9358
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1503
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T05:31:11.008Z to 2026-12-27T05:31:11.405Z, HTTP 200, SHA-256 8434ea4cb7c0632ceb3906b32f6ae60cfe5ade6d1d3cfbba565fb49ae2f75619
+Page 2: 2026-12-27T05:31:11.407Z to 2026-12-27T05:31:11.810Z, HTTP 200, SHA-256 ba01537e407226a0cfefa188654d27e0915fe6c62171a08c7b8990486062cf98
+Private snapshot SHA-256 (uncompressed): c2cd791cc72e3ee4f2b439b3011456dfc0371d184d8edb939727b0cfa77b8813
