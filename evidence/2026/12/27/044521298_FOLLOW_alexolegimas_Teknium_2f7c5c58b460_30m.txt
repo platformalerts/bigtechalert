@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 044521298_FOLLOW_alexolegimas_Teknium_2f7c5c58b460.txt
+Original SHA-256: cdce1b58479ceb31d567fe7beabfd54dca09089b9a7de9f2c88e03c82f71ae35
+Change: FOLLOW @alexolegimas (ID 1761533439566639105) -> @Teknium (ID 1365020011123773442)
+Original observation (UTC): 2026-12-27T04:45:21.298Z
+Verified at (UTC): 2026-12-27T05:15:31.834Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T04:45:25.312Z
+Profile response SHA-256: 49ca74008deae415c3c59d5fdbd01e602408341255e9196c6fd42cab7b36a81a
+Latest visible post (UTC): 2026-12-27T00:34:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2192
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T05:15:30.846Z to 2026-12-27T05:15:31.236Z, HTTP 200, SHA-256 603180295727cf577f5da267aa33257009ec2d2ada65a234a36feb36788085f5
+Page 2: 2026-12-27T05:15:31.239Z to 2026-12-27T05:15:31.590Z, HTTP 200, SHA-256 62ca8bc43a17c014e56c25167eaf179cedf76d22da66113658a7b1557d7f0772
+Page 3: 2026-12-27T05:15:31.593Z to 2026-12-27T05:15:31.834Z, HTTP 200, SHA-256 bb5eb88cbfcd7ee65cfd46fa1a0d5ece8735c0c9820ef0125c566f41a011e70e
+Private snapshot SHA-256 (uncompressed): 20bb50774eab18f71182a284603ce1bc6491d64c69e62fad0cb2202d4e2a63f3
