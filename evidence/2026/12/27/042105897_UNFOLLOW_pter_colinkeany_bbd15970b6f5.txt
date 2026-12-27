@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 042105897_UNFOLLOW_pter_colinkeany_bbd15970b6f5
+Change: UNFOLLOW (inferred from account IDs)
+Source: @pter (ID 14472428) https://x.com/pter
+Target: @colinkeany (ID 74932143) https://x.com/colinkeany
+X account fields (JSON extract): {"id":"74932143","name":"Colin Keany","username":"colinkeany"}
+Observed at (UTC): 2026-12-27T04:21:05.897Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 833
+GET https://api.twitter.com/2/users/14472428/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T14:43:07.040Z to 2026-12-26T14:43:07.375Z, HTTP 200, SHA-256 0a88bce4dba7998b30cf4da76c92277c0aa0df96216d67d587f52c2dc07f00c8
+Private snapshot SHA-256 (uncompressed): dac24cd03a7e6bcfa25651fea66aaf59ff74172f240d38369f59fc83b844a339
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 832
+GET https://api.twitter.com/2/users/14472428/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T04:21:05.514Z to 2026-12-27T04:21:05.897Z, HTTP 200, SHA-256 f0f95c085f110c8edadc839a6dd8dd08e771ab95e5759671a27ce0d7403e315e
+Private snapshot SHA-256 (uncompressed): a1845c5aeea100d2211223c60e7bf413901fdce9e3cbf8805706bd7841fce21c
