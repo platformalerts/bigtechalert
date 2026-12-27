@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 015424162_UNFOLLOW_proterra__LithiumLover2_cc1807567b72
+Change: UNFOLLOW (inferred from account IDs)
+Source: @proterra_ (ID 366249453) https://x.com/proterra_
+Target: @LithiumLover2 (ID 811603496420052992) https://x.com/LithiumLover2
+X account fields (JSON extract): {"id":"811603496420052992","name":"Lithium Lover","username":"LithiumLover2"}
+Observed at (UTC): 2026-12-27T01:54:24.162Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1749
+GET https://api.twitter.com/2/users/366249453/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T20:32:24.589Z to 2026-12-26T20:32:24.944Z, HTTP 200, SHA-256 6282798085fd169e96ed77ea5153de816f78d203044e1a89f91f941b07e3434a
+Page 2: 2026-12-26T20:32:24.946Z to 2026-12-26T20:32:25.282Z, HTTP 200, SHA-256 3388a2de9a89f376783504f94e63063c10baa66b92ca3ec0d2dd265c52d1d52b
+Private snapshot SHA-256 (uncompressed): 09bdedbd6fd6db3287c2728d607f6e9b2562ea9db36c6b321b9b2ebbf48710da
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1748
+GET https://api.twitter.com/2/users/366249453/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T01:54:23.415Z to 2026-12-27T01:54:23.805Z, HTTP 200, SHA-256 d726d032d35dfba23bd61de1912ba01dbf1c749b0adb9f060783186b9074f0c3
+Page 2: 2026-12-27T01:54:23.807Z to 2026-12-27T01:54:24.162Z, HTTP 200, SHA-256 156b803861ad7654f363c696d3b319a7b471f6d3510829b0fb3284517bad0f39
+Private snapshot SHA-256 (uncompressed): 302d8f8c98beb0dbb9bf70fd8fb99ebcecb63f31961e72733251856cc8ac011d
