@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 013905700_FOLLOW_ibab_maciekmikula_5b0c853f3090.txt
+Original SHA-256: b0dfdc3e995a5f3e80adbcb3f50c11de321fca9ae5065024ec510dab823a31f2
+Change: FOLLOW @ibab (ID 1233216503626924033) -> @maciekmikula (ID 1399043732205363204)
+Original observation (UTC): 2026-12-27T01:39:05.700Z
+Verified at (UTC): 2026-12-27T02:09:07.433Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T01:39:11.527Z
+Profile response SHA-256: 0c21829bd7e54641aa886ce192b640414a4289b72993104736ea5edbf329904e
+Latest visible post (UTC): 2026-12-25T21:52:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 911
+GET https://api.twitter.com/2/users/1233216503626924033/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T02:09:07.010Z to 2026-12-27T02:09:07.433Z, HTTP 200, SHA-256 e1d1de6db8df94abae4def3dc04b249b25922e85376152b360a8393301c3b04e
+Private snapshot SHA-256 (uncompressed): 7e73c67aae8b4ac09f89faa3bb3ec9ad8224231d84828bb61b7c64628dae4e92
