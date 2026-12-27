@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 143007700_UNFOLLOW_mcuban_CooperFMuse_27b85ecf7e90.txt
+Original SHA-256: 925bdf45155f80142f2a84a8ecb54b3d0d59e949ded3358ed6ce06f2efce5170
+Change: UNFOLLOW @mcuban (ID 16228398) -> @CooperFMuse (ID 1761882209638641664)
+Original observation (UTC): 2026-12-27T14:30:07.700Z
+Verified at (UTC): 2026-12-27T15:00:13.818Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-27T14:30:10.841Z
+Profile response SHA-256: ac779f37c71eb54cf487abbfa4f85fa9af091e4deb3977634a928567d6dc0b52
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1827
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T15:00:12.859Z to 2026-12-27T15:00:13.482Z, HTTP 200, SHA-256 9df1ab0d8243edd65240146e9247a887caa40b5149cae2dac0e3dc3b92783d91
+Page 2: 2026-12-27T15:00:13.484Z to 2026-12-27T15:00:13.818Z, HTTP 200, SHA-256 d6a2e6b2d8db266283626ff2e8e4e21fe264db71d66c02cdc21201f7226838ec
+Private snapshot SHA-256 (uncompressed): 73d890de69d5f099c8bab4bf33b4a115bdbd67542c78f1b487a71db4257018e2
