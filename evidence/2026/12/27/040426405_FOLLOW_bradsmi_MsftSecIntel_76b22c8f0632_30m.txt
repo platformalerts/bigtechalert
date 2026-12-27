@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 040426405_FOLLOW_bradsmi_MsftSecIntel_76b22c8f0632.txt
+Original SHA-256: fbc208db4ea8c8453c1c676eed82ee3db84d4b957268168ba6e3215648be763c
+Change: FOLLOW @bradsmi (ID 14505546) -> @MsftSecIntel (ID 217462908)
+Original observation (UTC): 2026-12-27T04:04:26.405Z
+Verified at (UTC): 2026-12-27T04:34:32.203Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T04:04:36.091Z
+Profile response SHA-256: e37eabdc211e938421b40ec8d5b457b81f35c8e724fb034fb1a55077872fb320
+Latest visible post (UTC): 2026-12-23T22:30:11Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 926
+GET https://api.twitter.com/2/users/14505546/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T04:34:31.860Z to 2026-12-27T04:34:32.203Z, HTTP 200, SHA-256 624edc2eceb657796692c3a26c73492da83bcf35ec9a785f089f8eaa18b65c08
+Private snapshot SHA-256 (uncompressed): 09af73968f7106ca0f11e88847da2a11d22c1554309a20656b316706e19a7f73
