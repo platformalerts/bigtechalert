@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 060612051_FOLLOW_stephengillett_RepAOC_1d65076ca8e8.txt
+Original SHA-256: addcab4a62f1e0577c3690b3d8c2752241bce89a0481b10cb7775eb044c76652
+Change: FOLLOW @stephengillett (ID 16847211) -> @RepAOC (ID 1079104563280527364)
+Original observation (UTC): 2026-12-27T06:06:12.051Z
+Verified at (UTC): 2026-12-27T06:36:21.211Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T06:06:13.064Z
+Profile response SHA-256: 7f36042f9f719ca317632c7407924d05b3faa1b8ab51d5f96a37c87ca1063af7
+Latest visible post (UTC): 2026-12-26T23:08:12Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 966
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T06:36:20.864Z to 2026-12-27T06:36:21.211Z, HTTP 200, SHA-256 f56b63d855a5470cc2f4ed642623fa6f8815965a099ca13a8aa80706d5887c1f
+Private snapshot SHA-256 (uncompressed): ada6b948420fe8a69b1f0c8a94de402be758b82d99a8bc424da8c170bb10842c
