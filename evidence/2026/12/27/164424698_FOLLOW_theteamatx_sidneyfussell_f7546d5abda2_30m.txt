@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 164424698_FOLLOW_theteamatx_sidneyfussell_f7546d5abda2.txt
+Original SHA-256: 5ac4d7319457dcb0e3cfc77a72c4a419d7a02cdde374b359a60b63f167194b0f
+Change: FOLLOW @theteamatx (ID 1963617619) -> @sidneyfussell (ID 18687768)
+Original observation (UTC): 2026-12-27T16:44:24.698Z
+Verified at (UTC): 2026-12-27T17:14:34.367Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-27T16:44:31.180Z
+Profile response SHA-256: c21c4b5af59a4bf6f9adf344ed0e838d42dbbe092255f4fb6c2dd5ccd2fda3c5
+Latest visible post (UTC): 2024-10-25T19:26:54Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2108
+GET https://api.twitter.com/2/users/1963617619/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T17:14:32.875Z to 2026-12-27T17:14:33.661Z, HTTP 200, SHA-256 0c031c320f5dfcf5ac63c9524c553902f055cc2f755111d0184a2d2540d83536
+Page 2: 2026-12-27T17:14:33.664Z to 2026-12-27T17:14:34.107Z, HTTP 200, SHA-256 a48a0d03986d819e5ea032002fc03ba40f33addb2d16f4a73b83ce63c11166c6
+Page 3: 2026-12-27T17:14:34.109Z to 2026-12-27T17:14:34.367Z, HTTP 200, SHA-256 f656cfcd2de3d67fb3cc2bcb413fc67440c9497e6bf0baf26da3bcde04a345da
+Private snapshot SHA-256 (uncompressed): fd74652712fc652d014b8375274165ecf244595699cfd9b4d14152d84d2154e3
