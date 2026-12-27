@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 223118526_FOLLOW_vihaniaj_alexandr_wang_7f124e191008.txt
+Original SHA-256: 578707ed67d4961616877e3d81232f8e0777f8a3af8e0aeadde1b1d80db97ae5
+Change: FOLLOW @vihaniaj (ID 1019772541613699072) -> @alexandr_wang (ID 615818451)
+Original observation (UTC): 2026-12-27T22:31:18.526Z
+Verified at (UTC): 2026-12-27T23:01:23.140Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T22:31:24.669Z
+Profile response SHA-256: 72b3417b8192cf58ace7bee152ee2bdbf904fa0cc77015e6eaaab7022442c25d
+Latest visible post (UTC): 2026-12-27T03:10:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 193
+GET https://api.twitter.com/2/users/1019772541613699072/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T23:01:22.867Z to 2026-12-27T23:01:23.140Z, HTTP 200, SHA-256 86538f55b70da85efdbd9482571df699fde99b322180b3ea5d1cf2762ae691d8
+Private snapshot SHA-256 (uncompressed): c9f721ae284084d47f8242a553eb8841fda28f29936e3b75f2a961e9a977902c
