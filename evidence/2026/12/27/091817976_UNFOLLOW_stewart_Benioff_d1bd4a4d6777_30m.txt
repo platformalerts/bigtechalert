@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 091817976_UNFOLLOW_stewart_Benioff_d1bd4a4d6777.txt
+Original SHA-256: fa4cbc3befafa0d66e1c5f37302af2425b58a945a9e86c7fb2864d36439134f1
+Change: UNFOLLOW @stewart (ID 5699) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-27T09:18:17.976Z
+Verified at (UTC): 2026-12-27T09:48:20.036Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T09:18:22.079Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2883
+GET https://api.twitter.com/2/users/5699/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T09:48:18.918Z to 2026-12-27T09:48:19.295Z, HTTP 200, SHA-256 8737fac4fccc33c88c1bbcb3168f654ca3df744fc63ce35300490b307931291a
+Page 2: 2026-12-27T09:48:19.301Z to 2026-12-27T09:48:19.673Z, HTTP 200, SHA-256 72b8ca4b8dc7ad3b99e71be25548aa2dec5d87615c742580e4a39758ac271596
+Page 3: 2026-12-27T09:48:19.677Z to 2026-12-27T09:48:20.036Z, HTTP 200, SHA-256 046087ad70d545e310b864be4973ef170e016aa6e409f900e43e66c5f4c970fc
+Private snapshot SHA-256 (uncompressed): 209b37bfa8ea8343101f60fcf2da748715a2587911732a99ddf6d29023963680
