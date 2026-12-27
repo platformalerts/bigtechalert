@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 155912240_UNFOLLOW_sbf_ftx_Hammurabi420_8bf650b557a7.txt
+Original SHA-256: ad29c1aac5670455b44e68dcb7a1357f784a63f0c101632f0d82e0df1d17feee
+Change: UNFOLLOW @sbf_ftx (ID 1110877798820777986) -> @Hammurabi420 (ID 1889437642569424898)
+Original observation (UTC): 2026-12-27T15:59:12.240Z
+Verified at (UTC): 2026-12-27T16:29:21.012Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-27T15:59:21.314Z
+Profile response SHA-256: d2c626e59d485f8b19f616fd6121b845461f9b6ec127832267bc4020f2bf6020
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3409
+GET https://api.twitter.com/2/users/1110877798820777986/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T16:29:19.265Z to 2026-12-27T16:29:19.784Z, HTTP 200, SHA-256 d85587f4fc006b50dda756505897535c61be2a712df29eebeb51a5a2998092b2
+Page 2: 2026-12-27T16:29:19.786Z to 2026-12-27T16:29:20.184Z, HTTP 200, SHA-256 f0c12e5088d5a4c719fc809414cb3f8bf674d48a5e87b82909667dd3ae7b6cd3
+Page 3: 2026-12-27T16:29:20.189Z to 2026-12-27T16:29:20.699Z, HTTP 200, SHA-256 f15b735603c55daab37600feccb5535c4f66b1b8953332a37cdb6e0a94def0b4
+Page 4: 2026-12-27T16:29:20.705Z to 2026-12-27T16:29:21.012Z, HTTP 200, SHA-256 08c78e0e842d9c499379753b546f07daa048288192254a6ceb5c52d565a507be
+Private snapshot SHA-256 (uncompressed): c0672e613fcca9910e0f3181c19b6090cc36cbc0824ccb5389a3d075a2f7ca84
