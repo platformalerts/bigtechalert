@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 221122411_UNFOLLOW_twitch_Suyison_03498dcb0a47.txt
+Original SHA-256: fb8247a53da87eccf49c65f90b1c30241c3e6b01668d518eac1eff68f27f2678
+Change: UNFOLLOW @twitch (ID 309366491) -> @Suyison (ID 37524890)
+Original observation (UTC): 2026-12-27T22:11:22.411Z
+Verified at (UTC): 2026-12-27T22:41:32.533Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-27T22:11:23.553Z
+Profile response SHA-256: c1e6b0169e1e4a341a51869dd587aa4d19372f89e7ca964105c3bd62d9f40cd8
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1136
+GET https://api.twitter.com/2/users/309366491/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T22:41:31.866Z to 2026-12-27T22:41:32.279Z, HTTP 200, SHA-256 bdaadf4df17ea911f801538781b0114e37525fc0f518de31dc89c78cbd1bd2d3
+Page 2: 2026-12-27T22:41:32.282Z to 2026-12-27T22:41:32.533Z, HTTP 200, SHA-256 ee01d57d0b8f0e8066c95d875917a1b03ff234296c34a8fc8ed9a6d1771ddbfc
+Private snapshot SHA-256 (uncompressed): 28a116ba5afecb751b9860586fab66455c1989543534943d908f1237da8cdb81
