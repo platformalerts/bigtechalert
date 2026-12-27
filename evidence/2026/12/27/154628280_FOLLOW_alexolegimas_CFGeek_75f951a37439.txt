@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 154628280_FOLLOW_alexolegimas_CFGeek_75f951a37439
+Change: FOLLOW (inferred from account IDs)
+Source: @alexolegimas (ID 1761533439566639105) https://x.com/alexolegimas
+Target: @CFGeek (ID 1275310261696557057) https://x.com/CFGeek
+X account fields (JSON extract): {"id":"1275310261696557057","name":"Charles Foster","username":"CFGeek"}
+Observed at (UTC): 2026-12-27T15:46:28.280Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2192
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T08:19:15.176Z to 2026-12-27T08:19:15.579Z, HTTP 200, SHA-256 603180295727cf577f5da267aa33257009ec2d2ada65a234a36feb36788085f5
+Page 2: 2026-12-27T08:19:15.581Z to 2026-12-27T08:19:16.167Z, HTTP 200, SHA-256 62ca8bc43a17c014e56c25167eaf179cedf76d22da66113658a7b1557d7f0772
+Page 3: 2026-12-27T08:19:16.173Z to 2026-12-27T08:19:16.477Z, HTTP 200, SHA-256 bb5eb88cbfcd7ee65cfd46fa1a0d5ece8735c0c9820ef0125c566f41a011e70e
+Private snapshot SHA-256 (uncompressed): c1c519f07975c762ffc04fb70f7dc270a450e63454c315cfc1c12e587d927e67
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2193
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T15:46:27.227Z to 2026-12-27T15:46:27.625Z, HTTP 200, SHA-256 990c07d71fb601a46e896f72222a4eb870165f3a5f07bf6854c00fbc9c2a307e
+Page 2: 2026-12-27T15:46:27.627Z to 2026-12-27T15:46:27.991Z, HTTP 200, SHA-256 1a2150021111a8657f36990bcf06b578b4069c94168039c655b05f20ab887940
+Page 3: 2026-12-27T15:46:27.997Z to 2026-12-27T15:46:28.280Z, HTTP 200, SHA-256 58aa2bb00c6d9e70a5daf5288c56ba90dfdcc7e59da24c01af7c323d44d55740
+Private snapshot SHA-256 (uncompressed): dbb47b0d054992b60085b8c9afdf57f1f74e52bca9d1a26676f4fa49b86f3714
