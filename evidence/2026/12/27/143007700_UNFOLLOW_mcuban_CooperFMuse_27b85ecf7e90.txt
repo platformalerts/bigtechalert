@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 143007700_UNFOLLOW_mcuban_CooperFMuse_27b85ecf7e90
+Change: UNFOLLOW (inferred from account IDs)
+Source: @mcuban (ID 16228398) https://x.com/mcuban
+Target: @CooperFMuse (ID 1761882209638641664) https://x.com/CooperFMuse
+X account fields (JSON extract): {"id":"1761882209638641664","name":"Cooper Flagg Muse","username":"CooperFMuse"}
+Observed at (UTC): 2026-12-27T14:30:07.700Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1827
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T01:10:11.517Z to 2026-12-27T01:10:11.907Z, HTTP 200, SHA-256 3f315fdeb8b7435920bb2f7d76dd463b4ed456bddf04f34c25526bba198adfda
+Page 2: 2026-12-27T01:10:11.910Z to 2026-12-27T01:10:12.265Z, HTTP 200, SHA-256 d6a2e6b2d8db266283626ff2e8e4e21fe264db71d66c02cdc21201f7226838ec
+Private snapshot SHA-256 (uncompressed): 7a4a8b48f1c8f7a534d288270de127ea0476fb04d27e39c68f2ea37c14f6e2b7
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1827
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T14:30:06.835Z to 2026-12-27T14:30:07.287Z, HTTP 200, SHA-256 9df1ab0d8243edd65240146e9247a887caa40b5149cae2dac0e3dc3b92783d91
+Page 2: 2026-12-27T14:30:07.291Z to 2026-12-27T14:30:07.700Z, HTTP 200, SHA-256 d6a2e6b2d8db266283626ff2e8e4e21fe264db71d66c02cdc21201f7226838ec
+Private snapshot SHA-256 (uncompressed): 0046882007cfafd00fc182cec0b9d228f428a0903b81676f8c49a54b8daa097a
