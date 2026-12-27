@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 063312505_FOLLOW_mer__edith_bo_austin__5f5f1311b428.txt
+Original SHA-256: 5e300564390e3d5fa771440c4b4f86d2ee6202f021e893d551276c2c780fc931
+Change: FOLLOW @mer__edith (ID 2492917412) -> @bo_austin_ (ID 979003885678481414)
+Original observation (UTC): 2026-12-27T06:33:12.505Z
+Verified at (UTC): 2026-12-27T07:03:17.932Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T06:33:16.655Z
+Profile response SHA-256: be87ad0b88dd2010f2c0e30bfebbf36ae4a5e510ea87885874c978ba7ebc6556
+Latest visible post (UTC): 2026-12-26T23:40:46Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4324
+GET https://api.twitter.com/2/users/2492917412/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-27T07:03:15.873Z to 2026-12-27T07:03:16.355Z, HTTP 200, SHA-256 008d98a708f7420908dd7e5f80f1489113e2129da739e5b1808ee035afaae462
+Page 2: 2026-12-27T07:03:16.357Z to 2026-12-27T07:03:16.709Z, HTTP 200, SHA-256 cfab1273ecf99bfb4b6a147e0e735e5b88f00de1865e75a2c401118a5483f964
+Page 3: 2026-12-27T07:03:16.714Z to 2026-12-27T07:03:17.207Z, HTTP 200, SHA-256 53df9683886a675c1be8d4970ba0e5c59655a7ec9db1110c35052375853924df
+Page 4: 2026-12-27T07:03:17.211Z to 2026-12-27T07:03:17.641Z, HTTP 200, SHA-256 c5963982b76b77b88aa6fe62100918388ccc8a0f92e25d02885829c5822685b2
+Page 5: 2026-12-27T07:03:17.646Z to 2026-12-27T07:03:17.932Z, HTTP 200, SHA-256 896a6a783c83296662d4aabf994c7e4cc40dc4b229a155367ecf14180b489c42
+Private snapshot SHA-256 (uncompressed): c3a3ee3f6438cb3880a4d8a7c2bf156c91baa89807d98183568937c15b418e59
