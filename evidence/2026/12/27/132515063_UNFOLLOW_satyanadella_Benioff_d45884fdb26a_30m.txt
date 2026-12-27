@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 132515063_UNFOLLOW_satyanadella_Benioff_d45884fdb26a.txt
+Original SHA-256: 71d868a2b31fed21c2605f53edf0454085b9441ac0e88562fc7e37117848b9fa
+Change: UNFOLLOW @satyanadella (ID 20571756) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-27T13:25:15.063Z
+Verified at (UTC): 2026-12-27T13:55:18.132Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T13:25:16.087Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 326
+GET https://api.twitter.com/2/users/20571756/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T13:55:17.844Z to 2026-12-27T13:55:18.132Z, HTTP 200, SHA-256 9fb8b6cdee3a40a415ff7b78a4636f85943f715e43dbb212d403538dc32fdccb
+Private snapshot SHA-256 (uncompressed): fb84d108ff45b56f53176644f2b874abab3c6ad1ea91e7575df3ce370d9b9900
