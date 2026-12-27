@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 040508018_UNFOLLOW_eldsjal_Benioff_d1f17f65502f.txt
+Original SHA-256: e8bdd51699326b8bcd6aaa82f472c3c6a44700b6a045ff3fa14f2c4f55dd0a16
+Change: UNFOLLOW @eldsjal (ID 11094232) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-27T04:05:08.018Z
+Verified at (UTC): 2026-12-27T04:35:14.223Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T04:05:09.035Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 976
+GET https://api.twitter.com/2/users/11094232/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T04:35:13.857Z to 2026-12-27T04:35:14.223Z, HTTP 200, SHA-256 3c80139941e1afe32db820cc41b3314df26ec154d82e1ed8a872f67c05f6b7c2
+Private snapshot SHA-256 (uncompressed): 816626aa89825b3058ec8fb611c9a293e54f34a0ac4397abf219367979f9182a
