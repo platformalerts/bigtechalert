@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 083215854_UNFOLLOW_binance_noah0x0_83d695ee062c
+Change: UNFOLLOW (inferred from account IDs)
+Source: @binance (ID 877807935493033984) https://x.com/binance
+Target: @noah0x0 (ID 1417855110743461891) https://x.com/noah0x0
+X account fields (JSON extract): {"id":"1417855110743461891","name":"noah ⛲️","username":"noah0x0"}
+Observed at (UTC): 2026-12-27T08:32:15.854Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 566
+GET https://api.twitter.com/2/users/877807935493033984/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T23:18:16.070Z to 2026-12-26T23:18:16.373Z, HTTP 200, SHA-256 36d24850e619a121ea74933f51146be523339570a003d6888f3f82746aedc66d
+Private snapshot SHA-256 (uncompressed): 8711d926f7bb84a2bd7de634d26c7bc4bab5fbee318ea280716ce4d70fa3df6b
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 565
+GET https://api.twitter.com/2/users/877807935493033984/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T08:32:15.456Z to 2026-12-27T08:32:15.854Z, HTTP 200, SHA-256 4f5ea1ed06f4c23552b79552c70f04b6d6bb78dd1036fd5327fc4d598c986b47
+Private snapshot SHA-256 (uncompressed): 930ee6516b9e9beeb316fdcd2b06172c79deaeacd00eac2dd155084217bd19a3
