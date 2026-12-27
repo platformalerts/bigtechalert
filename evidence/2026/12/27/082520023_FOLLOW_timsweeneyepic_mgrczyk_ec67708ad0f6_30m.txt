@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 082520023_FOLLOW_timsweeneyepic_mgrczyk_ec67708ad0f6.txt
+Original SHA-256: fcea4cb1e8115768274b180ed84f53b2222b5786dbbcd8e5d3070a6e28416dbe
+Change: FOLLOW @timsweeneyepic (ID 1686323288) -> @mgrczyk (ID 820465327913865216)
+Original observation (UTC): 2026-12-27T08:25:20.023Z
+Verified at (UTC): 2026-12-27T08:55:22.617Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T08:25:27.388Z
+Profile response SHA-256: 311fb6b9ab5dcf755e9735fdd668777d135deb380f139347d9f2467f4dadfc89
+Latest visible post (UTC): 2026-12-27T00:29:12Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1284
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T08:55:21.870Z to 2026-12-27T08:55:22.335Z, HTTP 200, SHA-256 22b2fe4f79205ca2b545f128ddf1d354b92fb535f99e5bfbb516708d787e61e0
+Page 2: 2026-12-27T08:55:22.338Z to 2026-12-27T08:55:22.617Z, HTTP 200, SHA-256 a0f391145ab1ec6955449ebfa2ee42f6e54e3c3f0aeefde0b770b3da863bf8a4
+Private snapshot SHA-256 (uncompressed): e25f0cffb8847d89f6bfb8a9f17fe76b95199c6b557d5ae070f7a68af8a998a9
