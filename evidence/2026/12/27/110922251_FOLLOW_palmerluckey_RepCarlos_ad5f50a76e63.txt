@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 110922251_FOLLOW_palmerluckey_RepCarlos_ad5f50a76e63
+Change: FOLLOW (inferred from account IDs)
+Source: @palmerluckey (ID 294306372) https://x.com/palmerluckey
+Target: @RepCarlos (ID 1343679195034103808) https://x.com/RepCarlos
+X account fields (JSON extract): {"id":"1343679195034103808","name":"Rep. Carlos A. Gimenez","username":"RepCarlos"}
+Observed at (UTC): 2026-12-27T11:09:22.251Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2352
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T00:17:18.588Z to 2026-12-27T00:17:19.035Z, HTTP 200, SHA-256 18cdc1b542a6e322fb6ac39a6298a76efa86c5df104be398355e523d3868f001
+Page 2: 2026-12-27T00:17:19.040Z to 2026-12-27T00:17:19.434Z, HTTP 200, SHA-256 fe714903759812d1e418e7578d94abe339c1e344819934336197e82c416b668f
+Page 3: 2026-12-27T00:17:19.438Z to 2026-12-27T00:17:19.736Z, HTTP 200, SHA-256 80c3922be8ac0e40b4e22605d626fef15c5280c208810017af48f3c21dd6df05
+Private snapshot SHA-256 (uncompressed): fb1140d411c33f1a90d3b3016d7c2b80d0ea99bb67c854f8459fb9dc22aec1e1
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2353
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T11:09:21.163Z to 2026-12-27T11:09:21.540Z, HTTP 200, SHA-256 c863db6dc8511da56f5ff0dcc2c8bb219beb0691de7d760d5c961b5d395a7a82
+Page 2: 2026-12-27T11:09:21.547Z to 2026-12-27T11:09:21.954Z, HTTP 200, SHA-256 7d776d4a135d38f19c3f550cb126733ccafe21d541ec209264b9780a384f1714
+Page 3: 2026-12-27T11:09:21.962Z to 2026-12-27T11:09:22.251Z, HTTP 200, SHA-256 b5bc1a00687708258bdee055f3cb2c3f5f3b4f721cc291d42c2b85780fee6cef
+Private snapshot SHA-256 (uncompressed): 84bb85df8a1250a1fc017bc1de28a38169ed7dcadce371656b4671e0ccb03a50
