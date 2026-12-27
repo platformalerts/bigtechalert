@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 013905700_FOLLOW_ibab_maciekmikula_5b0c853f3090
+Change: FOLLOW (inferred from account IDs)
+Source: @ibab (ID 1233216503626924033) https://x.com/ibab
+Target: @maciekmikula (ID 1399043732205363204) https://x.com/maciekmikula
+X account fields (JSON extract): {"id":"1399043732205363204","name":"Maciej Mikuła","username":"maciekmikula"}
+Observed at (UTC): 2026-12-27T01:39:05.700Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 910
+GET https://api.twitter.com/2/users/1233216503626924033/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T05:11:52.605Z to 2026-12-26T05:11:52.952Z, HTTP 200, SHA-256 a60d3127bacbf7d17c478f9bf6af52e2232d485a7cb0be4d1dbcdda09c599de3
+Private snapshot SHA-256 (uncompressed): 6d36f28a1047c993942ccb45e59c734078dbfd727916e6644b387ed6613f0b81
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 911
+GET https://api.twitter.com/2/users/1233216503626924033/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T01:39:05.334Z to 2026-12-27T01:39:05.700Z, HTTP 200, SHA-256 e1d1de6db8df94abae4def3dc04b249b25922e85376152b360a8393301c3b04e
+Private snapshot SHA-256 (uncompressed): cfabd50215d6a456fc5fb108d17faf0ae34b06c9a80a50b5cd948524f1d97e19
