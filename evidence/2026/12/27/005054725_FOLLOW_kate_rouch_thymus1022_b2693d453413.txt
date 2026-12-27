@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 005054725_FOLLOW_kate_rouch_thymus1022_b2693d453413
+Change: FOLLOW (inferred from account IDs)
+Source: @kate_rouch (ID 2462442644) https://x.com/kate_rouch
+Target: @thymus1022 (ID 1488769855863939073) https://x.com/thymus1022
+X account fields (JSON extract): {"id":"1488769855863939073","name":"Ttime","username":"thymus1022"}
+Observed at (UTC): 2026-12-27T00:50:54.725Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2949
+GET https://api.twitter.com/2/users/2462442644/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T09:13:18.262Z to 2026-12-26T09:13:18.626Z, HTTP 200, SHA-256 8cf5ad1681b6d50b05d267590ebd1f612e6964d03519111c433f20a55f073655
+Page 2: 2026-12-26T09:13:18.628Z to 2026-12-26T09:13:18.978Z, HTTP 200, SHA-256 0c4c32057b694b8d41cc3d605df7fa8f29e9680aeda6d3e3f141af4dba7e5c2f
+Page 3: 2026-12-26T09:13:18.982Z to 2026-12-26T09:13:19.377Z, HTTP 200, SHA-256 21fc75dbdc10ce6e4dd402f581631afb39a8d307b895375634b9f93285a7526d
+Private snapshot SHA-256 (uncompressed): ddb0ab976288442de6361d7e563bca6a70131a59b17025083e87e125679ec8c8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2950
+GET https://api.twitter.com/2/users/2462442644/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T00:50:53.579Z to 2026-12-27T00:50:53.924Z, HTTP 200, SHA-256 dfda9ae727d4ffe1c4309a0d93589465ee87f9ad4ac143d987f2db66b1322e16
+Page 2: 2026-12-27T00:50:53.926Z to 2026-12-27T00:50:54.335Z, HTTP 200, SHA-256 03dd51abb17c483233099afa1ff5e646c88ed9a360f0dbc3502ae644c67443fb
+Page 3: 2026-12-27T00:50:54.341Z to 2026-12-27T00:50:54.725Z, HTTP 200, SHA-256 7acd6c9c61721a39c58e97de1990ca692c83be3714a481e04f14613f690eca8c
+Private snapshot SHA-256 (uncompressed): bf2343ae97ac34912a5b3fffe7bfc5e2455f9e9a6576f90c93095697d450ee08
