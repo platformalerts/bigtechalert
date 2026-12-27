@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 123119837_FOLLOW_zizhpan_Ronny_MiniMax_df051ff2a136.txt
+Original SHA-256: b340476f5668193aaf5de4b14bc63ec668ce6f08f1956252530e2741937f4625
+Change: FOLLOW @zizhpan (ID 1496348031494819842) -> @Ronny_MiniMax (ID 1902919415928328192)
+Original observation (UTC): 2026-12-27T12:31:19.837Z
+Verified at (UTC): 2026-12-27T13:01:25.477Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T12:31:28.981Z
+Profile response SHA-256: c65aeb9e482d8024989bbfb93134d73d3ca959e447a527c827138f3947c276a3
+Latest visible post (UTC): 2026-12-27T11:58:19Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1088
+GET https://api.twitter.com/2/users/1496348031494819842/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T13:01:24.871Z to 2026-12-27T13:01:25.256Z, HTTP 200, SHA-256 459fcebfbd4bd5601b6caf5e4e0d8190b038e91220c757299cc74a84862d411b
+Page 2: 2026-12-27T13:01:25.258Z to 2026-12-27T13:01:25.477Z, HTTP 200, SHA-256 9eeb25cbf40efb9da92e572081d9c80989e9c52b97c9cdc855da7035a4eb9bf2
+Private snapshot SHA-256 (uncompressed): ff61ec6d9fe77b1fe2cd3f85089c71cd3efbc9cf28f3c9fafea34669215cfaf7
