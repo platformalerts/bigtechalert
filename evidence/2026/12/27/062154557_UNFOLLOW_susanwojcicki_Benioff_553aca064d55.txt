@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 062154557_UNFOLLOW_susanwojcicki_Benioff_553aca064d55
+Change: UNFOLLOW (inferred from account IDs)
+Source: @susanwojcicki (ID 15828408) https://x.com/susanwojcicki
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-27T06:21:54.557Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 408
+GET https://api.twitter.com/2/users/15828408/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T22:34:24.591Z to 2026-12-26T22:34:24.903Z, HTTP 200, SHA-256 508a8d4ae6e972935f82caa0d4f175907a15f6bcd14c5ae76cd58d889a2c98e7
+Private snapshot SHA-256 (uncompressed): fc3a31c8fc52dbe7ac93cad88b1c39925321e4ab035787180f120077a28ecd6c
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 407
+GET https://api.twitter.com/2/users/15828408/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T06:21:54.271Z to 2026-12-27T06:21:54.557Z, HTTP 200, SHA-256 ece521322c28d6d86ab084c452f5feb5feddcb38c909a1b3997308a2a72de210
+Private snapshot SHA-256 (uncompressed): bd990d178e2195f9e63e4dbe7fd35c7ed9776c95d5146d5314d26914280ef639
