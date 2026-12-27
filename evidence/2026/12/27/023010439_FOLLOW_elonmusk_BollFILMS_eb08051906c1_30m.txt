@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 023010439_FOLLOW_elonmusk_BollFILMS_eb08051906c1.txt
+Original SHA-256: 4b9aae2e9ee0c85e0fd7718ad3600260259773c3b7132185b41afe713de84c48
+Change: FOLLOW @elonmusk (ID 44196397) -> @BollFILMS (ID 1996612581424062464)
+Original observation (UTC): 2026-12-27T02:30:10.439Z
+Verified at (UTC): 2026-12-27T03:00:14.083Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T02:30:18.159Z
+Profile response SHA-256: 7ca68937b78b1cb6c0a6ff7dbbb74ee818097035ffb448292a7ebf89ab0902e7
+Latest visible post (UTC): 2026-12-27T02:19:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1439
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T03:00:13.193Z to 2026-12-27T03:00:13.767Z, HTTP 200, SHA-256 23a9d967f71e931ccb1ce9945f8d99209ee53bf8f58260cf2b3c0bee867d5383
+Page 2: 2026-12-27T03:00:13.770Z to 2026-12-27T03:00:14.083Z, HTTP 200, SHA-256 638e03e5b2715acf503b437dd4e051c82580fdeebe6781ada1dc3352636fc690
+Private snapshot SHA-256 (uncompressed): ba10952af1da1da03c7521e1588f1c96b8c2f327609d57595f7483402cbba780
