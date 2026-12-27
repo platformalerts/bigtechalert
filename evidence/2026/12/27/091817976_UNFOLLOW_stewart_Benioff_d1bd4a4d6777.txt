@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 091817976_UNFOLLOW_stewart_Benioff_d1bd4a4d6777
+Change: UNFOLLOW (inferred from account IDs)
+Source: @stewart (ID 5699) https://x.com/stewart
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-27T09:18:17.976Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2884
+GET https://api.twitter.com/2/users/5699/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T12:14:24.667Z to 2026-12-26T12:14:25.019Z, HTTP 200, SHA-256 7cf5e314bba9881cf4004eecff81d48f384588d9f0a50ee21a03468562b870ca
+Page 2: 2026-12-26T12:14:25.022Z to 2026-12-26T12:14:25.334Z, HTTP 200, SHA-256 0e8973d81047cfb52b882e1b54495dcdadef9d2b275d825a3531fd4b0df041f8
+Page 3: 2026-12-26T12:14:25.342Z to 2026-12-26T12:14:25.888Z, HTTP 200, SHA-256 44a02e7e98b4d36f532a52ed06a0a281367b136412c7ad867601dba256d12b65
+Private snapshot SHA-256 (uncompressed): 0d8aeef05855c3afeaf3aa62979ff26dc855ef85eacb87befe0e14fa007a20ae
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2883
+GET https://api.twitter.com/2/users/5699/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T09:18:16.761Z to 2026-12-27T09:18:17.119Z, HTTP 200, SHA-256 8737fac4fccc33c88c1bbcb3168f654ca3df744fc63ce35300490b307931291a
+Page 2: 2026-12-27T09:18:17.124Z to 2026-12-27T09:18:17.526Z, HTTP 200, SHA-256 72b8ca4b8dc7ad3b99e71be25548aa2dec5d87615c742580e4a39758ac271596
+Page 3: 2026-12-27T09:18:17.530Z to 2026-12-27T09:18:17.976Z, HTTP 200, SHA-256 046087ad70d545e310b864be4973ef170e016aa6e409f900e43e66c5f4c970fc
+Private snapshot SHA-256 (uncompressed): 1ff6cc4e06ae128a7dab4ab4dc3d9584b46c3c6d78ba21a5c58d781d79274bba
