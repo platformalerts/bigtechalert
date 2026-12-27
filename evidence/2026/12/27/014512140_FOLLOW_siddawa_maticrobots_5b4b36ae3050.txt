@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 014512140_FOLLOW_siddawa_maticrobots_5b4b36ae3050
+Change: FOLLOW (inferred from account IDs)
+Source: @siddawa (ID 122439711) https://x.com/siddawa
+Target: @maticrobots (ID 1703924492823842816) https://x.com/maticrobots
+X account fields (JSON extract): {"id":"1703924492823842816","name":"Matic Robots","username":"maticrobots"}
+Observed at (UTC): 2026-12-27T01:45:12.140Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 768
+GET https://api.twitter.com/2/users/122439711/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T20:22:13.648Z to 2026-12-25T20:22:14.060Z, HTTP 200, SHA-256 b2ca2c7f0ee92ed1730116a45efa6082339882feb2fedb50b6bb4c54d0c919cd
+Private snapshot SHA-256 (uncompressed): ba14900b63a299e8c2f08635b78a5bb3591c22ba31634655265cdf6e184a57ea
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 769
+GET https://api.twitter.com/2/users/122439711/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T01:45:11.712Z to 2026-12-27T01:45:12.140Z, HTTP 200, SHA-256 23781d9e5923bd389c5ca6da42d24d0bacd9ed54dfa254e80e85b98ff8a4960d
+Private snapshot SHA-256 (uncompressed): e02ee2af39b679fb677963461650a903d810a636d78712a5a5eacef190674018
