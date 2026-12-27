@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234858811_FOLLOW_kevinweil_hesspresso__fc1fa3d4f3a3.txt
+Original SHA-256: 8cdf8af592e14871c010e0b0509bed99fb55c8b1db510ea13d02c1d2ac30cfe2
+Change: FOLLOW @kevinweil (ID 3452911) -> @hesspresso_ (ID 803780480449462273)
+Original observation (UTC): 2026-12-26T23:48:58.811Z
+Verified at (UTC): 2026-12-27T00:19:04.121Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T23:49:09.033Z
+Profile response SHA-256: da9f165be0eb270efd4884e964778024f82bd4d2fc52cac88e344d8bcd917eff
+Latest visible post (UTC): 2026-12-26T21:21:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2771
+GET https://api.twitter.com/2/users/3452911/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T00:19:02.960Z to 2026-12-27T00:19:03.321Z, HTTP 200, SHA-256 d7fc01213b60a67325b1944eef800e52a58c4ec9d4590e4a81e3c48b2887b423
+Page 2: 2026-12-27T00:19:03.324Z to 2026-12-27T00:19:03.695Z, HTTP 200, SHA-256 305bde5f857a05a73d2a7d2c9b18b9ba2035e8ce7a887500f3e339216308b182
+Page 3: 2026-12-27T00:19:03.701Z to 2026-12-27T00:19:04.121Z, HTTP 200, SHA-256 e7143a57efe5910bdb11fbe239f7e002c307a9335b949d17d8703bd7df693b59
+Private snapshot SHA-256 (uncompressed): 220f8341c937f06287bf08d8719be941e695ab832ed07e02a13c32d822885aab
