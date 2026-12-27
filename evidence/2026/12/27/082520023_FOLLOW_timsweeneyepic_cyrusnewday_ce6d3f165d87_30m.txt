@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 082520023_FOLLOW_timsweeneyepic_cyrusnewday_ce6d3f165d87.txt
+Original SHA-256: 3bdc27ca1a910ed6c832083db836d5eee1e9a7dcc784be79bb00352c951425ea
+Change: FOLLOW @timsweeneyepic (ID 1686323288) -> @cyrusnewday (ID 212418463)
+Original observation (UTC): 2026-12-27T08:25:20.023Z
+Verified at (UTC): 2026-12-27T08:55:22.617Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T08:25:27.186Z
+Profile response SHA-256: 3ac6787196c7f3894fceb4f409bec138a70762712dab9358f19f09da114e017c
+Latest visible post (UTC): 2026-12-27T03:42:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1284
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T08:55:21.870Z to 2026-12-27T08:55:22.335Z, HTTP 200, SHA-256 22b2fe4f79205ca2b545f128ddf1d354b92fb535f99e5bfbb516708d787e61e0
+Page 2: 2026-12-27T08:55:22.338Z to 2026-12-27T08:55:22.617Z, HTTP 200, SHA-256 a0f391145ab1ec6955449ebfa2ee42f6e54e3c3f0aeefde0b770b3da863bf8a4
+Private snapshot SHA-256 (uncompressed): e25f0cffb8847d89f6bfb8a9f17fe76b95199c6b557d5ae070f7a68af8a998a9
