@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 001719736_FOLLOW_palmerluckey_aviel_73d98267f0af
+Change: FOLLOW (inferred from account IDs)
+Source: @palmerluckey (ID 294306372) https://x.com/palmerluckey
+Target: @aviel (ID 12854372) https://x.com/aviel
+X account fields (JSON extract): {"id":"12854372","name":"aviel","username":"aviel"}
+Observed at (UTC): 2026-12-27T00:17:19.736Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2350
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T14:55:08.706Z to 2026-12-26T14:55:09.262Z, HTTP 200, SHA-256 29a8c943de22dd3f7a72ea1c4d2d9417a6e43743f76d922e593b8834b9135bcb
+Page 2: 2026-12-26T14:55:09.266Z to 2026-12-26T14:55:09.646Z, HTTP 200, SHA-256 f3611bab88017e776b78b72d67fe9e35e3942aa8e4252bbb4b0e3a694a8e986d
+Page 3: 2026-12-26T14:55:09.657Z to 2026-12-26T14:55:09.994Z, HTTP 200, SHA-256 a3fd10d5ca599ff9abad6994011ee1ea161b3ff145311290949d8156ad9cab0a
+Private snapshot SHA-256 (uncompressed): 7e16222c382d20f3993a5aaa63624e42260f170545eb6c8aa2cb9a4f8d108800
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2352
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T00:17:18.588Z to 2026-12-27T00:17:19.035Z, HTTP 200, SHA-256 18cdc1b542a6e322fb6ac39a6298a76efa86c5df104be398355e523d3868f001
+Page 2: 2026-12-27T00:17:19.040Z to 2026-12-27T00:17:19.434Z, HTTP 200, SHA-256 fe714903759812d1e418e7578d94abe339c1e344819934336197e82c416b668f
+Page 3: 2026-12-27T00:17:19.438Z to 2026-12-27T00:17:19.736Z, HTTP 200, SHA-256 80c3922be8ac0e40b4e22605d626fef15c5280c208810017af48f3c21dd6df05
+Private snapshot SHA-256 (uncompressed): fb1140d411c33f1a90d3b3016d7c2b80d0ea99bb67c854f8459fb9dc22aec1e1
