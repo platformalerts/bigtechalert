@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 155912240_UNFOLLOW_sbf_ftx_Hammurabi420_8bf650b557a7
+Change: UNFOLLOW (inferred from account IDs)
+Source: @sbf_ftx (ID 1110877798820777986) https://x.com/sbf_ftx
+Target: @Hammurabi420 (ID 1889437642569424898) https://x.com/Hammurabi420
+X account fields (JSON extract): {"id":"1889437642569424898","name":"The Founder Burrows","username":"Hammurabi420"}
+Observed at (UTC): 2026-12-27T15:59:12.240Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3411
+GET https://api.twitter.com/2/users/1110877798820777986/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T12:53:15.299Z to 2026-12-27T12:53:15.724Z, HTTP 200, SHA-256 568828047ef5905e9c4fd4a29d891b5a85bcb1243a9f871006211db154ecbe0e
+Page 2: 2026-12-27T12:53:15.728Z to 2026-12-27T12:53:16.093Z, HTTP 200, SHA-256 c6a01c6724c47e9fd898e491eafadf7cccf871aab0d54e80bb316355a5f33eee
+Page 3: 2026-12-27T12:53:16.096Z to 2026-12-27T12:53:16.549Z, HTTP 200, SHA-256 a0b53e63d15d7b90ab0035140592643f39e8cb343889e4d57fc64d39ce5c7570
+Page 4: 2026-12-27T12:53:16.556Z to 2026-12-27T12:53:16.875Z, HTTP 200, SHA-256 b98dcd853d620deecc4e71eea48648cb63f268df0f85f4b694050309f31df33a
+Private snapshot SHA-256 (uncompressed): 8ca81588260331235443397e430f71fad06d41f332c17d82c74aab8ce91f2cdf
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3409
+GET https://api.twitter.com/2/users/1110877798820777986/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T15:59:10.761Z to 2026-12-27T15:59:11.118Z, HTTP 200, SHA-256 d85587f4fc006b50dda756505897535c61be2a712df29eebeb51a5a2998092b2
+Page 2: 2026-12-27T15:59:11.123Z to 2026-12-27T15:59:11.546Z, HTTP 200, SHA-256 f0c12e5088d5a4c719fc809414cb3f8bf674d48a5e87b82909667dd3ae7b6cd3
+Page 3: 2026-12-27T15:59:11.554Z to 2026-12-27T15:59:11.917Z, HTTP 200, SHA-256 f15b735603c55daab37600feccb5535c4f66b1b8953332a37cdb6e0a94def0b4
+Page 4: 2026-12-27T15:59:11.927Z to 2026-12-27T15:59:12.240Z, HTTP 200, SHA-256 08c78e0e842d9c499379753b546f07daa048288192254a6ceb5c52d565a507be
+Private snapshot SHA-256 (uncompressed): ec0f9d479acf4567f13ee1c9ef8a716d7544a91858f73a0a9aba93f63b44dc75
