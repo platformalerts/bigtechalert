@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 221122411_FOLLOW_twitch_dakotaz_6d8964699e7f.txt
+Original SHA-256: 4c57973fd95f18b5ff94112e2dbf1cce83f458f652a64c99ec5918648af710ca
+Change: FOLLOW @twitch (ID 309366491) -> @dakotaz (ID 1117931702)
+Original observation (UTC): 2026-12-27T22:11:22.411Z
+Verified at (UTC): 2026-12-27T22:41:32.533Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T22:11:23.350Z
+Profile response SHA-256: e3e630fd7f0d1fb38c953d01a18aa19ca8eaba5af6a2e01fd1f458e4eade3690
+Latest visible post (UTC): 2026-12-17T01:02:04Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1136
+GET https://api.twitter.com/2/users/309366491/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T22:41:31.866Z to 2026-12-27T22:41:32.279Z, HTTP 200, SHA-256 bdaadf4df17ea911f801538781b0114e37525fc0f518de31dc89c78cbd1bd2d3
+Page 2: 2026-12-27T22:41:32.282Z to 2026-12-27T22:41:32.533Z, HTTP 200, SHA-256 ee01d57d0b8f0e8066c95d875917a1b03ff234296c34a8fc8ed9a6d1771ddbfc
+Private snapshot SHA-256 (uncompressed): 28a116ba5afecb751b9860586fab66455c1989543534943d908f1237da8cdb81
