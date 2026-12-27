@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 160026227_FOLLOW_trq212_hey_shells_528f822ef6db.txt
+Original SHA-256: b9535eebc4754aa4c6b32a0df4bfa62d575875423f64ee638abe8199e56071a7
+Change: FOLLOW @trq212 (ID 352806502) -> @hey_shells (ID 423031353)
+Original observation (UTC): 2026-12-27T16:00:26.227Z
+Verified at (UTC): 2026-12-27T16:30:27.986Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T16:00:37.044Z
+Profile response SHA-256: 8cdc4dc1d48c2d396b515ef73a99bf6b90afa48b5dafe098929f51276113a8f1
+Latest visible post (UTC): 2026-12-18T21:34:33Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2103
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T16:30:26.855Z to 2026-12-27T16:30:27.239Z, HTTP 200, SHA-256 88403c0a30f92a3206cc6c802b9cd0c48ab88521c5e2f2a2b581e12d31eb8ec0
+Page 2: 2026-12-27T16:30:27.243Z to 2026-12-27T16:30:27.705Z, HTTP 200, SHA-256 02844b2ad1ced67a01df932059f7f587f1714a872cc40fee2a98c3078e3b5ba2
+Page 3: 2026-12-27T16:30:27.709Z to 2026-12-27T16:30:27.986Z, HTTP 200, SHA-256 27aa879f81b9e3389062adb14f5871807b7af35df693719f2d7932c13fd68fb7
+Private snapshot SHA-256 (uncompressed): 2f8d41ba2a1bd66e879a46fe1a5b07d064a66cee0dce1597c1bb192e38a70e7e
