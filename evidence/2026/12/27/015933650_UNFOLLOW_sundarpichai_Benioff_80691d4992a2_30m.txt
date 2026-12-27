@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 015933650_UNFOLLOW_sundarpichai_Benioff_80691d4992a2.txt
+Original SHA-256: 878547f6d75f41f67e766bec17b76cf106eed97fa32a32a038d3d6b26c68a523
+Change: UNFOLLOW @sundarpichai (ID 14130366) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-27T01:59:33.650Z
+Verified at (UTC): 2026-12-27T02:29:35.169Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T01:59:35.701Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 211
+GET https://api.twitter.com/2/users/14130366/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T02:29:34.907Z to 2026-12-27T02:29:35.169Z, HTTP 200, SHA-256 125194eecbe6328ecb367500ccf5a4e0d4818855cf865e8b0888e73b0e95d8b5
+Private snapshot SHA-256 (uncompressed): 6032d2c07e04de5cddaa8cfdd6434c69c337e36e1b48b3b669e5fb2bb953423d
