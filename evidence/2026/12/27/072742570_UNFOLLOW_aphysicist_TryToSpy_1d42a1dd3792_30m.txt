@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 072742570_UNFOLLOW_aphysicist_TryToSpy_1d42a1dd3792.txt
+Original SHA-256: 1be6637b4bdfa80d34e1558009fa46d5d98e17a1b8df3a3d726a1938b44385b5
+Change: UNFOLLOW @aphysicist (ID 24197908) -> @TryToSpy (ID 21679721)
+Original observation (UTC): 2026-12-27T07:27:42.570Z
+Verified at (UTC): 2026-12-27T07:57:55.268Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-27T07:27:51.091Z
+Profile response SHA-256: 6008b20a28556077dd995106fb69d909793c7b61195d3edea34ee6bf473efc75
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5051
+GET https://api.twitter.com/2/users/24197908/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-27T07:57:52.999Z to 2026-12-27T07:57:53.387Z, HTTP 200, SHA-256 f7c0e96b50459d6e5a062edd4e380a657b05326ed1e27295a34a9f7b1e921d9b
+Page 2: 2026-12-27T07:57:53.390Z to 2026-12-27T07:57:53.789Z, HTTP 200, SHA-256 e1c1b8c0e2dbadfe94abf7bd998942adae3c7830d33b1af608c8dbce22eff93f
+Page 3: 2026-12-27T07:57:53.794Z to 2026-12-27T07:57:54.172Z, HTTP 200, SHA-256 99f13a833aaf518f8107e6be918e9da5a2553359883bd5d81cfcf3eaae863969
+Page 4: 2026-12-27T07:57:54.176Z to 2026-12-27T07:57:54.612Z, HTTP 200, SHA-256 4bc17760da4343fdefd8f110200100a9e1f8ce4f5c34f1d44e602202f9c697c1
+Page 5: 2026-12-27T07:57:54.615Z to 2026-12-27T07:57:55.040Z, HTTP 200, SHA-256 c8ad62441136dc8677c27e251ef7d628e51ec520fa21e95e1d1e9cddb46541e2
+Page 6: 2026-12-27T07:57:55.044Z to 2026-12-27T07:57:55.268Z, HTTP 200, SHA-256 ed14aadd408239ddaf94b7f1b7f29f5ec7957e5ba3953266ecb325dda1dfc44d
+Private snapshot SHA-256 (uncompressed): efcbd84ce8b85109d332430143c14b38fd6c90b57e2763f927663ebe69759aa6
