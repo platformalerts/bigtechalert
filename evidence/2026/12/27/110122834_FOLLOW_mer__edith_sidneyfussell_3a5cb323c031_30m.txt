@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 110122834_FOLLOW_mer__edith_sidneyfussell_3a5cb323c031.txt
+Original SHA-256: 554dcfc2c365a8192dd3dfdf77698647b2fcfb91c465273bb57f61a55cf12a2a
+Change: FOLLOW @mer__edith (ID 2492917412) -> @sidneyfussell (ID 18687768)
+Original observation (UTC): 2026-12-27T11:01:22.834Z
+Verified at (UTC): 2026-12-27T11:31:30.714Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-27T11:01:33.903Z
+Profile response SHA-256: c21c4b5af59a4bf6f9adf344ed0e838d42dbbe092255f4fb6c2dd5ccd2fda3c5
+Latest visible post (UTC): 2024-10-25T19:26:54Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4325
+GET https://api.twitter.com/2/users/2492917412/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-27T11:31:28.854Z to 2026-12-27T11:31:29.255Z, HTTP 200, SHA-256 fe09bfe31b7be2ccbcc879f64be08933fca6cd1da3d74e914fedf05059a4547b
+Page 2: 2026-12-27T11:31:29.257Z to 2026-12-27T11:31:29.696Z, HTTP 200, SHA-256 85145443134ed307c4e35f8aa7de38a055f2acd04064400c0f0ab7a776693f03
+Page 3: 2026-12-27T11:31:29.701Z to 2026-12-27T11:31:30.053Z, HTTP 200, SHA-256 5b697180d40d084a781503d55220942a84857d4a3e8af7821bb428db343d918c
+Page 4: 2026-12-27T11:31:30.055Z to 2026-12-27T11:31:30.449Z, HTTP 200, SHA-256 23c38ccbac71f91110875f3cbe81b1f14db2c2a836d9380cdd03a3ba4d197bb6
+Page 5: 2026-12-27T11:31:30.456Z to 2026-12-27T11:31:30.714Z, HTTP 200, SHA-256 bc1c6b152ccbcdd999859d3f04860a45603b9fe2106ff7d32f70fbadf8dbd477
+Private snapshot SHA-256 (uncompressed): 6139f1b6c3ecdd773c69238d129c4b9e8ab2f0c41c872d42188e95e6bdf5cd9f
