@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 082114288_FOLLOW_kalshi_RonDeSantis_99d48fcae90c.txt
+Original SHA-256: 10333f11f4d8c404e24255b2b0f61bb916ff6bb2ef52da3f0d957d1b1ac15c19
+Change: FOLLOW @kalshi (ID 1071484733543079936) -> @RonDeSantis (ID 487297085)
+Original observation (UTC): 2026-12-27T08:21:14.288Z
+Verified at (UTC): 2026-12-27T08:51:15.831Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T08:21:16.209Z
+Profile response SHA-256: 5074299ef333428264efe394f2fc7f3fd8a47a7e670ec14334a31322948e6a3a
+Latest visible post (UTC): 2026-12-27T00:11:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1989
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T08:51:15.066Z to 2026-12-27T08:51:15.441Z, HTTP 200, SHA-256 c49dbb3e520faecf8ca6fdc96c5b3b29a6892305768e5b780a3683e4765111fd
+Page 2: 2026-12-27T08:51:15.443Z to 2026-12-27T08:51:15.831Z, HTTP 200, SHA-256 682561ab4a3d6ee88c61426da966a2066d14e1a2042f9dcc3853b96be5a68e27
+Private snapshot SHA-256 (uncompressed): 00876f602baf3f40523dde521c94d7d588fb2924ab2c1fc8184d42b9b20e19de
