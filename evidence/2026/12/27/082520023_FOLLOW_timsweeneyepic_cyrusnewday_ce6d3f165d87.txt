@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 082520023_FOLLOW_timsweeneyepic_cyrusnewday_ce6d3f165d87
+Change: FOLLOW (inferred from account IDs)
+Source: @timsweeneyepic (ID 1686323288) https://x.com/timsweeneyepic
+Target: @cyrusnewday (ID 212418463) https://x.com/cyrusnewday
+X account fields (JSON extract): {"id":"212418463","name":"Cyrus","username":"cyrusnewday"}
+Observed at (UTC): 2026-12-27T08:25:20.023Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1282
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T22:34:11.609Z to 2026-12-26T22:34:12.055Z, HTTP 200, SHA-256 8bf3ccef34aaa6d75eb4257d56f8132119a8987e143474c04cfe5f508432794f
+Page 2: 2026-12-26T22:34:12.058Z to 2026-12-26T22:34:12.328Z, HTTP 200, SHA-256 93c4f14551ea4e9055b1f5dbb4142a0fcf1f85b5ab84e7109d416891043e35ff
+Private snapshot SHA-256 (uncompressed): dbbb54a84f2cfb4bacb1f39c17b628ded08759354d6d827504268cc16098aa27
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1284
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T08:25:19.304Z to 2026-12-27T08:25:19.723Z, HTTP 200, SHA-256 22b2fe4f79205ca2b545f128ddf1d354b92fb535f99e5bfbb516708d787e61e0
+Page 2: 2026-12-27T08:25:19.728Z to 2026-12-27T08:25:20.023Z, HTTP 200, SHA-256 a0f391145ab1ec6955449ebfa2ee42f6e54e3c3f0aeefde0b770b3da863bf8a4
+Private snapshot SHA-256 (uncompressed): 34557633fb0e053ec8b94eed9c30b7b694c25c77a37da29645bcee58fe65c097
