@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230519888_FOLLOW_wikileaks_Muqadaam_d8d895421ddf.txt
+Original SHA-256: f05c850194d964edb5f1f3f058f041c60ab771cbe2ac2ce3b2bbd2c78a22db70
+Change: FOLLOW @wikileaks (ID 16589206) -> @Muqadaam (ID 2372092065)
+Original observation (UTC): 2026-12-27T23:05:19.888Z
+Verified at (UTC): 2026-12-27T23:35:23.736Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T23:05:22.093Z
+Profile response SHA-256: 04cc5d962eb1a5e25abbcb41afb3d84e797b8e1fba8d4e32008d269df567033a
+Latest visible post (UTC): 2026-12-27T19:44:43Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6874
+GET https://api.twitter.com/2/users/16589206/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-27T23:35:20.845Z to 2026-12-27T23:35:21.204Z, HTTP 200, SHA-256 3764fb90d6cb9e35df32a53dad92aa619a42ec3ce78608633edf07e85d73b5e4
+Page 2: 2026-12-27T23:35:21.206Z to 2026-12-27T23:35:21.657Z, HTTP 200, SHA-256 03a1f32f3f98b56e91a4d931248810fd9af265dcda43dd24a306e69d350bc60b
+Page 3: 2026-12-27T23:35:21.664Z to 2026-12-27T23:35:22.009Z, HTTP 200, SHA-256 a48022305e228db9fcd03faeead2fee28fa88dc3ec5498f660da01cfcd632e6f
+Page 4: 2026-12-27T23:35:22.013Z to 2026-12-27T23:35:22.444Z, HTTP 200, SHA-256 a9fd16dc3430b0e2b69a2af2918b69d700a48c5d9e66396ef709c50f6a83d133
+Page 5: 2026-12-27T23:35:22.447Z to 2026-12-27T23:35:22.929Z, HTTP 200, SHA-256 895fd2104c81f614cc8c1f4385345598a27451b82e0f8f7cb54ea157c8d80361
+Page 6: 2026-12-27T23:35:22.932Z to 2026-12-27T23:35:23.320Z, HTTP 200, SHA-256 4f51ca0c7b0944213ba16d01c4840ccaab4f7b2a0a7b7bef79d6043b0c64bd56
+Page 7: 2026-12-27T23:35:23.324Z to 2026-12-27T23:35:23.736Z, HTTP 200, SHA-256 1b3b9c098f10fc45bc391c91d78009aeb784aad185e3e41dd3aa50e6843eb530
+Private snapshot SHA-256 (uncompressed): 4544bf7f1e0d2fcf3115a647c1e36e95d5dacd7eac266d6b56ebe15d6a4515e7
