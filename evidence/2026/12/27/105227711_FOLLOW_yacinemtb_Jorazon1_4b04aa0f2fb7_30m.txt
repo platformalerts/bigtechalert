@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 105227711_FOLLOW_yacinemtb_Jorazon1_4b04aa0f2fb7.txt
+Original SHA-256: 605362036c0daa4749e5a718f22428f0014c795ce971a520c72d96819143b1ed
+Change: FOLLOW @yacinemtb (ID 1173552893003255808) -> @Jorazon1 (ID 384811187)
+Original observation (UTC): 2026-12-27T10:52:27.711Z
+Verified at (UTC): 2026-12-27T11:22:33.701Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T10:52:33.071Z
+Profile response SHA-256: b1cc665655992b94eec0b09298d0980a2817df92d406edd1a60559570747a990
+Latest visible post (UTC): 2026-12-26T23:29:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6608
+GET https://api.twitter.com/2/users/1173552893003255808/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-27T11:22:30.970Z to 2026-12-27T11:22:31.315Z, HTTP 200, SHA-256 5be01b580b6916d7c165cebfcf81032d766dcd553a2efaf6b657065c476b45d1
+Page 2: 2026-12-27T11:22:31.319Z to 2026-12-27T11:22:31.690Z, HTTP 200, SHA-256 b0a0c2d0cbe2274a5fe0fdc2b7cdaaeec2674337bda9bceb77de2b5479fe9b0e
+Page 3: 2026-12-27T11:22:31.699Z to 2026-12-27T11:22:32.220Z, HTTP 200, SHA-256 ca004bb96ddc1eb0ad4982b28cdbb6eb004c028e3e16e8ac86926d3ba072b219
+Page 4: 2026-12-27T11:22:32.230Z to 2026-12-27T11:22:32.634Z, HTTP 200, SHA-256 2cf5b6e8b1345079f6d2612408fb3c306cbaa389c04e17963f9478c8db9437c7
+Page 5: 2026-12-27T11:22:32.638Z to 2026-12-27T11:22:32.990Z, HTTP 200, SHA-256 96d41684af3eb995ae2c2aff8797d90c896f05c4404fb399fdaf7c2ad6f53d75
+Page 6: 2026-12-27T11:22:32.996Z to 2026-12-27T11:22:33.372Z, HTTP 200, SHA-256 89394722af6017671bd04af88ad1f2ca31216f22ea953a2488dbcae64ea0c669
+Page 7: 2026-12-27T11:22:33.377Z to 2026-12-27T11:22:33.701Z, HTTP 200, SHA-256 12d02c1ef10664cc076fc466dc590d8dd4178613172d3459cf0a4abe0bc84439
+Private snapshot SHA-256 (uncompressed): c3512685bbaa31ac17177ef0706d926c418618a9ed00da0ed4249f1860a94c79
