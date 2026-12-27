@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 132515063_UNFOLLOW_satyanadella_Benioff_d45884fdb26a
+Change: UNFOLLOW (inferred from account IDs)
+Source: @satyanadella (ID 20571756) https://x.com/satyanadella
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-27T13:25:15.063Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 327
+GET https://api.twitter.com/2/users/20571756/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T04:20:10.149Z to 2026-12-27T04:20:10.441Z, HTTP 200, SHA-256 2426ce461d0c65a7f29d2d68462a3ec1970740cb4f29b55e31dda15bc05fcd4e
+Private snapshot SHA-256 (uncompressed): bfc200c935faef4dc5c00ea98e6d20eba879ab1f84229cfac44997ade467ce30
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 326
+GET https://api.twitter.com/2/users/20571756/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T13:25:14.791Z to 2026-12-27T13:25:15.063Z, HTTP 200, SHA-256 9fb8b6cdee3a40a415ff7b78a4636f85943f715e43dbb212d403538dc32fdccb
+Private snapshot SHA-256 (uncompressed): 35f9e1d9812f14b37353fa04882b0b8f56a45b3ad22f98654e5e27345fd1e6f8
