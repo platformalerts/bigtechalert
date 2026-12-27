@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 164424698_FOLLOW_theteamatx_sidneyfussell_f7546d5abda2
+Change: FOLLOW (inferred from account IDs)
+Source: @theteamatx (ID 1963617619) https://x.com/theteamatx
+Target: @sidneyfussell (ID 18687768) https://x.com/sidneyfussell
+X account fields (JSON extract): {"id":"18687768","name":"Sidney (Leon Talley)","username":"sidneyfussell"}
+Observed at (UTC): 2026-12-27T16:44:24.698Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2107
+GET https://api.twitter.com/2/users/1963617619/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T03:53:10.058Z to 2026-12-27T03:53:10.434Z, HTTP 200, SHA-256 cefe77a475091bd27f29ecc967b04ec58862933960d5355a6e3c7efa8880d496
+Page 2: 2026-12-27T03:53:10.443Z to 2026-12-27T03:53:10.819Z, HTTP 200, SHA-256 4eb31b7f9b85bfc78f55f1f0fb8ddd12ad1422865f28f7d5d0522bdb27c0dd1c
+Page 3: 2026-12-27T03:53:10.821Z to 2026-12-27T03:53:11.047Z, HTTP 200, SHA-256 c37ac031bd90c39c544d12271720dcfeca3a9870fe7ed8734c233bbf3f64a0b5
+Private snapshot SHA-256 (uncompressed): 062f4559f57e0a92266c719577f422beb9175f62d3aa5d1e4b4a91cae35d34d5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2108
+GET https://api.twitter.com/2/users/1963617619/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T16:44:23.651Z to 2026-12-27T16:44:24.079Z, HTTP 200, SHA-256 0c031c320f5dfcf5ac63c9524c553902f055cc2f755111d0184a2d2540d83536
+Page 2: 2026-12-27T16:44:24.081Z to 2026-12-27T16:44:24.455Z, HTTP 200, SHA-256 a48a0d03986d819e5ea032002fc03ba40f33addb2d16f4a73b83ce63c11166c6
+Page 3: 2026-12-27T16:44:24.457Z to 2026-12-27T16:44:24.698Z, HTTP 200, SHA-256 f656cfcd2de3d67fb3cc2bcb413fc67440c9497e6bf0baf26da3bcde04a345da
+Private snapshot SHA-256 (uncompressed): db2637786907a91559bba835d4af67727bf74aea42dc9d3d81d6f30377d89a80
