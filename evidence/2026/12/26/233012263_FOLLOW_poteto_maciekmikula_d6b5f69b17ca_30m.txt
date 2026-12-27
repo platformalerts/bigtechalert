@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 233012263_FOLLOW_poteto_maciekmikula_d6b5f69b17ca.txt
+Original SHA-256: e61ef975e4cf8bb806ec92a8e2f97b840d7d8b081a544127c380e6c05f3c8146
+Change: FOLLOW @poteto (ID 2832427459) -> @maciekmikula (ID 1399043732205363204)
+Original observation (UTC): 2026-12-26T23:30:12.263Z
+Verified at (UTC): 2026-12-27T00:00:16.423Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T23:30:12.966Z
+Profile response SHA-256: 0c21829bd7e54641aa886ce192b640414a4289b72993104736ea5edbf329904e
+Latest visible post (UTC): 2026-12-25T21:52:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 911
+GET https://api.twitter.com/2/users/2832427459/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T00:00:16.051Z to 2026-12-27T00:00:16.423Z, HTTP 200, SHA-256 eec7fda2383a1436679116d786c2b8e0ee01c754211b6d5169c16dbb27d101ed
+Private snapshot SHA-256 (uncompressed): c3c6832e822869dc602b40718980ef76fdd916df463cd18140eeb0c9ca297f95
