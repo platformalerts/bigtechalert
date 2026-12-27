@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 001719736_FOLLOW_palmerluckey_aviel_73d98267f0af.txt
+Original SHA-256: 913ce3511ecc3b5ee1ea110798f2140504e4b4b6328872b9a9ce61c0baad5c00
+Change: FOLLOW @palmerluckey (ID 294306372) -> @aviel (ID 12854372)
+Original observation (UTC): 2026-12-27T00:17:19.736Z
+Verified at (UTC): 2026-12-27T00:47:28.872Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T00:17:23.915Z
+Profile response SHA-256: ada79ef3abe66ad148725b0d47d614bff33eefbb7fd4d717b895bdfdf8d8cada
+Latest visible post (UTC): 2026-12-27T00:07:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2352
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T00:47:27.843Z to 2026-12-27T00:47:28.226Z, HTTP 200, SHA-256 18cdc1b542a6e322fb6ac39a6298a76efa86c5df104be398355e523d3868f001
+Page 2: 2026-12-27T00:47:28.228Z to 2026-12-27T00:47:28.565Z, HTTP 200, SHA-256 fe714903759812d1e418e7578d94abe339c1e344819934336197e82c416b668f
+Page 3: 2026-12-27T00:47:28.572Z to 2026-12-27T00:47:28.872Z, HTTP 200, SHA-256 80c3922be8ac0e40b4e22605d626fef15c5280c208810017af48f3c21dd6df05
+Private snapshot SHA-256 (uncompressed): 3b4dfa64801c87095e1923d01f8c41ad4dbb08aab95cdc338c853ccd2d363d4d
