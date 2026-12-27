@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 053559864_FOLLOW_petersellis_per_asp3ra_48151611c590.txt
+Original SHA-256: 42cf1d68ef8ea92e9ef5ef4b047a146df76a051e8dc658a981015f9d4e5e02e3
+Change: FOLLOW @petersellis (ID 15093118) -> @per_asp3ra (ID 1683967125935865857)
+Original observation (UTC): 2026-12-27T05:35:59.864Z
+Verified at (UTC): 2026-12-27T06:06:02.589Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T05:36:01.668Z
+Profile response SHA-256: f6d623a33cd06e9f8ddd3215b0079607a7d0a5da197073d365914eb181610610
+Latest visible post (UTC): 2026-12-27T03:40:49Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1257
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T06:06:01.837Z to 2026-12-27T06:06:02.330Z, HTTP 200, SHA-256 64a76432f100c1ef3d4c1c59aed67ce03b6ff5b18872d50b01b56d51d8c50ca0
+Page 2: 2026-12-27T06:06:02.333Z to 2026-12-27T06:06:02.589Z, HTTP 200, SHA-256 4d2efc540c367dec1a047143d9f9da5279e82c48bc0b0b9f3706783d0c3a58d0
+Private snapshot SHA-256 (uncompressed): f90b36737edbab8f2e9b09b684ff53d7b02d9eae64eae6765a80b9941751c494
