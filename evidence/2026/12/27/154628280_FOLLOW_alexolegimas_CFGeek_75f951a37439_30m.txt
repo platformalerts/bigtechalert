@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 154628280_FOLLOW_alexolegimas_CFGeek_75f951a37439.txt
+Original SHA-256: 84086559285b1e5c758a96fe8d05bb411c7486afe2c4d470b53927568c849c51
+Change: FOLLOW @alexolegimas (ID 1761533439566639105) -> @CFGeek (ID 1275310261696557057)
+Original observation (UTC): 2026-12-27T15:46:28.280Z
+Verified at (UTC): 2026-12-27T16:16:36.149Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T15:46:33.546Z
+Profile response SHA-256: cc35fb8791e0e0e0bf945183460c243a484ed5a2ec3739e10f65d1b9cc798a98
+Latest visible post (UTC): 2026-12-27T07:18:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2193
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T16:16:34.876Z to 2026-12-27T16:16:35.454Z, HTTP 200, SHA-256 990c07d71fb601a46e896f72222a4eb870165f3a5f07bf6854c00fbc9c2a307e
+Page 2: 2026-12-27T16:16:35.458Z to 2026-12-27T16:16:35.888Z, HTTP 200, SHA-256 1a2150021111a8657f36990bcf06b578b4069c94168039c655b05f20ab887940
+Page 3: 2026-12-27T16:16:35.891Z to 2026-12-27T16:16:36.149Z, HTTP 200, SHA-256 58aa2bb00c6d9e70a5daf5288c56ba90dfdcc7e59da24c01af7c323d44d55740
+Private snapshot SHA-256 (uncompressed): fab2d212ce585ea29429aadfef173ff75c6b86b32d6e421e4b9e31702f4abad7
