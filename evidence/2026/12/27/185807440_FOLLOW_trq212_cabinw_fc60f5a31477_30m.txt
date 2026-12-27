@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 185807440_FOLLOW_trq212_cabinw_fc60f5a31477.txt
+Original SHA-256: 01313204fc076e751efca23566bf478834022ee99c11031a73c811e178895e53
+Change: FOLLOW @trq212 (ID 352806502) -> @cabinw (ID 51654731)
+Original observation (UTC): 2026-12-27T18:58:07.440Z
+Verified at (UTC): 2026-12-27T19:28:10.954Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T18:58:18.126Z
+Profile response SHA-256: b65efc907e3c7cd804c85936055cca3f0cb5fa2078b14c6ae6fa480e5e1ad7f3
+Latest visible post (UTC): 2026-12-27T15:30:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2105
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T19:28:09.860Z to 2026-12-27T19:28:10.222Z, HTTP 200, SHA-256 b7311c8da3328fb6650af40acca26dc9be40cb7a0b507e9610fae9888ef17b95
+Page 2: 2026-12-27T19:28:10.225Z to 2026-12-27T19:28:10.694Z, HTTP 200, SHA-256 4d8147d8e9ee19eafb1d363c32d93fde67ba9ba4349efd5140461b25e3805326
+Page 3: 2026-12-27T19:28:10.698Z to 2026-12-27T19:28:10.954Z, HTTP 200, SHA-256 c3787e8672f8403083f31261c0cbdc78c491de5ad564f97b13d2a1f9865dead9
+Private snapshot SHA-256 (uncompressed): dca92f71aae9b88cf93acd4a675d73ac8c88302b6bf7f0548fe7c2f9956cd945
