@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 042105897_UNFOLLOW_pter_colinkeany_bbd15970b6f5.txt
+Original SHA-256: aa64567cd37289d7ddacea2288d08598754cfaa598ae02480e20999b8c92358a
+Change: UNFOLLOW @pter (ID 14472428) -> @colinkeany (ID 74932143)
+Original observation (UTC): 2026-12-27T04:21:05.897Z
+Verified at (UTC): 2026-12-27T04:51:10.319Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-27T04:21:10.680Z
+Profile response SHA-256: 9974fe043d76afae866a79544afc9f1a9ad06a59b89f7ec39546a585b131f376
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 832
+GET https://api.twitter.com/2/users/14472428/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T04:51:09.848Z to 2026-12-27T04:51:10.319Z, HTTP 200, SHA-256 f0f95c085f110c8edadc839a6dd8dd08e771ab95e5759671a27ce0d7403e315e
+Private snapshot SHA-256 (uncompressed): d0f2e2bc5ed8d864447007f9cb96512015cd23f35a9d33a59f14987e6c5de2e3
