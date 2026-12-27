@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 090053141_UNFOLLOW_twitch_TobiWanDOTA_d3c7f44292b1.txt
+Original SHA-256: 4a96115c43ec472546046cd0eb231f3c704560149727d3cdb5bbfb9497394a3f
+Change: UNFOLLOW @twitch (ID 309366491) -> @TobiWanDOTA (ID 284996272)
+Original observation (UTC): 2026-12-27T09:00:53.141Z
+Verified at (UTC): 2026-12-27T09:31:03.656Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-27T09:00:58.608Z
+Profile response SHA-256: d059c8cfefc8d00dfbbe93fb924084b1bcb686aca1d91e8fbb81f634fc012ab0
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1137
+GET https://api.twitter.com/2/users/309366491/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T09:31:02.940Z to 2026-12-27T09:31:03.414Z, HTTP 200, SHA-256 287ab94e5a57070831026e54d7b378ac107668d04078bcf42b5952c0a425d112
+Page 2: 2026-12-27T09:31:03.417Z to 2026-12-27T09:31:03.656Z, HTTP 200, SHA-256 90699db7b5ec1bc662cdedde29e53c6ca6c94faf797fde9a3b4ff7bcd7b1a491
+Private snapshot SHA-256 (uncompressed): 9d4cdc1cb43bed4c5f13d907c445222450cb6db88b7e05a20224cffe6003bd00
