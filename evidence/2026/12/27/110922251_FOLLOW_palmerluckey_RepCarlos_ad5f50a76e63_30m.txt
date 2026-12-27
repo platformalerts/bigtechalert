@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 110922251_FOLLOW_palmerluckey_RepCarlos_ad5f50a76e63.txt
+Original SHA-256: e50211d322b3a26e31d1de82ef1b212090609ac787be59d5d9292c1610827262
+Change: FOLLOW @palmerluckey (ID 294306372) -> @RepCarlos (ID 1343679195034103808)
+Original observation (UTC): 2026-12-27T11:09:22.251Z
+Verified at (UTC): 2026-12-27T11:39:32.156Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T11:09:30.332Z
+Profile response SHA-256: 1499582808f7256f76d91400e8dc79a4a590c52ff34ceb8f03897e1cc1d3bad0
+Latest visible post (UTC): 2026-12-27T06:02:53Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2353
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T11:39:30.838Z to 2026-12-27T11:39:31.252Z, HTTP 200, SHA-256 c863db6dc8511da56f5ff0dcc2c8bb219beb0691de7d760d5c961b5d395a7a82
+Page 2: 2026-12-27T11:39:31.257Z to 2026-12-27T11:39:31.830Z, HTTP 200, SHA-256 7d776d4a135d38f19c3f550cb126733ccafe21d541ec209264b9780a384f1714
+Page 3: 2026-12-27T11:39:31.834Z to 2026-12-27T11:39:32.156Z, HTTP 200, SHA-256 b5bc1a00687708258bdee055f3cb2c3f5f3b4f721cc291d42c2b85780fee6cef
+Private snapshot SHA-256 (uncompressed): 97b3506aaeb06fad93da4c5a72d6cc6323e7c93739fb53262376d08e08eadda3
