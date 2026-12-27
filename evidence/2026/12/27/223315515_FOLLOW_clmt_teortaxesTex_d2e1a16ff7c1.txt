@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 223315515_FOLLOW_clmt_teortaxesTex_d2e1a16ff7c1
+Change: FOLLOW (inferred from account IDs)
+Source: @clmt (ID 98073161) https://x.com/clmt
+Target: @teortaxesTex (ID 192201556) https://x.com/teortaxesTex
+X account fields (JSON extract): {"id":"192201556","name":"Teortaxes▶️ (DeepSeek 推特🐋铁粉 2023 – ∞)","username":"teortaxesTex"}
+Observed at (UTC): 2026-12-27T22:33:15.515Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2413
+GET https://api.twitter.com/2/users/98073161/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T10:13:20.956Z to 2026-12-27T10:13:21.346Z, HTTP 200, SHA-256 4a275cef8aa0754984a78fd526497bf66ce0a19ec894ec50dda3670f4ca81796
+Page 2: 2026-12-27T10:13:21.350Z to 2026-12-27T10:13:21.748Z, HTTP 200, SHA-256 088cde7150fc7ba8b4bc41291a367c830c7b87136f869d09e7cf066bc4d8f548
+Page 3: 2026-12-27T10:13:21.755Z to 2026-12-27T10:13:22.046Z, HTTP 200, SHA-256 49d4b17915069e5b9689786113cdb5f35333c3ec632cef816db3cf1b6ff17074
+Private snapshot SHA-256 (uncompressed): d71f6333b1512a99d1fab707e2cc21137086bd3f4e6bf128ad2fbb906509ec83
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2414
+GET https://api.twitter.com/2/users/98073161/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T22:33:14.240Z to 2026-12-27T22:33:14.661Z, HTTP 200, SHA-256 09f995f86bd17da223cff7b3cac2c6cbd52a194339ed113410602c6fa6c8318f
+Page 2: 2026-12-27T22:33:14.664Z to 2026-12-27T22:33:15.130Z, HTTP 200, SHA-256 4b5c4f8abb05b33c7a1ee0ecd9342211f758890e9a2056675b557f85ddee4a6f
+Page 3: 2026-12-27T22:33:15.132Z to 2026-12-27T22:33:15.515Z, HTTP 200, SHA-256 a10a8ebee62f23f8ba8d96bb139e81ecc088b0e9be172be3e64216c11e3deda4
+Private snapshot SHA-256 (uncompressed): 7e4ca6153c788ddaedbf73f8fc50115ee310a68b49b7fc044b423af7ad9e5e4a
