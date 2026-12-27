@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 044521298_FOLLOW_alexolegimas_Teknium_2f7c5c58b460
+Change: FOLLOW (inferred from account IDs)
+Source: @alexolegimas (ID 1761533439566639105) https://x.com/alexolegimas
+Target: @Teknium (ID 1365020011123773442) https://x.com/Teknium
+X account fields (JSON extract): {"id":"1365020011123773442","name":"Teknium 🪽","username":"Teknium"}
+Observed at (UTC): 2026-12-27T04:45:21.298Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2191
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T08:18:14.490Z to 2026-12-26T08:18:14.836Z, HTTP 200, SHA-256 d4014905eb1745d391a93afaeb832b12677146b69ef1d5e04a009096f7ac1876
+Page 2: 2026-12-26T08:18:14.838Z to 2026-12-26T08:18:15.195Z, HTTP 200, SHA-256 8042d5da8265bd9df100939488e34812ca1ebc6de533a013702f0d0e363d281b
+Page 3: 2026-12-26T08:18:15.199Z to 2026-12-26T08:18:15.482Z, HTTP 200, SHA-256 0831528dbfb74c289957e74ec9872a1ee5007ba8bc3e26cc90593aae2348532c
+Private snapshot SHA-256 (uncompressed): 59e4ad1efa3ff21a42c140d7ede17806ccb26b3f40b1411d4b85b7a42204e217
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2192
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T04:45:20.314Z to 2026-12-27T04:45:20.686Z, HTTP 200, SHA-256 603180295727cf577f5da267aa33257009ec2d2ada65a234a36feb36788085f5
+Page 2: 2026-12-27T04:45:20.689Z to 2026-12-27T04:45:21.041Z, HTTP 200, SHA-256 62ca8bc43a17c014e56c25167eaf179cedf76d22da66113658a7b1557d7f0772
+Page 3: 2026-12-27T04:45:21.044Z to 2026-12-27T04:45:21.298Z, HTTP 200, SHA-256 bb5eb88cbfcd7ee65cfd46fa1a0d5ece8735c0c9820ef0125c566f41a011e70e
+Private snapshot SHA-256 (uncompressed): 6d368d8658d58bfc37ea461d7e91d7a64808c28f32650ea14db46329687f8221
