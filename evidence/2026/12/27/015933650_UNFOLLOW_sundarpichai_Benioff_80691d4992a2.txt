@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 015933650_UNFOLLOW_sundarpichai_Benioff_80691d4992a2
+Change: UNFOLLOW (inferred from account IDs)
+Source: @sundarpichai (ID 14130366) https://x.com/sundarpichai
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-27T01:59:33.650Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 212
+GET https://api.twitter.com/2/users/14130366/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T21:48:20.976Z to 2026-12-26T21:48:21.253Z, HTTP 200, SHA-256 b589989c665e191daa39f9e327258afe111ed85ad0e124a360760e5967b30529
+Private snapshot SHA-256 (uncompressed): 2f7a4e9e1b999c7f36b76a3d6d137d3a647a014ea3a67e2bc9a8fb10c203a5b2
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 211
+GET https://api.twitter.com/2/users/14130366/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T01:59:33.400Z to 2026-12-27T01:59:33.650Z, HTTP 200, SHA-256 125194eecbe6328ecb367500ccf5a4e0d4818855cf865e8b0888e73b0e95d8b5
+Private snapshot SHA-256 (uncompressed): 1a8f8ceddfd2bd1226437dc62b2e59365792d8181e71b715ceba66c8f74a5b3d
