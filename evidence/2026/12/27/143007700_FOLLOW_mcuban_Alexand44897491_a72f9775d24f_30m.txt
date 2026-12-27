@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 143007700_FOLLOW_mcuban_Alexand44897491_a72f9775d24f.txt
+Original SHA-256: 5e194976016c32e4958f036b442a33891253bd5da662719ebd0011a7da25fcfc
+Change: FOLLOW @mcuban (ID 16228398) -> @Alexand44897491 (ID 1116217623069413382)
+Original observation (UTC): 2026-12-27T14:30:07.700Z
+Verified at (UTC): 2026-12-27T15:00:13.818Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T14:30:10.130Z
+Profile response SHA-256: a874e407b713cfa07ac1e350ddd0590e4acb64dcd8d95d9e244643ebce5ba674
+Latest visible post (UTC): 2026-12-27T05:53:43Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1827
+GET https://api.twitter.com/2/users/16228398/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T15:00:12.859Z to 2026-12-27T15:00:13.482Z, HTTP 200, SHA-256 9df1ab0d8243edd65240146e9247a887caa40b5149cae2dac0e3dc3b92783d91
+Page 2: 2026-12-27T15:00:13.484Z to 2026-12-27T15:00:13.818Z, HTTP 200, SHA-256 d6a2e6b2d8db266283626ff2e8e4e21fe264db71d66c02cdc21201f7226838ec
+Private snapshot SHA-256 (uncompressed): 73d890de69d5f099c8bab4bf33b4a115bdbd67542c78f1b487a71db4257018e2
