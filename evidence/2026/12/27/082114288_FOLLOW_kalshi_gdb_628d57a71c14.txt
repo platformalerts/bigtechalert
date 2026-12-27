@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 082114288_FOLLOW_kalshi_gdb_628d57a71c14
+Change: FOLLOW (inferred from account IDs)
+Source: @kalshi (ID 1071484733543079936) https://x.com/kalshi
+Target: @gdb (ID 162124540) https://x.com/gdb
+X account fields (JSON extract): {"id":"162124540","name":"Greg Brockman","username":"gdb"}
+Observed at (UTC): 2026-12-27T08:21:14.288Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1987
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T17:56:04.450Z to 2026-12-26T17:56:04.880Z, HTTP 200, SHA-256 34b002bafac5f5f53656d8325d4d8d27545f3837ff32bfaba5fd9cbb0ec90cfe
+Page 2: 2026-12-26T17:56:04.883Z to 2026-12-26T17:56:05.305Z, HTTP 200, SHA-256 edca5793af32d7d602492b3bdf6226cc026e083104a2d6753ed91e11ceab17fb
+Private snapshot SHA-256 (uncompressed): 1e020bab4485b7fab4031019d9de74a97430308d4bb5554baa5c5a8a637dffb4
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1989
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T08:21:13.481Z to 2026-12-27T08:21:13.850Z, HTTP 200, SHA-256 c49dbb3e520faecf8ca6fdc96c5b3b29a6892305768e5b780a3683e4765111fd
+Page 2: 2026-12-27T08:21:13.854Z to 2026-12-27T08:21:14.288Z, HTTP 200, SHA-256 682561ab4a3d6ee88c61426da966a2066d14e1a2042f9dcc3853b96be5a68e27
+Private snapshot SHA-256 (uncompressed): 1d53bd11f91aa1793d39e62f8fd1e022e3fd0da78262eb9eb9b04cb799964b7d
