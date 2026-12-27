@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 062154557_UNFOLLOW_susanwojcicki_Benioff_553aca064d55.txt
+Original SHA-256: fea040c80cdf528eaf8c9cbfe91812e9204115240ce4726832164c3acd19b2d2
+Change: UNFOLLOW @susanwojcicki (ID 15828408) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-27T06:21:54.557Z
+Verified at (UTC): 2026-12-27T06:52:03.115Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T06:21:56.529Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 407
+GET https://api.twitter.com/2/users/15828408/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T06:52:02.840Z to 2026-12-27T06:52:03.115Z, HTTP 200, SHA-256 ece521322c28d6d86ab084c452f5feb5feddcb38c909a1b3997308a2a72de210
+Private snapshot SHA-256 (uncompressed): e28931eb4b26dad7cf0cdcdebfbc197ddae07198f85355234df95ca73a34d5d0
