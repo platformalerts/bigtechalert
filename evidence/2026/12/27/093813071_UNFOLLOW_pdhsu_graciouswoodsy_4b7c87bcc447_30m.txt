@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 093813071_UNFOLLOW_pdhsu_graciouswoodsy_4b7c87bcc447.txt
+Original SHA-256: 4116ecb022ed0ec0ff5ba5e501014839cfd8448755da8e50cc8208763158b2ce
+Change: UNFOLLOW @pdhsu (ID 24828810) -> @graciouswoodsy (ID 1108424067437084672)
+Original observation (UTC): 2026-12-27T09:38:13.071Z
+Verified at (UTC): 2026-12-27T10:08:21.442Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-27T09:38:15.038Z
+Profile response SHA-256: 493f7abaa6b7c0f91f35c7b601f541384af18ff7462b461612bfd30ee621c04e
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3332
+GET https://api.twitter.com/2/users/24828810/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T10:08:19.852Z to 2026-12-27T10:08:20.241Z, HTTP 200, SHA-256 602df9337ea8424bcf795dbdce56770de62476dd4a31853f768edb53679a9836
+Page 2: 2026-12-27T10:08:20.246Z to 2026-12-27T10:08:20.766Z, HTTP 200, SHA-256 a683510455c5dd8b75bc081a9349fa028b357d91af1d6d5ef9d59dd3b71e5552
+Page 3: 2026-12-27T10:08:20.771Z to 2026-12-27T10:08:21.176Z, HTTP 200, SHA-256 b497f85e2e85e015d99e5b4a69a1557bbfc1171c0948ab6f4102751fb76d1e95
+Page 4: 2026-12-27T10:08:21.180Z to 2026-12-27T10:08:21.442Z, HTTP 200, SHA-256 cc6e5f6bdff06b156bc0b1ab1f0963e94658da2412ce5ed4cf0773307319e0e2
+Private snapshot SHA-256 (uncompressed): 8ddb735733aa900248d8f7f5926617473cfb0dccbd6a3593242f1283fd5e7f3b
