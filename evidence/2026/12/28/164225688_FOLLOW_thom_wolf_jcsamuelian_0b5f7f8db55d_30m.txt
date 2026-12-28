@@ -1,0 +1,32 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 164225688_FOLLOW_thom_wolf_jcsamuelian_0b5f7f8db55d.txt
+Original SHA-256: 45d0339f31da7b5de423d90b50300b307136d3d4a3455c2fa0948e5ed834bc99
+Change: FOLLOW @thom_wolf (ID 246939962) -> @jcsamuelian (ID 3169495901)
+Original observation (UTC): 2026-12-28T16:42:25.688Z
+Verified at (UTC): 2026-12-28T17:12:39.709Z
+Elapsed seconds: 1814
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T16:42:35.980Z
+Profile response SHA-256: 14bcba1bd75c3321ad287feb6ba3730bbadc84ea5ca2c87c39cb9f8f3bad843a
+Latest visible post (UTC): 2026-12-28T09:40:11Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 8340
+GET https://api.twitter.com/2/users/246939962/following?max_results=1000
+Pages: 9 (no further token)
+Page 1: 2026-12-28T17:12:35.848Z to 2026-12-28T17:12:36.292Z, HTTP 200, SHA-256 4cf06a07d9c00eb1ed88423dab32483f8e8033f8c9995022d128dab750a6a1dc
+Page 2: 2026-12-28T17:12:36.295Z to 2026-12-28T17:12:36.731Z, HTTP 200, SHA-256 740dfa3d18278f40ebdf4a1f9337532aeb940fec40cf1cde84cf3b69c968684d
+Page 3: 2026-12-28T17:12:36.743Z to 2026-12-28T17:12:37.318Z, HTTP 200, SHA-256 03c8dc8d84f24d696d72c0ae8e3eebbd5bb9e1db9465c518d9b4611c699113ed
+Page 4: 2026-12-28T17:12:37.329Z to 2026-12-28T17:12:37.703Z, HTTP 200, SHA-256 4aa3ca613c1938bbbd2037618dbb147acee0bfa24fe08a9f0972561ef65dbeb8
+Page 5: 2026-12-28T17:12:37.721Z to 2026-12-28T17:12:38.101Z, HTTP 200, SHA-256 a822421d5fffb17ee06fc6ba7a809207f5437b645010cff0190d962fdd2a537e
+Page 6: 2026-12-28T17:12:38.113Z to 2026-12-28T17:12:38.480Z, HTTP 200, SHA-256 5a90a0f60d01b3b1917b0d9369b93a991b51d98d22ace14f392d511f625c6570
+Page 7: 2026-12-28T17:12:38.484Z to 2026-12-28T17:12:38.954Z, HTTP 200, SHA-256 83daf11ee1317901ddf2e0255227632c3743f6fc8737f128077870a187b8e5a7
+Page 8: 2026-12-28T17:12:38.966Z to 2026-12-28T17:12:39.402Z, HTTP 200, SHA-256 5b521283cd6328f80e1b6ad9376e4ce22182bb598c65ce99caea53855cee0eae
+Page 9: 2026-12-28T17:12:39.413Z to 2026-12-28T17:12:39.709Z, HTTP 200, SHA-256 f6ef73489d06b1c4f026087361094687450ab1f91264798ded74b9b0b9d9851d
+Private snapshot SHA-256 (uncompressed): d8705ad13df280dc1e4fa8566cbae7c850a7f061c0fc57aa2f74845a42b62ede
