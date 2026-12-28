@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 153616804_FOLLOW_as400495_maciekmikula_c3f2afc374ee.txt
+Original SHA-256: 2aed659b0eb8a1a1df498aee36308e19fda27f111aad45a46551174a912d27af
+Change: FOLLOW @as400495 (ID 1455993364529262601) -> @maciekmikula (ID 1399043732205363204)
+Original observation (UTC): 2026-12-28T15:36:16.804Z
+Verified at (UTC): 2026-12-28T16:06:23.156Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T15:36:21.035Z
+Profile response SHA-256: 7df0fa06b1e8c1ad4d4edd60614cbb66a426ffd156f6e579e1533d71d7ff18fe
+Latest visible post (UTC): 2026-12-28T05:21:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 327
+GET https://api.twitter.com/2/users/1455993364529262601/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T16:06:22.849Z to 2026-12-28T16:06:23.156Z, HTTP 200, SHA-256 a2bbb9f96b77744ad1edda2157e645e148129b56840509cda495db653dbf961d
+Private snapshot SHA-256 (uncompressed): ceebedad6d75bfe5da015f64120cfd95e8258ddcd40518060c2a663e1c912e70
