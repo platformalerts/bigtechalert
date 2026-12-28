@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 052146882_UNFOLLOW_youtube_gregjames_9bb279786bfd.txt
+Original SHA-256: 732bb3699e222ec1c6cbe1166a036c0f08220b4067e7b51bbd4fb4623ecfbe1c
+Change: UNFOLLOW @youtube (ID 10228272) -> @gregjames (ID 14100010)
+Original observation (UTC): 2026-12-28T05:21:46.882Z
+Verified at (UTC): 2026-12-28T05:51:52.589Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T05:21:55.283Z
+Profile response SHA-256: 866983e6c3fcc802680efb7271604112c3a82c012d394ad7ffaa026d107f8e4b
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1141
+GET https://api.twitter.com/2/users/10228272/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T05:51:51.841Z to 2026-12-28T05:51:52.358Z, HTTP 200, SHA-256 31f5e200568726abbc278b239fe39107edef1266b26ec1b5bb1594cbdbb2f9d2
+Page 2: 2026-12-28T05:51:52.360Z to 2026-12-28T05:51:52.589Z, HTTP 200, SHA-256 99e09277b2bb745a2974c284039138648685e7a1cc9e77e187650d6d4596c46b
+Private snapshot SHA-256 (uncompressed): 71e62631f62961aeee762c6bb6b46a8e8d6804cef7a7e8657062eafbd4ffb03e
