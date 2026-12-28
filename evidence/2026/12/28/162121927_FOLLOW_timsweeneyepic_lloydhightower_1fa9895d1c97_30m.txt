@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 162121927_FOLLOW_timsweeneyepic_lloydhightower_1fa9895d1c97.txt
+Original SHA-256: 5fd3f6f6e729d10d0e6eac2b968818e0d33b20b7512bd7ca8b02abe15031c95f
+Change: FOLLOW @timsweeneyepic (ID 1686323288) -> @lloydhightower (ID 1146732132)
+Original observation (UTC): 2026-12-28T16:21:21.927Z
+Verified at (UTC): 2026-12-28T16:51:26.044Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T16:21:25.070Z
+Profile response SHA-256: 78cad7b0027e964a9142912cd15f402e056ed247169db5d5a451c767ca6d8e5c
+Latest visible post (UTC): 2026-12-28T14:45:48Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1284
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T16:51:25.392Z to 2026-12-28T16:51:25.769Z, HTTP 200, SHA-256 4b2f96792e031d387f366022fc52962964f1f2371edce1209472ebc66d0d0d81
+Page 2: 2026-12-28T16:51:25.771Z to 2026-12-28T16:51:26.044Z, HTTP 200, SHA-256 a0f391145ab1ec6955449ebfa2ee42f6e54e3c3f0aeefde0b770b3da863bf8a4
+Private snapshot SHA-256 (uncompressed): 5503d0264eb370e8811c7593b0226e62b7234b399e5ee2ff7fba10b4852b6ccd
