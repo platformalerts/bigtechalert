@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 192734052_FOLLOW_eldsjal_YasminRazavi_035f3ef914f1
+Change: FOLLOW (inferred from account IDs)
+Source: @eldsjal (ID 11094232) https://x.com/eldsjal
+Target: @YasminRazavi (ID 48149320) https://x.com/YasminRazavi
+X account fields (JSON extract): {"id":"48149320","name":"Yasmin Razavi","username":"YasminRazavi"}
+Observed at (UTC): 2026-12-28T19:27:34.052Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 987
+GET https://api.twitter.com/2/users/11094232/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T21:13:22.161Z to 2026-12-27T21:13:22.697Z, HTTP 200, SHA-256 6a274aaf01c62e29c2e1369a6ac22db83bb2e1bba109bac2a49eef51ae254de5
+Private snapshot SHA-256 (uncompressed): e21fe9d574fba47b5582ee5279238724b1aadc753b97338580a6c4d33771803c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 990
+GET https://api.twitter.com/2/users/11094232/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T19:27:33.625Z to 2026-12-28T19:27:34.052Z, HTTP 200, SHA-256 551eef5dc0f54e3ca97f0feaa4aff9f59a968ee77d52fef8815b8e5ed9ece971
+Private snapshot SHA-256 (uncompressed): f6cde6bf879d51cbc87998e52400adef5393b051701a99cf7d88eed26ec48da3
