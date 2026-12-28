@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 181416055_FOLLOW_willdepue_covacut_c154ac5a86fe
+Change: FOLLOW (inferred from account IDs)
+Source: @willdepue (ID 998575387067142144) https://x.com/willdepue
+Target: @covacut (ID 1948803266214805504) https://x.com/covacut
+X account fields (JSON extract): {"id":"1948803266214805504","name":"cova","username":"covacut"}
+Observed at (UTC): 2026-12-28T18:14:16.055Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2921
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T14:29:05.921Z to 2026-12-27T14:29:06.344Z, HTTP 200, SHA-256 c13f0857ce3937e67649a90c1fb52983cda48007767eefaaec12cb7f049e9349
+Page 2: 2026-12-27T14:29:06.352Z to 2026-12-27T14:29:06.894Z, HTTP 200, SHA-256 2a83f0781e8272fa8312712ee159ebafa499ff16d60228459d528b20b7c35934
+Page 3: 2026-12-27T14:29:06.898Z to 2026-12-27T14:29:07.285Z, HTTP 200, SHA-256 f3b78fe56bcb58231e0ef2d8e73a0f79ae33ce2afa4ab7f84f964222519726dc
+Private snapshot SHA-256 (uncompressed): 29d356f18450b905bfdea181b3c929974ebd194877f122f595b2f7269374172e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2924
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T18:14:14.800Z to 2026-12-28T18:14:15.175Z, HTTP 200, SHA-256 ac0808b80e05c3bd533039701d4eea5fa4e62e02a4fabbb0d3eae582928aaa38
+Page 2: 2026-12-28T18:14:15.181Z to 2026-12-28T18:14:15.637Z, HTTP 200, SHA-256 64a64354f9609310594fac682122a93412e32039bf23eed519a8dd3c0c0a3489
+Page 3: 2026-12-28T18:14:15.646Z to 2026-12-28T18:14:16.055Z, HTTP 200, SHA-256 04613255b1e6f8049d7bb292602759ffce11b37faa969a80632ddb5c2937fd17
+Private snapshot SHA-256 (uncompressed): b40d78ed1427c60da2c8288e583b7ddb0c3adb102d67a404a85025f1453be7d9
