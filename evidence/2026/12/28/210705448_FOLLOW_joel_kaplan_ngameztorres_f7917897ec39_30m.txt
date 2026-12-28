@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 210705448_FOLLOW_joel_kaplan_ngameztorres_f7917897ec39.txt
+Original SHA-256: f064e2d2c45b717cdc54d6eefb9828528d03c19c006a634483eb0a048d811363
+Change: FOLLOW @joel_kaplan (ID 341468490) -> @ngameztorres (ID 2511471793)
+Original observation (UTC): 2026-12-28T21:07:05.448Z
+Verified at (UTC): 2026-12-28T21:37:14.112Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T21:07:09.103Z
+Profile response SHA-256: e3cd8932e5cc8b26d494f8cae6a26aa678afa912352397de067fd4324b70a211
+Latest visible post (UTC): 2026-12-28T19:22:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 152
+GET https://api.twitter.com/2/users/341468490/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T21:37:13.860Z to 2026-12-28T21:37:14.112Z, HTTP 200, SHA-256 40fc7a7a151e1bda2e5f7f9957b6adda97c1dccd0264155b266f36e37235fb8a
+Private snapshot SHA-256 (uncompressed): bf4bc8d9a72bdea71f92645f0345d496d896b28df81547df81b065f58bdea07c
