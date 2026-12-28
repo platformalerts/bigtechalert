@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 051425973_UNFOLLOW_levie_Benioff_6578058522b9
+Change: UNFOLLOW (inferred from account IDs)
+Source: @levie (ID 914061) https://x.com/levie
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-28T05:14:25.973Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 978
+GET https://api.twitter.com/2/users/914061/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T01:30:05.130Z to 2026-12-28T01:30:05.731Z, HTTP 200, SHA-256 4b5416591db628dcfcd26b21aa2386dcb91954274d576be34a0541736cd8d173
+Private snapshot SHA-256 (uncompressed): 98439ddfc1222143a386c4d82b18240d73c4a7805854e2ecd7c8372f557850de
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 977
+GET https://api.twitter.com/2/users/914061/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T05:14:25.572Z to 2026-12-28T05:14:25.973Z, HTTP 200, SHA-256 88b4986ac22b4ad97979aafb00e6f44726465a7bc54d944549e15aa15f148fdf
+Private snapshot SHA-256 (uncompressed): 5543d9a93d54192a6fe2266d5a6f214f01fb30bbc86c837111cf26097748b2dd
