@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 084813870_FOLLOW_photomatt_itamarro_513fada455b7.txt
+Original SHA-256: 29804aa147aba8827fd444caac6b2add7c6de65bd331eea41cd0042215062b1d
+Change: FOLLOW @photomatt (ID 13479) -> @itamarro (ID 11353622)
+Original observation (UTC): 2026-12-28T08:48:13.870Z
+Verified at (UTC): 2026-12-28T09:18:20.957Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T08:48:23.209Z
+Profile response SHA-256: f69f091915ae36f4d5aa0f9585066129b7af1f145aa3ee45c8d9b2f6e9c770b4
+Latest visible post (UTC): 2026-12-27T06:42:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4788
+GET https://api.twitter.com/2/users/13479/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T09:18:18.971Z to 2026-12-28T09:18:19.425Z, HTTP 200, SHA-256 866f6ae8e5b3c82ada23903d96eaac6ed4d1f439a541d86f19d4eb6dc5561ffc
+Page 2: 2026-12-28T09:18:19.428Z to 2026-12-28T09:18:19.843Z, HTTP 200, SHA-256 acf7156f063741467a70bd69897606c663f90d69df99000bf3c3a3fd0c5fde43
+Page 3: 2026-12-28T09:18:19.850Z to 2026-12-28T09:18:20.237Z, HTTP 200, SHA-256 6ac867af52e4fc05c6f8d444abbd77981e01192e0526de756e07f3c4ff30e65f
+Page 4: 2026-12-28T09:18:20.241Z to 2026-12-28T09:18:20.646Z, HTTP 200, SHA-256 e30d63c1469f45f735d780e27a4e9ee2db226feedac23e8794db10b5c5a537d2
+Page 5: 2026-12-28T09:18:20.649Z to 2026-12-28T09:18:20.957Z, HTTP 200, SHA-256 2c57c4f84b9983076461d4df0467bd43a3b6536cf80acb603d48e9ea696b578d
+Private snapshot SHA-256 (uncompressed): f9f64ad868d46021e21538041db5ce92a25ba96edcd57014a5a1655c10c5eed6
