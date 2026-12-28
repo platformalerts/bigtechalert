@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200312829_UNFOLLOW_mer__edith_bo_austin__8cccd62f01f3.txt
+Original SHA-256: 187165f0f9b7dd5d9d660e273562fc6b6783e09573a2b59e4696db3028edfe6c
+Change: UNFOLLOW @mer__edith (ID 2492917412) -> @bo_austin_ (ID 979003885678481414)
+Original observation (UTC): 2026-12-28T20:03:12.829Z
+Verified at (UTC): 2026-12-28T20:33:18.064Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T20:03:20.071Z
+Profile response SHA-256: bb6149b1388caec9ad64befbc99dffd0d47a0362b23c6f9f80e7cf7abd65e128
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4324
+GET https://api.twitter.com/2/users/2492917412/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T20:33:15.865Z to 2026-12-28T20:33:16.224Z, HTTP 200, SHA-256 a6201c6dcab12e763d6372d276dd1c67b9f6a31b85cbaae377e0cfb2f0e792fd
+Page 2: 2026-12-28T20:33:16.228Z to 2026-12-28T20:33:16.644Z, HTTP 200, SHA-256 cfab1273ecf99bfb4b6a147e0e735e5b88f00de1865e75a2c401118a5483f964
+Page 3: 2026-12-28T20:33:16.647Z to 2026-12-28T20:33:17.017Z, HTTP 200, SHA-256 09b306e87c35c0d258003f4c12d21419a751348973559fc369ecd2e0f4462d0c
+Page 4: 2026-12-28T20:33:17.020Z to 2026-12-28T20:33:17.779Z, HTTP 200, SHA-256 c5963982b76b77b88aa6fe62100918388ccc8a0f92e25d02885829c5822685b2
+Page 5: 2026-12-28T20:33:17.781Z to 2026-12-28T20:33:18.064Z, HTTP 200, SHA-256 896a6a783c83296662d4aabf994c7e4cc40dc4b229a155367ecf14180b489c42
+Private snapshot SHA-256 (uncompressed): 425195c7fd21de7d84e7c31cf341ac3fd7727670d9663a052e936047d5baecd7
