@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 232314653_FOLLOW_jeiting_redscwerel_934bba00f104.txt
+Original SHA-256: e3d119aabec8c41881470c75048ddf6417adfbb4e3612e732de3c2abf3325878
+Change: FOLLOW @jeiting (ID 2381521) -> @redscwerel (ID 1226038227301257216)
+Original observation (UTC): 2026-12-28T23:23:14.653Z
+Verified at (UTC): 2026-12-28T23:53:19.144Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T23:23:17.930Z
+Profile response SHA-256: 41b1d67edbfdba787485787432a04d8ffea493f5f3f9e2b00aa809dcae5a27ac
+Latest visible post (UTC): 2026-12-28T21:10:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5106
+GET https://api.twitter.com/2/users/2381521/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-28T23:53:16.847Z to 2026-12-28T23:53:17.251Z, HTTP 200, SHA-256 9e1c2c8e19f27d563126ec969a4e9e171bcbe91c9875b6fac0c18b0a1c480eac
+Page 2: 2026-12-28T23:53:17.254Z to 2026-12-28T23:53:17.624Z, HTTP 200, SHA-256 a3cf511bf5bbc3052e80398e94290575c6b948606b4607f7fcd222f59343fc75
+Page 3: 2026-12-28T23:53:17.627Z to 2026-12-28T23:53:17.948Z, HTTP 200, SHA-256 ef6435c9f92371df0fd2d85794b9fae06eadada11e485d9bb3793463082114cd
+Page 4: 2026-12-28T23:53:17.956Z to 2026-12-28T23:53:18.483Z, HTTP 200, SHA-256 a6924cc518401e06e82d5e8927fbafc92d0faad730e048e15f7d3e7a4e295ad4
+Page 5: 2026-12-28T23:53:18.490Z to 2026-12-28T23:53:18.887Z, HTTP 200, SHA-256 eb0c462f48c62c39da3dd0f2fc714dc0c40eb787937b38877c14261e4646666d
+Page 6: 2026-12-28T23:53:18.889Z to 2026-12-28T23:53:19.144Z, HTTP 200, SHA-256 3e8817d0f830a9db7ce79e96ff7e08d596401435e0a574da8ca1fb13fc140516
+Private snapshot SHA-256 (uncompressed): 796a50b2c0b4ce99a0daa80ed26419f6a15826fa71b9ab25f91157b5cad6297d
