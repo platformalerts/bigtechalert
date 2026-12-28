@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 065145842_FOLLOW_kevin_scott_sidneyfussell_d6025e854e83
+Change: FOLLOW (inferred from account IDs)
+Source: @kevin_scott (ID 991451) https://x.com/kevin_scott
+Target: @sidneyfussell (ID 18687768) https://x.com/sidneyfussell
+X account fields (JSON extract): {"id":"18687768","name":"Sidney (Leon Talley)","username":"sidneyfussell"}
+Observed at (UTC): 2026-12-28T06:51:45.842Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 668
+GET https://api.twitter.com/2/users/991451/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T21:00:10.727Z to 2026-12-26T21:00:11.071Z, HTTP 200, SHA-256 c8b126cbb0b820732bcd640f887ec6af1e02f9d0c4aa4f8874af08822d035677
+Private snapshot SHA-256 (uncompressed): cd54e2367a42acdbdf35207e09c05fe4aaff98974f2c2de2141a1b80a87c7b2b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 669
+GET https://api.twitter.com/2/users/991451/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T06:51:45.528Z to 2026-12-28T06:51:45.842Z, HTTP 200, SHA-256 1697d14ed8aac214df63703a6b508c8f19c12a846089cf6a38c46d2efa5080f8
+Private snapshot SHA-256 (uncompressed): d7dd6f2fcaa6083912c2eeef9b56110c6fe59265c8b2411951d6068fe4040e9c
