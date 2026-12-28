@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 215824554_FOLLOW_peggyj_moiraforbes_a005ceb27b78
+Change: FOLLOW (inferred from account IDs)
+Source: @peggyj (ID 608523926) https://x.com/peggyj
+Target: @moiraforbes (ID 42212356) https://x.com/moiraforbes
+X account fields (JSON extract): {"id":"42212356","name":"Moira Forbes","username":"moiraforbes"}
+Observed at (UTC): 2026-12-28T21:58:24.554Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 596
+GET https://api.twitter.com/2/users/608523926/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T18:15:08.615Z to 2026-12-28T18:15:08.964Z, HTTP 200, SHA-256 89590932017fed8ed833d20643a6004ea7ea57628fceab912a31ac249a8fc629
+Private snapshot SHA-256 (uncompressed): ee4cdf3bb88194f326635fd5c41a739a5c8ed87622b4b672c3bab3cf949d8f00
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 597
+GET https://api.twitter.com/2/users/608523926/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T21:58:24.148Z to 2026-12-28T21:58:24.554Z, HTTP 200, SHA-256 da2f7c36860388f38c3f2e17f127ec3e2393d336412ad45433908c7129932c88
+Private snapshot SHA-256 (uncompressed): 28dcc0e1203add0cccd81b490c842b35fc415daeb3b2b4eb991c0f62790594cf
