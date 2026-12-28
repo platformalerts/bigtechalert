@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 190121051_FOLLOW_lindayax_yoanisanchez_759e35a03bf5
+Change: FOLLOW (inferred from account IDs)
+Source: @lindayax (ID 548263294) https://x.com/lindayax
+Target: @yoanisanchez (ID 15973392) https://x.com/yoanisanchez
+X account fields (JSON extract): {"id":"15973392","name":"Yoani Sánchez","username":"yoanisanchez"}
+Observed at (UTC): 2026-12-28T19:01:21.051Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1668
+GET https://api.twitter.com/2/users/548263294/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T02:20:22.984Z to 2026-12-28T02:20:23.360Z, HTTP 200, SHA-256 4dbe6cc7a40d1a0649706906292343dc13e1cbd9c6932e3f685226b8219c0faa
+Page 2: 2026-12-28T02:20:23.362Z to 2026-12-28T02:20:23.680Z, HTTP 200, SHA-256 cbf0ae8b72b366311e374d1964f515fafd3d8eabf9f2db0f43d6d348eb37f5a0
+Private snapshot SHA-256 (uncompressed): de2772ade93fef76c75ba86fb8f27f88b109437e3e253a4784c82a97f185f291
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1669
+GET https://api.twitter.com/2/users/548263294/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T19:01:20.167Z to 2026-12-28T19:01:20.618Z, HTTP 200, SHA-256 da3850046b28d5366f55af084d06b6b920726f64ead79eb5698cca4e44d86d03
+Page 2: 2026-12-28T19:01:20.623Z to 2026-12-28T19:01:21.051Z, HTTP 200, SHA-256 995f09bb81ff38b781f06e0c2a984f9b933affbf071f4525c0687a634ef747b8
+Private snapshot SHA-256 (uncompressed): 742c41fff3cf7cfb728e1fd9aa2fe83d7fc1ddde62dd0e34f921625699e754ca
