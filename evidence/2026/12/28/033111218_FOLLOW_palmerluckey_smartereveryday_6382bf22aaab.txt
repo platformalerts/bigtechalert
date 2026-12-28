@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 033111218_FOLLOW_palmerluckey_smartereveryday_6382bf22aaab
+Change: FOLLOW (inferred from account IDs)
+Source: @palmerluckey (ID 294306372) https://x.com/palmerluckey
+Target: @smartereveryday (ID 315465682) https://x.com/smartereveryday
+X account fields (JSON extract): {"id":"315465682","name":"Smarter Every Day","username":"smartereveryday"}
+Observed at (UTC): 2026-12-28T03:31:11.218Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2354
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T19:55:11.801Z to 2026-12-27T19:55:12.333Z, HTTP 200, SHA-256 c863db6dc8511da56f5ff0dcc2c8bb219beb0691de7d760d5c961b5d395a7a82
+Page 2: 2026-12-27T19:55:12.335Z to 2026-12-27T19:55:12.790Z, HTTP 200, SHA-256 149a824e85f9d6b4854ca7d730800ab7d6c80a232a12be75e59bd5bb63e26d24
+Page 3: 2026-12-27T19:55:12.798Z to 2026-12-27T19:55:13.095Z, HTTP 200, SHA-256 d5abd9591f58c2f3a79f948e7520557c4d558f6d431a9978d110949b4dea684b
+Private snapshot SHA-256 (uncompressed): 411790277025b9204f585a31ce19614ca4862f7f21b22ea50cb65be912300a86
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2356
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T03:31:10.087Z to 2026-12-28T03:31:10.537Z, HTTP 200, SHA-256 99b9d35bcb82bcc1f0a0341956bf1f3f54d464360280537546c118b1276aa82b
+Page 2: 2026-12-28T03:31:10.540Z to 2026-12-28T03:31:10.941Z, HTTP 200, SHA-256 1e1107af6fda272b3b614b82b4780997cab45c6bfe3632d93a5ee978138b1d02
+Page 3: 2026-12-28T03:31:10.945Z to 2026-12-28T03:31:11.218Z, HTTP 200, SHA-256 e56013bba3c8d2a3b230f27c0b7ba0e0c4385b39bd192944be4e1d4d203342d6
+Private snapshot SHA-256 (uncompressed): 585e4a7a80d8a005a68fd4d09912be29b915a81b809c9c32ae139f7485b732a6
