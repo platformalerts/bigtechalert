@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 123209458_FOLLOW_jonkmd_VeridienAI_0bfd6f1bf05b
+Change: FOLLOW (inferred from account IDs)
+Source: @jonkmd (ID 2810368777) https://x.com/jonkmd
+Target: @VeridienAI (ID 2135554281243541504) https://x.com/VeridienAI
+X account fields (JSON extract): {"id":"2135554281243541504","name":"Veridien","username":"VeridienAI"}
+Observed at (UTC): 2026-12-28T12:32:09.458Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1045
+GET https://api.twitter.com/2/users/2810368777/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T14:52:21.480Z to 2026-12-27T14:52:21.836Z, HTTP 200, SHA-256 72fe6a4e5b787ff66c49d4371acbfdda0651863e54c8cf074c06ebf9751624fb
+Page 2: 2026-12-27T14:52:21.840Z to 2026-12-27T14:52:22.083Z, HTTP 200, SHA-256 a787aa222f956f99182a9f9e9bcdb9dd31352e272e4bd6947cf041d3580ea5a5
+Private snapshot SHA-256 (uncompressed): 42ef0477df4d9c8c6952be66713e837daf586b26083beefa75911d8ddba6a1c2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1046
+GET https://api.twitter.com/2/users/2810368777/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T12:32:08.710Z to 2026-12-28T12:32:09.148Z, HTTP 200, SHA-256 efafe688042ab5187f2fd7f4c4f07bbb2dd72aea71065df31cbce645b29e94a9
+Page 2: 2026-12-28T12:32:09.154Z to 2026-12-28T12:32:09.458Z, HTTP 200, SHA-256 ac9008ced07e540b3d542d6549b83dba888829fe09d1d74cab822eb3053a2755
+Private snapshot SHA-256 (uncompressed): 81712c2733d19da033e62a63dbd1a2bdc8f542cd992a2f998c901da499d9613c
