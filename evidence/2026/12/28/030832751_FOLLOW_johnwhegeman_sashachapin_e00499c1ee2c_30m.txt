@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 030832751_FOLLOW_johnwhegeman_sashachapin_e00499c1ee2c.txt
+Original SHA-256: a37f244e95904eb3fe962d6c1477d5ed153895569bb0ca757091b54e6b40b180
+Change: FOLLOW @johnwhegeman (ID 1463618917) -> @sashachapin (ID 2568851817)
+Original observation (UTC): 2026-12-28T03:08:32.751Z
+Verified at (UTC): 2026-12-28T03:38:33.137Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-28T03:08:39.327Z
+Profile response SHA-256: d3fe592fd7481b025536af4c8a754031b4cb57e2a92428ea4ce4605ebad01778
+Latest visible post (UTC): 2024-12-01T19:30:59Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 410
+GET https://api.twitter.com/2/users/1463618917/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T03:38:32.845Z to 2026-12-28T03:38:33.137Z, HTTP 200, SHA-256 d94ace7ee96f178c6e3613b4bb441c9299369cc6569f1b9f0fecc3df3851e0e5
+Private snapshot SHA-256 (uncompressed): 7e896c9a9cfeedc5e62d19dbd5d51d1978db545fce0e66718f116b66c5c236b4
