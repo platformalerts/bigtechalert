@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 175417466_FOLLOW_jtlonsdale_mario_thayer_f49b56dfcea0
+Change: FOLLOW (inferred from account IDs)
+Source: @jtlonsdale (ID 134321104) https://x.com/jtlonsdale
+Target: @mario_thayer (ID 1585868831397855233) https://x.com/mario_thayer
+X account fields (JSON extract): {"id":"1585868831397855233","name":"Mario","username":"mario_thayer"}
+Observed at (UTC): 2026-12-28T17:54:17.466Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 538
+GET https://api.twitter.com/2/users/134321104/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T03:11:16.541Z to 2026-12-27T03:11:16.864Z, HTTP 200, SHA-256 fc5b1054717a636cdb7b31088e7fc4ade9824c241216bd7c4851f077fffc5ed4
+Private snapshot SHA-256 (uncompressed): e7beec2321f5b32efde754afef8436790f950a1f42766cd40e6bd6b38fb479ff
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 539
+GET https://api.twitter.com/2/users/134321104/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T17:54:17.097Z to 2026-12-28T17:54:17.466Z, HTTP 200, SHA-256 cd46e39452f1f8b728089b2284b178f0c2cfc93ac95809fa9b58028dbed27dcb
+Private snapshot SHA-256 (uncompressed): 98ba9c514d6f96bd9a34962747c80eb705efe98b289982c29b94a73cb83c8d69
