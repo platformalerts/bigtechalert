@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 022715070_FOLLOW_mntruell_spacegerst_83d5bb4320e7
+Change: FOLLOW (inferred from account IDs)
+Source: @mntruell (ID 2755860644) https://x.com/mntruell
+Target: @spacegerst (ID 336228272) https://x.com/spacegerst
+X account fields (JSON extract): {"id":"336228272","name":"Bill Gerstenmaier","username":"spacegerst"}
+Observed at (UTC): 2026-12-28T02:27:15.070Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 971
+GET https://api.twitter.com/2/users/2755860644/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T10:37:05.040Z to 2026-12-26T10:37:05.434Z, HTTP 200, SHA-256 508bfe429d8f600325d7d306c8cb9ec2b770424c00262aeb68d6d369ee8ee22d
+Private snapshot SHA-256 (uncompressed): 9349b4ac5d23acafb0f8bb4ff3c846a80e78e5a1d79f580fa885b52ce2272a9d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 972
+GET https://api.twitter.com/2/users/2755860644/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T02:27:14.649Z to 2026-12-28T02:27:15.070Z, HTTP 200, SHA-256 c0f4beef9278b99dc139b7d7ec3d6ca972eb0207527cdc00ec7aaa46e8a9da49
+Private snapshot SHA-256 (uncompressed): 777baea8e5cdd6337cb3d9243dd927fc1fcf43bae2689a58705f79c3a08e3e3b
