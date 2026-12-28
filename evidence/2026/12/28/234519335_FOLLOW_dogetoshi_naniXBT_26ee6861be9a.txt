@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 234519335_FOLLOW_dogetoshi_naniXBT_26ee6861be9a
+Change: FOLLOW (inferred from account IDs)
+Source: @dogetoshi (ID 3833416227) https://x.com/dogetoshi
+Target: @naniXBT (ID 972557412577284096) https://x.com/naniXBT
+X account fields (JSON extract): {"id":"972557412577284096","name":"nani🤍","username":"naniXBT"}
+Observed at (UTC): 2026-12-28T23:45:19.335Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 402
+GET https://api.twitter.com/2/users/3833416227/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T09:57:11.306Z to 2026-12-28T09:57:11.635Z, HTTP 200, SHA-256 5d3a723827c27745e4387ce056dccf4a18506b2fc306b4dea424a86dc8f5914f
+Private snapshot SHA-256 (uncompressed): 8f24b0ff18e217c97bafe0cbed36f0dd601efb2187854959616c960f305cde42
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 403
+GET https://api.twitter.com/2/users/3833416227/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T23:45:19.058Z to 2026-12-28T23:45:19.335Z, HTTP 200, SHA-256 7e840389e003ebd8cbba4c5d856646daba15835d3b00e81a1719920d73443105
+Private snapshot SHA-256 (uncompressed): adfe46559f79dbdd95a8284b3a39e21565ea69813c0f5a9505554b761ac6505f
