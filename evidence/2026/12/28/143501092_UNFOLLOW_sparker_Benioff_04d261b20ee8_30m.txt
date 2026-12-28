@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 143501092_UNFOLLOW_sparker_Benioff_04d261b20ee8.txt
+Original SHA-256: a2d89d34ff2433bff0487bdb173bcb3d3b217890cd8d0d6e78124c3c009990af
+Change: UNFOLLOW @sparker (ID 378223565) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-28T14:35:01.092Z
+Verified at (UTC): 2026-12-28T15:05:01.946Z
+Elapsed seconds: 1800
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T14:35:03.067Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 664
+GET https://api.twitter.com/2/users/378223565/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T15:05:01.601Z to 2026-12-28T15:05:01.946Z, HTTP 200, SHA-256 9cbf234db0b4471f4eef67121da39dc85490684cbf480d19ae241dd15a0b430f
+Private snapshot SHA-256 (uncompressed): 8c690deb9225b550825a18929fc4e340c80672b1c839fc0cb1f90233c4e84b2c
