@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 192734052_FOLLOW_eldsjal_YasminRazavi_035f3ef914f1.txt
+Original SHA-256: 350f6b4473768f160d6e211ded052a4a94cf185418390d4aedde6999505f6eb7
+Change: FOLLOW @eldsjal (ID 11094232) -> @YasminRazavi (ID 48149320)
+Original observation (UTC): 2026-12-28T19:27:34.052Z
+Verified at (UTC): 2026-12-28T19:57:45.101Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T19:27:37.352Z
+Profile response SHA-256: 151d87c244f85a7435cda6cb456d5b732089ab21e2b104b22d8b20aeefcf9d08
+Latest visible post (UTC): 2026-12-21T22:09:57Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 990
+GET https://api.twitter.com/2/users/11094232/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T19:57:44.593Z to 2026-12-28T19:57:45.101Z, HTTP 200, SHA-256 551eef5dc0f54e3ca97f0feaa4aff9f59a968ee77d52fef8815b8e5ed9ece971
+Private snapshot SHA-256 (uncompressed): 6a40a9ecae9ddbf89a164f51b7cc9819890f9c4ac088d16dbf2e1555af666d5f
