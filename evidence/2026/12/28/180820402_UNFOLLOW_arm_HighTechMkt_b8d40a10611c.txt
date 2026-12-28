@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 180820402_UNFOLLOW_arm_HighTechMkt_b8d40a10611c
+Change: UNFOLLOW (inferred from account IDs)
+Source: @arm (ID 31263739) https://x.com/arm
+Target: @HighTechMkt (ID 2278047084) https://x.com/HighTechMkt
+X account fields (JSON extract): {"id":"2278047084","name":"Bristol Strategy Inc","username":"HighTechMkt"}
+Observed at (UTC): 2026-12-28T18:08:20.402Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1792
+GET https://api.twitter.com/2/users/31263739/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T14:16:16.372Z to 2026-12-28T14:16:16.739Z, HTTP 200, SHA-256 d1ac67d0279c7918bec414c953c19cd2c4e86e2a6c0f4e0617f9fac4292dc851
+Page 2: 2026-12-28T14:16:16.745Z to 2026-12-28T14:16:17.103Z, HTTP 200, SHA-256 c59d6e61a0b8288487cf32433619a0bff923da27814c24578941382d08832c47
+Private snapshot SHA-256 (uncompressed): 64da0c58bc6956d1f1e71d9661778afc9b0feceabb8ab1ed43a53e48699dacbd
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1791
+GET https://api.twitter.com/2/users/31263739/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T18:08:19.681Z to 2026-12-28T18:08:20.028Z, HTTP 200, SHA-256 eaefaa27cdffcf4fde3cb6fd86bc0e78c081a2bb1f0e7b5dfca0f93cb2414803
+Page 2: 2026-12-28T18:08:20.032Z to 2026-12-28T18:08:20.402Z, HTTP 200, SHA-256 f513b1b6ea4051d4ac07488c67fb3191704fcb163c653c3cdefda165082a7ecc
+Private snapshot SHA-256 (uncompressed): b65fd0841bab76064da4bedc2b7cce100ba4b2d99331b47ff88a1cc982c16056
