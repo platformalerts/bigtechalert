@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 031143049_UNFOLLOW_petersellis_cirnosad_485f9e4ea633.txt
+Original SHA-256: 3492d6b717fa047453314038beb77c9a2c3bcd7d80a8722865f68e79c88de083
+Change: UNFOLLOW @petersellis (ID 15093118) -> @cirnosad (ID 1468387185330356226)
+Original observation (UTC): 2026-12-28T03:11:43.049Z
+Verified at (UTC): 2026-12-28T03:41:47.575Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T03:11:44.571Z
+Profile response SHA-256: 8dddc9c54c1c686d126a85909ae740a3314bf02e23d77e27eb7b719894a03cbf
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1257
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T03:41:46.855Z to 2026-12-28T03:41:47.331Z, HTTP 200, SHA-256 bd95a59820b4dfabde1d8896842245c77ffb43f38f740cd40f03ee4d6c52167a
+Page 2: 2026-12-28T03:41:47.334Z to 2026-12-28T03:41:47.575Z, HTTP 200, SHA-256 4d2efc540c367dec1a047143d9f9da5279e82c48bc0b0b9f3706783d0c3a58d0
+Private snapshot SHA-256 (uncompressed): 795383c5f6116adb105f5e432758a74fa3b485321fa04e17bbd890dcfa410a84
