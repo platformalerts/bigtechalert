@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 180328855_FOLLOW_petersellis_cirnosad_31701f68e1bc.txt
+Original SHA-256: edbf3fab512a8fc12587bcc6867306590ba8d1862f775b0eebfcc8ef41ec946c
+Change: FOLLOW @petersellis (ID 15093118) -> @cirnosad (ID 1468387185330356226)
+Original observation (UTC): 2026-12-28T18:03:28.855Z
+Verified at (UTC): 2026-12-28T18:33:34.571Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T18:03:39.061Z
+Profile response SHA-256: 51fc2b0e2acffa59496b418e95605d8097be7c7d7719023f583dec9542f6898f
+Latest visible post (UTC): 2026-12-28T16:17:48Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1258
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T18:33:33.859Z to 2026-12-28T18:33:34.311Z, HTTP 200, SHA-256 6c8ff4c77019659f5e57bfba765415517359d493087da07e8733dd28f6aea0da
+Page 2: 2026-12-28T18:33:34.315Z to 2026-12-28T18:33:34.571Z, HTTP 200, SHA-256 abd7f0b961793fa01623e514a8bff59dc2c528a6a26325de829ab2e4e3044818
+Private snapshot SHA-256 (uncompressed): e8bd7ccc3f043f894900e3f5121ff94bc7aff437d4c6d877e0f3790722e5da63
