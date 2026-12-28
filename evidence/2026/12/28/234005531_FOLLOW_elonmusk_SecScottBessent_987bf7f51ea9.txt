@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 234005531_FOLLOW_elonmusk_SecScottBessent_987bf7f51ea9
+Change: FOLLOW (inferred from account IDs)
+Source: @elonmusk (ID 44196397) https://x.com/elonmusk
+Target: @SecScottBessent (ID 1889019333960998912) https://x.com/SecScottBessent
+X account fields (JSON extract): {"id":"1889019333960998912","name":"Treasury Secretary Scott Bessent","username":"SecScottBessent"}
+Observed at (UTC): 2026-12-28T23:40:05.531Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1439
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T23:35:05.742Z to 2026-12-28T23:35:06.165Z, HTTP 200, SHA-256 65009c45c176d0b7cc29e6a89595b6dd072d12b5bd096a0d398305894cb79917
+Page 2: 2026-12-28T23:35:06.170Z to 2026-12-28T23:35:06.489Z, HTTP 200, SHA-256 638e03e5b2715acf503b437dd4e051c82580fdeebe6781ada1dc3352636fc690
+Private snapshot SHA-256 (uncompressed): ea8d731fb9556aee9c5ff55cbb5e5a7f56ef25a5c13fd0c02bb0e6c5dd8ac075
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1440
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T23:40:04.704Z to 2026-12-28T23:40:05.175Z, HTTP 200, SHA-256 7e8b2c52344d70a72a549abad229807edb8a9a2a1e6172f9867f7ed45f679930
+Page 2: 2026-12-28T23:40:05.182Z to 2026-12-28T23:40:05.531Z, HTTP 200, SHA-256 276ae5e51ae56e0c1244c22f1751f70bfa7621f96d7dcc6c73009fc04ea38b82
+Private snapshot SHA-256 (uncompressed): 3f915dfca96423fc320d40919c92ae719bb681e4bf19c8509503928f98f7c8e3
