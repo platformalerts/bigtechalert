@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 033508363_UNFOLLOW_mer__edith_re_colston_44c1229eabfd.txt
+Original SHA-256: e092f71a31f91d47ace40a71d525254eec42658d320d98eb0e2309e215c33d5c
+Change: UNFOLLOW @mer__edith (ID 2492917412) -> @re_colston (ID 1218189263738691584)
+Original observation (UTC): 2026-12-28T03:35:08.363Z
+Verified at (UTC): 2026-12-28T04:05:14.734Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T03:35:17.070Z
+Profile response SHA-256: 9d5d3ab5961c57ebbba7ebfa23833315333607581f96a19fd2947dbb0a5d845c
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4324
+GET https://api.twitter.com/2/users/2492917412/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T04:05:12.840Z to 2026-12-28T04:05:13.350Z, HTTP 200, SHA-256 7608a49c2f41d90e68b8abae20be73bb64d9f81cb448ca8c0993d2994310adfb
+Page 2: 2026-12-28T04:05:13.352Z to 2026-12-28T04:05:13.692Z, HTTP 200, SHA-256 cfab1273ecf99bfb4b6a147e0e735e5b88f00de1865e75a2c401118a5483f964
+Page 3: 2026-12-28T04:05:13.698Z to 2026-12-28T04:05:14.096Z, HTTP 200, SHA-256 53df9683886a675c1be8d4970ba0e5c59655a7ec9db1110c35052375853924df
+Page 4: 2026-12-28T04:05:14.098Z to 2026-12-28T04:05:14.440Z, HTTP 200, SHA-256 c5963982b76b77b88aa6fe62100918388ccc8a0f92e25d02885829c5822685b2
+Page 5: 2026-12-28T04:05:14.445Z to 2026-12-28T04:05:14.734Z, HTTP 200, SHA-256 896a6a783c83296662d4aabf994c7e4cc40dc4b229a155367ecf14180b489c42
+Private snapshot SHA-256 (uncompressed): 8f030a405027d57f36f72dcba68bb1af6fcba5e5bc73646aef499d2c6bc53f5a
