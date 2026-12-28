@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 054006111_UNFOLLOW_drewhouston_Benioff_e3c330d6b258.txt
+Original SHA-256: a000e97fc8030f25ac5543143e7b1105a5762a0f531feb87552c197cff703792
+Change: UNFOLLOW @drewhouston (ID 14225267) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-28T05:40:06.111Z
+Verified at (UTC): 2026-12-28T06:10:07.669Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T05:40:16.195Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1492
+GET https://api.twitter.com/2/users/14225267/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T06:10:06.873Z to 2026-12-28T06:10:07.381Z, HTTP 200, SHA-256 40dde796688e9368631025b892ae96b8424c6d8a976406c02c025ed9cd430a8a
+Page 2: 2026-12-28T06:10:07.385Z to 2026-12-28T06:10:07.669Z, HTTP 200, SHA-256 f6d2c8a5b23cc70794a5d3158803600229e7c356fb8ddfae7f1bb6de55001cb4
+Private snapshot SHA-256 (uncompressed): 1a77847879c2c22875dd0a21d69386caa31006fc764cf7ffe4e74518ea48f4f2
