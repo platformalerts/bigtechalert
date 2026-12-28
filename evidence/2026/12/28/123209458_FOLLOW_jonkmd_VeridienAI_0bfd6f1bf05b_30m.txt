@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 123209458_FOLLOW_jonkmd_VeridienAI_0bfd6f1bf05b.txt
+Original SHA-256: 9c03dbb609521f04a18e22b570e2537545ebfca6f6902eb0ea539003e1e1bfa7
+Change: FOLLOW @jonkmd (ID 2810368777) -> @VeridienAI (ID 2135554281243541504)
+Original observation (UTC): 2026-12-28T12:32:09.458Z
+Verified at (UTC): 2026-12-28T13:02:13.339Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T12:32:12.515Z
+Profile response SHA-256: c6494055d3e999180efa614f4dd56bb696ebc7e4087695cdc65a422d328cf74c
+Latest visible post (UTC): 2026-12-27T18:47:15Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1046
+GET https://api.twitter.com/2/users/2810368777/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T13:02:12.559Z to 2026-12-28T13:02:13.005Z, HTTP 200, SHA-256 efafe688042ab5187f2fd7f4c4f07bbb2dd72aea71065df31cbce645b29e94a9
+Page 2: 2026-12-28T13:02:13.009Z to 2026-12-28T13:02:13.339Z, HTTP 200, SHA-256 ac9008ced07e540b3d542d6549b83dba888829fe09d1d74cab822eb3053a2755
+Private snapshot SHA-256 (uncompressed): 943ccf9e821068778223dfc4c7ce9b453d219b53484e3d7152a13c3ae9447a24
