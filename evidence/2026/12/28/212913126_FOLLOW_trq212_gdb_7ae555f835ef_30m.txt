@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 212913126_FOLLOW_trq212_gdb_7ae555f835ef.txt
+Original SHA-256: 9ae2023151d2515fecc2d62b37a53d986dab11d5b3bc5273b8701f9d26f94b6b
+Change: FOLLOW @trq212 (ID 352806502) -> @gdb (ID 162124540)
+Original observation (UTC): 2026-12-28T21:29:13.126Z
+Verified at (UTC): 2026-12-28T21:59:21.876Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T21:29:19.585Z
+Profile response SHA-256: 953424292711233ff64966bc35052cb77c13d60397a0d5ae04868896e8949229
+Latest visible post (UTC): 2026-12-28T19:41:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2112
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T21:59:20.846Z to 2026-12-28T21:59:21.205Z, HTTP 200, SHA-256 063d34f4b22fb1d5367de4394c2316871e294741b99dbb62ca3f11ceed83b905
+Page 2: 2026-12-28T21:59:21.207Z to 2026-12-28T21:59:21.637Z, HTTP 200, SHA-256 a5e6f8e79d155054411c311444dba1831bab449084fc5fbc14f8f5362bed7f5a
+Page 3: 2026-12-28T21:59:21.641Z to 2026-12-28T21:59:21.876Z, HTTP 200, SHA-256 51ecb884b21c94f474f8dfe01bcf40fd6d3afb1cb7066f411166c13e0f8560df
+Private snapshot SHA-256 (uncompressed): 3f908f2aecfc619a175ae55a6eecbd3fdddde7ba7989259a3269f60cf7a4232d
