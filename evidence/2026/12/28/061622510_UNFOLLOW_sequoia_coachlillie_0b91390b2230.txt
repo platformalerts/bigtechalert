@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 061622510_UNFOLLOW_sequoia_coachlillie_0b91390b2230
+Change: UNFOLLOW (inferred from account IDs)
+Source: @sequoia (ID 24775410) https://x.com/sequoia
+Target: @coachlillie (ID 53582342) https://x.com/coachlillie
+X account fields (JSON extract): {"id":"53582342","name":"Brian Lillie","username":"coachlillie"}
+Observed at (UTC): 2026-12-28T06:16:22.510Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1610
+GET https://api.twitter.com/2/users/24775410/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T12:03:19.607Z to 2026-12-27T12:03:19.992Z, HTTP 200, SHA-256 3158d86645a52644a528832aa64a6010c55ea30a304807acfb89b6f22858b1f8
+Page 2: 2026-12-27T12:03:19.994Z to 2026-12-27T12:03:20.382Z, HTTP 200, SHA-256 6b3dfb816c3d5f490015e0fa4494bc6f9d2f892b08784cb829d7e81df5d096d6
+Private snapshot SHA-256 (uncompressed): 3fbd3c47130a2dc60139381cba7fd11cf8607f9186da9a9b2e860d57b2dd88d8
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1609
+GET https://api.twitter.com/2/users/24775410/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T06:16:21.804Z to 2026-12-28T06:16:22.214Z, HTTP 200, SHA-256 ff5ddcbcf73848d29107e84f7a2d30227625422b671f44ed80db042fc098a01a
+Page 2: 2026-12-28T06:16:22.216Z to 2026-12-28T06:16:22.510Z, HTTP 200, SHA-256 b482d074212593dc482bf846b52b2ac824567ccb0b4e92b448879601d913ec44
+Private snapshot SHA-256 (uncompressed): 6241237ed4894e6818c3e26f4751572dd290fe55d992a4a94f9d51de6875aa86
