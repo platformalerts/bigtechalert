@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 040823095_UNFOLLOW_bradsmi_Benioff_8824bae96ae6.txt
+Original SHA-256: 2cfa88686edfc628be7755f38fb0a77f6f6ba67b898d5daffb567dd61b7d85dc
+Change: UNFOLLOW @bradsmi (ID 14505546) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-28T04:08:23.095Z
+Verified at (UTC): 2026-12-28T04:38:27.199Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T04:08:30.652Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 925
+GET https://api.twitter.com/2/users/14505546/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T04:38:26.848Z to 2026-12-28T04:38:27.199Z, HTTP 200, SHA-256 8ea18cf61dc13718671d0abe4488cb3650610535773a409a3fb757d4d27a115c
+Private snapshot SHA-256 (uncompressed): 932556f02e35856ee711f2aa390fdc5411f5253c87840514fd1af5cb1bd60c35
