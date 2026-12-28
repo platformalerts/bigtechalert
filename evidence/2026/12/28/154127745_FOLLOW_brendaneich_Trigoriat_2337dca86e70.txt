@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 154127745_FOLLOW_brendaneich_Trigoriat_2337dca86e70
+Change: FOLLOW (inferred from account IDs)
+Source: @brendaneich (ID 9533042) https://x.com/brendaneich
+Target: @Trigoriat (ID 4781375354) https://x.com/Trigoriat
+X account fields (JSON extract): {"id":"4781375354","name":"Nicholas Carr","username":"Trigoriat"}
+Observed at (UTC): 2026-12-28T15:41:27.745Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1864
+GET https://api.twitter.com/2/users/9533042/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T18:49:13.737Z to 2026-12-27T18:49:14.190Z, HTTP 200, SHA-256 4b70ad54ce2b73fd411c62b0b223e717c44abd4756b4592accac5f70127f083f
+Page 2: 2026-12-27T18:49:14.195Z to 2026-12-27T18:49:14.541Z, HTTP 200, SHA-256 1dcc0b83c74f9ece43d78949be7c2117ad334bba35a735a6dd5295339d13488e
+Private snapshot SHA-256 (uncompressed): 3d88a85a833e493652263c4e71cbb07a3fd253f39a6006328b5ec7f5a610070c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1865
+GET https://api.twitter.com/2/users/9533042/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T15:41:26.950Z to 2026-12-28T15:41:27.353Z, HTTP 200, SHA-256 54c05d22e380c027ae6c964e52c9fa3fdb471e8fc70c270691f8aa2593a0c8d6
+Page 2: 2026-12-28T15:41:27.355Z to 2026-12-28T15:41:27.745Z, HTTP 200, SHA-256 cffc3b748182ce5d700bb38ee94dbf5d5da0ae824922d608172dafb409501f20
+Private snapshot SHA-256 (uncompressed): 570fb1666bc8712f860f1538690b148b53bf6ba14439d9475572dc711c166e6b
