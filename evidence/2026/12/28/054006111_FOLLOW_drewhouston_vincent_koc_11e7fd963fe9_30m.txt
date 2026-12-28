@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 054006111_FOLLOW_drewhouston_vincent_koc_11e7fd963fe9.txt
+Original SHA-256: aaee2fac31b3a040d4054c32329b0d5293ab7c87c94ae3949be4e7fae98bcefe
+Change: FOLLOW @drewhouston (ID 14225267) -> @vincent_koc (ID 9350322)
+Original observation (UTC): 2026-12-28T05:40:06.111Z
+Verified at (UTC): 2026-12-28T06:10:07.669Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T05:40:15.612Z
+Profile response SHA-256: a8fa0229039900b18556e76041e041393da9172b5c0b4e0512d720444fe2208c
+Latest visible post (UTC): 2026-12-28T04:02:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1492
+GET https://api.twitter.com/2/users/14225267/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T06:10:06.873Z to 2026-12-28T06:10:07.381Z, HTTP 200, SHA-256 40dde796688e9368631025b892ae96b8424c6d8a976406c02c025ed9cd430a8a
+Page 2: 2026-12-28T06:10:07.385Z to 2026-12-28T06:10:07.669Z, HTTP 200, SHA-256 f6d2c8a5b23cc70794a5d3158803600229e7c356fb8ddfae7f1bb6de55001cb4
+Private snapshot SHA-256 (uncompressed): 1a77847879c2c22875dd0a21d69386caa31006fc764cf7ffe4e74518ea48f4f2
