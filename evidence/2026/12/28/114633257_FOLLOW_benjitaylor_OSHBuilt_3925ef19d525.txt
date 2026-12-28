@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 114633257_FOLLOW_benjitaylor_OSHBuilt_3925ef19d525
+Change: FOLLOW (inferred from account IDs)
+Source: @benjitaylor (ID 2606432720) https://x.com/benjitaylor
+Target: @OSHBuilt (ID 1260969445263958024) https://x.com/OSHBuilt
+X account fields (JSON extract): {"id":"1260969445263958024","name":"Caleb (OSH Cut)","username":"OSHBuilt"}
+Observed at (UTC): 2026-12-28T11:46:33.257Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 492
+GET https://api.twitter.com/2/users/2606432720/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T22:30:15.010Z to 2026-12-27T22:30:15.364Z, HTTP 200, SHA-256 28eb0e909863d3afc293a750a36e4a4a517e9afc6907320cf280c815bb0497db
+Private snapshot SHA-256 (uncompressed): 5beb210996bf2f6ea896acd7bf7ea94ae71abab9b11eaa5a5f17a6de090a5a33
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 493
+GET https://api.twitter.com/2/users/2606432720/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T11:46:32.942Z to 2026-12-28T11:46:33.257Z, HTTP 200, SHA-256 d007062b60de81a9bf79bca099d7e137842edc06de0cc0d79fc0df6948496bbd
+Private snapshot SHA-256 (uncompressed): 09318a4e5ca92bfa4d687255633b99246bfd2cda2c39aa5bd651ad0917987e02
