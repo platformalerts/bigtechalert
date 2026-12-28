@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 065305856_FOLLOW_tobyphln_jdoliner_4ddd425c970f.txt
+Original SHA-256: 183b8dbf659e3c7e01756f1c2b3d9665622f38db92c2ee9a948e6c6f48b87715
+Change: FOLLOW @tobyphln (ID 1023014000) -> @jdoliner (ID 17239228)
+Original observation (UTC): 2026-12-28T06:53:05.856Z
+Verified at (UTC): 2026-12-28T07:23:09.183Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T06:53:13.801Z
+Profile response SHA-256: b7cc641d98d2d7c7fcbf061a602026c84ea1b047c2bfff5162e2cd65232bb5c3
+Latest visible post (UTC): 2026-12-28T00:06:29Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 643
+GET https://api.twitter.com/2/users/1023014000/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T07:23:08.859Z to 2026-12-28T07:23:09.183Z, HTTP 200, SHA-256 08d31b35b4aa0ce990bca7e31eface8648a583a0c9ad7b3ed0ce0ab1dd9d1ea1
+Private snapshot SHA-256 (uncompressed): e9aa320592c008dfe9b97bac02f8e959499c7397be8979d0572c9443bf36f93d
