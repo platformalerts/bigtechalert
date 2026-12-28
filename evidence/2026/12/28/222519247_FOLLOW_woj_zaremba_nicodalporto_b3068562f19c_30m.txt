@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 222519247_FOLLOW_woj_zaremba_nicodalporto_b3068562f19c.txt
+Original SHA-256: 2dbd619557eb8a1a515ba01598e12b7763a5c8351cce037e9f273521d297a795
+Change: FOLLOW @woj_zaremba (ID 977687191202693125) -> @nicodalporto (ID 852713438748917760)
+Original observation (UTC): 2026-12-28T22:25:19.247Z
+Verified at (UTC): 2026-12-28T22:55:29.784Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T22:25:25.041Z
+Profile response SHA-256: a41a5f3880629f0d0200916b46bbfd59f78d15fe6d9caf4f0189697da18509ed
+Latest visible post (UTC): 2026-12-28T22:23:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 236
+GET https://api.twitter.com/2/users/977687191202693125/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T22:55:29.520Z to 2026-12-28T22:55:29.784Z, HTTP 200, SHA-256 d9e42762162c4426ae79052b59503990bbd41780fde43a26316afe2a3700f676
+Private snapshot SHA-256 (uncompressed): 9c3fa62791d37b87cbda9c01109b52481d459a8f3ca6f3ec16dab862eebd0ef9
