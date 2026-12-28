@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 051425973_UNFOLLOW_levie_Benioff_6578058522b9.txt
+Original SHA-256: b90d2c5defc821f6e22dff479c4ab29eda44605b5abba75b604e1f6792effd74
+Change: UNFOLLOW @levie (ID 914061) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-28T05:14:25.973Z
+Verified at (UTC): 2026-12-28T05:44:27.591Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T05:14:32.231Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 977
+GET https://api.twitter.com/2/users/914061/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T05:44:27.187Z to 2026-12-28T05:44:27.591Z, HTTP 200, SHA-256 88b4986ac22b4ad97979aafb00e6f44726465a7bc54d944549e15aa15f148fdf
+Private snapshot SHA-256 (uncompressed): 28c4a2ea44edbbd19e1c10ae8d5d1efb9f61db310ad8ad74a9a19702131c8707
