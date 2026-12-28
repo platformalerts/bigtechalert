@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 172112456_FOLLOW_trq212_carolyn_tung_732aca54fc35
+Change: FOLLOW (inferred from account IDs)
+Source: @trq212 (ID 352806502) https://x.com/trq212
+Target: @carolyn_tung (ID 1796675329861308416) https://x.com/carolyn_tung
+X account fields (JSON extract): {"id":"1796675329861308416","name":"carolyn","username":"carolyn_tung"}
+Observed at (UTC): 2026-12-28T17:21:12.456Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2108
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T14:34:11.532Z to 2026-12-28T14:34:11.987Z, HTTP 200, SHA-256 3f54ea82759d919e38a4c30b763e55acf4a2b260a47775ccfea8cd273722a66f
+Page 2: 2026-12-28T14:34:11.990Z to 2026-12-28T14:34:12.520Z, HTTP 200, SHA-256 1ab23b220e670cae2b59eddaf51eed72d9d9626751c4930234fa314737de7dc7
+Page 3: 2026-12-28T14:34:12.525Z to 2026-12-28T14:34:12.874Z, HTTP 200, SHA-256 02a88127679e3eca1311928f20dfd8debe0ad85024eea9ea06d17cfbfc4ffcdd
+Private snapshot SHA-256 (uncompressed): f0eeb39784e6966e8f8cb71574700259685b6f870010c43d9fc88854945b266b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2110
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T17:21:10.945Z to 2026-12-28T17:21:11.436Z, HTTP 200, SHA-256 4530eb7287507276b76084202cc8308b0385c845045f1a92abcbd2e0071eb400
+Page 2: 2026-12-28T17:21:11.443Z to 2026-12-28T17:21:12.182Z, HTTP 200, SHA-256 93484eca5e881fbc2f1140b95a872b87b1d55628a47ac43aa69a0697dd2b0e37
+Page 3: 2026-12-28T17:21:12.186Z to 2026-12-28T17:21:12.456Z, HTTP 200, SHA-256 6fcace26440e40239ec580a723c2b0201a3c6e8cdc9e0e83e83896a903afe2b2
+Private snapshot SHA-256 (uncompressed): 98c70b15a5aa381566f0ef52f93502de6d5607b014f6a1297cc81b3e5db7eaee
