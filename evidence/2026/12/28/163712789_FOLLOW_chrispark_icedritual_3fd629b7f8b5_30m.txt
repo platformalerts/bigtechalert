@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 163712789_FOLLOW_chrispark_icedritual_3fd629b7f8b5.txt
+Original SHA-256: f4638f0430b3fc27ff9e1eedcbe4197b7b5abfc2fd25908842481f19b7ffa7cc
+Change: FOLLOW @chrispark (ID 2533341854) -> @icedritual (ID 2033842995360137216)
+Original observation (UTC): 2026-12-28T16:37:12.789Z
+Verified at (UTC): 2026-12-28T17:07:18.682Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T16:37:17.054Z
+Profile response SHA-256: a8c4be9c6b2bd049ca55ce2fbb7a8ea78db8f6f8e9a2efb4f3cbcc2b958d98f0
+Latest visible post (UTC): 2026-12-28T10:37:22Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1999
+GET https://api.twitter.com/2/users/2533341854/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T17:07:17.848Z to 2026-12-28T17:07:18.260Z, HTTP 200, SHA-256 c28ba6833857b327286983c1494eb2b654e87cd6d694a09070010ee2dfa35bfe
+Page 2: 2026-12-28T17:07:18.262Z to 2026-12-28T17:07:18.682Z, HTTP 200, SHA-256 f231eb2a06f2e0cb2f1bbe7dfb204910ad12644506ec46cdc3c3735afef6846d
+Private snapshot SHA-256 (uncompressed): 224b8246aa263a7f9bf20cf8b857c817f1774cc78d2ebbe8a7344f188a1144f6
