@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 033111218_FOLLOW_palmerluckey_KatiePavlich_fa15c92e804e.txt
+Original SHA-256: 7e5b85a2a1ae67ced99a29eee2ec6a3f8a557ae78a362bf6eaa6fd305fc2d454
+Change: FOLLOW @palmerluckey (ID 294306372) -> @KatiePavlich (ID 48459553)
+Original observation (UTC): 2026-12-28T03:31:11.218Z
+Verified at (UTC): 2026-12-28T04:01:20.964Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T03:31:19.033Z
+Profile response SHA-256: da75c4e54159907a13472e276acd71738d7d994e27876549ed81d29120ce4abf
+Latest visible post (UTC): 2026-12-24T17:19:44Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2356
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T04:01:19.877Z to 2026-12-28T04:01:20.354Z, HTTP 200, SHA-256 99b9d35bcb82bcc1f0a0341956bf1f3f54d464360280537546c118b1276aa82b
+Page 2: 2026-12-28T04:01:20.356Z to 2026-12-28T04:01:20.698Z, HTTP 200, SHA-256 1e1107af6fda272b3b614b82b4780997cab45c6bfe3632d93a5ee978138b1d02
+Page 3: 2026-12-28T04:01:20.701Z to 2026-12-28T04:01:20.964Z, HTTP 200, SHA-256 e56013bba3c8d2a3b230f27c0b7ba0e0c4385b39bd192944be4e1d4d203342d6
+Private snapshot SHA-256 (uncompressed): daa7d726b560eb9c627655807a0fed74175eb615c51ea8bcdb203a4bb5ec22c2
