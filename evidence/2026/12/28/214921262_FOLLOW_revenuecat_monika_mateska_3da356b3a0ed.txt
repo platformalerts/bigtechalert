@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 214921262_FOLLOW_revenuecat_monika_mateska_3da356b3a0ed
+Change: FOLLOW (inferred from account IDs)
+Source: @revenuecat (ID 244793637) https://x.com/revenuecat
+Target: @monika_mateska (ID 1370388056381984768) https://x.com/monika_mateska
+X account fields (JSON extract): {"id":"1370388056381984768","name":"Monika Mateska Sardjoska","username":"monika_mateska"}
+Observed at (UTC): 2026-12-28T21:49:21.262Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 992
+GET https://api.twitter.com/2/users/244793637/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T07:50:19.190Z to 2026-12-28T07:50:19.552Z, HTTP 200, SHA-256 ff4f81b675e67bec15a6153e3ce9f83e2f680e34770ea3c7cab8f8072e947ddd
+Private snapshot SHA-256 (uncompressed): 0083cbb06d9354c90285f9d9dc65996d0c5769c95dcd7d81040dd4e1b35cd40a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 993
+GET https://api.twitter.com/2/users/244793637/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T21:49:20.797Z to 2026-12-28T21:49:21.262Z, HTTP 200, SHA-256 fc4a8e36a293b64f777e20b2fab4ecfc8fa1b68494d35dffb9dcc3a6e433ceff
+Private snapshot SHA-256 (uncompressed): 6eeea6223e5410207eb764b3aec1d0f6bb9e901267c9838056858bb401ca03af
