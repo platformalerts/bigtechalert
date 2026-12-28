@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 063711144_FOLLOW_jeiting_KurtisCarman_638151512a7b.txt
+Original SHA-256: 9df79fe9903ee87fdb9924d168a2b366b0f7d550aea78293b9430abbd87ca599
+Change: FOLLOW @jeiting (ID 2381521) -> @KurtisCarman (ID 58883642)
+Original observation (UTC): 2026-12-28T06:37:11.144Z
+Verified at (UTC): 2026-12-28T07:07:13.639Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T06:37:17.975Z
+Profile response SHA-256: f8221a017fe44853c31035d50ff74ecda6d6caf2802464cd5d2f31e9985fd683
+Latest visible post (UTC): 2026-12-28T04:23:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5103
+GET https://api.twitter.com/2/users/2381521/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-28T07:07:11.393Z to 2026-12-28T07:07:11.806Z, HTTP 200, SHA-256 790f4ad5b6e74d4a837a070555f19727b150e5a6361abe5b38ec9a675a0d7db1
+Page 2: 2026-12-28T07:07:11.813Z to 2026-12-28T07:07:12.282Z, HTTP 200, SHA-256 ad1e933c591103ed3f00d82829dd4e341ecd03e3de03e10d1f728603d23a479c
+Page 3: 2026-12-28T07:07:12.286Z to 2026-12-28T07:07:12.647Z, HTTP 200, SHA-256 d6d77ae28f4a88628ab5719faec41e60f1f9b8111d67204cc978f112d973f4a4
+Page 4: 2026-12-28T07:07:12.650Z to 2026-12-28T07:07:13.036Z, HTTP 200, SHA-256 8ddb644e5c52edbb7ecdb350bf943a09b5267d6b1bf7e8b9063538f565045e94
+Page 5: 2026-12-28T07:07:13.039Z to 2026-12-28T07:07:13.383Z, HTTP 200, SHA-256 4e9a075b17af86680b5d8e42786d3503d5f71d6284229ab87ec3a073cf77a3ab
+Page 6: 2026-12-28T07:07:13.386Z to 2026-12-28T07:07:13.639Z, HTTP 200, SHA-256 f2b85b1f65656bf262ed77de4069fb577d79259fd4e1fbffbb8d751148f0e135
+Private snapshot SHA-256 (uncompressed): ea3f9db380f94d8df3bfa0e705b4823d14df509b7ab216f771459ee275b0d9ba
