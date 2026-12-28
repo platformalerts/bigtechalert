@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 054006111_FOLLOW_drewhouston_MuCai7_715e4d96c3d8
+Change: FOLLOW (inferred from account IDs)
+Source: @drewhouston (ID 14225267) https://x.com/drewhouston
+Target: @MuCai7 (ID 1126468933676986368) https://x.com/MuCai7
+X account fields (JSON extract): {"id":"1126468933676986368","name":"Mu Cai","username":"MuCai7"}
+Observed at (UTC): 2026-12-28T05:40:06.111Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1491
+GET https://api.twitter.com/2/users/14225267/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T22:09:24.892Z to 2026-12-26T22:09:25.269Z, HTTP 200, SHA-256 5719486e706a1bd664c171beb99147bac874ddc491699b2b0d3600825068ddc0
+Page 2: 2026-12-26T22:09:25.271Z to 2026-12-26T22:09:25.576Z, HTTP 200, SHA-256 9fba4731dc6076bdb58b846ef77cc1bd52cb0c08d4746d51ef749d115f96b690
+Private snapshot SHA-256 (uncompressed): 6a410b1ae0ea803e4ba9c90a80dfc3c9908a0583a24fd6c47bd8f8ba3ce9990a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1492
+GET https://api.twitter.com/2/users/14225267/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T05:40:05.412Z to 2026-12-28T05:40:05.792Z, HTTP 200, SHA-256 40dde796688e9368631025b892ae96b8424c6d8a976406c02c025ed9cd430a8a
+Page 2: 2026-12-28T05:40:05.795Z to 2026-12-28T05:40:06.111Z, HTTP 200, SHA-256 f6d2c8a5b23cc70794a5d3158803600229e7c356fb8ddfae7f1bb6de55001cb4
+Private snapshot SHA-256 (uncompressed): bc2529388e241441cdd120cee7bf27023fe32bc1e8438289e95e0d25a6a64364
