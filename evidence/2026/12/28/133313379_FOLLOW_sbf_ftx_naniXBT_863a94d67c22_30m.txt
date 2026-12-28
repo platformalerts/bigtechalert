@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 133313379_FOLLOW_sbf_ftx_naniXBT_863a94d67c22.txt
+Original SHA-256: 17255cb1f3f48de617d24a7b6c7c5a09ab1734f7cd4b822e1e79115b2b644773
+Change: FOLLOW @sbf_ftx (ID 1110877798820777986) -> @naniXBT (ID 972557412577284096)
+Original observation (UTC): 2026-12-28T13:33:13.379Z
+Verified at (UTC): 2026-12-28T14:03:22.376Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T13:33:13.841Z
+Profile response SHA-256: a5b0ba0bb41dfd6afead4bc8e12f6137634b1b90f57d74aed4f570fd17fae70b
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3410
+GET https://api.twitter.com/2/users/1110877798820777986/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T14:03:20.904Z to 2026-12-28T14:03:21.337Z, HTTP 200, SHA-256 d85587f4fc006b50dda756505897535c61be2a712df29eebeb51a5a2998092b2
+Page 2: 2026-12-28T14:03:21.339Z to 2026-12-28T14:03:21.767Z, HTTP 200, SHA-256 f0c12e5088d5a4c719fc809414cb3f8bf674d48a5e87b82909667dd3ae7b6cd3
+Page 3: 2026-12-28T14:03:21.772Z to 2026-12-28T14:03:22.101Z, HTTP 200, SHA-256 f15b735603c55daab37600feccb5535c4f66b1b8953332a37cdb6e0a94def0b4
+Page 4: 2026-12-28T14:03:22.106Z to 2026-12-28T14:03:22.376Z, HTTP 200, SHA-256 123d32b0ab8d3eb1b4430657f884f1446ae227efcb219aa0626066a9eb0c9167
+Private snapshot SHA-256 (uncompressed): 441e98e0e9370ea93a34f0bc98d4c73f6dbfb04d6b3ae54361a97f37fce3a9ea
