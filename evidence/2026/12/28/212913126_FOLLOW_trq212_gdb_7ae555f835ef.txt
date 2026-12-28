@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 212913126_FOLLOW_trq212_gdb_7ae555f835ef
+Change: FOLLOW (inferred from account IDs)
+Source: @trq212 (ID 352806502) https://x.com/trq212
+Target: @gdb (ID 162124540) https://x.com/gdb
+X account fields (JSON extract): {"id":"162124540","name":"Greg Brockman","username":"gdb"}
+Observed at (UTC): 2026-12-28T21:29:13.126Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2111
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T18:42:08.572Z to 2026-12-28T18:42:08.973Z, HTTP 200, SHA-256 46f4a3b1a6309c25dd57ebc8545e93b09075bf6a5cb6b984d7e9be3e4ced2430
+Page 2: 2026-12-28T18:42:08.979Z to 2026-12-28T18:42:09.435Z, HTTP 200, SHA-256 0b55e1b289c191888650d54833e3789f33704ab1ec226da4ca7b352a932b0c2b
+Page 3: 2026-12-28T18:42:09.443Z to 2026-12-28T18:42:09.713Z, HTTP 200, SHA-256 c9b1f8aa090331ee322abb5df3eff91f75ca973f42561c0f2a3b31913c851979
+Private snapshot SHA-256 (uncompressed): 9e13a9fe91ddb469d58ee54d253bb00429d1a3d7889729c01270bebd27605d2c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2112
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T21:29:12.092Z to 2026-12-28T21:29:12.451Z, HTTP 200, SHA-256 063d34f4b22fb1d5367de4394c2316871e294741b99dbb62ca3f11ceed83b905
+Page 2: 2026-12-28T21:29:12.454Z to 2026-12-28T21:29:12.854Z, HTTP 200, SHA-256 a5e6f8e79d155054411c311444dba1831bab449084fc5fbc14f8f5362bed7f5a
+Page 3: 2026-12-28T21:29:12.863Z to 2026-12-28T21:29:13.126Z, HTTP 200, SHA-256 51ecb884b21c94f474f8dfe01bcf40fd6d3afb1cb7066f411166c13e0f8560df
+Private snapshot SHA-256 (uncompressed): 0ba6a92b794369e4cc6c10352b88801367e761fe8940f3de0a7bf304d0792933
