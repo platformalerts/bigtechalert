@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 000608654_FOLLOW_wolfejosh_danpinchasi_43731f7443b2.txt
+Original SHA-256: 8989fb64eb33fc77b1132d464e7068a7403323aae7a03caf4879d7926b62cdf7
+Change: FOLLOW @wolfejosh (ID 15370019) -> @danpinchasi (ID 3232950121)
+Original observation (UTC): 2026-12-28T00:06:08.654Z
+Verified at (UTC): 2026-12-28T00:36:14.141Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T00:06:16.369Z
+Profile response SHA-256: 57429b43febfa53699a5754f8845450aefa0da507938dbb5f2df9b81649726a5
+Latest visible post (UTC): 2026-12-27T16:00:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 7988
+GET https://api.twitter.com/2/users/15370019/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-28T00:36:10.862Z to 2026-12-28T00:36:11.254Z, HTTP 200, SHA-256 51bd90fd2a4eb0601a5ce493861d820662ced519a3cb700e4d5fa3f7eb15d087
+Page 2: 2026-12-28T00:36:11.257Z to 2026-12-28T00:36:11.722Z, HTTP 200, SHA-256 e163e40c9da2242b68a818e2c0b9ec86732fb97494ed15b59ebdb9aa7ed328e2
+Page 3: 2026-12-28T00:36:11.736Z to 2026-12-28T00:36:12.106Z, HTTP 200, SHA-256 bcd9afb99d1c5cac2793ea99c66f13d24de5b25a6a78297b4bde2aaf6caf16f4
+Page 4: 2026-12-28T00:36:12.114Z to 2026-12-28T00:36:12.495Z, HTTP 200, SHA-256 c1298ceb956e36bd8fa06235d763536eaa0b5989c609f8084cb06873657dcdb1
+Page 5: 2026-12-28T00:36:12.501Z to 2026-12-28T00:36:12.886Z, HTTP 200, SHA-256 d9eead3386bb62419b53da57d237c47b2af1aeffdb4f52775ffbc70818fa267d
+Page 6: 2026-12-28T00:36:12.891Z to 2026-12-28T00:36:13.267Z, HTTP 200, SHA-256 c52eed98cb2024faadd1d667b8a4d911a0f73304b11ac459bf81a5fc7f2c0188
+Page 7: 2026-12-28T00:36:13.270Z to 2026-12-28T00:36:13.807Z, HTTP 200, SHA-256 586255709820e34c5e1e0ff95050c263b1e8a44c88256ba8a73b6cff81d2009c
+Page 8: 2026-12-28T00:36:13.809Z to 2026-12-28T00:36:14.141Z, HTTP 200, SHA-256 232a1dc49540f13450d52a79b81da71aa8a1a501352fc0ea6ec0f4da0091d1ad
+Private snapshot SHA-256 (uncompressed): e68a16a48f9529297cb9940eee009e438b5670cabb8984f5b4a4fd5701130df0
