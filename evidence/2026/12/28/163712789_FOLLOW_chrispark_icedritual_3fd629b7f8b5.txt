@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 163712789_FOLLOW_chrispark_icedritual_3fd629b7f8b5
+Change: FOLLOW (inferred from account IDs)
+Source: @chrispark (ID 2533341854) https://x.com/chrispark
+Target: @icedritual (ID 2033842995360137216) https://x.com/icedritual
+X account fields (JSON extract): {"id":"2033842995360137216","name":"PM","username":"icedritual"}
+Observed at (UTC): 2026-12-28T16:37:12.789Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1998
+GET https://api.twitter.com/2/users/2533341854/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T07:20:04.769Z to 2026-12-28T07:20:05.145Z, HTTP 200, SHA-256 3f323abab86edbdd4ef8960cd1ac6ad75ccf7d5d2284eb80a9ee38b00f904cfc
+Page 2: 2026-12-28T07:20:05.148Z to 2026-12-28T07:20:05.547Z, HTTP 200, SHA-256 40d1ba089cbb90e26a30c05595599dba72f824bda51bc1158f3704d693e26cf9
+Private snapshot SHA-256 (uncompressed): 42013898177eac59851a798c0269cc276360e93597f2e94ef9468631498dc0b6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1999
+GET https://api.twitter.com/2/users/2533341854/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T16:37:11.772Z to 2026-12-28T16:37:12.433Z, HTTP 200, SHA-256 1b3457287ad415181e9d125b4f4c2ef32822a4c169d0ab6aad8cb9f12e243d9d
+Page 2: 2026-12-28T16:37:12.437Z to 2026-12-28T16:37:12.789Z, HTTP 200, SHA-256 f231eb2a06f2e0cb2f1bbe7dfb204910ad12644506ec46cdc3c3735afef6846d
+Private snapshot SHA-256 (uncompressed): 3dbeb42655fd332cb23f281348563f8794616e792829f78e8d6e441804afbde0
