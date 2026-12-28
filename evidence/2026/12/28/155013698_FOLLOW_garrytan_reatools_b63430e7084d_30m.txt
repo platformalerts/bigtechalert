@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 155013698_FOLLOW_garrytan_reatools_b63430e7084d.txt
+Original SHA-256: bb5eb353ae1fea7f581305211eebcb95b4489ea7f350d5ad28ae329d9acd9a6d
+Change: FOLLOW @garrytan (ID 11768582) -> @reatools (ID 2108797690205388800)
+Original observation (UTC): 2026-12-28T15:50:13.698Z
+Verified at (UTC): 2026-12-28T16:20:20.318Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T15:50:17.327Z
+Profile response SHA-256: 8795791dabaa1549ccbb934ee86d295b169724f955c77c23e316f61e04f00d98
+Latest visible post (UTC): 2026-12-28T05:03:54Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5732
+GET https://api.twitter.com/2/users/11768582/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-28T16:20:17.851Z to 2026-12-28T16:20:18.212Z, HTTP 200, SHA-256 289d491747282dafb6e79a22dfc81d74f9b3a6d84cf5d2de3a07d5e9eb360dbf
+Page 2: 2026-12-28T16:20:18.216Z to 2026-12-28T16:20:18.640Z, HTTP 200, SHA-256 cea18223d61d9ccb9b3c935e31e13c319e1214c195674cf4835e1e4945d3dd1c
+Page 3: 2026-12-28T16:20:18.644Z to 2026-12-28T16:20:19.046Z, HTTP 200, SHA-256 4a95ffe13fc51f9e052792d865ca8d0d86b6a7c2fe2730e3c6f4c317e5c4e14c
+Page 4: 2026-12-28T16:20:19.050Z to 2026-12-28T16:20:19.438Z, HTTP 200, SHA-256 85bfc9aefe5ec3eea2346f783da23b88b69c857ff731cf9fdea179ba42009aa8
+Page 5: 2026-12-28T16:20:19.442Z to 2026-12-28T16:20:19.955Z, HTTP 200, SHA-256 ec44568451bd3ffebd35e06bd0c9eefcb85e02763c20f1d821cb13dbe7ea54d9
+Page 6: 2026-12-28T16:20:19.959Z to 2026-12-28T16:20:20.318Z, HTTP 200, SHA-256 9fa2011accdbffed0a3a07c1d6f7eecc51a4bb722a4edeb87958bd7123469970
+Private snapshot SHA-256 (uncompressed): f59ee18b17b70449a4aade576f1d5e572157fdd587dd90a1bae9e7e47f74ea73
