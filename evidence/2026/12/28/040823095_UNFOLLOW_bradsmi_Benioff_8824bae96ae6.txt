@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 040823095_UNFOLLOW_bradsmi_Benioff_8824bae96ae6
+Change: UNFOLLOW (inferred from account IDs)
+Source: @bradsmi (ID 14505546) https://x.com/bradsmi
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-28T04:08:23.095Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 926
+GET https://api.twitter.com/2/users/14505546/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T08:57:07.054Z to 2026-12-27T08:57:07.505Z, HTTP 200, SHA-256 624edc2eceb657796692c3a26c73492da83bcf35ec9a785f089f8eaa18b65c08
+Private snapshot SHA-256 (uncompressed): 11b12defb67da54f05e2c7347e404f574db546ea1bed943e1cc842164ff7d7ed
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 925
+GET https://api.twitter.com/2/users/14505546/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T04:08:22.688Z to 2026-12-28T04:08:23.095Z, HTTP 200, SHA-256 8ea18cf61dc13718671d0abe4488cb3650610535773a409a3fb757d4d27a115c
+Private snapshot SHA-256 (uncompressed): 083dc29e4029e383ac17a63f41bdfd611f976fdc0dff15ee3c7e731558a55a53
