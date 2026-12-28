@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 045206167_UNFOLLOW_strava_gregjames_db04c0acba7c
+Change: UNFOLLOW (inferred from account IDs)
+Source: @strava (ID 42924530) https://x.com/strava
+Target: @gregjames (ID 14100010) https://x.com/gregjames
+X account fields (JSON extract): {"id":"14100010","name":"Greg James","username":"gregjames"}
+Observed at (UTC): 2026-12-28T04:52:06.167Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1114
+GET https://api.twitter.com/2/users/42924530/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T18:39:16.018Z to 2026-12-27T18:39:16.606Z, HTTP 200, SHA-256 0f90ebf8d90ca31080555989a0b0e2884035af7fab579badceffb6245f5b16ea
+Page 2: 2026-12-27T18:39:16.611Z to 2026-12-27T18:39:16.948Z, HTTP 200, SHA-256 be19c6cc45d41710cc252b0fc5b0af2c0ce5f7bc9b6519081a0fc2d05e787017
+Private snapshot SHA-256 (uncompressed): d54d473be906d5709d2e2c3fc35fdc00d1bde8f71f595c2e66e163c09a6ba0ae
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1113
+GET https://api.twitter.com/2/users/42924530/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T04:52:05.491Z to 2026-12-28T04:52:05.858Z, HTTP 200, SHA-256 737b3562c946f8d8b34cdc043caeb326cc064ac0363169111179414c90fafdd6
+Page 2: 2026-12-28T04:52:05.863Z to 2026-12-28T04:52:06.167Z, HTTP 200, SHA-256 e29f3d9698258c1a4f5093224a1fbf3c959aaccd999eba7c1c68f15bd0ef8728
+Private snapshot SHA-256 (uncompressed): 2e6f736958fd59f003af105849e5530663f8ab32e8afbfc53e6283654b04e7d5
