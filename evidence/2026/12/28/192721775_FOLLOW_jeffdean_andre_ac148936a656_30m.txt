@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 192721775_FOLLOW_jeffdean_andre_ac148936a656.txt
+Original SHA-256: 82d3055a04ebfae470be85f5068133ab18b8e1a63e0f6b843a48c9f163b6d7e7
+Change: FOLLOW @jeffdean (ID 911297187664949248) -> @andre (ID 331283041)
+Original observation (UTC): 2026-12-28T19:27:21.775Z
+Verified at (UTC): 2026-12-28T19:57:33.681Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T19:27:25.116Z
+Profile response SHA-256: b3f4bc6942569cba433593b904352b07d67133dc52f68453625615eda45018df
+Latest visible post (UTC): 2026-12-16T21:38:33Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6459
+GET https://api.twitter.com/2/users/911297187664949248/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-28T19:57:30.851Z to 2026-12-28T19:57:31.296Z, HTTP 200, SHA-256 8119a49b724f7457d7ca673195486c0f365b485171ac44ba3f5e2d9f052a6eae
+Page 2: 2026-12-28T19:57:31.299Z to 2026-12-28T19:57:31.711Z, HTTP 200, SHA-256 5b9d7db3675cbb428e0ef32fb26093241159bd395fa6691d7b650ba26ab53ea9
+Page 3: 2026-12-28T19:57:31.718Z to 2026-12-28T19:57:32.097Z, HTTP 200, SHA-256 e9a403e4181587cd0166d8da2699d7cc057d865783fb3007976d715c835fcf1a
+Page 4: 2026-12-28T19:57:32.104Z to 2026-12-28T19:57:32.551Z, HTTP 200, SHA-256 0a016835abc8c8a502a877871cc5f4bafb92743431edc35e297e5f1e45d2bb50
+Page 5: 2026-12-28T19:57:32.555Z to 2026-12-28T19:57:32.926Z, HTTP 200, SHA-256 de28d27b40cb1a8b34e355e507fbdc94bcf176452e070cb875b7f78b9822f7e8
+Page 6: 2026-12-28T19:57:32.932Z to 2026-12-28T19:57:33.378Z, HTTP 200, SHA-256 cbc6d0ab947cb8f2f54c201664cf58ca91a7e3e1261e77fa248d42ff0024f17e
+Page 7: 2026-12-28T19:57:33.382Z to 2026-12-28T19:57:33.681Z, HTTP 200, SHA-256 a9c6bd6e7f2c25b7878c6097bf83518bb1fee78c1863a37e2ced9259d2d2e777
+Private snapshot SHA-256 (uncompressed): b77951948a953815e66d00d94b35c860423467d506ae32c3743c5e3a3452a92f
