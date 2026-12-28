@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022023680_FOLLOW_lindayax_NFL_DovKleiman_77550a0f06d6.txt
+Original SHA-256: 8c36983c9d98d3c5e8181b0ac7d64c615a81659d0bc0b99157b263c478f56545
+Change: FOLLOW @lindayax (ID 548263294) -> @NFL_DovKleiman (ID 93910940)
+Original observation (UTC): 2026-12-28T02:20:23.680Z
+Verified at (UTC): 2026-12-28T02:50:25.521Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T02:20:30.051Z
+Profile response SHA-256: 48e6613c863d982861316fefd692045a8ed2dd43208cea70158df68f8bf8cf6b
+Latest visible post (UTC): 2026-12-28T02:17:43Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1668
+GET https://api.twitter.com/2/users/548263294/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T02:50:24.718Z to 2026-12-28T02:50:25.225Z, HTTP 200, SHA-256 4dbe6cc7a40d1a0649706906292343dc13e1cbd9c6932e3f685226b8219c0faa
+Page 2: 2026-12-28T02:50:25.228Z to 2026-12-28T02:50:25.521Z, HTTP 200, SHA-256 cbf0ae8b72b366311e374d1964f515fafd3d8eabf9f2db0f43d6d348eb37f5a0
+Private snapshot SHA-256 (uncompressed): 452eab4b71666d34821acc90cc32266a671c81c55791a24496432ebe24325988
