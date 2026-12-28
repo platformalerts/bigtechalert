@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 184209713_FOLLOW_trq212_alexisjross_e8516d968cf3.txt
+Original SHA-256: 32688f3c6d092f72dd0c1955e0ffca7519ae84cf63f821bfa0d4adcd7bb62ce7
+Change: FOLLOW @trq212 (ID 352806502) -> @alexisjross (ID 1013082985241960454)
+Original observation (UTC): 2026-12-28T18:42:09.713Z
+Verified at (UTC): 2026-12-28T19:12:21.041Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T18:42:11.058Z
+Profile response SHA-256: 516eb75e7f7fc30981c5b3533516641cc21bc951d5748779fc222ea0b29f7bfd
+Latest visible post (UTC): 2026-12-28T17:06:15Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2111
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T19:12:19.855Z to 2026-12-28T19:12:20.341Z, HTTP 200, SHA-256 46f4a3b1a6309c25dd57ebc8545e93b09075bf6a5cb6b984d7e9be3e4ced2430
+Page 2: 2026-12-28T19:12:20.345Z to 2026-12-28T19:12:20.759Z, HTTP 200, SHA-256 0b55e1b289c191888650d54833e3789f33704ab1ec226da4ca7b352a932b0c2b
+Page 3: 2026-12-28T19:12:20.767Z to 2026-12-28T19:12:21.041Z, HTTP 200, SHA-256 c9b1f8aa090331ee322abb5df3eff91f75ca973f42561c0f2a3b31913c851979
+Private snapshot SHA-256 (uncompressed): e09314b525183e05a4811000813317b99e3d17c792c7174a219f7954c8dbd914
