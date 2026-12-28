@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 065305856_FOLLOW_tobyphln_jdoliner_4ddd425c970f
+Change: FOLLOW (inferred from account IDs)
+Source: @tobyphln (ID 1023014000) https://x.com/tobyphln
+Target: @jdoliner (ID 17239228) https://x.com/jdoliner
+X account fields (JSON extract): {"id":"17239228","name":"Joe Doliner","username":"jdoliner"}
+Observed at (UTC): 2026-12-28T06:53:05.856Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 642
+GET https://api.twitter.com/2/users/1023014000/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T21:18:51.057Z to 2026-12-27T21:18:51.382Z, HTTP 200, SHA-256 c337deb85894634f59d86cf627cb90af72e09c0600fecdd1641f93128be24e0c
+Private snapshot SHA-256 (uncompressed): 36c5a8949085714745dd9a364813a326703af7aa7f6425913687b256ca23f04e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 643
+GET https://api.twitter.com/2/users/1023014000/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T06:53:05.427Z to 2026-12-28T06:53:05.856Z, HTTP 200, SHA-256 08d31b35b4aa0ce990bca7e31eface8648a583a0c9ad7b3ed0ce0ab1dd9d1ea1
+Private snapshot SHA-256 (uncompressed): 519954be156856ba89b011a5d0538d84dccc69bdc5e6d7ca5ffcfae3691e4d03
