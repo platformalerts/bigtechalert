@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 044709073_FOLLOW_jimkxa_ObviousRises_567828804b9d
+Change: FOLLOW (inferred from account IDs)
+Source: @jimkxa (ID 2596655520) https://x.com/jimkxa
+Target: @ObviousRises (ID 1535427768703275008) https://x.com/ObviousRises
+X account fields (JSON extract): {"id":"1535427768703275008","name":"MR. OBVIOUS","username":"ObviousRises"}
+Observed at (UTC): 2026-12-28T04:47:09.073Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 176
+GET https://api.twitter.com/2/users/2596655520/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T19:32:20.087Z to 2026-12-27T19:32:20.354Z, HTTP 200, SHA-256 cae34f0dd493e30c282374bc717be1580baef3d6ede009def3745c240b20fc4b
+Private snapshot SHA-256 (uncompressed): e01aebaa91b0097198f6ed70543e0eb4c6283622989c71b4e913343729870d2b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 177
+GET https://api.twitter.com/2/users/2596655520/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T04:47:08.828Z to 2026-12-28T04:47:09.073Z, HTTP 200, SHA-256 2ede207c5a02f2b0dfc96f6084b3185b66db03ed124c72715842c30dd7e398ce
+Private snapshot SHA-256 (uncompressed): 950b21eaae8ed6e4678be74c26a69f402212cc0a09a5a5b0b6a7ba7624ff134a
