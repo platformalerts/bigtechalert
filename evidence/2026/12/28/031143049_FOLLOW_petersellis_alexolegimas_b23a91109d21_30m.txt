@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 031143049_FOLLOW_petersellis_alexolegimas_b23a91109d21.txt
+Original SHA-256: 1ee761e47d7cbb02a4ed90fd08fa08be1c3c2fa5f2a43fcb025a8eda626aeed4
+Change: FOLLOW @petersellis (ID 15093118) -> @alexolegimas (ID 1761533439566639105)
+Original observation (UTC): 2026-12-28T03:11:43.049Z
+Verified at (UTC): 2026-12-28T03:41:47.575Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T03:11:44.244Z
+Profile response SHA-256: 2785a08510ffe90be3410e7c87a85012924f48e675615da7294e322f3ac7f33f
+Latest visible post (UTC): 2026-12-28T00:36:57Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1257
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T03:41:46.855Z to 2026-12-28T03:41:47.331Z, HTTP 200, SHA-256 bd95a59820b4dfabde1d8896842245c77ffb43f38f740cd40f03ee4d6c52167a
+Page 2: 2026-12-28T03:41:47.334Z to 2026-12-28T03:41:47.575Z, HTTP 200, SHA-256 4d2efc540c367dec1a047143d9f9da5279e82c48bc0b0b9f3706783d0c3a58d0
+Private snapshot SHA-256 (uncompressed): 795383c5f6116adb105f5e432758a74fa3b485321fa04e17bbd890dcfa410a84
