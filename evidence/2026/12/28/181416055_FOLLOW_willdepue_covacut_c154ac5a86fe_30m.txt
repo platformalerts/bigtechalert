@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 181416055_FOLLOW_willdepue_covacut_c154ac5a86fe.txt
+Original SHA-256: e2fa0b4e3b9d9cab13db32573af2a0d8168da70040e0c0513f71685ec6faca9f
+Change: FOLLOW @willdepue (ID 998575387067142144) -> @covacut (ID 1948803266214805504)
+Original observation (UTC): 2026-12-28T18:14:16.055Z
+Verified at (UTC): 2026-12-28T18:44:22.517Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T18:14:19.252Z
+Profile response SHA-256: 3538aa0913d2db15a041c460e883c8a398b0a8f9a9b06bb070fd096a9d57c017
+Latest visible post (UTC): 2026-12-28T18:12:53Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2924
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T18:44:20.932Z to 2026-12-28T18:44:21.634Z, HTTP 200, SHA-256 ac0808b80e05c3bd533039701d4eea5fa4e62e02a4fabbb0d3eae582928aaa38
+Page 2: 2026-12-28T18:44:21.638Z to 2026-12-28T18:44:22.066Z, HTTP 200, SHA-256 64a64354f9609310594fac682122a93412e32039bf23eed519a8dd3c0c0a3489
+Page 3: 2026-12-28T18:44:22.075Z to 2026-12-28T18:44:22.517Z, HTTP 200, SHA-256 04613255b1e6f8049d7bb292602759ffce11b37faa969a80632ddb5c2937fd17
+Private snapshot SHA-256 (uncompressed): edc1077383cb36680cae3634e4ccccb371ee02fd9cd142437425a0af93db286f
