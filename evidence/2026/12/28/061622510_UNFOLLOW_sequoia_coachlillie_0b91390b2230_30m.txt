@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 061622510_UNFOLLOW_sequoia_coachlillie_0b91390b2230.txt
+Original SHA-256: d1ddf0fac0cd7a337f9d9fadf447ae3335067c52e5a80e9732093999c3b9e03e
+Change: UNFOLLOW @sequoia (ID 24775410) -> @coachlillie (ID 53582342)
+Original observation (UTC): 2026-12-28T06:16:22.510Z
+Verified at (UTC): 2026-12-28T06:46:31.592Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T06:16:32.033Z
+Profile response SHA-256: 87dfc2273e574e04341714481d663ac0581a111076bd9ac1a6630e7c8007afdd
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1609
+GET https://api.twitter.com/2/users/24775410/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T06:46:30.696Z to 2026-12-28T06:46:31.268Z, HTTP 200, SHA-256 ff5ddcbcf73848d29107e84f7a2d30227625422b671f44ed80db042fc098a01a
+Page 2: 2026-12-28T06:46:31.269Z to 2026-12-28T06:46:31.592Z, HTTP 200, SHA-256 b482d074212593dc482bf846b52b2ac824567ccb0b4e92b448879601d913ec44
+Private snapshot SHA-256 (uncompressed): 2e3d09226db1731bfe0625a7e25ddbb9bc3f311ac5d2cc6581082a937fd4b26c
