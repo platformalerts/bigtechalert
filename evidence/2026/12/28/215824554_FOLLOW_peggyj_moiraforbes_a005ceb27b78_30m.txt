@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 215824554_FOLLOW_peggyj_moiraforbes_a005ceb27b78.txt
+Original SHA-256: e3950af7ef9f12fe58cb2f4f012bf00a3c31428f853bcc5128dd242f7fc84404
+Change: FOLLOW @peggyj (ID 608523926) -> @moiraforbes (ID 42212356)
+Original observation (UTC): 2026-12-28T21:58:24.554Z
+Verified at (UTC): 2026-12-28T22:28:31.179Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-28T21:58:28.068Z
+Profile response SHA-256: 87290fc5b45a6e0100122452469d112a7a6d34eb81e53291671d81ede5d88b85
+Latest visible post (UTC): 2025-10-03T22:31:23Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 597
+GET https://api.twitter.com/2/users/608523926/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T22:28:30.851Z to 2026-12-28T22:28:31.179Z, HTTP 200, SHA-256 da2f7c36860388f38c3f2e17f127ec3e2393d336412ad45433908c7129932c88
+Private snapshot SHA-256 (uncompressed): 168a68496095e4fdbea648ec85ec64cc48cdcfb8d8513307f1dd718023970dec
