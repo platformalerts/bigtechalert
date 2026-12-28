@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 181416055_FOLLOW_willdepue_davidxulixin_fd854afabb12.txt
+Original SHA-256: a3d26c8087c0d4b122a7d02dd7d467058ff90cd2fc8b613f44bc0d7b16771d60
+Change: FOLLOW @willdepue (ID 998575387067142144) -> @davidxulixin (ID 2772455784)
+Original observation (UTC): 2026-12-28T18:14:16.055Z
+Verified at (UTC): 2026-12-28T18:44:22.517Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T18:14:19.464Z
+Profile response SHA-256: 9c7b136cc4800608e2f4c0231a541629dc8183a7af7e55fa09b4d0379793a4b9
+Latest visible post (UTC): 2026-12-28T03:45:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2924
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T18:44:20.932Z to 2026-12-28T18:44:21.634Z, HTTP 200, SHA-256 ac0808b80e05c3bd533039701d4eea5fa4e62e02a4fabbb0d3eae582928aaa38
+Page 2: 2026-12-28T18:44:21.638Z to 2026-12-28T18:44:22.066Z, HTTP 200, SHA-256 64a64354f9609310594fac682122a93412e32039bf23eed519a8dd3c0c0a3489
+Page 3: 2026-12-28T18:44:22.075Z to 2026-12-28T18:44:22.517Z, HTTP 200, SHA-256 04613255b1e6f8049d7bb292602759ffce11b37faa969a80632ddb5c2937fd17
+Private snapshot SHA-256 (uncompressed): edc1077383cb36680cae3634e4ccccb371ee02fd9cd142437425a0af93db286f
