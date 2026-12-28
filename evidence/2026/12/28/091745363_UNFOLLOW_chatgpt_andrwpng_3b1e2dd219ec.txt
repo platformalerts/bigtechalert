@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 091745363_UNFOLLOW_chatgpt_andrwpng_3b1e2dd219ec
+Change: UNFOLLOW (inferred from account IDs)
+Source: @chatgpt (ID 1714438092655149056) https://x.com/chatgpt
+Target: @andrwpng (ID 1726115908551331840) https://x.com/andrwpng
+X account fields (JSON extract): {"id":"1726115908551331840","name":"Andrew","username":"andrwpng"}
+Observed at (UTC): 2026-12-28T09:17:45.363Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 261
+GET https://api.twitter.com/2/users/1714438092655149056/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T11:11:12.743Z to 2026-12-27T11:11:13.013Z, HTTP 200, SHA-256 766233e20db28004c8f034d558a80a0e9e95f321d4e72e5c2d2f61eccf9149d2
+Private snapshot SHA-256 (uncompressed): 5739ec020f0797ba940745be3ad096d64ba042a029d30204e7fb01dd06199134
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 260
+GET https://api.twitter.com/2/users/1714438092655149056/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T09:17:45.081Z to 2026-12-28T09:17:45.363Z, HTTP 200, SHA-256 f0e086e48ceed4df631a4afcb83a4b746fc086e253726b20bfe8eeb2ae57701d
+Private snapshot SHA-256 (uncompressed): fea75aaabb5270b5d05de2025a3f497676b9ceaec09c020457fd05ff03c3b6d3
