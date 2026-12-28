@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 180820402_UNFOLLOW_arm_HighTechMkt_b8d40a10611c.txt
+Original SHA-256: 2f21fdfbd49ff39dcdedd1194842492ce827ea3a8f92af46015c597e8423379f
+Change: UNFOLLOW @arm (ID 31263739) -> @HighTechMkt (ID 2278047084)
+Original observation (UTC): 2026-12-28T18:08:20.402Z
+Verified at (UTC): 2026-12-28T18:38:24.629Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T18:08:22.089Z
+Profile response SHA-256: 9008853faf554622acc6e35b84cd2f4dc1af212cf99fbe59003ee8773a9008d5
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1791
+GET https://api.twitter.com/2/users/31263739/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T18:38:23.816Z to 2026-12-28T18:38:24.239Z, HTTP 200, SHA-256 eaefaa27cdffcf4fde3cb6fd86bc0e78c081a2bb1f0e7b5dfca0f93cb2414803
+Page 2: 2026-12-28T18:38:24.241Z to 2026-12-28T18:38:24.629Z, HTTP 200, SHA-256 f513b1b6ea4051d4ac07488c67fb3191704fcb163c653c3cdefda165082a7ecc
+Private snapshot SHA-256 (uncompressed): 0981bd5025f8134157b42d1470dd4de1b5daba37421ad0e17327a7c11d23bd02
