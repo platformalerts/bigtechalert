@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 184209713_FOLLOW_trq212_alexisjross_e8516d968cf3
+Change: FOLLOW (inferred from account IDs)
+Source: @trq212 (ID 352806502) https://x.com/trq212
+Target: @alexisjross (ID 1013082985241960454) https://x.com/alexisjross
+X account fields (JSON extract): {"id":"1013082985241960454","name":"Alexis Ross","username":"alexisjross"}
+Observed at (UTC): 2026-12-28T18:42:09.713Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2110
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T17:21:10.945Z to 2026-12-28T17:21:11.436Z, HTTP 200, SHA-256 4530eb7287507276b76084202cc8308b0385c845045f1a92abcbd2e0071eb400
+Page 2: 2026-12-28T17:21:11.443Z to 2026-12-28T17:21:12.182Z, HTTP 200, SHA-256 93484eca5e881fbc2f1140b95a872b87b1d55628a47ac43aa69a0697dd2b0e37
+Page 3: 2026-12-28T17:21:12.186Z to 2026-12-28T17:21:12.456Z, HTTP 200, SHA-256 6fcace26440e40239ec580a723c2b0201a3c6e8cdc9e0e83e83896a903afe2b2
+Private snapshot SHA-256 (uncompressed): 98c70b15a5aa381566f0ef52f93502de6d5607b014f6a1297cc81b3e5db7eaee
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2111
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T18:42:08.572Z to 2026-12-28T18:42:08.973Z, HTTP 200, SHA-256 46f4a3b1a6309c25dd57ebc8545e93b09075bf6a5cb6b984d7e9be3e4ced2430
+Page 2: 2026-12-28T18:42:08.979Z to 2026-12-28T18:42:09.435Z, HTTP 200, SHA-256 0b55e1b289c191888650d54833e3789f33704ab1ec226da4ca7b352a932b0c2b
+Page 3: 2026-12-28T18:42:09.443Z to 2026-12-28T18:42:09.713Z, HTTP 200, SHA-256 c9b1f8aa090331ee322abb5df3eff91f75ca973f42561c0f2a3b31913c851979
+Private snapshot SHA-256 (uncompressed): 9e13a9fe91ddb469d58ee54d253bb00429d1a3d7889729c01270bebd27605d2c
