@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 172112456_FOLLOW_trq212_Bornakang_35a2ee1e264e.txt
+Original SHA-256: 990e4ffd9716ab5a9ad9eb0cf78a966ed3c89d90577026392f74167d60384e3c
+Change: FOLLOW @trq212 (ID 352806502) -> @Bornakang (ID 2544501210)
+Original observation (UTC): 2026-12-28T17:21:12.456Z
+Verified at (UTC): 2026-12-28T17:51:16.020Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T17:21:18.086Z
+Profile response SHA-256: e43bc02aa8c5044f5fbbe324fc972037ea05cc0016b460ee45bf8aea48d46679
+Latest visible post (UTC): 2026-12-28T11:25:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2110
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T17:51:14.850Z to 2026-12-28T17:51:15.350Z, HTTP 200, SHA-256 4530eb7287507276b76084202cc8308b0385c845045f1a92abcbd2e0071eb400
+Page 2: 2026-12-28T17:51:15.355Z to 2026-12-28T17:51:15.764Z, HTTP 200, SHA-256 93484eca5e881fbc2f1140b95a872b87b1d55628a47ac43aa69a0697dd2b0e37
+Page 3: 2026-12-28T17:51:15.771Z to 2026-12-28T17:51:16.020Z, HTTP 200, SHA-256 6fcace26440e40239ec580a723c2b0201a3c6e8cdc9e0e83e83896a903afe2b2
+Private snapshot SHA-256 (uncompressed): 37d451ed724762892f2871129567cbcd1e966d8491ac1895292bd8bf4c522787
