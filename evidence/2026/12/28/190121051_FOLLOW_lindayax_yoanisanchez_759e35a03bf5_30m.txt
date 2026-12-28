@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190121051_FOLLOW_lindayax_yoanisanchez_759e35a03bf5.txt
+Original SHA-256: f689dbfee1b1e5fc165749f24d6c80fb4eaa0d553c72e504822a34465805d863
+Change: FOLLOW @lindayax (ID 548263294) -> @yoanisanchez (ID 15973392)
+Original observation (UTC): 2026-12-28T19:01:21.051Z
+Verified at (UTC): 2026-12-28T19:31:25.773Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T19:01:28.405Z
+Profile response SHA-256: 7ad2d2dabc119bef59127f191fc0ebddbaa56587a06226f9b637d69ea04dbc27
+Latest visible post (UTC): 2026-12-28T18:18:29Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1669
+GET https://api.twitter.com/2/users/548263294/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T19:31:24.866Z to 2026-12-28T19:31:25.432Z, HTTP 200, SHA-256 da3850046b28d5366f55af084d06b6b920726f64ead79eb5698cca4e44d86d03
+Page 2: 2026-12-28T19:31:25.435Z to 2026-12-28T19:31:25.773Z, HTTP 200, SHA-256 995f09bb81ff38b781f06e0c2a984f9b933affbf071f4525c0687a634ef747b8
+Private snapshot SHA-256 (uncompressed): 6fab41b5f49b6730564db3750928c03ef04052681b86820cbe197176f1327d27
