@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 222707363_UNFOLLOW_timsweeneyepic_JamesAfineart_86457d2e692d
+Change: UNFOLLOW (inferred from account IDs)
+Source: @timsweeneyepic (ID 1686323288) https://x.com/timsweeneyepic
+Target: @JamesAfineart (ID 1376283171914883074) https://x.com/JamesAfineart
+X account fields (JSON extract): {"id":"1376283171914883074","name":"James Andrew","username":"JamesAfineart"}
+Observed at (UTC): 2026-12-28T22:27:07.363Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1285
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T16:21:21.021Z to 2026-12-28T16:21:21.636Z, HTTP 200, SHA-256 a3edb8b30577ae12c5c0548f0852932f2afc243340f968dd226453ed75f735b9
+Page 2: 2026-12-28T16:21:21.641Z to 2026-12-28T16:21:21.927Z, HTTP 200, SHA-256 3d7f2e5c94cf962e29b8d9f38d55a670996ccae51fabc188d6366b25e2e4f2d9
+Private snapshot SHA-256 (uncompressed): 855e70016c322d4a5f2c13b1a282123131e7f44eb6408cd3412cd93fb6899294
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1284
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T22:27:06.492Z to 2026-12-28T22:27:06.979Z, HTTP 200, SHA-256 4b2f96792e031d387f366022fc52962964f1f2371edce1209472ebc66d0d0d81
+Page 2: 2026-12-28T22:27:06.982Z to 2026-12-28T22:27:07.363Z, HTTP 200, SHA-256 a0f391145ab1ec6955449ebfa2ee42f6e54e3c3f0aeefde0b770b3da863bf8a4
+Private snapshot SHA-256 (uncompressed): bd982c821d16955580b317953150478e0395e039bccaea5c14e7f82271b41229
