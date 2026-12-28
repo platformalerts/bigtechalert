@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 153616804_FOLLOW_as400495_maciekmikula_c3f2afc374ee
+Change: FOLLOW (inferred from account IDs)
+Source: @as400495 (ID 1455993364529262601) https://x.com/as400495
+Target: @maciekmikula (ID 1399043732205363204) https://x.com/maciekmikula
+X account fields (JSON extract): {"id":"1399043732205363204","name":"Maciej Mikuła","username":"maciekmikula"}
+Observed at (UTC): 2026-12-28T15:36:16.804Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 326
+GET https://api.twitter.com/2/users/1455993364529262601/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T18:09:10.317Z to 2026-12-27T18:09:10.626Z, HTTP 200, SHA-256 493b4871ac8736f197e5b29be79f7a1a428c73a0019c94c6b38c3768b9b4e20a
+Private snapshot SHA-256 (uncompressed): c0d6c924ddad21f9c76c438e2876ee2c5253fe2702e85a20a22674ce6d1da61c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 327
+GET https://api.twitter.com/2/users/1455993364529262601/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T15:36:16.511Z to 2026-12-28T15:36:16.804Z, HTTP 200, SHA-256 a2bbb9f96b77744ad1edda2157e645e148129b56840509cda495db653dbf961d
+Private snapshot SHA-256 (uncompressed): 9a122cea501c9e48e59ac9c4aa1f0741b4916609da8cef112170233069cfddcf
