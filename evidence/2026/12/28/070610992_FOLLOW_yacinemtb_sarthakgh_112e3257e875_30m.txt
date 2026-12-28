@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 070610992_FOLLOW_yacinemtb_sarthakgh_112e3257e875.txt
+Original SHA-256: b81e9aa625f342411cdff3017a8efd4054851a5fad328084c4646daf5198c521
+Change: FOLLOW @yacinemtb (ID 1173552893003255808) -> @sarthakgh (ID 1021817359)
+Original observation (UTC): 2026-12-28T07:06:10.992Z
+Verified at (UTC): 2026-12-28T07:36:21.911Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T07:06:15.603Z
+Profile response SHA-256: f67897732df366b5703bebb156001acc4f47e34b57f6ade1036fb572d53669e3
+Latest visible post (UTC): 2026-12-28T02:50:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6609
+GET https://api.twitter.com/2/users/1173552893003255808/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-28T07:36:19.134Z to 2026-12-28T07:36:19.501Z, HTTP 200, SHA-256 e4cc807338021df4d4836a008017fb9b891e18f578319d45afa363fc1aad5737
+Page 2: 2026-12-28T07:36:19.504Z to 2026-12-28T07:36:19.917Z, HTTP 200, SHA-256 f42a5a4b5d0172b4887d5434becdc9f998de56c2a9b79773267b609aaeb14477
+Page 3: 2026-12-28T07:36:19.922Z to 2026-12-28T07:36:20.378Z, HTTP 200, SHA-256 b6ed99e8408249458361137486a527fbecd8e69abf0f9ad90e2e8fd1c8936f5d
+Page 4: 2026-12-28T07:36:20.382Z to 2026-12-28T07:36:20.782Z, HTTP 200, SHA-256 be95ff7405ffa158bc9237738619773714e136fe378210c8ba78ec230eccf751
+Page 5: 2026-12-28T07:36:20.789Z to 2026-12-28T07:36:21.162Z, HTTP 200, SHA-256 b3e017a57c0533778113f1572e6edf26d4403ef6dec59dc6b04a162d1eccbf01
+Page 6: 2026-12-28T07:36:21.168Z to 2026-12-28T07:36:21.624Z, HTTP 200, SHA-256 1c0854c00cece61589559957614469f974662f4ae89882e4b27561729da66b2e
+Page 7: 2026-12-28T07:36:21.629Z to 2026-12-28T07:36:21.911Z, HTTP 200, SHA-256 5c544fa22285c893e6bbdbb914184ebb5792d873e788b18db57f92dce95bbc42
+Private snapshot SHA-256 (uncompressed): 0246a364cc678eb5eb1df106307fb142b989d9ff98a3b6fece6f29611284fa05
