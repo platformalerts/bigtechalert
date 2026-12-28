@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 093409381_FOLLOW_eshear_sashachapin_4c701d5a042f
+Change: FOLLOW (inferred from account IDs)
+Source: @eshear (ID 905201) https://x.com/eshear
+Target: @sashachapin (ID 2568851817) https://x.com/sashachapin
+X account fields (JSON extract): {"id":"2568851817","name":"Sasha Chapin","username":"sashachapin"}
+Observed at (UTC): 2026-12-28T09:34:09.381Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1278
+GET https://api.twitter.com/2/users/905201/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T01:41:41.425Z to 2026-12-28T01:41:41.820Z, HTTP 200, SHA-256 ac9728670086ea4fcb6dc8ef56493a701097c2ec7eaff5ce515adabe4d74170e
+Page 2: 2026-12-28T01:41:41.822Z to 2026-12-28T01:41:42.107Z, HTTP 200, SHA-256 4aa0854fdd6eccf2d62837edb9fa15cdd71fc391f5a33ffd16f6e53eaccf8795
+Private snapshot SHA-256 (uncompressed): eca067d49c03faecd66b0ccc1371c09f2be3c0629065224646a4f2a21b8f07cd
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1279
+GET https://api.twitter.com/2/users/905201/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T09:34:08.716Z to 2026-12-28T09:34:09.076Z, HTTP 200, SHA-256 1f8f8d5d29514a3196cd847a8b2da01640c82829c9c179a6d8c5bfe76f305879
+Page 2: 2026-12-28T09:34:09.082Z to 2026-12-28T09:34:09.381Z, HTTP 200, SHA-256 a3856144fd733b8ca5bc1d9f1bff534b5babb8db8c68baf1e2058af0d1567585
+Private snapshot SHA-256 (uncompressed): af0fe3eacc0fc53f74d9c357fc03d942a6f183e9d0cf07e4a331973fdb161228
