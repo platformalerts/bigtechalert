@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 065145842_FOLLOW_kevin_scott_sidneyfussell_d6025e854e83.txt
+Original SHA-256: 2b563d9f531d636ea4d7448d36092db2f3fa50bf3e0489a24fe98be622171f5d
+Change: FOLLOW @kevin_scott (ID 991451) -> @sidneyfussell (ID 18687768)
+Original observation (UTC): 2026-12-28T06:51:45.842Z
+Verified at (UTC): 2026-12-28T07:21:54.208Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-28T06:51:47.377Z
+Profile response SHA-256: c21c4b5af59a4bf6f9adf344ed0e838d42dbbe092255f4fb6c2dd5ccd2fda3c5
+Latest visible post (UTC): 2024-10-25T19:26:54Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 669
+GET https://api.twitter.com/2/users/991451/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T07:21:53.847Z to 2026-12-28T07:21:54.208Z, HTTP 200, SHA-256 1697d14ed8aac214df63703a6b508c8f19c12a846089cf6a38c46d2efa5080f8
+Private snapshot SHA-256 (uncompressed): e92385a89cde8902d33a40676f44c37c449603bf9c61610e2e035ccc99b571c4
