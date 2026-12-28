@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 003006752_FOLLOW_jeiting_nonmercidjs_53f1c6c19ec2.txt
+Original SHA-256: 2f5e00a6cf7f04d5a025e71c32ad30935abc13f6590ba7deaecb82cfd5189cef
+Change: FOLLOW @jeiting (ID 2381521) -> @nonmercidjs (ID 95671883)
+Original observation (UTC): 2026-12-28T00:30:06.752Z
+Verified at (UTC): 2026-12-28T01:00:09.542Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T00:30:10.386Z
+Profile response SHA-256: 72da9199ea55f62bd007627d0f806fd2cf94ed84386326e7e0c0257fd6f65052
+Latest visible post (UTC): 2026-12-27T23:44:08Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5102
+GET https://api.twitter.com/2/users/2381521/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-28T01:00:07.134Z to 2026-12-28T01:00:07.533Z, HTTP 200, SHA-256 4d3a237e2eae769300abbf527ebb19cf255e014822ef9e13e6413416997ec1c7
+Page 2: 2026-12-28T01:00:07.537Z to 2026-12-28T01:00:07.965Z, HTTP 200, SHA-256 82ea2f68d7982f86cc0d8f6975ec05c6b6e52075c036fbe1cc921d8f4efbe648
+Page 3: 2026-12-28T01:00:07.972Z to 2026-12-28T01:00:08.438Z, HTTP 200, SHA-256 f34f9ad641c33fc41ce38d9d1caa653eace3e9493bd0407aa185195933e8730f
+Page 4: 2026-12-28T01:00:08.443Z to 2026-12-28T01:00:08.854Z, HTTP 200, SHA-256 42c42f334e50c7afd9d7439b30d19e5a3f4f5205d362da214cde0d141309bca3
+Page 5: 2026-12-28T01:00:08.858Z to 2026-12-28T01:00:09.286Z, HTTP 200, SHA-256 24a769c977f1e7105f56eaae1b8d6f5fd54412808638360e21919bc0220c6401
+Page 6: 2026-12-28T01:00:09.289Z to 2026-12-28T01:00:09.542Z, HTTP 200, SHA-256 b95222fe2d3a97e59006a36616c2d02e43104437ba9e65e9d57901c0289504bc
+Private snapshot SHA-256 (uncompressed): 6518edf14b36fd8a51e5fafd47c5dd7da3e2fdf3d3f4d4ceb1232a8cc36a0ce8
