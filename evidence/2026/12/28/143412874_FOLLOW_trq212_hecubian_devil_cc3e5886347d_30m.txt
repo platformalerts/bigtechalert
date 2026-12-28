@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 143412874_FOLLOW_trq212_hecubian_devil_cc3e5886347d.txt
+Original SHA-256: c4b1f74c78c6d9038f42fd2f0b8dd92428911c5100f997b8d7b5f41f05ddccdc
+Change: FOLLOW @trq212 (ID 352806502) -> @hecubian_devil (ID 1570943303859998723)
+Original observation (UTC): 2026-12-28T14:34:12.874Z
+Verified at (UTC): 2026-12-28T15:04:19.866Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T14:34:18.427Z
+Profile response SHA-256: c12a869ce4bdd1bc36f9692ee7e840a7f40b99e8365337e9dac82c31ca33093f
+Latest visible post (UTC): 2026-12-28T13:16:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2108
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T15:04:18.843Z to 2026-12-28T15:04:19.227Z, HTTP 200, SHA-256 3f54ea82759d919e38a4c30b763e55acf4a2b260a47775ccfea8cd273722a66f
+Page 2: 2026-12-28T15:04:19.228Z to 2026-12-28T15:04:19.603Z, HTTP 200, SHA-256 1ab23b220e670cae2b59eddaf51eed72d9d9626751c4930234fa314737de7dc7
+Page 3: 2026-12-28T15:04:19.608Z to 2026-12-28T15:04:19.866Z, HTTP 200, SHA-256 02a88127679e3eca1311928f20dfd8debe0ad85024eea9ea06d17cfbfc4ffcdd
+Private snapshot SHA-256 (uncompressed): 8b5249d3d9e2f8a080f09a60834f3f848606123e11af82a2fe6a236b74375f4b
