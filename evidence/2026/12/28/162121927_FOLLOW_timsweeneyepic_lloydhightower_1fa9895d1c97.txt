@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 162121927_FOLLOW_timsweeneyepic_lloydhightower_1fa9895d1c97
+Change: FOLLOW (inferred from account IDs)
+Source: @timsweeneyepic (ID 1686323288) https://x.com/timsweeneyepic
+Target: @lloydhightower (ID 1146732132) https://x.com/lloydhightower
+X account fields (JSON extract): {"id":"1146732132","name":"Bryant Hightower","username":"lloydhightower"}
+Observed at (UTC): 2026-12-28T16:21:21.927Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1284
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T11:54:08.433Z to 2026-12-28T11:54:08.908Z, HTTP 200, SHA-256 22b2fe4f79205ca2b545f128ddf1d354b92fb535f99e5bfbb516708d787e61e0
+Page 2: 2026-12-28T11:54:08.911Z to 2026-12-28T11:54:09.176Z, HTTP 200, SHA-256 a0f391145ab1ec6955449ebfa2ee42f6e54e3c3f0aeefde0b770b3da863bf8a4
+Private snapshot SHA-256 (uncompressed): 17db0c9091fa7405c766723aa3f4bea2a637075753be638dd7e16b16df051dce
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1285
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T16:21:21.021Z to 2026-12-28T16:21:21.636Z, HTTP 200, SHA-256 a3edb8b30577ae12c5c0548f0852932f2afc243340f968dd226453ed75f735b9
+Page 2: 2026-12-28T16:21:21.641Z to 2026-12-28T16:21:21.927Z, HTTP 200, SHA-256 3d7f2e5c94cf962e29b8d9f38d55a670996ccae51fabc188d6366b25e2e4f2d9
+Private snapshot SHA-256 (uncompressed): 855e70016c322d4a5f2c13b1a282123131e7f44eb6408cd3412cd93fb6899294
