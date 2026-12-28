@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 154127745_FOLLOW_brendaneich_Trigoriat_2337dca86e70.txt
+Original SHA-256: 70a73a0cf1ec92f9952a73701c2870e43623868b39aa697fa78b0b785e679968
+Change: FOLLOW @brendaneich (ID 9533042) -> @Trigoriat (ID 4781375354)
+Original observation (UTC): 2026-12-28T15:41:27.745Z
+Verified at (UTC): 2026-12-28T16:11:38.856Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T15:41:35.448Z
+Profile response SHA-256: 9be0f4534a5a20c1e9686442507b2dfe00549bb64714cfaddbda0574e15d0c6d
+Latest visible post (UTC): 2026-12-28T03:47:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1865
+GET https://api.twitter.com/2/users/9533042/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T16:11:37.871Z to 2026-12-28T16:11:38.451Z, HTTP 200, SHA-256 54c05d22e380c027ae6c964e52c9fa3fdb471e8fc70c270691f8aa2593a0c8d6
+Page 2: 2026-12-28T16:11:38.454Z to 2026-12-28T16:11:38.856Z, HTTP 200, SHA-256 cffc3b748182ce5d700bb38ee94dbf5d5da0ae824922d608172dafb409501f20
+Private snapshot SHA-256 (uncompressed): 4a0b6201ffcf0be1d886ab4982721d3a8e1033baff8b58641eb8cb7dec305293
