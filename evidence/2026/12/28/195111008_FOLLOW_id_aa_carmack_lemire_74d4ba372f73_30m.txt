@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 195111008_FOLLOW_id_aa_carmack_lemire_74d4ba372f73.txt
+Original SHA-256: d81ee12fe4caf3215f984e1ade67c2440dbf9e7a7e55f837699d83752c7ded47
+Change: FOLLOW @id_aa_carmack (ID 175624200) -> @lemire (ID 10695152)
+Original observation (UTC): 2026-12-28T19:51:11.008Z
+Verified at (UTC): 2026-12-28T20:21:18.158Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T19:51:13.537Z
+Profile response SHA-256: 876807b69c5664fc0c0cfaf3f18d78f26aef7551f58f576d76dc6c23efb3b2f0
+Latest visible post (UTC): 2026-12-28T16:28:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 299
+GET https://api.twitter.com/2/users/175624200/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T20:21:17.844Z to 2026-12-28T20:21:18.158Z, HTTP 200, SHA-256 d370afa73313cb5db6b785fa8707c7d2ab73f121c2dae1dbade8f7ba1e2754a7
+Private snapshot SHA-256 (uncompressed): 341a33bf347f049d4ab2a6acc178c680b40551333ef43aeb8d3b1b0c57bcd018
