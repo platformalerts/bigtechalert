@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 195111008_FOLLOW_id_aa_carmack_lemire_74d4ba372f73
+Change: FOLLOW (inferred from account IDs)
+Source: @id_aa_carmack (ID 175624200) https://x.com/id_aa_carmack
+Target: @lemire (ID 10695152) https://x.com/lemire
+X account fields (JSON extract): {"id":"10695152","name":"Daniel Lemire","username":"lemire"}
+Observed at (UTC): 2026-12-28T19:51:11.008Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 298
+GET https://api.twitter.com/2/users/175624200/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T04:03:17.274Z to 2026-12-28T04:03:17.537Z, HTTP 200, SHA-256 642da77247c084c4b4927aac828a81b4076ee9756a517f9e43e74fb0cf48d559
+Private snapshot SHA-256 (uncompressed): 44623ec4b7a4edaa24c4514b06409c992c70117a35ba99990864ad6235cbe786
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 299
+GET https://api.twitter.com/2/users/175624200/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T19:51:10.711Z to 2026-12-28T19:51:11.008Z, HTTP 200, SHA-256 d370afa73313cb5db6b785fa8707c7d2ab73f121c2dae1dbade8f7ba1e2754a7
+Private snapshot SHA-256 (uncompressed): 9b680527bbfa6bce888f25166b6661056e15f268d634e778aad7f3d6a1ca9176
