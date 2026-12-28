@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 052146882_UNFOLLOW_youtube_gregjames_9bb279786bfd
+Change: UNFOLLOW (inferred from account IDs)
+Source: @youtube (ID 10228272) https://x.com/youtube
+Target: @gregjames (ID 14100010) https://x.com/gregjames
+X account fields (JSON extract): {"id":"14100010","name":"Greg James","username":"gregjames"}
+Observed at (UTC): 2026-12-28T05:21:46.882Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1142
+GET https://api.twitter.com/2/users/10228272/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T18:38:18.035Z to 2026-12-27T18:38:18.467Z, HTTP 200, SHA-256 1e2f550308fff546db58e73dc94690cfb9f8511310f79f38404de08488b0b3bf
+Page 2: 2026-12-27T18:38:18.471Z to 2026-12-27T18:38:18.741Z, HTTP 200, SHA-256 049ea2d72cf2cbe61f2d2c525156f034a26109938a3ab8ce828534ca247e084d
+Private snapshot SHA-256 (uncompressed): 73da0da87810aa80fb3ccf88ac5b0ce5f592ef261566fe928b0b0757807608fc
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1141
+GET https://api.twitter.com/2/users/10228272/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T05:21:46.297Z to 2026-12-28T05:21:46.635Z, HTTP 200, SHA-256 31f5e200568726abbc278b239fe39107edef1266b26ec1b5bb1594cbdbb2f9d2
+Page 2: 2026-12-28T05:21:46.637Z to 2026-12-28T05:21:46.882Z, HTTP 200, SHA-256 99e09277b2bb745a2974c284039138648685e7a1cc9e77e187650d6d4596c46b
+Private snapshot SHA-256 (uncompressed): 70e42d41cc53384ae22fc0f6cb4540e7a84ea04c5dec7edd16815a91b5e02e15
