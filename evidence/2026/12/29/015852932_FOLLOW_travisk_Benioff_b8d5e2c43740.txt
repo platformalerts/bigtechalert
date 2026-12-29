@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 015852932_FOLLOW_travisk_Benioff_b8d5e2c43740
+Change: FOLLOW (inferred from account IDs)
+Source: @travisk (ID 9729502) https://x.com/travisk
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-29T01:58:52.932Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 909
+GET https://api.twitter.com/2/users/9729502/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T05:39:22.988Z to 2026-12-28T05:39:23.352Z, HTTP 200, SHA-256 4e3de94bf6066f9f884d92a382e7d589efacb21b01b9da5b11f7430c00e326a0
+Private snapshot SHA-256 (uncompressed): 881a3552cb00bb20394d8d0239b823eed945c413ca1331f7b25c4c675c512f44
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 910
+GET https://api.twitter.com/2/users/9729502/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T01:58:52.584Z to 2026-12-29T01:58:52.932Z, HTTP 200, SHA-256 5b9270977616d2946fdfd6a5ef0cb86a4441302030f68353f36d13ee16e4ac4f
+Private snapshot SHA-256 (uncompressed): e9f0f265e8febf0dea77ce7aef98c74ac5cd06ff914a4796cda3c41d6bcbb5df
