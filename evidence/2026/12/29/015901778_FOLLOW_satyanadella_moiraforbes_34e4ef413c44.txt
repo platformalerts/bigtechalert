@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 015901778_FOLLOW_satyanadella_moiraforbes_34e4ef413c44
+Change: FOLLOW (inferred from account IDs)
+Source: @satyanadella (ID 20571756) https://x.com/satyanadella
+Target: @moiraforbes (ID 42212356) https://x.com/moiraforbes
+X account fields (JSON extract): {"id":"42212356","name":"Moira Forbes","username":"moiraforbes"}
+Observed at (UTC): 2026-12-29T01:59:01.778Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 326
+GET https://api.twitter.com/2/users/20571756/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T21:39:52.664Z to 2026-12-27T21:39:53.010Z, HTTP 200, SHA-256 9fb8b6cdee3a40a415ff7b78a4636f85943f715e43dbb212d403538dc32fdccb
+Private snapshot SHA-256 (uncompressed): b6dc1c32ad724784cc6d600d40bbdb9d92d7a583794a6eee8a7efd253be7d415
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 327
+GET https://api.twitter.com/2/users/20571756/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T01:59:01.478Z to 2026-12-29T01:59:01.778Z, HTTP 200, SHA-256 ae1108b976d30baa95037357db69c00bde065c62ac6ac8aee99f4f281a592fec
+Private snapshot SHA-256 (uncompressed): 515887cc2b929c58243980d68bf2f2d45973eb0e1901a1f4aa79615417f390cb
