@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 002208517_FOLLOW_int_machines_Thales_Alenia_S_cf4a0c28af8b
+Change: FOLLOW (inferred from account IDs)
+Source: @int_machines (ID 1617987241) https://x.com/int_machines
+Target: @Thales_Alenia_S (ID 4823641894) https://x.com/Thales_Alenia_S
+X account fields (JSON extract): {"id":"4823641894","name":"Thales Alenia Space","username":"Thales_Alenia_S"}
+Observed at (UTC): 2026-12-29T00:22:08.517Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 430
+GET https://api.twitter.com/2/users/1617987241/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T17:59:13.322Z to 2026-12-28T17:59:13.644Z, HTTP 200, SHA-256 b4019d53e5aefdd9726ae28abb347259a90487677e71462833b17282350a9e4c
+Private snapshot SHA-256 (uncompressed): 7dfc496ba4689a42d40d9f6712d9f96f6b5f1d2900a74f7450b1bf60e60bba97
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 432
+GET https://api.twitter.com/2/users/1617987241/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T00:22:08.234Z to 2026-12-29T00:22:08.517Z, HTTP 200, SHA-256 30959659a3efb0e47a15234d7294f46b301c91a6b5c687993cfdb0909747cf4c
+Private snapshot SHA-256 (uncompressed): 495fea4302a4051159be9cdfda92a12a3e12bd87920c5908bad7be44618c8a9e
