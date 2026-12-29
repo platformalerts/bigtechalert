@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 060909812_FOLLOW_manusai_RohdeAli_83b7bd145bbe.txt
+Original SHA-256: a686dea8b00483332a7c77a66e1274782a3616e69fabfa25fc0d189d67404860
+Change: FOLLOW @manusai (ID 1897259968958730240) -> @RohdeAli (ID 1204290271183167488)
+Original observation (UTC): 2026-12-29T06:09:09.812Z
+Verified at (UTC): 2026-12-29T06:39:10.993Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T06:09:19.107Z
+Profile response SHA-256: fba71447b60a556027d7e810b1607c60750b67f49a4d227c3ec0c968291e30e4
+Latest visible post (UTC): 2026-12-28T17:06:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 35
+GET https://api.twitter.com/2/users/1897259968958730240/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T06:39:10.762Z to 2026-12-29T06:39:10.993Z, HTTP 200, SHA-256 299cbcc1ce71d94edbb9b694994480197336aeb996a35806bd407578ff908063
+Private snapshot SHA-256 (uncompressed): eb1c811fd12e661226f9b245a09e7f2e2c3f2b40443f40e95cd835d4aa217a76
