@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 104817504_FOLLOW_huggingface_DirhousssiAmine_eac61c13b7d1
+Change: FOLLOW (inferred from account IDs)
+Source: @huggingface (ID 778764142412984320) https://x.com/huggingface
+Target: @DirhousssiAmine (ID 1296838831) https://x.com/DirhousssiAmine
+X account fields (JSON extract): {"id":"1296838831","name":"Dirhousssi Amine","username":"DirhousssiAmine"}
+Observed at (UTC): 2026-12-29T10:48:17.504Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 229
+GET https://api.twitter.com/2/users/778764142412984320/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T06:10:14.502Z to 2026-12-28T06:10:14.881Z, HTTP 200, SHA-256 3bff18e28d3755c54c8c0cec0d7b7eb9e48a95bd80250f0707dece4f5061d77e
+Private snapshot SHA-256 (uncompressed): 3f6bbfdc3a998d8ef037d684536fbf48f33fdf7e6c6ed87f2517a500f4516da5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 230
+GET https://api.twitter.com/2/users/778764142412984320/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T10:48:17.269Z to 2026-12-29T10:48:17.504Z, HTTP 200, SHA-256 7e00ff398b2dab5885777a96424dba8cc43a40335734e30380479f34bda686ee
+Private snapshot SHA-256 (uncompressed): 8e1867950184c7a69232abba9bf39f31cd8db5795c383a1d9076a5423dc850a6
