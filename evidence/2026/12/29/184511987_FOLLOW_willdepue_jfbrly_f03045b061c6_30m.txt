@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 184511987_FOLLOW_willdepue_jfbrly_f03045b061c6.txt
+Original SHA-256: d5792b4c4a4f069eaa5b733c212461bb57855c90f767754a2db8865543203fc3
+Change: FOLLOW @willdepue (ID 998575387067142144) -> @jfbrly (ID 1108883316910886912)
+Original observation (UTC): 2026-12-29T18:45:11.987Z
+Verified at (UTC): 2026-12-29T19:15:18.963Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T18:45:15.067Z
+Profile response SHA-256: 33da899afda8c385767984c386f01b02a4bd3a9377911591624979104383afca
+Latest visible post (UTC): 2026-12-27T02:54:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2923
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T19:15:17.859Z to 2026-12-29T19:15:18.230Z, HTTP 200, SHA-256 08f91c9f204f0b320f5fa8d7ad4fab6a80e756cf92ec6bccf40c86170502034c
+Page 2: 2026-12-29T19:15:18.234Z to 2026-12-29T19:15:18.578Z, HTTP 200, SHA-256 aca840281112e5f25eae76ec672de134197436d849235a2c4ea4c81a4b04f7b5
+Page 3: 2026-12-29T19:15:18.588Z to 2026-12-29T19:15:18.963Z, HTTP 200, SHA-256 9c63d0a2afde7a8808566f96d339aac797db01a1f7ddfc60df0793aa4f4a83a6
+Private snapshot SHA-256 (uncompressed): e71681c0cfeecce8d8d57660ff3a96309600738bb1bf238e28abe538409229f9
