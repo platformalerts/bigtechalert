@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 164609045_FOLLOW_sparker_DavoCreates_0d7b15a9b8fb.txt
+Original SHA-256: 9b518a4455b596c4b6f42ad267a47cc5585eebd40ef097f06c26737a8b31c990
+Change: FOLLOW @sparker (ID 378223565) -> @DavoCreates (ID 1632821349751091204)
+Original observation (UTC): 2026-12-29T16:46:09.045Z
+Verified at (UTC): 2026-12-29T17:16:14.187Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T16:46:20.039Z
+Profile response SHA-256: 97b5d4413cbb4874dc0158fb2504c8debc8e28fa15cf4abb50bd3f68043d7ff5
+Latest visible post (UTC): 2026-12-29T15:34:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 665
+GET https://api.twitter.com/2/users/378223565/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T17:16:13.849Z to 2026-12-29T17:16:14.187Z, HTTP 200, SHA-256 1b7223c235a810975c0f790705377b0ea95677a5a03c7b3780d76e97471899b0
+Private snapshot SHA-256 (uncompressed): 2a85aa4f804fa4c3711474ce6cee3f1a6eb52f0312d51edb087c6fe20f003785
