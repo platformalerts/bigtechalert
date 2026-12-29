@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 045343410_FOLLOW_kate_rouch_morganlinton_ae3f4621f066.txt
+Original SHA-256: 9b35cd661844133d43110954795655c0462251e15c708803289990568541dd25
+Change: FOLLOW @kate_rouch (ID 2462442644) -> @morganlinton (ID 19016936)
+Original observation (UTC): 2026-12-29T04:53:43.410Z
+Verified at (UTC): 2026-12-29T05:23:52.243Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T04:53:46.090Z
+Profile response SHA-256: 34de0d0e167c4f0cebb226a35c6e70a8f40b081a8739aac8f322f1199757b7cf
+Latest visible post (UTC): 2026-12-29T04:06:49Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2952
+GET https://api.twitter.com/2/users/2462442644/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T05:23:51.203Z to 2026-12-29T05:23:51.532Z, HTTP 200, SHA-256 45a0c1e9678afda8be4cdf8f9ffee851d708aa9978bdee9a4e4347e7dd1097d5
+Page 2: 2026-12-29T05:23:51.536Z to 2026-12-29T05:23:51.902Z, HTTP 200, SHA-256 ae8b28adaf89c8ac826f9f3fdf549d0901f7580afb2a1d7d558a0ea7a325fc67
+Page 3: 2026-12-29T05:23:51.909Z to 2026-12-29T05:23:52.243Z, HTTP 200, SHA-256 10e3ef1da480e7a8635d16e78076842cb459059b6dd9dc0b29b7683bf0211d82
+Private snapshot SHA-256 (uncompressed): 7c0ce4e71012dd6effc0907e19948274094498cc97d93b8e3946a97bdbfe37bc
