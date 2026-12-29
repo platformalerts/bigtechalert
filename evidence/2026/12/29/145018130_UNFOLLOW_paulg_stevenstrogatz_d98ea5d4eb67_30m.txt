@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 145018130_UNFOLLOW_paulg_stevenstrogatz_d98ea5d4eb67.txt
+Original SHA-256: e12405166222c9902784706f402f4c8fda5e5c799347164eaeca59f12daa781d
+Change: UNFOLLOW @paulg (ID 183749519) -> @stevenstrogatz (ID 579299426)
+Original observation (UTC): 2026-12-29T14:50:18.130Z
+Verified at (UTC): 2026-12-29T15:20:28.303Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-29T14:50:23.578Z
+Profile response SHA-256: 97a4e2af7987edab7272b49d6691401da05758bca0596f756e0cfb6d5c3b8465
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 806
+GET https://api.twitter.com/2/users/183749519/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T15:20:27.847Z to 2026-12-29T15:20:28.303Z, HTTP 200, SHA-256 4cd3f6ebd70c02e80ec44f6729e09a040f2cd47ab7757008cdb41f6423712dd3
+Private snapshot SHA-256 (uncompressed): 0c955a04f2e1c6ce7102255c457d24979e613833fb18f1b7874379a8327c665d
