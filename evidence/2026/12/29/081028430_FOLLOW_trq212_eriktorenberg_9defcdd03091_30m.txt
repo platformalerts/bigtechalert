@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 081028430_FOLLOW_trq212_eriktorenberg_9defcdd03091.txt
+Original SHA-256: b30a9a6552036dfbe16e1a79d8534d714b4bb6212e4760d3c4c2761f9eaff9e1
+Change: FOLLOW @trq212 (ID 352806502) -> @eriktorenberg (ID 1475495658)
+Original observation (UTC): 2026-12-29T08:10:28.430Z
+Verified at (UTC): 2026-12-29T08:40:36.476Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T08:10:30.646Z
+Profile response SHA-256: 4681a4702964b678b1c13b88e996a784588a6ae3d6e11f3d07d226775fd19c76
+Latest visible post (UTC): 2026-12-19T01:21:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2113
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T08:40:35.456Z to 2026-12-29T08:40:35.853Z, HTTP 200, SHA-256 1e035a8bd8ae03527871ed2d7ad82865dcf1602ec86f45f9dfff68d03777ad7e
+Page 2: 2026-12-29T08:40:35.856Z to 2026-12-29T08:40:36.220Z, HTTP 200, SHA-256 191c9dcd69e426d6e84d14242d38d36e5d95bcf6431c8644a0873540192e4e84
+Page 3: 2026-12-29T08:40:36.226Z to 2026-12-29T08:40:36.476Z, HTTP 200, SHA-256 5c19b81fa91b0320cc24124af83b0998f8c591b0be55c340fca79d707cfd6c7d
+Private snapshot SHA-256 (uncompressed): 777accf8406f22f7a98f723c88a24309e41d58d94a43e87719e14894aaebbd2f
