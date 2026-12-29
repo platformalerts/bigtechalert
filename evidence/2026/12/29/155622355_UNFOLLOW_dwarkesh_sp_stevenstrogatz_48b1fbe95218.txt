@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 155622355_UNFOLLOW_dwarkesh_sp_stevenstrogatz_48b1fbe95218
+Change: UNFOLLOW (inferred from account IDs)
+Source: @dwarkesh_sp (ID 1209960539390201864) https://x.com/dwarkesh_sp
+Target: @stevenstrogatz (ID 579299426) https://x.com/stevenstrogatz
+X account fields (JSON extract): {"id":"579299426","name":"Steven Strogatz","username":"stevenstrogatz"}
+Observed at (UTC): 2026-12-29T15:56:22.355Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1130
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T09:50:23.737Z to 2026-12-29T09:50:24.080Z, HTTP 200, SHA-256 ec749d2da39811b1f18f6d9e7186fa5c8e27c33c23f4e462858aaf04587c198d
+Page 2: 2026-12-29T09:50:24.084Z to 2026-12-29T09:50:24.325Z, HTTP 200, SHA-256 636a4184ad729dd909fb37e6adce95ef083c0c2ac3e3f3e7fee9cb14dd93e171
+Private snapshot SHA-256 (uncompressed): def3502fbb51f029f7f4246dd230dcb24d1854fa1cb75ee69f5ccd1ae3216d24
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1129
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T15:56:21.669Z to 2026-12-29T15:56:22.102Z, HTTP 200, SHA-256 223f99905008e54ba080589e4dc92e1ae5566b994b630ced7b418d0f661c541a
+Page 2: 2026-12-29T15:56:22.105Z to 2026-12-29T15:56:22.355Z, HTTP 200, SHA-256 50c8ac2d2a9765102c4d4cde6d68c31533e9a2fa74bce8fab22e50d29c5c1cae
+Private snapshot SHA-256 (uncompressed): 2f8fa03a8c8dc0983be02932bdcc8eb82064945ff9c19ac88613684cfd0f0619
