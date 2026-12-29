@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234519335_FOLLOW_dogetoshi_naniXBT_26ee6861be9a.txt
+Original SHA-256: c9e2c479d3c43d57d6d4890c5886f0b14818bae0aee2dc534eab15751d941344
+Change: FOLLOW @dogetoshi (ID 3833416227) -> @naniXBT (ID 972557412577284096)
+Original observation (UTC): 2026-12-28T23:45:19.335Z
+Verified at (UTC): 2026-12-29T00:15:26.135Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T23:45:29.085Z
+Profile response SHA-256: a5b0ba0bb41dfd6afead4bc8e12f6137634b1b90f57d74aed4f570fd17fae70b
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 403
+GET https://api.twitter.com/2/users/3833416227/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T00:15:25.853Z to 2026-12-29T00:15:26.135Z, HTTP 200, SHA-256 7e840389e003ebd8cbba4c5d856646daba15835d3b00e81a1719920d73443105
+Private snapshot SHA-256 (uncompressed): 334eef1237b609b45278d0f226fb32312bccbc890617aedd5efdc175424f74b3
