@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 024111438_FOLLOW_kcoleman_Mark_IKN_9992f3c32dea
+Change: FOLLOW (inferred from account IDs)
+Source: @kcoleman (ID 1076061) https://x.com/kcoleman
+Target: @Mark_IKN (ID 1627835325635592193) https://x.com/Mark_IKN
+X account fields (JSON extract): {"id":"1627835325635592193","name":"Mark","username":"Mark_IKN"}
+Observed at (UTC): 2026-12-29T02:41:11.438Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 942
+GET https://api.twitter.com/2/users/1076061/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T15:30:07.776Z to 2026-12-28T15:30:08.201Z, HTTP 200, SHA-256 b6357f2ae9ed92148318a8d198ebe3193e32fb1320c66950f351014ffbd9315a
+Private snapshot SHA-256 (uncompressed): 5faeb8f88973dd0d213666045e0bedbe707babfc76fab06c7453ce1936da5b74
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 943
+GET https://api.twitter.com/2/users/1076061/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T02:41:10.956Z to 2026-12-29T02:41:11.438Z, HTTP 200, SHA-256 9252c79f3b314d978641f4bbb881877eb7712d1314e54ca5bcd22d17f737bacc
+Private snapshot SHA-256 (uncompressed): c6aafc932e9d975174a853f8666cc7a53b18d054ae3b198fbdb4cd8bae3240a4
