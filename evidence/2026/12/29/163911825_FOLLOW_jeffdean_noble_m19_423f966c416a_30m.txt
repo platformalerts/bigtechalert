@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 163911825_FOLLOW_jeffdean_noble_m19_423f966c416a.txt
+Original SHA-256: fd7fd4fb23d8730a649e8d4a501d865ab60cd8ba505cecee3818ac5c11b2a06b
+Change: FOLLOW @jeffdean (ID 911297187664949248) -> @noble_m19 (ID 1508178947720323085)
+Original observation (UTC): 2026-12-29T16:39:11.825Z
+Verified at (UTC): 2026-12-29T17:09:24.631Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-29T16:39:17.356Z
+Profile response SHA-256: d8d3ce04b59f79f459546c288915b3ef9f93d62351f3a847e241b010ad35f09e
+Latest visible post (UTC): 2026-06-09T21:21:41Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6460
+GET https://api.twitter.com/2/users/911297187664949248/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-29T17:09:21.843Z to 2026-12-29T17:09:22.216Z, HTTP 200, SHA-256 d1fa1e4f42c5db56879c837f0c0e953d5f7d7cf5ae457a7a079578622c161c9a
+Page 2: 2026-12-29T17:09:22.220Z to 2026-12-29T17:09:22.607Z, HTTP 200, SHA-256 ee9f5bd259174c3eb5d37a017bfe98f254842be40b085e12d48a6d9f0e44fbf1
+Page 3: 2026-12-29T17:09:22.615Z to 2026-12-29T17:09:23.004Z, HTTP 200, SHA-256 ff908b16068b1f7573510e56facd978bf2d6374959f0edc16ea9072eb42751e4
+Page 4: 2026-12-29T17:09:23.007Z to 2026-12-29T17:09:23.462Z, HTTP 200, SHA-256 dcfe4828117aa11b4f3f26d44867b8e7ae0f867c66775e268e9694501eb8c0ba
+Page 5: 2026-12-29T17:09:23.468Z to 2026-12-29T17:09:23.860Z, HTTP 200, SHA-256 0494b6346e2dffa0f7c899b4e5a07745f4eb8d315b3700eea60dcc76527bb2c2
+Page 6: 2026-12-29T17:09:23.864Z to 2026-12-29T17:09:24.336Z, HTTP 200, SHA-256 c38878f35023f355161bbe2da87b4d9645b0ab7c5e603f5a12a4608daaf58675
+Page 7: 2026-12-29T17:09:24.343Z to 2026-12-29T17:09:24.631Z, HTTP 200, SHA-256 9ba8ec9d01f3c6b342abcbe2b700bb0e7075991bd19433fcc6eba908144438f0
+Private snapshot SHA-256 (uncompressed): 5a60ca1a59f0b965a18003efdf84113a51c83f742231b45d6cc6bd85e826495b
