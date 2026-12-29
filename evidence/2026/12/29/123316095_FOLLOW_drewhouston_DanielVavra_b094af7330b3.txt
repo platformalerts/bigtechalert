@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 123316095_FOLLOW_drewhouston_DanielVavra_b094af7330b3
+Change: FOLLOW (inferred from account IDs)
+Source: @drewhouston (ID 14225267) https://x.com/drewhouston
+Target: @DanielVavra (ID 151871519) https://x.com/DanielVavra
+X account fields (JSON extract): {"id":"151871519","name":"Daniel Vávra ⚔","username":"DanielVavra"}
+Observed at (UTC): 2026-12-29T12:33:16.095Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1492
+GET https://api.twitter.com/2/users/14225267/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T20:39:11.812Z to 2026-12-28T20:39:12.132Z, HTTP 200, SHA-256 40dde796688e9368631025b892ae96b8424c6d8a976406c02c025ed9cd430a8a
+Page 2: 2026-12-28T20:39:12.138Z to 2026-12-28T20:39:12.489Z, HTTP 200, SHA-256 f6d2c8a5b23cc70794a5d3158803600229e7c356fb8ddfae7f1bb6de55001cb4
+Private snapshot SHA-256 (uncompressed): 67cdbc617ffe3d99c713f2d8701bb4afb9d54dc39b011cb84c7291d8b2fcc4f3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1493
+GET https://api.twitter.com/2/users/14225267/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T12:33:15.305Z to 2026-12-29T12:33:15.800Z, HTTP 200, SHA-256 00f8987558a1a40150be1fbc2450cee0e4d40b03e57a54ac6b74d342c4e52149
+Page 2: 2026-12-29T12:33:15.805Z to 2026-12-29T12:33:16.095Z, HTTP 200, SHA-256 c2d9390095b1ee91ff3248de8b71e0c336ece75e7f2566bd8d1d0243c7e96069
+Private snapshot SHA-256 (uncompressed): 22093a167b0da4037f8f00027477284916b365b21fceba8bb6c843fa3fddea19
