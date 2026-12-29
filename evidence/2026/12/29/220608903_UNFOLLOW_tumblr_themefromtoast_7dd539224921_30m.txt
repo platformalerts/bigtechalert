@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 220608903_UNFOLLOW_tumblr_themefromtoast_7dd539224921.txt
+Original SHA-256: 77c2747b433bf41f32d840bdb395563b23123ff6ed9ba9ba749890bbc620ea59
+Change: UNFOLLOW @tumblr (ID 52484614) -> @themefromtoast (ID 1341433747355430916)
+Original observation (UTC): 2026-12-29T22:06:08.903Z
+Verified at (UTC): 2026-12-29T22:36:15.164Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T22:06:19.030Z
+Profile response SHA-256: 971df05b7e55b49ad38c868525d2a319ab889fd0f47fd91546bdcb17a4d3fdf8
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 481
+GET https://api.twitter.com/2/users/52484614/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T22:36:14.845Z to 2026-12-29T22:36:15.164Z, HTTP 200, SHA-256 d0228923c92419ff1b7ae5e76cfebe8c5c7f6af0f67eb1ed46262442eec3acf8
+Private snapshot SHA-256 (uncompressed): 5162afba7401d9133320a6b0c43f5f68ac4432390b55e635837f73ae1456b7e8
