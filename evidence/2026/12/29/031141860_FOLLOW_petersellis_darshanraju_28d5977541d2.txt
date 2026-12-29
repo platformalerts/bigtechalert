@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 031141860_FOLLOW_petersellis_darshanraju_28d5977541d2
+Change: FOLLOW (inferred from account IDs)
+Source: @petersellis (ID 15093118) https://x.com/petersellis
+Target: @darshanraju (ID 2003918856621117442) https://x.com/darshanraju
+X account fields (JSON extract): {"id":"2003918856621117442","name":"Darshan","username":"darshanraju"}
+Observed at (UTC): 2026-12-29T03:11:41.860Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1258
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T18:03:28.169Z to 2026-12-28T18:03:28.576Z, HTTP 200, SHA-256 6c8ff4c77019659f5e57bfba765415517359d493087da07e8733dd28f6aea0da
+Page 2: 2026-12-28T18:03:28.581Z to 2026-12-28T18:03:28.855Z, HTTP 200, SHA-256 abd7f0b961793fa01623e514a8bff59dc2c528a6a26325de829ab2e4e3044818
+Private snapshot SHA-256 (uncompressed): d1788a313aa643e7cc132c6e2dd852993e4b5d476cf5e634c5c6a5b9a52a9f30
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1259
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T03:11:41.111Z to 2026-12-29T03:11:41.541Z, HTTP 200, SHA-256 1d414dd73ce8f6f6bcf8251dbc2207ce5ea7ab069e26f0cf41cebcf3a321ac4b
+Page 2: 2026-12-29T03:11:41.545Z to 2026-12-29T03:11:41.860Z, HTTP 200, SHA-256 a8bd11a24ed8107f4be94d55acdb8698f7d987cdcd511f30861ad3c76e9958b7
+Private snapshot SHA-256 (uncompressed): 44d048ff467f437efa4b771ac75f05122f5db0253bf7c8ad8eab2698e209bef8
