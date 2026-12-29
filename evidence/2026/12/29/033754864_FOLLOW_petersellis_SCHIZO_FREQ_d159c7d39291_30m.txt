@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 033754864_FOLLOW_petersellis_SCHIZO_FREQ_d159c7d39291.txt
+Original SHA-256: 4bf4a8aced82ccf75535d71ea008e67efcbb95840d9d4e219f6d2b4a0a0a2585
+Change: FOLLOW @petersellis (ID 15093118) -> @SCHIZO_FREQ (ID 1240784920831762433)
+Original observation (UTC): 2026-12-29T03:37:54.864Z
+Verified at (UTC): 2026-12-29T04:08:03.583Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T03:38:01.065Z
+Profile response SHA-256: d93a930a4fa3fbff546435965dbdf439cba0cb505a6d88514e208735cb3eb3b1
+Latest visible post (UTC): 2026-12-29T03:17:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1260
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T04:08:02.940Z to 2026-12-29T04:08:03.313Z, HTTP 200, SHA-256 2400c12320df99144d84f870aaae32eeb68fee5b3005bab1f5cd0905a9b5b8b5
+Page 2: 2026-12-29T04:08:03.315Z to 2026-12-29T04:08:03.583Z, HTTP 200, SHA-256 c7c2cbc39b180d1a0934d512cda3397a542d6f1d46b631dfeb402b3df4a6b7da
+Private snapshot SHA-256 (uncompressed): 5de888e3160c953923d87b51738e88f659b73977365cf5dfd9f9f85537aead39
