@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 121217292_UNFOLLOW_johnzimmer_Scobleizer_c22da1acafb7.txt
+Original SHA-256: 682362f50d298bf1e1045e6b7f84aaa4222b94e282547bd0e37f8ca62f8923aa
+Change: UNFOLLOW @johnzimmer (ID 17930811) -> @Scobleizer (ID 13348)
+Original observation (UTC): 2026-12-29T12:12:17.292Z
+Verified at (UTC): 2026-12-29T12:42:24.085Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T12:12:23.063Z
+Profile response SHA-256: 60c474ae43dadcc786ceffdcdc296b39fbaa0060c00e15f1df6a652ea2eda2c7
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 387
+GET https://api.twitter.com/2/users/17930811/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T12:42:23.809Z to 2026-12-29T12:42:24.085Z, HTTP 200, SHA-256 e4e6bf53070f9d9620bd7aadc226c07d9883050f69371c7ac5187a9716123c89
+Private snapshot SHA-256 (uncompressed): 3b71a23a0983d9dd29439219ccc4c18396f4c4699d7ebf242388d294bea2a5a7
