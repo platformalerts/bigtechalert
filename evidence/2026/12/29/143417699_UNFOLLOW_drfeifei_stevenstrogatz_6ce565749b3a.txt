@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 143417699_UNFOLLOW_drfeifei_stevenstrogatz_6ce565749b3a
+Change: UNFOLLOW (inferred from account IDs)
+Source: @drfeifei (ID 130745589) https://x.com/drfeifei
+Target: @stevenstrogatz (ID 579299426) https://x.com/stevenstrogatz
+X account fields (JSON extract): {"id":"579299426","name":"Steven Strogatz","username":"stevenstrogatz"}
+Observed at (UTC): 2026-12-29T14:34:17.699Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1216
+GET https://api.twitter.com/2/users/130745589/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T22:23:19.919Z to 2026-12-28T22:23:20.417Z, HTTP 200, SHA-256 db229d744be0730874fa847a4b3005c92cfda189c941bef4c304030c1fd3fbd5
+Page 2: 2026-12-28T22:23:20.419Z to 2026-12-28T22:23:20.666Z, HTTP 200, SHA-256 f1d84ae11dbe89c04420f832a15cdcbafe222b41dd0c4ed078960c324a8629e8
+Private snapshot SHA-256 (uncompressed): 23205df76cf04b5631273d44bb63153330119ac726445557f0d83fb1527c2cc5
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1215
+GET https://api.twitter.com/2/users/130745589/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T14:34:16.923Z to 2026-12-29T14:34:17.449Z, HTTP 200, SHA-256 a089756a1ce09d7f364b648e5390e2ecdab917e4fee6391d1448c215ba0b6050
+Page 2: 2026-12-29T14:34:17.455Z to 2026-12-29T14:34:17.699Z, HTTP 200, SHA-256 a9f4fd5f1bbda326ee8f447fdf7090e76ffb6576a747a749285ec699626ca4ae
+Private snapshot SHA-256 (uncompressed): e969f8bc26488e565db1ae4dd680c9fecff1a0030b7d454d1d276f6844c1c899
