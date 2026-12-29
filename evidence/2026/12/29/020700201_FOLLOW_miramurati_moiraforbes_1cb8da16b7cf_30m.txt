@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 020700201_FOLLOW_miramurati_moiraforbes_1cb8da16b7cf.txt
+Original SHA-256: 1a26deb381a22eab2b0da47ba14d8807fc8c0840e2f12b255cd13b150a4f732c
+Change: FOLLOW @miramurati (ID 180115578) -> @moiraforbes (ID 42212356)
+Original observation (UTC): 2026-12-29T02:07:00.201Z
+Verified at (UTC): 2026-12-29T02:37:08.465Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-29T02:07:00.894Z
+Profile response SHA-256: 87290fc5b45a6e0100122452469d112a7a6d34eb81e53291671d81ede5d88b85
+Latest visible post (UTC): 2025-10-03T22:31:23Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 670
+GET https://api.twitter.com/2/users/180115578/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T02:37:07.949Z to 2026-12-29T02:37:08.465Z, HTTP 200, SHA-256 c812ecf9cf60a46d3821a1f75103c4b34754f12e684690f27a4ddbe412eda07a
+Private snapshot SHA-256 (uncompressed): a1f1e68041fd0bc314586b87ac5e1c8daac78226b32d11b56064ac43660a1366
