@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 034613835_FOLLOW_supermicro_GamesBeat_4d5ede6efb92.txt
+Original SHA-256: cf7f9f196ef9cdf582268b92053297410700d9903a873306e475ee1431bc4c9f
+Change: FOLLOW @supermicro (ID 374598930) -> @GamesBeat (ID 20396481)
+Original observation (UTC): 2026-12-29T03:46:13.835Z
+Verified at (UTC): 2026-12-29T04:16:16.201Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T03:46:24.095Z
+Profile response SHA-256: 3492cae0bafeeb03400e91412a5da3bbcb0e9c0f40bbfb2438a732e8f2450937
+Latest visible post (UTC): 2026-12-28T20:49:49Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1973
+GET https://api.twitter.com/2/users/374598930/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T04:16:15.355Z to 2026-12-29T04:16:15.724Z, HTTP 200, SHA-256 c59649a3350377ef1ebe1ef584f625a0600a423c6186192391f76fddb25d32cd
+Page 2: 2026-12-29T04:16:15.726Z to 2026-12-29T04:16:16.201Z, HTTP 200, SHA-256 8ded96d4533fa8e8d50a8dc32b46c6a5c0266e443bccfc7841507b4f6a271ab7
+Private snapshot SHA-256 (uncompressed): dfef3ff70581784b623fa8c7bb925218158c0ff061222dbce437b7044171f091
