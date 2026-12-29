@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 063711411_UNFOLLOW_clattner_llvm_yminsky_3c376c73fff8
+Change: UNFOLLOW (inferred from account IDs)
+Source: @clattner_llvm (ID 2543588034) https://x.com/clattner_llvm
+Target: @yminsky (ID 49313109) https://x.com/yminsky
+X account fields (JSON extract): {"id":"49313109","name":"Yaron (Ron) Minsky","username":"yminsky"}
+Observed at (UTC): 2026-12-29T06:37:11.411Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 156
+GET https://api.twitter.com/2/users/2543588034/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T17:11:16.315Z to 2026-12-28T17:11:16.580Z, HTTP 200, SHA-256 7a36f52cb92a9fe85b3f3672d700ec26106c1291fcb2c1b855adf3dd084d7175
+Private snapshot SHA-256 (uncompressed): e3002e41f872dc48ffd5ba0f6f6693d884b1f259cbd9734436bb363cf7499824
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 155
+GET https://api.twitter.com/2/users/2543588034/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T06:37:11.122Z to 2026-12-29T06:37:11.411Z, HTTP 200, SHA-256 ba29927f31091fbc24ecc9497633c2650f96f420cc79f3ce32591bbf92a78458
+Private snapshot SHA-256 (uncompressed): f95364b79fc973ed07936bd9aa0adf5ed057a2486531ca02c9fc44dab51fbe50
