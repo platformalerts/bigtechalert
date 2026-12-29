@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 032607965_FOLLOW_jeffbezos_DominiqueCAPaul_fc9c24e3d048.txt
+Original SHA-256: f819ec7c7dcfc32781a5cc163a1968278ab8396047c01382b0703f07fba0acdf
+Change: FOLLOW @jeffbezos (ID 15506669) -> @DominiqueCAPaul (ID 343942782)
+Original observation (UTC): 2026-12-29T03:26:07.965Z
+Verified at (UTC): 2026-12-29T03:56:11.179Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T03:26:12.716Z
+Profile response SHA-256: dd6906566146c8c5eface30afbbc39622120f6fa20f26ad580afcb643b3775d6
+Latest visible post (UTC): 2026-12-28T15:48:43Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 655
+GET https://api.twitter.com/2/users/15506669/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T03:56:10.856Z to 2026-12-29T03:56:11.179Z, HTTP 200, SHA-256 a95192bd62c4f99e7f967163542f535674cca2b2b252ae7a99c5dc9b5976deb0
+Private snapshot SHA-256 (uncompressed): c78a4190c9dcd9bc95205de4b6e3883de9ee01d283147e7a42d90aa1237afec4
