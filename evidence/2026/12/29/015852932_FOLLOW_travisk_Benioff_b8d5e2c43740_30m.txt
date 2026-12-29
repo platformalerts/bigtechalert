@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 015852932_FOLLOW_travisk_Benioff_b8d5e2c43740.txt
+Original SHA-256: b77fdb7396bbc4ec93df362e4a0d84312b4f24572dc8f867b2a0bd294a9c8c7f
+Change: FOLLOW @travisk (ID 9729502) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-29T01:58:52.932Z
+Verified at (UTC): 2026-12-29T02:29:02.586Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T01:58:57.067Z
+Profile response SHA-256: 5fa5a38620950fdb770e6fd43dce66e8ea68085e104859968ca7136eb87c3c59
+Latest visible post (UTC): 2026-12-28T22:15:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 910
+GET https://api.twitter.com/2/users/9729502/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T02:29:02.195Z to 2026-12-29T02:29:02.586Z, HTTP 200, SHA-256 5b9270977616d2946fdfd6a5ef0cb86a4441302030f68353f36d13ee16e4ac4f
+Private snapshot SHA-256 (uncompressed): e320926e5a9aa1fa067714ba81498de40ace4e37c4302a3d1d44623e8a3d83a4
