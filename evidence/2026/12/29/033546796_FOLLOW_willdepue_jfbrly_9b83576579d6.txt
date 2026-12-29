@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 033546796_FOLLOW_willdepue_jfbrly_9b83576579d6
+Change: FOLLOW (inferred from account IDs)
+Source: @willdepue (ID 998575387067142144) https://x.com/willdepue
+Target: @jfbrly (ID 1108883316910886912) https://x.com/jfbrly
+X account fields (JSON extract): {"id":"1108883316910886912","name":"Jack Burlinson","username":"jfbrly"}
+Observed at (UTC): 2026-12-29T03:35:46.796Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2923
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T23:00:09.693Z to 2026-12-28T23:00:10.068Z, HTTP 200, SHA-256 ac0808b80e05c3bd533039701d4eea5fa4e62e02a4fabbb0d3eae582928aaa38
+Page 2: 2026-12-28T23:00:10.071Z to 2026-12-28T23:00:10.405Z, HTTP 200, SHA-256 44c0fccc93bb611663f38b3ef3a3437a8c9a325dfd67c5a59a4e47a0d59857f0
+Page 3: 2026-12-28T23:00:10.409Z to 2026-12-28T23:00:10.786Z, HTTP 200, SHA-256 d35094cde8b00acffdcfee189bb2a132ffc0e0efe09b6f691ae8256878d50580
+Private snapshot SHA-256 (uncompressed): 3ed4a81b04603b3451c2f654a5a9add15bf5d9b72aed0403e699127f04918ff9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2924
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T03:35:45.437Z to 2026-12-29T03:35:45.917Z, HTTP 200, SHA-256 d61cc371bef6eaaf1302de6ccb089b20e64d04c2d92a6250e02d9baea39e52b7
+Page 2: 2026-12-29T03:35:45.919Z to 2026-12-29T03:35:46.407Z, HTTP 200, SHA-256 23a19d091eed8a54a53ee4a5e206605d67dced0d55d8b4a7df8a2e2e49067406
+Page 3: 2026-12-29T03:35:46.416Z to 2026-12-29T03:35:46.796Z, HTTP 200, SHA-256 04613255b1e6f8049d7bb292602759ffce11b37faa969a80632ddb5c2937fd17
+Private snapshot SHA-256 (uncompressed): 16f54beedb3f1aaad41ed383d88d44e2691cd10bdc21908d5f3b2042eafbc853
