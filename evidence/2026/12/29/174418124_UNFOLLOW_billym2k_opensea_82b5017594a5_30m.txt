@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 174418124_UNFOLLOW_billym2k_opensea_82b5017594a5.txt
+Original SHA-256: a85c5a5a7c27d2370927c661fd7a04d4076959b645fcb8c1db89efba910e37f4
+Change: UNFOLLOW @billym2k (ID 30699048) -> @opensea (ID 946213559213555712)
+Original observation (UTC): 2026-12-29T17:44:18.124Z
+Verified at (UTC): 2026-12-29T18:14:19.129Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T17:44:27.257Z
+Profile response SHA-256: a71fbe99f3330ff8dcdccbaf3a493db8306af91c311af5bb3dae5921fa9e29b4
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T18:14:18.846Z to 2026-12-29T18:14:19.129Z, HTTP 200, SHA-256 802bda2372daef2c364a12629f2c4b3e80858a58982c5242d683e22670f9620b
+Private snapshot SHA-256 (uncompressed): 683b4a978e534e3ca6777987ed446ed23d184fb9531d01907da2561cb11be9bd
