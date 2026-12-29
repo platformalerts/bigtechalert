@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 032607965_FOLLOW_jeffbezos_DominiqueCAPaul_fc9c24e3d048
+Change: FOLLOW (inferred from account IDs)
+Source: @jeffbezos (ID 15506669) https://x.com/jeffbezos
+Target: @DominiqueCAPaul (ID 343942782) https://x.com/DominiqueCAPaul
+X account fields (JSON extract): {"id":"343942782","name":"Dominique Paul","username":"DominiqueCAPaul"}
+Observed at (UTC): 2026-12-29T03:26:07.965Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 654
+GET https://api.twitter.com/2/users/15506669/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T07:34:17.294Z to 2026-12-28T07:34:17.651Z, HTTP 200, SHA-256 ab2f45327836e9aa807a9208cc6ec2b8ed4eeda508b7999a8f7dd4362a5ff9f5
+Private snapshot SHA-256 (uncompressed): 34578aa9141fc6ec25aa689ad7581e4b7d44d61250652854a7378b04b12877a7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 655
+GET https://api.twitter.com/2/users/15506669/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T03:26:07.621Z to 2026-12-29T03:26:07.965Z, HTTP 200, SHA-256 a95192bd62c4f99e7f967163542f535674cca2b2b252ae7a99c5dc9b5976deb0
+Private snapshot SHA-256 (uncompressed): 138b9f472a82a30912d864173ee898713c9d4497dba03d8978a3156b30af74fb
