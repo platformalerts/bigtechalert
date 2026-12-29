@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234005531_FOLLOW_elonmusk_SecScottBessent_987bf7f51ea9.txt
+Original SHA-256: ca2b956fa0a847072c467da108d809d8a3ac37563f48141a546993d79ccee2df
+Change: FOLLOW @elonmusk (ID 44196397) -> @SecScottBessent (ID 1889019333960998912)
+Original observation (UTC): 2026-12-28T23:40:05.531Z
+Verified at (UTC): 2026-12-29T00:10:11.536Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T23:40:15.734Z
+Profile response SHA-256: 95be663e60f470219c444f069ba67d5235200e1ed6da94f033800726877fc79b
+Latest visible post (UTC): 2026-12-28T23:02:44Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1440
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T00:10:10.856Z to 2026-12-29T00:10:11.255Z, HTTP 200, SHA-256 7e8b2c52344d70a72a549abad229807edb8a9a2a1e6172f9867f7ed45f679930
+Page 2: 2026-12-29T00:10:11.257Z to 2026-12-29T00:10:11.536Z, HTTP 200, SHA-256 276ae5e51ae56e0c1244c22f1751f70bfa7621f96d7dcc6c73009fc04ea38b82
+Private snapshot SHA-256 (uncompressed): 134e919f85e6b6bf01b2bff47bb002e4076715d6f42368fa2286cef2d2179fa6
