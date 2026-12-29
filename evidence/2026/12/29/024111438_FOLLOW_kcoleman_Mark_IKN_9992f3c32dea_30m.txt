@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024111438_FOLLOW_kcoleman_Mark_IKN_9992f3c32dea.txt
+Original SHA-256: 605ba747576423b64b58228657940fad606d1a3cb5416119db7d6de7d0a03803
+Change: FOLLOW @kcoleman (ID 1076061) -> @Mark_IKN (ID 1627835325635592193)
+Original observation (UTC): 2026-12-29T02:41:11.438Z
+Verified at (UTC): 2026-12-29T03:11:22.218Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T02:41:16.058Z
+Profile response SHA-256: 1f8771c4a23494ecf433cbeb07eca8a65cfb36e3d0281940ce6ff5ff3c309b7e
+Latest visible post (UTC): 2026-12-29T01:51:25Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 943
+GET https://api.twitter.com/2/users/1076061/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T03:11:21.845Z to 2026-12-29T03:11:22.218Z, HTTP 200, SHA-256 9252c79f3b314d978641f4bbb881877eb7712d1314e54ca5bcd22d17f737bacc
+Private snapshot SHA-256 (uncompressed): b7951ff955f830d4f5b35c0404303fe7a427fc7915b8b50170b26a673cc11773
