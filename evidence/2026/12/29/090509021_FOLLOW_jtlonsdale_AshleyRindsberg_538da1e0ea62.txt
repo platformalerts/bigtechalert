@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 090509021_FOLLOW_jtlonsdale_AshleyRindsberg_538da1e0ea62
+Change: FOLLOW (inferred from account IDs)
+Source: @jtlonsdale (ID 134321104) https://x.com/jtlonsdale
+Target: @AshleyRindsberg (ID 76143865) https://x.com/AshleyRindsberg
+X account fields (JSON extract): {"id":"76143865","name":"Ashley Rindsberg","username":"AshleyRindsberg"}
+Observed at (UTC): 2026-12-29T09:05:09.021Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 539
+GET https://api.twitter.com/2/users/134321104/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T03:15:11.395Z to 2026-12-29T03:15:11.717Z, HTTP 200, SHA-256 cd46e39452f1f8b728089b2284b178f0c2cfc93ac95809fa9b58028dbed27dcb
+Private snapshot SHA-256 (uncompressed): e4fb769cc0e42a4d732627c43e5ea240efdff2091bb7b6bcf7eebe8cd17ab051
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 540
+GET https://api.twitter.com/2/users/134321104/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T09:05:08.712Z to 2026-12-29T09:05:09.021Z, HTTP 200, SHA-256 4a79ccba7164c09ccd394ca8aa3a988f0a7738506251adc097fe76995ed439e3
+Private snapshot SHA-256 (uncompressed): 2a51a6fbed516559686360592af2a5a79717ec31b2b5f5a9fee7d51e70888eca
