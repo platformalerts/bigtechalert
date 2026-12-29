@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 005414402_FOLLOW_denisyarats_GuangyuRobert_28afaec36f00.txt
+Original SHA-256: 3d9301fecc00982df27552961857373888995302cb32aaefd2377d91d14ad3a3
+Change: FOLLOW @denisyarats (ID 3279117936) -> @GuangyuRobert (ID 1084928033935540227)
+Original observation (UTC): 2026-12-29T00:54:14.402Z
+Verified at (UTC): 2026-12-29T01:24:21.359Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T00:54:20.319Z
+Profile response SHA-256: b3b098f62c082b565badbfc28cf828fd19a06d55e8e6201be1c1cbf7fa7d39fa
+Latest visible post (UTC): 2026-12-28T23:01:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 773
+GET https://api.twitter.com/2/users/3279117936/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T01:24:20.862Z to 2026-12-29T01:24:21.359Z, HTTP 200, SHA-256 55738edb810d04130fb78631fb4c13cc56b909364c7b956058666ad1bb751714
+Private snapshot SHA-256 (uncompressed): 03a4a5d129956c1e76ea15a37c0d1749e9441929934209d642f23a8d4af0b7c7
