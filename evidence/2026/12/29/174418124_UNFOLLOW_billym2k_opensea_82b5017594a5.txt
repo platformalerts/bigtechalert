@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 174418124_UNFOLLOW_billym2k_opensea_82b5017594a5
+Change: UNFOLLOW (inferred from account IDs)
+Source: @billym2k (ID 30699048) https://x.com/billym2k
+Target: @opensea (ID 946213559213555712) https://x.com/opensea
+X account fields (JSON extract): {"id":"946213559213555712","name":"OpenSea","username":"opensea"}
+Observed at (UTC): 2026-12-29T17:44:18.124Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T15:55:10.989Z to 2026-12-28T15:55:11.319Z, HTTP 200, SHA-256 283442593acd3f6bd3db4ad6125a5a269328bb3a5cc3c48b4ad3b4d903bf354e
+Private snapshot SHA-256 (uncompressed): 501a027f5b7a0d81d0bc502ff5a6513e7c3a57308f9d8b5788795d3491211a9e
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T17:44:17.807Z to 2026-12-29T17:44:18.124Z, HTTP 200, SHA-256 802bda2372daef2c364a12629f2c4b3e80858a58982c5242d683e22670f9620b
+Private snapshot SHA-256 (uncompressed): 8fa951265e0472388ecb198047a7f17e86da14bfc4b61615abe250da3dc4adfe
