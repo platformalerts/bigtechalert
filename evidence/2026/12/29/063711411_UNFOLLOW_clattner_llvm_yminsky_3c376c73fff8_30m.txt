@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 063711411_UNFOLLOW_clattner_llvm_yminsky_3c376c73fff8.txt
+Original SHA-256: 63df61915b5837e4f5f8d7d17daf2844e6d11f782b459f2d249fb144135e5f33
+Change: UNFOLLOW @clattner_llvm (ID 2543588034) -> @yminsky (ID 49313109)
+Original observation (UTC): 2026-12-29T06:37:11.411Z
+Verified at (UTC): 2026-12-29T07:07:12.079Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T06:37:13.102Z
+Profile response SHA-256: 93727bde7b00cbb139a7f1f001a7cb14c79d9cac95a13ea9beef93252c47826f
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 155
+GET https://api.twitter.com/2/users/2543588034/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T07:07:11.840Z to 2026-12-29T07:07:12.079Z, HTTP 200, SHA-256 ba29927f31091fbc24ecc9497633c2650f96f420cc79f3ce32591bbf92a78458
+Private snapshot SHA-256 (uncompressed): 911dc49c75795d6470db136209083064d9cd93cb6f209d1c5c1dfa29fee1c4d7
