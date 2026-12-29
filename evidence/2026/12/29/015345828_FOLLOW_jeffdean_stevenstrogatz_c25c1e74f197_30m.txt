@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 015345828_FOLLOW_jeffdean_stevenstrogatz_c25c1e74f197.txt
+Original SHA-256: dcb9f49b2dc5a1d8d169b99af5cde18d83f541ee05f0a80e350d322fe4bc3d5e
+Change: FOLLOW @jeffdean (ID 911297187664949248) -> @stevenstrogatz (ID 579299426)
+Original observation (UTC): 2026-12-29T01:53:45.828Z
+Verified at (UTC): 2026-12-29T02:23:56.358Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T01:53:55.056Z
+Profile response SHA-256: 20f5d4535f5dd9a1d276d7a16e12c50060a617514c8dff3b195b7d654d5d880d
+Latest visible post (UTC): 2026-12-28T19:17:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6460
+GET https://api.twitter.com/2/users/911297187664949248/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-29T02:23:53.851Z to 2026-12-29T02:23:54.200Z, HTTP 200, SHA-256 8119a49b724f7457d7ca673195486c0f365b485171ac44ba3f5e2d9f052a6eae
+Page 2: 2026-12-29T02:23:54.203Z to 2026-12-29T02:23:54.543Z, HTTP 200, SHA-256 5b9d7db3675cbb428e0ef32fb26093241159bd395fa6691d7b650ba26ab53ea9
+Page 3: 2026-12-29T02:23:54.551Z to 2026-12-29T02:23:54.856Z, HTTP 200, SHA-256 e9a403e4181587cd0166d8da2699d7cc057d865783fb3007976d715c835fcf1a
+Page 4: 2026-12-29T02:23:54.863Z to 2026-12-29T02:23:55.237Z, HTTP 200, SHA-256 2b64ca618b5863438b866fb9b396bdad1fab517aba5cb19840bb69c82082cf54
+Page 5: 2026-12-29T02:23:55.240Z to 2026-12-29T02:23:55.633Z, HTTP 200, SHA-256 0494b6346e2dffa0f7c899b4e5a07745f4eb8d315b3700eea60dcc76527bb2c2
+Page 6: 2026-12-29T02:23:55.638Z to 2026-12-29T02:23:56.074Z, HTTP 200, SHA-256 e10bea29eff492db2d7bb0655574ffd2cd8250831669e9b1e33465503536e23a
+Page 7: 2026-12-29T02:23:56.080Z to 2026-12-29T02:23:56.358Z, HTTP 200, SHA-256 9ba8ec9d01f3c6b342abcbe2b700bb0e7075991bd19433fcc6eba908144438f0
+Private snapshot SHA-256 (uncompressed): 05ae86421f5458467f59542a90e81f6e81e6d361ced2ac1c4611c3445b918ed3
