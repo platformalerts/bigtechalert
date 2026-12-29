@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190207934_UNFOLLOW_eladgil_sfpiotr_d3a7916f8dc9.txt
+Original SHA-256: 02446f83dfa971494c684055939b795e647045948e71ec1d68951cd68cf65fe6
+Change: UNFOLLOW @eladgil (ID 6535212) -> @sfpiotr (ID 2332321658)
+Original observation (UTC): 2026-12-29T19:02:07.934Z
+Verified at (UTC): 2026-12-29T19:32:14.608Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-29T19:02:12.614Z
+Profile response SHA-256: b98a8d1f47925888bc72d6b4fecbfe077793cde0e8e1846087513cf123b80fe3
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1879
+GET https://api.twitter.com/2/users/6535212/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T19:32:13.603Z to 2026-12-29T19:32:14.199Z, HTTP 200, SHA-256 d4c1f89a90839190657fbde4dc21bdfc05564f494aa63aaa9b60690be09ec4f7
+Page 2: 2026-12-29T19:32:14.202Z to 2026-12-29T19:32:14.608Z, HTTP 200, SHA-256 45e219f8f4135394a85a9f84d1c31462525b1e149ea426f80c2f575a627e1249
+Private snapshot SHA-256 (uncompressed): 57204dd3bea16872f968adaa0468cd98e45f63249dd1df95bb96e984fa4451ac
