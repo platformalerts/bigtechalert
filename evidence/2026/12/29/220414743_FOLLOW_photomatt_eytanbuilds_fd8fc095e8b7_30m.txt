@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 220414743_FOLLOW_photomatt_eytanbuilds_fd8fc095e8b7.txt
+Original SHA-256: 4e396acea9f240e98659b52cb35561bc2cd9987d077cb2751fb6140612b9440f
+Change: FOLLOW @photomatt (ID 13479) -> @eytanbuilds (ID 2122390748125437952)
+Original observation (UTC): 2026-12-29T22:04:14.743Z
+Verified at (UTC): 2026-12-29T22:34:26.873Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T22:04:19.025Z
+Profile response SHA-256: f57c536e2a55a9c5fca5ea11e85e2215c6f6d60ecd4bd962b352d60aebcef259
+Latest visible post (UTC): 2026-12-29T20:14:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4790
+GET https://api.twitter.com/2/users/13479/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-29T22:34:24.845Z to 2026-12-29T22:34:25.246Z, HTTP 200, SHA-256 64cd847e84f8306d5c8075c7d77230a25add4dbe0ba5617fc542f3b9aa426d8c
+Page 2: 2026-12-29T22:34:25.250Z to 2026-12-29T22:34:25.629Z, HTTP 200, SHA-256 f3dd0548ea75794faa898929cf1d1b52fc1a0a835b053f321961ee3fa76ded70
+Page 3: 2026-12-29T22:34:25.632Z to 2026-12-29T22:34:26.084Z, HTTP 200, SHA-256 147854f1d316dd61ce09ddf913d86166518d916f92f59149f436735b97a8cdd4
+Page 4: 2026-12-29T22:34:26.087Z to 2026-12-29T22:34:26.503Z, HTTP 200, SHA-256 98fba72a1ac87d0cd522ff0d239cbb2c9d4426ff778af177cb38d7cd58f01e03
+Page 5: 2026-12-29T22:34:26.505Z to 2026-12-29T22:34:26.873Z, HTTP 200, SHA-256 1220e1ad3929803c7ab9145cfdede44b86e5300d5267313e5d6daef07566de6a
+Private snapshot SHA-256 (uncompressed): cddfb1c5fc2e86b9e7e08e10089c898c32ab10ef3092d50a54879a7366605a69
