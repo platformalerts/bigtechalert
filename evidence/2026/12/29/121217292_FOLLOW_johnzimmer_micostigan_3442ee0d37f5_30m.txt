@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 121217292_FOLLOW_johnzimmer_micostigan_3442ee0d37f5.txt
+Original SHA-256: 29608dab49081df7eadbf2767b4751b40ace9f3ebf38bae190b1abc97ea06de2
+Change: FOLLOW @johnzimmer (ID 17930811) -> @micostigan (ID 1487008940)
+Original observation (UTC): 2026-12-29T12:12:17.292Z
+Verified at (UTC): 2026-12-29T12:42:24.085Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T12:12:22.087Z
+Profile response SHA-256: 0d1ce2dd59626005001813cc41e32054b275e728e5363425583a8c39f3f89485
+Latest visible post (UTC): 2026-12-10T05:13:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 387
+GET https://api.twitter.com/2/users/17930811/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T12:42:23.809Z to 2026-12-29T12:42:24.085Z, HTTP 200, SHA-256 e4e6bf53070f9d9620bd7aadc226c07d9883050f69371c7ac5187a9716123c89
+Private snapshot SHA-256 (uncompressed): 3b71a23a0983d9dd29439219ccc4c18396f4c4699d7ebf242388d294bea2a5a7
