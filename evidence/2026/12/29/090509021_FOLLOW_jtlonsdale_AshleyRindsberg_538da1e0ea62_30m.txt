@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 090509021_FOLLOW_jtlonsdale_AshleyRindsberg_538da1e0ea62.txt
+Original SHA-256: ed03c9f15f339768a1be02123430de24df8dec61c3a33c037e95ec4126c13449
+Change: FOLLOW @jtlonsdale (ID 134321104) -> @AshleyRindsberg (ID 76143865)
+Original observation (UTC): 2026-12-29T09:05:09.021Z
+Verified at (UTC): 2026-12-29T09:35:17.787Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T09:05:16.057Z
+Profile response SHA-256: bbb8870828f2b974ecd1c9774bb7f0e13798c1ad10e11a63b71f884e5258b8d8
+Latest visible post (UTC): 2026-12-28T21:44:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 540
+GET https://api.twitter.com/2/users/134321104/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T09:35:17.471Z to 2026-12-29T09:35:17.787Z, HTTP 200, SHA-256 4a79ccba7164c09ccd394ca8aa3a988f0a7738506251adc097fe76995ed439e3
+Private snapshot SHA-256 (uncompressed): 1898669fb8c82e746a6433a36508932a316a09154067d76fdfe3d43ee173fb75
