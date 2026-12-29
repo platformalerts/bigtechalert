@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 020700201_FOLLOW_miramurati_moiraforbes_1cb8da16b7cf
+Change: FOLLOW (inferred from account IDs)
+Source: @miramurati (ID 180115578) https://x.com/miramurati
+Target: @moiraforbes (ID 42212356) https://x.com/moiraforbes
+X account fields (JSON extract): {"id":"42212356","name":"Moira Forbes","username":"moiraforbes"}
+Observed at (UTC): 2026-12-29T02:07:00.201Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 669
+GET https://api.twitter.com/2/users/180115578/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T14:59:08.147Z to 2026-12-28T14:59:08.552Z, HTTP 200, SHA-256 ed7895918c907e6d80b980609316dd2a99d4db0c7a9fc1eceafaf57c1da0b57f
+Private snapshot SHA-256 (uncompressed): 31621eb6e0443b35371f298c26646a34161aa7a1fad6b85a817ebeb18cfe46f9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 670
+GET https://api.twitter.com/2/users/180115578/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T02:06:59.863Z to 2026-12-29T02:07:00.201Z, HTTP 200, SHA-256 c812ecf9cf60a46d3821a1f75103c4b34754f12e684690f27a4ddbe412eda07a
+Private snapshot SHA-256 (uncompressed): b6803f9a31b9385a6f1354ea828b6ad330c8312ebdccf29a513ef03709ad3be2
