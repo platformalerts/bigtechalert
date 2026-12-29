@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 033754864_FOLLOW_petersellis_SCHIZO_FREQ_d159c7d39291
+Change: FOLLOW (inferred from account IDs)
+Source: @petersellis (ID 15093118) https://x.com/petersellis
+Target: @SCHIZO_FREQ (ID 1240784920831762433) https://x.com/SCHIZO_FREQ
+X account fields (JSON extract): {"id":"1240784920831762433","name":"Lukas (computer)🛡️","username":"SCHIZO_FREQ"}
+Observed at (UTC): 2026-12-29T03:37:54.864Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1259
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T03:11:41.111Z to 2026-12-29T03:11:41.541Z, HTTP 200, SHA-256 1d414dd73ce8f6f6bcf8251dbc2207ce5ea7ab069e26f0cf41cebcf3a321ac4b
+Page 2: 2026-12-29T03:11:41.545Z to 2026-12-29T03:11:41.860Z, HTTP 200, SHA-256 a8bd11a24ed8107f4be94d55acdb8698f7d987cdcd511f30861ad3c76e9958b7
+Private snapshot SHA-256 (uncompressed): 44d048ff467f437efa4b771ac75f05122f5db0253bf7c8ad8eab2698e209bef8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1260
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T03:37:53.953Z to 2026-12-29T03:37:54.520Z, HTTP 200, SHA-256 2400c12320df99144d84f870aaae32eeb68fee5b3005bab1f5cd0905a9b5b8b5
+Page 2: 2026-12-29T03:37:54.525Z to 2026-12-29T03:37:54.864Z, HTTP 200, SHA-256 c7c2cbc39b180d1a0934d512cda3397a542d6f1d46b631dfeb402b3df4a6b7da
+Private snapshot SHA-256 (uncompressed): c56eecbb4348ee063578cdd0c832c55217f99202b0c4f6aa752f9b317eb63447
