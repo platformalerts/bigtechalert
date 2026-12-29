@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 110110158_UNFOLLOW_willdepue_stevenstrogatz_d25fb0ccc9bd.txt
+Original SHA-256: 552d3c605c4d674103c8ab217bb9163b1c14ff9c6eca30017dbecf043903402a
+Change: UNFOLLOW @willdepue (ID 998575387067142144) -> @stevenstrogatz (ID 579299426)
+Original observation (UTC): 2026-12-29T11:01:10.158Z
+Verified at (UTC): 2026-12-29T11:31:18.643Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-29T11:01:13.521Z
+Profile response SHA-256: 97a4e2af7987edab7272b49d6691401da05758bca0596f756e0cfb6d5c3b8465
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2922
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T11:31:17.469Z to 2026-12-29T11:31:17.852Z, HTTP 200, SHA-256 08f91c9f204f0b320f5fa8d7ad4fab6a80e756cf92ec6bccf40c86170502034c
+Page 2: 2026-12-29T11:31:17.856Z to 2026-12-29T11:31:18.222Z, HTTP 200, SHA-256 b00ca74e067e0a7507134578284a7cf1d55964c3aeb9cdd55270310c68e8cab5
+Page 3: 2026-12-29T11:31:18.232Z to 2026-12-29T11:31:18.643Z, HTTP 200, SHA-256 22e34e6181090d07df36ceadf976451918829e001b83097f7c6a7662282c00f1
+Private snapshot SHA-256 (uncompressed): 65c35bd23ad7365aafb5f783285dc3945b163629787abe6f4187fd07d31c1763
