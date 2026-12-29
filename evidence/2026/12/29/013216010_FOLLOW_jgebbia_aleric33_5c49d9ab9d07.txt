@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 013216010_FOLLOW_jgebbia_aleric33_5c49d9ab9d07
+Change: FOLLOW (inferred from account IDs)
+Source: @jgebbia (ID 11417802) https://x.com/jgebbia
+Target: @aleric33 (ID 2128009436463865856) https://x.com/aleric33
+X account fields (JSON extract): {"id":"2128009436463865856","name":"Alex Erickson","username":"aleric33"}
+Observed at (UTC): 2026-12-29T01:32:16.010Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1503
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T12:43:16.273Z to 2026-12-28T12:43:16.656Z, HTTP 200, SHA-256 ebb29794e38f775474e5fb97bee5c0ceeb33379cdbb99ce25235b7e050174986
+Page 2: 2026-12-28T12:43:16.661Z to 2026-12-28T12:43:16.943Z, HTTP 200, SHA-256 ba01537e407226a0cfefa188654d27e0915fe6c62171a08c7b8990486062cf98
+Private snapshot SHA-256 (uncompressed): 431226c75cfee392f0a7d4ee165d311c795728a063310d8a55d950586e39a677
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1504
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T01:32:15.263Z to 2026-12-29T01:32:15.681Z, HTTP 200, SHA-256 1c49e3d3ac20edda029d3b7b2b539a5ecb6586747fb4b4eda7e74c42081aea75
+Page 2: 2026-12-29T01:32:15.686Z to 2026-12-29T01:32:16.010Z, HTTP 200, SHA-256 ca463e2ca53e9e0a801878e9d502b831bae40312e05f4aefd0cbce3105fc32e0
+Private snapshot SHA-256 (uncompressed): bbb83491d92bda9a427b9524a2cf8994b4dfbad919a3bb2b980519755047f874
