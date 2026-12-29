@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 223006869_FOLLOW_travisk_mahrukhpixel_993a02a9dff1.txt
+Original SHA-256: d02f8e3d818d824fe6767cff8b01eea26220b8ca071e79a690d49fa1cacd62e4
+Change: FOLLOW @travisk (ID 9729502) -> @mahrukhpixel (ID 2080212602001727488)
+Original observation (UTC): 2026-12-29T22:30:06.869Z
+Verified at (UTC): 2026-12-29T23:00:14.000Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T22:30:15.047Z
+Profile response SHA-256: edd64c977b1d14f7361fd561b94d7c39f96fea8a2f75c37d20f7ea39ce927f19
+Latest visible post (UTC): 2026-12-29T17:56:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 911
+GET https://api.twitter.com/2/users/9729502/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T23:00:13.631Z to 2026-12-29T23:00:14.000Z, HTTP 200, SHA-256 0439c6cb4be8f24c91cf25924e8992099ce7d481b2e72dc8651b60ed95b6965b
+Private snapshot SHA-256 (uncompressed): 5bda86358251b1c5394e1784b5f68d1793ab38ad72597fcada812090ee7bb94d
