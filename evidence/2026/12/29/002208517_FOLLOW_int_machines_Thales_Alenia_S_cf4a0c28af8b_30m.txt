@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 002208517_FOLLOW_int_machines_Thales_Alenia_S_cf4a0c28af8b.txt
+Original SHA-256: 786b4c9780ba9534778596b34d969b0b338110fff08d77558eabfec25d6ddcbf
+Change: FOLLOW @int_machines (ID 1617987241) -> @Thales_Alenia_S (ID 4823641894)
+Original observation (UTC): 2026-12-29T00:22:08.517Z
+Verified at (UTC): 2026-12-29T00:52:10.130Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T00:22:14.358Z
+Profile response SHA-256: f2f727d44c1b1e0b2391c92e390154aaf6aa553c2b669585a223274e45064e09
+Latest visible post (UTC): 2026-12-28T14:47:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 432
+GET https://api.twitter.com/2/users/1617987241/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T00:52:09.843Z to 2026-12-29T00:52:10.130Z, HTTP 200, SHA-256 30959659a3efb0e47a15234d7294f46b301c91a6b5c687993cfdb0909747cf4c
+Private snapshot SHA-256 (uncompressed): 9d8b16699df306b8fef053d85904e6421cc36ed0b1cfedba81c8a25e1b70f541
