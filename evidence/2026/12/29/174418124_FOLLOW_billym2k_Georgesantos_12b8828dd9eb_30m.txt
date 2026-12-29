@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 174418124_FOLLOW_billym2k_Georgesantos_12b8828dd9eb.txt
+Original SHA-256: 24f4fe34899525ff86e46903346012b79c11f2bb18b2dd895783701ae9d49b9e
+Change: FOLLOW @billym2k (ID 30699048) -> @Georgesantos (ID 1174153996363345921)
+Original observation (UTC): 2026-12-29T17:44:18.124Z
+Verified at (UTC): 2026-12-29T18:14:19.129Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T17:44:27.076Z
+Profile response SHA-256: a9a224fafb2db82bf4930f2a22ba9a198471b542606f39169a31a62e26ec492b
+Latest visible post (UTC): 2026-12-29T09:03:40Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T18:14:18.846Z to 2026-12-29T18:14:19.129Z, HTTP 200, SHA-256 802bda2372daef2c364a12629f2c4b3e80858a58982c5242d683e22670f9620b
+Private snapshot SHA-256 (uncompressed): 683b4a978e534e3ca6777987ed446ed23d184fb9531d01907da2561cb11be9bd
