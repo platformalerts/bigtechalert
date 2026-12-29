@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 105424098_FOLLOW_levie_PulverDustin_f4c2197b3814.txt
+Original SHA-256: e119840c03d41c503093f2ccae59d391a48b39cfa0060a7ebc9a399045d8cd3a
+Change: FOLLOW @levie (ID 914061) -> @PulverDustin (ID 1945160528156065792)
+Original observation (UTC): 2026-12-29T10:54:24.098Z
+Verified at (UTC): 2026-12-29T11:24:35.265Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T10:54:33.437Z
+Profile response SHA-256: a74690e003ea0de75fa3c5513a31c22854708f03c0f086c4a7144f42b99caf2f
+Latest visible post (UTC): 2026-12-29T09:08:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 978
+GET https://api.twitter.com/2/users/914061/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T11:24:34.844Z to 2026-12-29T11:24:35.265Z, HTTP 200, SHA-256 628ce6c2a58776a1d57a5991fd97812cdd41e858a4b4bc6a93a4364144b46bf9
+Private snapshot SHA-256 (uncompressed): a2197af701385ec1c1b255190f7cf033c51af93c47eb245954979e252a2807bb
