@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190207934_FOLLOW_eladgil_saprmarks_190870bb5124.txt
+Original SHA-256: e4400b75cf196f1f9090a7401288395d5b2a1658daac8da1ba1fb558a8cb15cf
+Change: FOLLOW @eladgil (ID 6535212) -> @saprmarks (ID 1712234210109587456)
+Original observation (UTC): 2026-12-29T19:02:07.934Z
+Verified at (UTC): 2026-12-29T19:32:14.608Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T19:02:12.312Z
+Profile response SHA-256: 5acd452ab63eb3a3245113aa31ebda152bc25530f4992580147a1d21f9b86b4f
+Latest visible post (UTC): 2026-12-27T23:06:24Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1879
+GET https://api.twitter.com/2/users/6535212/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T19:32:13.603Z to 2026-12-29T19:32:14.199Z, HTTP 200, SHA-256 d4c1f89a90839190657fbde4dc21bdfc05564f494aa63aaa9b60690be09ec4f7
+Page 2: 2026-12-29T19:32:14.202Z to 2026-12-29T19:32:14.608Z, HTTP 200, SHA-256 45e219f8f4135394a85a9f84d1c31462525b1e149ea426f80c2f575a627e1249
+Private snapshot SHA-256 (uncompressed): 57204dd3bea16872f968adaa0468cd98e45f63249dd1df95bb96e984fa4451ac
