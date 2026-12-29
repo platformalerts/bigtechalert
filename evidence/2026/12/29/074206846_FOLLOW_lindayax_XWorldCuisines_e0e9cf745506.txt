@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 074206846_FOLLOW_lindayax_XWorldCuisines_e0e9cf745506
+Change: FOLLOW (inferred from account IDs)
+Source: @lindayax (ID 548263294) https://x.com/lindayax
+Target: @XWorldCuisines (ID 1690325900162736130) https://x.com/XWorldCuisines
+X account fields (JSON extract): {"id":"1690325900162736130","name":"𝕏 Cuisines","username":"XWorldCuisines"}
+Observed at (UTC): 2026-12-29T07:42:06.846Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1669
+GET https://api.twitter.com/2/users/548263294/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T19:01:20.167Z to 2026-12-28T19:01:20.618Z, HTTP 200, SHA-256 da3850046b28d5366f55af084d06b6b920726f64ead79eb5698cca4e44d86d03
+Page 2: 2026-12-28T19:01:20.623Z to 2026-12-28T19:01:21.051Z, HTTP 200, SHA-256 995f09bb81ff38b781f06e0c2a984f9b933affbf071f4525c0687a634ef747b8
+Private snapshot SHA-256 (uncompressed): 742c41fff3cf7cfb728e1fd9aa2fe83d7fc1ddde62dd0e34f921625699e754ca
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1670
+GET https://api.twitter.com/2/users/548263294/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T07:42:06.095Z to 2026-12-29T07:42:06.515Z, HTTP 200, SHA-256 be183260502525fc42d44f8adce9079592acf9e80f37bd8df53cd5c01112792f
+Page 2: 2026-12-29T07:42:06.520Z to 2026-12-29T07:42:06.846Z, HTTP 200, SHA-256 85c4870a5cdaa7f02e6d001215fc3aa68acf696b3a65984e0d4856e62ea3590f
+Private snapshot SHA-256 (uncompressed): 0b8ec3ae886bccd40583be896b0672a6aa732d40cf30de827241e2150d66b55f
