@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 193616555_FOLLOW_stephengillett_ianmiles_f6029afc493b
+Change: FOLLOW (inferred from account IDs)
+Source: @stephengillett (ID 16847211) https://x.com/stephengillett
+Target: @ianmiles (ID 16106584) https://x.com/ianmiles
+X account fields (JSON extract): {"id":"16106584","name":"Ian Miles Cheong","username":"ianmiles"}
+Observed at (UTC): 2026-12-29T19:36:16.555Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 966
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T05:08:36.066Z to 2026-12-29T05:08:36.534Z, HTTP 200, SHA-256 f56b63d855a5470cc2f4ed642623fa6f8815965a099ca13a8aa80706d5887c1f
+Private snapshot SHA-256 (uncompressed): 31b074ff0f65422d90b3359470ce5bda49219ac71b5a13cf0d1ecebbf523ba92
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 967
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T19:36:16.146Z to 2026-12-29T19:36:16.555Z, HTTP 200, SHA-256 8f8e6b3c42608d3c871e5d84739d81974b9b993e4d72f0f47d3523dd300fef76
+Private snapshot SHA-256 (uncompressed): b9c7f793f6b538e632af04b4d75bf7909079234258089decf814bdc82718e184
