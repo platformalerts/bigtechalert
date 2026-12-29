@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 011815224_FOLLOW___alpoge___joannejang_4be578d5ce78
+Change: FOLLOW (inferred from account IDs)
+Source: @__alpoge__ (ID 1824947668763992064) https://x.com/__alpoge__
+Target: @joannejang (ID 1040475510193545216) https://x.com/joannejang
+X account fields (JSON extract): {"id":"1040475510193545216","name":"Joanne Jang","username":"joannejang"}
+Observed at (UTC): 2026-12-29T01:18:15.224Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 263
+GET https://api.twitter.com/2/users/1824947668763992064/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T21:02:06.677Z to 2026-12-28T21:02:07.200Z, HTTP 200, SHA-256 452f7d5eec1c426e9c03dcafbec736d1e1350bd1a1b562d72089a045854847c5
+Private snapshot SHA-256 (uncompressed): 58af253a4c9ea20ccd82b09ebd708a71f89dc75e51a6396b32e2de68c56cd69f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 264
+GET https://api.twitter.com/2/users/1824947668763992064/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T01:18:14.769Z to 2026-12-29T01:18:15.224Z, HTTP 200, SHA-256 553053314a6d5ef3778040a514e03011871496369e4593e537263cd8d56ded0d
+Private snapshot SHA-256 (uncompressed): 1cee830793eda4205329e2ea2e0c9098789ec256839f12c9e79e3e60e7649f9c
