@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 020028023_FOLLOW_brendaneich_jrysana_cc93700d3012
+Change: FOLLOW (inferred from account IDs)
+Source: @brendaneich (ID 9533042) https://x.com/brendaneich
+Target: @jrysana (ID 1631098415424610307) https://x.com/jrysana
+X account fields (JSON extract): {"id":"1631098415424610307","name":"John","username":"jrysana"}
+Observed at (UTC): 2026-12-29T02:00:28.023Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1865
+GET https://api.twitter.com/2/users/9533042/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T15:41:26.950Z to 2026-12-28T15:41:27.353Z, HTTP 200, SHA-256 54c05d22e380c027ae6c964e52c9fa3fdb471e8fc70c270691f8aa2593a0c8d6
+Page 2: 2026-12-28T15:41:27.355Z to 2026-12-28T15:41:27.745Z, HTTP 200, SHA-256 cffc3b748182ce5d700bb38ee94dbf5d5da0ae824922d608172dafb409501f20
+Private snapshot SHA-256 (uncompressed): 570fb1666bc8712f860f1538690b148b53bf6ba14439d9475572dc711c166e6b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1866
+GET https://api.twitter.com/2/users/9533042/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T02:00:27.094Z to 2026-12-29T02:00:27.458Z, HTTP 200, SHA-256 e9c3803b3532d24d4350b7b36364015e1960ef1fe211447eb461a11468e364d2
+Page 2: 2026-12-29T02:00:27.461Z to 2026-12-29T02:00:28.023Z, HTTP 200, SHA-256 6791a6c9c7b2488370b28dcca379d88ef3c0a7ed7bdb3625cdea50b91ed588d9
+Private snapshot SHA-256 (uncompressed): ba78f4659ccc009174c4c5b7db889d09e9c365316a81683115dcc906aa1dbe30
