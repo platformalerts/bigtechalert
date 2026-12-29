@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 220608903_UNFOLLOW_tumblr_themefromtoast_7dd539224921
+Change: UNFOLLOW (inferred from account IDs)
+Source: @tumblr (ID 52484614) https://x.com/tumblr
+Target: @themefromtoast (ID 1341433747355430916) https://x.com/themefromtoast
+X account fields (JSON extract): {"id":"1341433747355430916","name":"whiskey","username":"themefromtoast"}
+Observed at (UTC): 2026-12-29T22:06:08.903Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 482
+GET https://api.twitter.com/2/users/52484614/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T02:43:57.923Z to 2026-12-29T02:43:58.187Z, HTTP 200, SHA-256 b34f43e6ed1f7b660896d2144e58ed99984da81cad5f4c4b1b899cca7ac23bf5
+Private snapshot SHA-256 (uncompressed): 472a97bc0447fecd3a585b5eec491ab471182bc49bf26050b78f5b0b85be9c8b
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 481
+GET https://api.twitter.com/2/users/52484614/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T22:06:08.579Z to 2026-12-29T22:06:08.903Z, HTTP 200, SHA-256 d0228923c92419ff1b7ae5e76cfebe8c5c7f6af0f67eb1ed46262442eec3acf8
+Private snapshot SHA-256 (uncompressed): 8e638e6112be9e57bb1529bac0f927bc80a02f0f2eb5e546e11e638141f2a06b
