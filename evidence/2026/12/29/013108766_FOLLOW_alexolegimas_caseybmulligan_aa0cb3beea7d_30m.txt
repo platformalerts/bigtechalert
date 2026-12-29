@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 013108766_FOLLOW_alexolegimas_caseybmulligan_aa0cb3beea7d.txt
+Original SHA-256: f6530a30e413365585cdb186fd761426d0867e981d5067265c2754c9dfb5e1ac
+Change: FOLLOW @alexolegimas (ID 1761533439566639105) -> @caseybmulligan (ID 227058271)
+Original observation (UTC): 2026-12-29T01:31:08.766Z
+Verified at (UTC): 2026-12-29T02:01:18.842Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T01:31:12.728Z
+Profile response SHA-256: 61c049a18a51c328a8a186d593789d3a01e6613e92a778036d9e4b01c35e388c
+Latest visible post (UTC): 2026-12-28T15:15:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2194
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T02:01:17.862Z to 2026-12-29T02:01:18.219Z, HTTP 200, SHA-256 8776d2b70d821a629667793b5c2498a7e834bd290a7c6381397b0fd52ed14617
+Page 2: 2026-12-29T02:01:18.221Z to 2026-12-29T02:01:18.574Z, HTTP 200, SHA-256 bd8520379678f41d6edd1a5f8a337cd21319e5802ede84051ba83ba95a9d5bb2
+Page 3: 2026-12-29T02:01:18.581Z to 2026-12-29T02:01:18.842Z, HTTP 200, SHA-256 8a90f6004efb42649930ca21c6727224f61ee138069435703082330722d9cb33
+Private snapshot SHA-256 (uncompressed): d83e4ff99674228ae355f5cdd447b517d8d7766d3370877e3af111b192f21763
