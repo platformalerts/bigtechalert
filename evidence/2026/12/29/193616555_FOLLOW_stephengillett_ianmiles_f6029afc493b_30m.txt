@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 193616555_FOLLOW_stephengillett_ianmiles_f6029afc493b.txt
+Original SHA-256: fc0235fbda289fb998bf2ebd5e0d1e6d870aab1157c11acd396f6273a3773f31
+Change: FOLLOW @stephengillett (ID 16847211) -> @ianmiles (ID 16106584)
+Original observation (UTC): 2026-12-29T19:36:16.555Z
+Verified at (UTC): 2026-12-29T20:06:27.302Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T19:36:23.297Z
+Profile response SHA-256: b3569a3f5e6c19d1c6f28303ce98ee14010e6d1d67908a83f15c4b656b156ba1
+Latest visible post (UTC): 2026-12-29T16:58:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 967
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T20:06:26.871Z to 2026-12-29T20:06:27.302Z, HTTP 200, SHA-256 8f8e6b3c42608d3c871e5d84739d81974b9b993e4d72f0f47d3523dd300fef76
+Private snapshot SHA-256 (uncompressed): 2972d71b9cba0491721b2c7109239387cc2a2d7841f11fd25f66b89269fc2ed6
