@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 031141860_FOLLOW_petersellis_darshanraju_28d5977541d2.txt
+Original SHA-256: ab04774f420f623bf2476314dd6b774231ad12289e024b04e748216a11f4d391
+Change: FOLLOW @petersellis (ID 15093118) -> @darshanraju (ID 2003918856621117442)
+Original observation (UTC): 2026-12-29T03:11:41.860Z
+Verified at (UTC): 2026-12-29T03:41:44.498Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T03:11:43.848Z
+Profile response SHA-256: 4e96a9c44b4087c0318b11e9be1b9a60d1b5123b9d72f51f19f85badf7f0c891
+Latest visible post (UTC): 2026-12-29T00:16:05Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1260
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T03:41:43.848Z to 2026-12-29T03:41:44.204Z, HTTP 200, SHA-256 2400c12320df99144d84f870aaae32eeb68fee5b3005bab1f5cd0905a9b5b8b5
+Page 2: 2026-12-29T03:41:44.208Z to 2026-12-29T03:41:44.498Z, HTTP 200, SHA-256 c7c2cbc39b180d1a0934d512cda3397a542d6f1d46b631dfeb402b3df4a6b7da
+Private snapshot SHA-256 (uncompressed): 2c9d9a4d18323efe025371487d3fcbc0e31de9627ea42e7a3a18d45684859e30
