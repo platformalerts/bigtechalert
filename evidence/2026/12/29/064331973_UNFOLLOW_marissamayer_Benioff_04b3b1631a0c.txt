@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 064331973_UNFOLLOW_marissamayer_Benioff_04b3b1631a0c
+Change: UNFOLLOW (inferred from account IDs)
+Source: @marissamayer (ID 17503180) https://x.com/marissamayer
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-29T06:43:31.973Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 501
+GET https://api.twitter.com/2/users/17503180/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T23:54:13.038Z to 2026-12-28T23:54:13.387Z, HTTP 200, SHA-256 ba6bd64bb7734f9409d9273696f7f2ddc478661e5e42f02b3b4e8fe98183cbea
+Private snapshot SHA-256 (uncompressed): 7370f7284165095b52d82b5a2570f72a7e3bb67c9af54dcfde6f1d7ac2f8c877
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 500
+GET https://api.twitter.com/2/users/17503180/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T06:43:31.645Z to 2026-12-29T06:43:31.973Z, HTTP 200, SHA-256 ca621b2d592a31bc0dab12f1fdfa5524e497a58856b1937a35d033cc7a782bc6
+Private snapshot SHA-256 (uncompressed): 1a8c408617c5a12e8cc3f98188fac32f771837f836c80fe7cba3d3e8e96d1a1d
