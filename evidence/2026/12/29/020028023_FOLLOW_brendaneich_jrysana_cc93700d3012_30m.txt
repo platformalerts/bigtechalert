@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 020028023_FOLLOW_brendaneich_jrysana_cc93700d3012.txt
+Original SHA-256: b5cf1dafa3661881fc194ecc4148777f78d3724a22dc2631fb1f4c5ab0d90511
+Change: FOLLOW @brendaneich (ID 9533042) -> @jrysana (ID 1631098415424610307)
+Original observation (UTC): 2026-12-29T02:00:28.023Z
+Verified at (UTC): 2026-12-29T02:30:29.570Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T02:00:35.267Z
+Profile response SHA-256: 241fe63743c2cbc1ea6506671063120335a116cf11259a1204db677d730b68da
+Latest visible post (UTC): 2026-12-29T00:42:42Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1866
+GET https://api.twitter.com/2/users/9533042/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T02:30:28.862Z to 2026-12-29T02:30:29.226Z, HTTP 200, SHA-256 e9c3803b3532d24d4350b7b36364015e1960ef1fe211447eb461a11468e364d2
+Page 2: 2026-12-29T02:30:29.229Z to 2026-12-29T02:30:29.570Z, HTTP 200, SHA-256 6791a6c9c7b2488370b28dcca379d88ef3c0a7ed7bdb3625cdea50b91ed588d9
+Private snapshot SHA-256 (uncompressed): d0693e468488e9e712a47da980098cab295c17e0802b3bf4300b9971f99be24c
