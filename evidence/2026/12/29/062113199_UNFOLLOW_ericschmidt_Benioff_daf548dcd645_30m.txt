@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 062113199_UNFOLLOW_ericschmidt_Benioff_daf548dcd645.txt
+Original SHA-256: 86379001ead02e05916fc304d0a8fce5a8e823fb8f0824cc0161f24ea1e946d0
+Change: UNFOLLOW @ericschmidt (ID 93957809) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-29T06:21:13.199Z
+Verified at (UTC): 2026-12-29T06:51:20.222Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T06:21:23.277Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 256
+GET https://api.twitter.com/2/users/93957809/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T06:51:19.945Z to 2026-12-29T06:51:20.222Z, HTTP 200, SHA-256 57b35049d4ce04a46206cab34b7873b5cff9c7d5fa896789bc071925db64a94d
+Private snapshot SHA-256 (uncompressed): 0053ff6a6feedfa5d3bd125bde4ee8e4f0d9e9d3005760ad5b8e3cf453a7701c
