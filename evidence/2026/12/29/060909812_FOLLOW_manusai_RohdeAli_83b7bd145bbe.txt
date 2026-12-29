@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 060909812_FOLLOW_manusai_RohdeAli_83b7bd145bbe
+Change: FOLLOW (inferred from account IDs)
+Source: @manusai (ID 1897259968958730240) https://x.com/manusai
+Target: @RohdeAli (ID 1204290271183167488) https://x.com/RohdeAli
+X account fields (JSON extract): {"id":"1204290271183167488","name":"Ali Rohde","username":"RohdeAli"}
+Observed at (UTC): 2026-12-29T06:09:09.812Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 34
+GET https://api.twitter.com/2/users/1897259968958730240/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T11:38:07.308Z to 2026-12-28T11:38:07.521Z, HTTP 200, SHA-256 edd9d709848c18457777c681a9e3dacd9f0fa9ce5d1bdda469f06d33a0d460a0
+Private snapshot SHA-256 (uncompressed): 215b6db558508d7d5a6dc5d7233fa1b47fa72d64fbb494aee3edcdfbc0ddd219
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 35
+GET https://api.twitter.com/2/users/1897259968958730240/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T06:09:09.582Z to 2026-12-29T06:09:09.812Z, HTTP 200, SHA-256 299cbcc1ce71d94edbb9b694994480197336aeb996a35806bd407578ff908063
+Private snapshot SHA-256 (uncompressed): 331fffdc26e517fef0d04b0fc5387f1eb5ab56934496267beea95e52325236af
