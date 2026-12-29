@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190129689_UNFOLLOW_yacinemtb_rahulbreddy_0a8ed8511fb1.txt
+Original SHA-256: 32773d3a8f974319df543b16b53eefbb481c0742ce16dc6bbce86e2f4a8c3a4a
+Change: UNFOLLOW @yacinemtb (ID 1173552893003255808) -> @rahulbreddy (ID 234108302)
+Original observation (UTC): 2026-12-29T19:01:29.689Z
+Verified at (UTC): 2026-12-29T19:31:41.603Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-29T19:01:40.088Z
+Profile response SHA-256: a6bf75e5c192feab587d2a4c6bc864c00a92e7ee1e66b4c3be5df562dbfeb17e
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6611
+GET https://api.twitter.com/2/users/1173552893003255808/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-29T19:31:38.855Z to 2026-12-29T19:31:39.243Z, HTTP 200, SHA-256 e788c013872ff3ed78b7ba57baafe63a6c9697019e9c28f3082e94f1aef60d43
+Page 2: 2026-12-29T19:31:39.247Z to 2026-12-29T19:31:39.650Z, HTTP 200, SHA-256 05a85e598aec4109641b895c1d6d37f2d9e74f0024dbf5952477b20fdf7e5441
+Page 3: 2026-12-29T19:31:39.665Z to 2026-12-29T19:31:40.018Z, HTTP 200, SHA-256 5a867cdef71cdd2770845007b821a42490f1b37c878f3974bf3d0d14cf450ae7
+Page 4: 2026-12-29T19:31:40.023Z to 2026-12-29T19:31:40.392Z, HTTP 200, SHA-256 8b44f8b82396f2328c9284d16a7316753fc12abe14c20aa88ee332957d9dc26f
+Page 5: 2026-12-29T19:31:40.407Z to 2026-12-29T19:31:40.824Z, HTTP 200, SHA-256 983b6502f0cc334962e34c4434a57cbf3512a207209a9d47eac30ac224f9286b
+Page 6: 2026-12-29T19:31:40.834Z to 2026-12-29T19:31:41.260Z, HTTP 200, SHA-256 3908ccdcc078eda712b29051bb58d2b24854c2c6b2cef397642863ffb0680f89
+Page 7: 2026-12-29T19:31:41.269Z to 2026-12-29T19:31:41.603Z, HTTP 200, SHA-256 ba17e44b39b7636207c9d8325f6326e5e9c2b53d5f3dd49536fee1d5dbdd3c27
+Private snapshot SHA-256 (uncompressed): c74a799fa315cb39a180a1dbab2ca222be721a4b02214117788ddd16ee3c2ed2
