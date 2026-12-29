@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 075011977_FOLLOW_chromiumdev_chriscoyier_afa0e1bf1883.txt
+Original SHA-256: e4825b042eca59ae244230c21a72b71c7e2409c9458ef3d06c8e9c2a229046e7
+Change: FOLLOW @chromiumdev (ID 113713261) -> @chriscoyier (ID 793830)
+Original observation (UTC): 2026-12-29T07:50:11.977Z
+Verified at (UTC): 2026-12-29T08:20:18.129Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T07:50:15.029Z
+Profile response SHA-256: 6a87b1df8f5300a03427ae13c465e7393cb5ad285362ae8a1ebafa3071a67f2b
+Latest visible post (UTC): 2026-12-28T21:48:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 136
+GET https://api.twitter.com/2/users/113713261/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T08:20:17.873Z to 2026-12-29T08:20:18.129Z, HTTP 200, SHA-256 ce99aaa1f78d6450e3388dab0dd7b443906df9657dda45d4a1b6adef2d074551
+Private snapshot SHA-256 (uncompressed): aa911e8ddf20daa4dd10a6d2c8fd862e0b82d7f55c4acda0ef39d87fe26752b5
