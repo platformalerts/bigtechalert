@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 000811205_FOLLOW_garrytan_vladsvitanko_af1343898fec.txt
+Original SHA-256: 4cdd6255fb9cbdd6f669ddc934d30c0a709057a010d5bb0785f6b5f7ef1a1eb2
+Change: FOLLOW @garrytan (ID 11768582) -> @vladsvitanko (ID 1503103222302621701)
+Original observation (UTC): 2026-12-29T00:08:11.205Z
+Verified at (UTC): 2026-12-29T00:38:22.927Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T00:08:19.272Z
+Profile response SHA-256: 57a6c98d7c0d8cb6434f960671467ecb49dbb253255eb79cbacec36e5d4d7825
+Latest visible post (UTC): 2026-12-28T23:51:05Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5733
+GET https://api.twitter.com/2/users/11768582/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-29T00:38:20.227Z to 2026-12-29T00:38:20.622Z, HTTP 200, SHA-256 c0d3762112437b2c3f658415bc9c23265b80fd481b192d9199395def32adbfee
+Page 2: 2026-12-29T00:38:20.624Z to 2026-12-29T00:38:21.010Z, HTTP 200, SHA-256 930d1bff6c1ef90237d32b4710d6478027c537329f33c77df29464205046b701
+Page 3: 2026-12-29T00:38:21.015Z to 2026-12-29T00:38:21.497Z, HTTP 200, SHA-256 55a6d7613661141a637e441b24a0b1fff1129e900854e6b2bafa813209d89015
+Page 4: 2026-12-29T00:38:21.503Z to 2026-12-29T00:38:21.925Z, HTTP 200, SHA-256 874a76272aacde54baf383f74c87a926e1d79311094379ffde27092eb54c8958
+Page 5: 2026-12-29T00:38:21.934Z to 2026-12-29T00:38:22.514Z, HTTP 200, SHA-256 9486ec91b67c2ee2dcc2b6efd1244c729d68009f4ffa874795b931e2fc5c2709
+Page 6: 2026-12-29T00:38:22.517Z to 2026-12-29T00:38:22.927Z, HTTP 200, SHA-256 585ea38a73ffb1bce5f525637dca716462b6099ad8d8b2a00985a3d2f0c14054
+Private snapshot SHA-256 (uncompressed): 28c7acbeb4c20f7b0c82ff6f2cb00d2e85d5aad334e3be0bb2183695f4262ff8
