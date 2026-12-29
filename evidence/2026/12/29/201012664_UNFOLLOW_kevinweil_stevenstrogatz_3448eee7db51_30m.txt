@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 201012664_UNFOLLOW_kevinweil_stevenstrogatz_3448eee7db51.txt
+Original SHA-256: 565bbc1cfdba5be00f684a694ac6a33e2830f6ee771833ba2f837ba922e714ad
+Change: UNFOLLOW @kevinweil (ID 3452911) -> @stevenstrogatz (ID 579299426)
+Original observation (UTC): 2026-12-29T20:10:12.664Z
+Verified at (UTC): 2026-12-29T20:40:17.158Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-29T20:10:21.106Z
+Profile response SHA-256: 97a4e2af7987edab7272b49d6691401da05758bca0596f756e0cfb6d5c3b8465
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2771
+GET https://api.twitter.com/2/users/3452911/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T20:40:15.854Z to 2026-12-29T20:40:16.313Z, HTTP 200, SHA-256 b77aff081701706c8e96efc5b9824eb7e559903e1ddd3848422a53e30b851437
+Page 2: 2026-12-29T20:40:16.316Z to 2026-12-29T20:40:16.785Z, HTTP 200, SHA-256 305bde5f857a05a73d2a7d2c9b18b9ba2035e8ce7a887500f3e339216308b182
+Page 3: 2026-12-29T20:40:16.790Z to 2026-12-29T20:40:17.158Z, HTTP 200, SHA-256 e7143a57efe5910bdb11fbe239f7e002c307a9335b949d17d8703bd7df693b59
+Private snapshot SHA-256 (uncompressed): 5afbd632834770a5d1e5bc79503d271ff1beccba24ef5304aa91fa0395eb3951
