@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 190207934_FOLLOW_eladgil_saprmarks_190870bb5124
+Change: FOLLOW (inferred from account IDs)
+Source: @eladgil (ID 6535212) https://x.com/eladgil
+Target: @saprmarks (ID 1712234210109587456) https://x.com/saprmarks
+X account fields (JSON extract): {"id":"1712234210109587456","name":"Samuel Marks","username":"saprmarks"}
+Observed at (UTC): 2026-12-29T19:02:07.934Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1879
+GET https://api.twitter.com/2/users/6535212/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T23:13:19.238Z to 2026-12-26T23:13:19.584Z, HTTP 200, SHA-256 fc75a9a4fb1edd17e850b10c8d32f3af9b86d980f40756848ef6671794b7b117
+Page 2: 2026-12-26T23:13:19.586Z to 2026-12-26T23:13:20.161Z, HTTP 200, SHA-256 2b9ea8b12049399678f64d7c48a29a9144eb95fbc0c130a4173efd7886298575
+Private snapshot SHA-256 (uncompressed): 151528783d38e3423ae691f302e1fa75e4ab3886d08d7efa9a2ecfd9206f673e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1879
+GET https://api.twitter.com/2/users/6535212/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T19:02:07.138Z to 2026-12-29T19:02:07.539Z, HTTP 200, SHA-256 d4c1f89a90839190657fbde4dc21bdfc05564f494aa63aaa9b60690be09ec4f7
+Page 2: 2026-12-29T19:02:07.545Z to 2026-12-29T19:02:07.934Z, HTTP 200, SHA-256 45e219f8f4135394a85a9f84d1c31462525b1e149ea426f80c2f575a627e1249
+Private snapshot SHA-256 (uncompressed): d82a245b024278ff98ad4930f131d2f617d84c8c4ab0cb2d94362bd32686b6ae
