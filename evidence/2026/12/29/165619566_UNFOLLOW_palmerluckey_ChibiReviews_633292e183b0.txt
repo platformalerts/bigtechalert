@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 165619566_UNFOLLOW_palmerluckey_ChibiReviews_633292e183b0
+Change: UNFOLLOW (inferred from account IDs)
+Source: @palmerluckey (ID 294306372) https://x.com/palmerluckey
+Target: @ChibiReviews (ID 2462889674) https://x.com/ChibiReviews
+X account fields (JSON extract): {"id":"2462889674","name":"Chibi Reviews","username":"ChibiReviews"}
+Observed at (UTC): 2026-12-29T16:56:19.566Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2356
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T16:46:14.660Z to 2026-12-28T16:46:15.060Z, HTTP 200, SHA-256 99b9d35bcb82bcc1f0a0341956bf1f3f54d464360280537546c118b1276aa82b
+Page 2: 2026-12-28T16:46:15.064Z to 2026-12-28T16:46:15.444Z, HTTP 200, SHA-256 1e1107af6fda272b3b614b82b4780997cab45c6bfe3632d93a5ee978138b1d02
+Page 3: 2026-12-28T16:46:15.451Z to 2026-12-28T16:46:15.745Z, HTTP 200, SHA-256 e56013bba3c8d2a3b230f27c0b7ba0e0c4385b39bd192944be4e1d4d203342d6
+Private snapshot SHA-256 (uncompressed): 79c41281102f54fee1051c712fb2e9d08cbc9acad42f697bedeeab0aee44fc94
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2357
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T16:56:18.415Z to 2026-12-29T16:56:18.843Z, HTTP 200, SHA-256 f136d470253d1146ae8f5fa0d6394da1fac63c8b17852d5009355b129c15730c
+Page 2: 2026-12-29T16:56:18.848Z to 2026-12-29T16:56:19.240Z, HTTP 200, SHA-256 6a21b0e2d127ccdeeafb6413b2db926ba6be486158f527c503ec7f14ce0aabe1
+Page 3: 2026-12-29T16:56:19.245Z to 2026-12-29T16:56:19.566Z, HTTP 200, SHA-256 215d26a3fe38626353822c1ed2164ab00bd045554bc56acdffc6511345d9b888
+Private snapshot SHA-256 (uncompressed): a8576841bb1619d91b40f1586ef605a66b1bc614619abf2927d17e7927701b1d
