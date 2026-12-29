@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 231627211_FOLLOW_eshear_eltokh7_e6bec27b8a9c.txt
+Original SHA-256: 6df3752d1e66ed027fe47daa28696c4d9cae9a94435271ba2c7cc4229fede813
+Change: FOLLOW @eshear (ID 905201) -> @eltokh7 (ID 267078542)
+Original observation (UTC): 2026-12-29T23:16:27.211Z
+Verified at (UTC): 2026-12-29T23:46:37.541Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T23:16:34.817Z
+Profile response SHA-256: 36215de8ee863e1e389a210c6f8432aeaafd62379665293ac1661609f8b5b934
+Latest visible post (UTC): 2026-12-29T23:08:17Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1280
+GET https://api.twitter.com/2/users/905201/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T23:46:36.876Z to 2026-12-29T23:46:37.285Z, HTTP 200, SHA-256 dd1568c548d27e86093a98c4cec8f1ac5ee1fedeb1170ef8c455ba706f02f829
+Page 2: 2026-12-29T23:46:37.286Z to 2026-12-29T23:46:37.541Z, HTTP 200, SHA-256 94f95c90d25c2510501a1c4c20cb717d116ef905480d11202dc445bf847eec68
+Private snapshot SHA-256 (uncompressed): 21652f67fb6d7d4caa4e8b0b28f86d6fe1d5feee0811b9b00e6c149bd48d0605
