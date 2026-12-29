@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 110806831_UNFOLLOW_behance_KavyaKopparapu_5156cb62518d.txt
+Original SHA-256: 4253ebb8a17b672b4e36b9c41caa0eee2349890b0b6979298acfe25c25129c02
+Change: UNFOLLOW @behance (ID 9313022) -> @KavyaKopparapu (ID 18743079)
+Original observation (UTC): 2026-12-29T11:08:06.831Z
+Verified at (UTC): 2026-12-29T11:38:08.571Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-29T11:08:15.252Z
+Profile response SHA-256: 9f44d8614abfd436474b19078cfcb027974ca0ca9008b60d913e36a992cf2fef
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1098
+GET https://api.twitter.com/2/users/9313022/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T11:38:07.869Z to 2026-12-29T11:38:08.300Z, HTTP 200, SHA-256 38a1af62296883678645b657aa535e85e935244766c52f271efafe6cb58b9c44
+Page 2: 2026-12-29T11:38:08.303Z to 2026-12-29T11:38:08.571Z, HTTP 200, SHA-256 7c1f51709d93d8ca39ab7cdc0e9c0fac22ac650e40aeaa4824bec8eca5aa6dcc
+Private snapshot SHA-256 (uncompressed): 0a2a289c013049b8ecad7982a060f405fd923cab482abc7c3b89e1b8a1e00bbf
