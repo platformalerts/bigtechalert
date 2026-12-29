@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 204613715_FOLLOW_kate_rouch_AdrianDittmann_4ae4bcc2f975
+Change: FOLLOW (inferred from account IDs)
+Source: @kate_rouch (ID 2462442644) https://x.com/kate_rouch
+Target: @AdrianDittmann (ID 1420609694402433028) https://x.com/AdrianDittmann
+X account fields (JSON extract): {"id":"1420609694402433028","name":"Adrian Dittmann","username":"AdrianDittmann"}
+Observed at (UTC): 2026-12-29T20:46:13.715Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2952
+GET https://api.twitter.com/2/users/2462442644/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T04:53:42.235Z to 2026-12-29T04:53:42.602Z, HTTP 200, SHA-256 45a0c1e9678afda8be4cdf8f9ffee851d708aa9978bdee9a4e4347e7dd1097d5
+Page 2: 2026-12-29T04:53:42.607Z to 2026-12-29T04:53:42.980Z, HTTP 200, SHA-256 ae8b28adaf89c8ac826f9f3fdf549d0901f7580afb2a1d7d558a0ea7a325fc67
+Page 3: 2026-12-29T04:53:42.987Z to 2026-12-29T04:53:43.410Z, HTTP 200, SHA-256 10e3ef1da480e7a8635d16e78076842cb459059b6dd9dc0b29b7683bf0211d82
+Private snapshot SHA-256 (uncompressed): 21875503fc789ee5ee242acf1ba3c96c7341a2b1bfd902fc1323c8e193595cf2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2953
+GET https://api.twitter.com/2/users/2462442644/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T20:46:12.514Z to 2026-12-29T20:46:12.871Z, HTTP 200, SHA-256 705f18ad454faf2d7a97e5371ebc2bd4dcdb4b2aa3c0b1637084e4b1b7e1afd5
+Page 2: 2026-12-29T20:46:12.874Z to 2026-12-29T20:46:13.294Z, HTTP 200, SHA-256 ac4152e37eb9980b0d593a2ce02fed68d4f356faf165501ed2f62889821e3673
+Page 3: 2026-12-29T20:46:13.297Z to 2026-12-29T20:46:13.715Z, HTTP 200, SHA-256 a103e97d6443d6a73f39845376299a8578b83774c90b3dcd101c10dba941c75f
+Private snapshot SHA-256 (uncompressed): 89736006803bb76721384cbb514aeef3fa64174b9f6a43a8bd6bf3efa902b52c
