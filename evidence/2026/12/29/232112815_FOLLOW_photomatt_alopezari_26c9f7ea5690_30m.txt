@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 232112815_FOLLOW_photomatt_alopezari_26c9f7ea5690.txt
+Original SHA-256: 14f967030f367ba3889d12ba6b20eb8ca8154255b289de2ec4e981cce3e6d53c
+Change: FOLLOW @photomatt (ID 13479) -> @alopezari (ID 1349107585660678144)
+Original observation (UTC): 2026-12-29T23:21:12.815Z
+Verified at (UTC): 2026-12-29T23:51:20.198Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T23:21:16.076Z
+Profile response SHA-256: c4937544d4a5b6930464403ad8348d67cf48e5d5187bcb79d2d06a8de1b278c9
+Latest visible post (UTC): 2026-12-29T23:03:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4790
+GET https://api.twitter.com/2/users/13479/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-29T23:51:18.235Z to 2026-12-29T23:51:18.605Z, HTTP 200, SHA-256 2fd3a930eee9751a5c95896f1c947c41cbce9c5923ccb86e3b32e2a021bbc8b7
+Page 2: 2026-12-29T23:51:18.608Z to 2026-12-29T23:51:19.021Z, HTTP 200, SHA-256 f3dd0548ea75794faa898929cf1d1b52fc1a0a835b053f321961ee3fa76ded70
+Page 3: 2026-12-29T23:51:19.027Z to 2026-12-29T23:51:19.434Z, HTTP 200, SHA-256 147854f1d316dd61ce09ddf913d86166518d916f92f59149f436735b97a8cdd4
+Page 4: 2026-12-29T23:51:19.439Z to 2026-12-29T23:51:19.809Z, HTTP 200, SHA-256 98fba72a1ac87d0cd522ff0d239cbb2c9d4426ff778af177cb38d7cd58f01e03
+Page 5: 2026-12-29T23:51:19.815Z to 2026-12-29T23:51:20.198Z, HTTP 200, SHA-256 1220e1ad3929803c7ab9145cfdede44b86e5300d5267313e5d6daef07566de6a
+Private snapshot SHA-256 (uncompressed): 3aa5e79a57e7b451910fde747b61cc432d41b22f7621d9abce5207b102118acc
