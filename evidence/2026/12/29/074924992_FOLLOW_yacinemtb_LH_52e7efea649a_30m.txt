@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 074924992_FOLLOW_yacinemtb_LH_52e7efea649a.txt
+Original SHA-256: a110967008f0b510e9ca7dcb1c6ac153428824226876dc7c76660af8264bbee6
+Change: FOLLOW @yacinemtb (ID 1173552893003255808) -> @LH (ID 43284947)
+Original observation (UTC): 2026-12-29T07:49:24.992Z
+Verified at (UTC): 2026-12-29T08:19:35.633Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T07:49:32.725Z
+Profile response SHA-256: 438402a3138db4e091db7ec901b50792f8f0b389545e17834adab50e95ae387b
+Latest visible post (UTC): 2026-12-29T07:43:55Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6613
+GET https://api.twitter.com/2/users/1173552893003255808/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-29T08:19:32.847Z to 2026-12-29T08:19:33.200Z, HTTP 200, SHA-256 0c074b3cc6cbcc1b889460306772f57fad7cfc5f8430baf630bedc412163174a
+Page 2: 2026-12-29T08:19:33.207Z to 2026-12-29T08:19:33.599Z, HTTP 200, SHA-256 89533ecd10b01baa68652ca832315ebb9b9973d1555d05c0bd037f02407d708b
+Page 3: 2026-12-29T08:19:33.609Z to 2026-12-29T08:19:33.987Z, HTTP 200, SHA-256 ab0e03ee3770f1a16d370d6314f680f58215d1a8856f1429e2516cccb33162c3
+Page 4: 2026-12-29T08:19:33.992Z to 2026-12-29T08:19:34.490Z, HTTP 200, SHA-256 ff345f219f9fb7a4b3846215bcce90ad3a01ae79e112e3ee5b198e45eaeca4a3
+Page 5: 2026-12-29T08:19:34.498Z to 2026-12-29T08:19:34.828Z, HTTP 200, SHA-256 b2a021489b4f20daa510b13a9f6754cae1ef900ed67ab53d07ff1ddc0b9f169f
+Page 6: 2026-12-29T08:19:34.833Z to 2026-12-29T08:19:35.290Z, HTTP 200, SHA-256 7f1fe5a19962e597bed55b96323d6e804386d0f6a393e01eadd78fd181e2c3ba
+Page 7: 2026-12-29T08:19:35.300Z to 2026-12-29T08:19:35.633Z, HTTP 200, SHA-256 76e50c88a1d510624364a2b0ef3f7ded1ce2299d9e105055db6a74c11a2232a0
+Private snapshot SHA-256 (uncompressed): 2bbf4cd0f1d76b7db4c1e1658e5f184a285300fe9e8e6d257ded2b066a334e51
