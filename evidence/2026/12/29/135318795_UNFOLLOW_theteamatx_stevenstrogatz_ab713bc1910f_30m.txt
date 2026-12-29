@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 135318795_UNFOLLOW_theteamatx_stevenstrogatz_ab713bc1910f.txt
+Original SHA-256: a54a1f2ecc3106ec8d2a0fae3364ca5aab6144ed5c53439ac89857e9f06fa40e
+Change: UNFOLLOW @theteamatx (ID 1963617619) -> @stevenstrogatz (ID 579299426)
+Original observation (UTC): 2026-12-29T13:53:18.795Z
+Verified at (UTC): 2026-12-29T14:23:20.217Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-29T13:53:26.360Z
+Profile response SHA-256: 97a4e2af7987edab7272b49d6691401da05758bca0596f756e0cfb6d5c3b8465
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2107
+GET https://api.twitter.com/2/users/1963617619/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T14:23:18.928Z to 2026-12-29T14:23:19.275Z, HTTP 200, SHA-256 63248eb5e5173cb1d188dbec332db3f3d7ece06f540d44bc156156455087cd51
+Page 2: 2026-12-29T14:23:19.278Z to 2026-12-29T14:23:19.962Z, HTTP 200, SHA-256 4eb31b7f9b85bfc78f55f1f0fb8ddd12ad1422865f28f7d5d0522bdb27c0dd1c
+Page 3: 2026-12-29T14:23:19.967Z to 2026-12-29T14:23:20.217Z, HTTP 200, SHA-256 c37ac031bd90c39c544d12271720dcfeca3a9870fe7ed8734c233bbf3f64a0b5
+Private snapshot SHA-256 (uncompressed): f1db7e19282105e558c559a0ca6c99af3c556ceecd397921ba1f71afa9fee7e8
