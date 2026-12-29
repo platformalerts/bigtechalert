@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 165619566_FOLLOW_palmerluckey_kanashindo_b51d3e87e201.txt
+Original SHA-256: 58a3b3ed7288874fe52a155dcc833d2ffc38433cce48f3290ce6f256394ff4b1
+Change: FOLLOW @palmerluckey (ID 294306372) -> @kanashindo (ID 2247623612)
+Original observation (UTC): 2026-12-29T16:56:19.566Z
+Verified at (UTC): 2026-12-29T17:26:22.153Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T16:56:25.296Z
+Profile response SHA-256: 0d7ab1a575343cfba51860fb169d8018b044c58898b67f612ecb11d25506bb07
+Latest visible post (UTC): 2026-12-29T16:13:24Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2357
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T17:26:20.854Z to 2026-12-29T17:26:21.280Z, HTTP 200, SHA-256 f136d470253d1146ae8f5fa0d6394da1fac63c8b17852d5009355b129c15730c
+Page 2: 2026-12-29T17:26:21.283Z to 2026-12-29T17:26:21.872Z, HTTP 200, SHA-256 6a21b0e2d127ccdeeafb6413b2db926ba6be486158f527c503ec7f14ce0aabe1
+Page 3: 2026-12-29T17:26:21.878Z to 2026-12-29T17:26:22.153Z, HTTP 200, SHA-256 215d26a3fe38626353822c1ed2164ab00bd045554bc56acdffc6511345d9b888
+Private snapshot SHA-256 (uncompressed): 23abdc1b65aab49f437ac598fc0f5fafbcd28a267e3afc55c8d1420dd21304f8
