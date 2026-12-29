@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 013108766_FOLLOW_alexolegimas_caseybmulligan_aa0cb3beea7d
+Change: FOLLOW (inferred from account IDs)
+Source: @alexolegimas (ID 1761533439566639105) https://x.com/alexolegimas
+Target: @caseybmulligan (ID 227058271) https://x.com/caseybmulligan
+X account fields (JSON extract): {"id":"227058271","name":"caseybmulligan","username":"caseybmulligan"}
+Observed at (UTC): 2026-12-29T01:31:08.766Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2193
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T21:16:10.366Z to 2026-12-28T21:16:10.765Z, HTTP 200, SHA-256 990c07d71fb601a46e896f72222a4eb870165f3a5f07bf6854c00fbc9c2a307e
+Page 2: 2026-12-28T21:16:10.767Z to 2026-12-28T21:16:11.146Z, HTTP 200, SHA-256 1a2150021111a8657f36990bcf06b578b4069c94168039c655b05f20ab887940
+Page 3: 2026-12-28T21:16:11.153Z to 2026-12-28T21:16:11.441Z, HTTP 200, SHA-256 58aa2bb00c6d9e70a5daf5288c56ba90dfdcc7e59da24c01af7c323d44d55740
+Private snapshot SHA-256 (uncompressed): efde131ef8052759931926fb7bf93e4913ba37f713834ba7787d06ff044a71a0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2194
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T01:31:07.701Z to 2026-12-29T01:31:08.099Z, HTTP 200, SHA-256 8776d2b70d821a629667793b5c2498a7e834bd290a7c6381397b0fd52ed14617
+Page 2: 2026-12-29T01:31:08.101Z to 2026-12-29T01:31:08.471Z, HTTP 200, SHA-256 bd8520379678f41d6edd1a5f8a337cd21319e5802ede84051ba83ba95a9d5bb2
+Page 3: 2026-12-29T01:31:08.478Z to 2026-12-29T01:31:08.766Z, HTTP 200, SHA-256 8a90f6004efb42649930ca21c6727224f61ee138069435703082330722d9cb33
+Private snapshot SHA-256 (uncompressed): 3e95600fc273e5782783df02beb45659d03f42f15928f32fb0a55539ddc33fc5
