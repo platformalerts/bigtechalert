@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 013216010_FOLLOW_jgebbia_aleric33_5c49d9ab9d07.txt
+Original SHA-256: 47b277f599b90721dd26af2f4854f7638b34d846c5feb49a674026369d4038e6
+Change: FOLLOW @jgebbia (ID 11417802) -> @aleric33 (ID 2128009436463865856)
+Original observation (UTC): 2026-12-29T01:32:16.010Z
+Verified at (UTC): 2026-12-29T02:02:23.586Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T01:32:17.033Z
+Profile response SHA-256: e9622afed0db97e8c8d5ed9894c9a8c0ae4d8d12ddc4b81cb2e58146a7fc8639
+Latest visible post (UTC): 2026-12-29T00:36:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1504
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T02:02:22.895Z to 2026-12-29T02:02:23.276Z, HTTP 200, SHA-256 1c49e3d3ac20edda029d3b7b2b539a5ecb6586747fb4b4eda7e74c42081aea75
+Page 2: 2026-12-29T02:02:23.279Z to 2026-12-29T02:02:23.586Z, HTTP 200, SHA-256 ca463e2ca53e9e0a801878e9d502b831bae40312e05f4aefd0cbce3105fc32e0
+Private snapshot SHA-256 (uncompressed): 910d04f1bb3187e35ca7f868ddd4c74127657f3dbbc1e29d216cf6aca33560dd
