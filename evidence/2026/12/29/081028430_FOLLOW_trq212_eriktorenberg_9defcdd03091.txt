@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 081028430_FOLLOW_trq212_eriktorenberg_9defcdd03091
+Change: FOLLOW (inferred from account IDs)
+Source: @trq212 (ID 352806502) https://x.com/trq212
+Target: @eriktorenberg (ID 1475495658) https://x.com/eriktorenberg
+X account fields (JSON extract): {"id":"1475495658","name":"Erik Torenberg","username":"eriktorenberg"}
+Observed at (UTC): 2026-12-29T08:10:28.430Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2112
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T22:00:06.469Z to 2026-12-28T22:00:06.926Z, HTTP 200, SHA-256 063d34f4b22fb1d5367de4394c2316871e294741b99dbb62ca3f11ceed83b905
+Page 2: 2026-12-28T22:00:06.931Z to 2026-12-28T22:00:07.373Z, HTTP 200, SHA-256 a5e6f8e79d155054411c311444dba1831bab449084fc5fbc14f8f5362bed7f5a
+Page 3: 2026-12-28T22:00:07.382Z to 2026-12-28T22:00:07.645Z, HTTP 200, SHA-256 51ecb884b21c94f474f8dfe01bcf40fd6d3afb1cb7066f411166c13e0f8560df
+Private snapshot SHA-256 (uncompressed): bf8bd7e43c0e08ba12bddd85d1911a7fd397afb185fa2180ac75052ae17808eb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2113
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T08:10:27.381Z to 2026-12-29T08:10:27.751Z, HTTP 200, SHA-256 1e035a8bd8ae03527871ed2d7ad82865dcf1602ec86f45f9dfff68d03777ad7e
+Page 2: 2026-12-29T08:10:27.755Z to 2026-12-29T08:10:28.181Z, HTTP 200, SHA-256 191c9dcd69e426d6e84d14242d38d36e5d95bcf6431c8644a0873540192e4e84
+Page 3: 2026-12-29T08:10:28.188Z to 2026-12-29T08:10:28.430Z, HTTP 200, SHA-256 5c19b81fa91b0320cc24124af83b0998f8c591b0be55c340fca79d707cfd6c7d
+Private snapshot SHA-256 (uncompressed): aa14ff0c81cd41a5c7d6a79c4ba069dc542cbb2316b2a5b65020b42df1d5a6b4
