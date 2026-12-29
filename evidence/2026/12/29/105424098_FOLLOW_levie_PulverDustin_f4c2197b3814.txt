@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 105424098_FOLLOW_levie_PulverDustin_f4c2197b3814
+Change: FOLLOW (inferred from account IDs)
+Source: @levie (ID 914061) https://x.com/levie
+Target: @PulverDustin (ID 1945160528156065792) https://x.com/PulverDustin
+X account fields (JSON extract): {"id":"1945160528156065792","name":"Dustin Pulver","username":"PulverDustin"}
+Observed at (UTC): 2026-12-29T10:54:24.098Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 977
+GET https://api.twitter.com/2/users/914061/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T15:25:20.806Z to 2026-12-28T15:25:21.215Z, HTTP 200, SHA-256 88b4986ac22b4ad97979aafb00e6f44726465a7bc54d944549e15aa15f148fdf
+Private snapshot SHA-256 (uncompressed): a9421c3b55b09012bc8de1f61a5de6c854a4033b340c8106816de89281500a54
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 978
+GET https://api.twitter.com/2/users/914061/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T10:54:23.646Z to 2026-12-29T10:54:24.098Z, HTTP 200, SHA-256 628ce6c2a58776a1d57a5991fd97812cdd41e858a4b4bc6a93a4364144b46bf9
+Private snapshot SHA-256 (uncompressed): c027af37df98ba42d548a6becbd53b93d332732f4b00a200a7c0e0dcb9a74b35
