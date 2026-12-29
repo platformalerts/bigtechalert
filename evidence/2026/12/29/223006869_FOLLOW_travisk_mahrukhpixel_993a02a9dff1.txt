@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 223006869_FOLLOW_travisk_mahrukhpixel_993a02a9dff1
+Change: FOLLOW (inferred from account IDs)
+Source: @travisk (ID 9729502) https://x.com/travisk
+Target: @mahrukhpixel (ID 2080212602001727488) https://x.com/mahrukhpixel
+X account fields (JSON extract): {"id":"2080212602001727488","name":"animals","username":"mahrukhpixel"}
+Observed at (UTC): 2026-12-29T22:30:06.869Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 910
+GET https://api.twitter.com/2/users/9729502/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T14:57:19.515Z to 2026-12-29T14:57:19.959Z, HTTP 200, SHA-256 5b9270977616d2946fdfd6a5ef0cb86a4441302030f68353f36d13ee16e4ac4f
+Private snapshot SHA-256 (uncompressed): b3ce9d7bd6c95b05d724b4b24ce628ffbecaf9f54495b13a43e0ab0df8cf2293
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 911
+GET https://api.twitter.com/2/users/9729502/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T22:30:06.513Z to 2026-12-29T22:30:06.869Z, HTTP 200, SHA-256 0439c6cb4be8f24c91cf25924e8992099ce7d481b2e72dc8651b60ed95b6965b
+Private snapshot SHA-256 (uncompressed): 18415727c561d3c299d71eaa89585d8b935b713c3fc867c7251dbd34bd0c368d
