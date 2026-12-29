@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 110806831_UNFOLLOW_behance_KavyaKopparapu_5156cb62518d
+Change: UNFOLLOW (inferred from account IDs)
+Source: @behance (ID 9313022) https://x.com/behance
+Target: @KavyaKopparapu (ID 18743079) https://x.com/KavyaKopparapu
+X account fields (JSON extract): {"id":"18743079","name":"Kavya Kopparapu","username":"KavyaKopparapu"}
+Observed at (UTC): 2026-12-29T11:08:06.831Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1099
+GET https://api.twitter.com/2/users/9313022/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T13:15:17.262Z to 2026-12-28T13:15:17.688Z, HTTP 200, SHA-256 f5e07a0ef89cda748ca775b70692c7cf60baf8b2fc8ccd1e45d3babd96e2e9e5
+Page 2: 2026-12-28T13:15:17.690Z to 2026-12-28T13:15:17.943Z, HTTP 200, SHA-256 450b868ee90e19634b0cad8ad4c9ede61e3407b4bb26c1e63e3cbe3f5f92f991
+Private snapshot SHA-256 (uncompressed): 3848b3fedda31f5abd97b30a131a2bc89e22bd37a86bdc48776c652fe94a7446
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1098
+GET https://api.twitter.com/2/users/9313022/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T11:08:06.151Z to 2026-12-29T11:08:06.580Z, HTTP 200, SHA-256 38a1af62296883678645b657aa535e85e935244766c52f271efafe6cb58b9c44
+Page 2: 2026-12-29T11:08:06.584Z to 2026-12-29T11:08:06.831Z, HTTP 200, SHA-256 7c1f51709d93d8ca39ab7cdc0e9c0fac22ac650e40aeaa4824bec8eca5aa6dcc
+Private snapshot SHA-256 (uncompressed): 104f5bd6b313bb23f68e5840514df2784d8451e04640d7deb13d51705d7fdf01
