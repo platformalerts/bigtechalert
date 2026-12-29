@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 173521443_UNFOLLOW_wikileaks_Muqadaam_5f85ea67ff0c.txt
+Original SHA-256: 3a97edd7a2668d96491037520ae3d03f6f9e008666d749e04690672c006edba9
+Change: UNFOLLOW @wikileaks (ID 16589206) -> @Muqadaam (ID 2372092065)
+Original observation (UTC): 2026-12-29T17:35:21.443Z
+Verified at (UTC): 2026-12-29T18:05:31.726Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-29T17:35:33.339Z
+Profile response SHA-256: 92b4b45bcd084f33e7774e3537cc0e41c7243ed6132d54fd63d357d5f648770d
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6872
+GET https://api.twitter.com/2/users/16589206/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-29T18:05:23.864Z to 2026-12-29T18:05:24.307Z, HTTP 200, SHA-256 208749c1f085a5a08259451318744e6994c76aac267d56071a404af0ee002a3b
+Page 2: 2026-12-29T18:05:24.310Z to 2026-12-29T18:05:24.706Z, HTTP 200, SHA-256 19638b5ab8bca96e9327a5cd8e4c624b55f3df89b927c8ce2d564781f3a57dff
+Page 3: 2026-12-29T18:05:24.707Z to 2026-12-29T18:05:25.084Z, HTTP 200, SHA-256 827204f096af6272b7205b3931bfa0bc52d53216c0a7313f6bd6fde17379889e
+Page 4: 2026-12-29T18:05:25.087Z to 2026-12-29T18:05:25.504Z, HTTP 200, SHA-256 a3f12a95fa6aa01dcd6306e8886959b67d6084d31de3252df49ad8cf0d16da47
+Page 5: 2026-12-29T18:05:25.508Z to 2026-12-29T18:05:25.905Z, HTTP 200, SHA-256 2c0d44dbf7caea13902a60ca140a46b33b0ec856f31cf37e5c482b14f870151b
+Page 6: 2026-12-29T18:05:25.909Z to 2026-12-29T18:05:31.361Z, HTTP 200, SHA-256 7c0c2e0cde656bc0039da7cf94ac6021986fd969395f014f555e5196d0505df3
+Page 7: 2026-12-29T18:05:31.366Z to 2026-12-29T18:05:31.726Z, HTTP 200, SHA-256 9f1cec13ee653d51a0ec7d166cabe9808d06d53366b9403c01aaf39fedb5c5e7
+Private snapshot SHA-256 (uncompressed): 8771f47629a1ad821c78d79557478144dd442c01d2657c72e41e79c972375782
