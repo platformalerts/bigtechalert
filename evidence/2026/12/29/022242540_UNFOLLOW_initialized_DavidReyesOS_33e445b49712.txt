@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 022242540_UNFOLLOW_initialized_DavidReyesOS_33e445b49712
+Change: UNFOLLOW (inferred from account IDs)
+Source: @initialized (ID 738803172991373312) https://x.com/initialized
+Target: @DavidReyesOS (ID 1486101880006590469) https://x.com/DavidReyesOS
+X account fields (JSON extract): {"id":"1486101880006590469","name":"D. Reyes","username":"DavidReyesOS"}
+Observed at (UTC): 2026-12-29T02:22:42.540Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1212
+GET https://api.twitter.com/2/users/738803172991373312/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T06:23:23.787Z to 2026-12-28T06:23:24.311Z, HTTP 200, SHA-256 ed68db5c2682ed85c913857df23dc55e6b77484e21ad65cd001a0dffe5c63f5c
+Page 2: 2026-12-28T06:23:24.313Z to 2026-12-28T06:23:24.570Z, HTTP 200, SHA-256 e2d90526a776b9194605ffa1c4eb46d731c3886e8a02067453b29879a7e24dac
+Private snapshot SHA-256 (uncompressed): b27fdf2dce684f738afd934f847bf1acd9cf48d7a3f36e1c5eefec16f2b592a6
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1211
+GET https://api.twitter.com/2/users/738803172991373312/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T02:22:41.718Z to 2026-12-29T02:22:42.271Z, HTTP 200, SHA-256 8bc769e1408c007176d3ad50d68fc2c92f29a9860c8017848e41560415949706
+Page 2: 2026-12-29T02:22:42.278Z to 2026-12-29T02:22:42.540Z, HTTP 200, SHA-256 25221e76d04019751ffd68808d0be509d7c7100657a526a3e23a0c830512d7a0
+Private snapshot SHA-256 (uncompressed): 8b318ef5c311cc77ff824d25faa0911765c75771fdef2a6085dd6114b10c3869
