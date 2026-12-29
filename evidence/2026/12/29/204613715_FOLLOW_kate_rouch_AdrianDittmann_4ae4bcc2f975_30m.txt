@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 204613715_FOLLOW_kate_rouch_AdrianDittmann_4ae4bcc2f975.txt
+Original SHA-256: b3c9687b909b1bdcbe27bb46a2a3b041f5f83c5dc597cd21158304e312186e8d
+Change: FOLLOW @kate_rouch (ID 2462442644) -> @AdrianDittmann (ID 1420609694402433028)
+Original observation (UTC): 2026-12-29T20:46:13.715Z
+Verified at (UTC): 2026-12-29T21:16:15.388Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T20:46:21.934Z
+Profile response SHA-256: 446a18dbed1b0e7be5a002b60fd552442dbd38933145540d917ce2529a9cf174
+Latest visible post (UTC): 2026-12-29T15:33:24Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2953
+GET https://api.twitter.com/2/users/2462442644/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T21:16:14.136Z to 2026-12-29T21:16:14.623Z, HTTP 200, SHA-256 705f18ad454faf2d7a97e5371ebc2bd4dcdb4b2aa3c0b1637084e4b1b7e1afd5
+Page 2: 2026-12-29T21:16:14.625Z to 2026-12-29T21:16:14.966Z, HTTP 200, SHA-256 ac4152e37eb9980b0d593a2ce02fed68d4f356faf165501ed2f62889821e3673
+Page 3: 2026-12-29T21:16:14.969Z to 2026-12-29T21:16:15.388Z, HTTP 200, SHA-256 a103e97d6443d6a73f39845376299a8578b83774c90b3dcd101c10dba941c75f
+Private snapshot SHA-256 (uncompressed): d260f114bb8797de027dbf8c35ace5dda71c556f6f8f5f16d02cb7a20062bbfc
