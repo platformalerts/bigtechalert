@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230117167_FOLLOW___alpoge___marty__weissman_6e13c951d957.txt
+Original SHA-256: 3dfc521ea1cd37eec5445f14d1ed7ac58bae8ddd1e554b0b0d654adbed9ab5e0
+Change: FOLLOW @__alpoge__ (ID 1824947668763992064) -> @marty__weissman (ID 1288510368843624448)
+Original observation (UTC): 2026-12-29T23:01:17.167Z
+Verified at (UTC): 2026-12-29T23:31:28.122Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T23:01:17.716Z
+Profile response SHA-256: 04124ed3c331f944f65bd197f2c85dadd2191d258da120d67eb1c175031f0e43
+Latest visible post (UTC): 2026-12-29T20:48:17Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 265
+GET https://api.twitter.com/2/users/1824947668763992064/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T23:31:27.853Z to 2026-12-29T23:31:28.122Z, HTTP 200, SHA-256 48be54d2367568d5c3ba00b92994142c96593f025ca0a057ac6cedf0e55b8883
+Private snapshot SHA-256 (uncompressed): 3516a9347a77bf4298ee76d46b22fd82f2bef3b7246a121a4e5e17223e0a865d
