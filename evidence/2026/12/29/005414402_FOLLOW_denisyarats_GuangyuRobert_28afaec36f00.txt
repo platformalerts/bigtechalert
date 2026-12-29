@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 005414402_FOLLOW_denisyarats_GuangyuRobert_28afaec36f00
+Change: FOLLOW (inferred from account IDs)
+Source: @denisyarats (ID 3279117936) https://x.com/denisyarats
+Target: @GuangyuRobert (ID 1084928033935540227) https://x.com/GuangyuRobert
+X account fields (JSON extract): {"id":"1084928033935540227","name":"Robert Yang","username":"GuangyuRobert"}
+Observed at (UTC): 2026-12-29T00:54:14.402Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 772
+GET https://api.twitter.com/2/users/3279117936/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T16:02:21.960Z to 2026-12-28T16:02:22.373Z, HTTP 200, SHA-256 bc2d109ffdc0e0491d8b8e3edf5ba16e5b05de283489831c0f09a59759b74007
+Private snapshot SHA-256 (uncompressed): 1246d3ef01531006ca51c223053957de647e4f6e1e2c5c81994734fe073ff6f7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 773
+GET https://api.twitter.com/2/users/3279117936/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T00:54:14.052Z to 2026-12-29T00:54:14.402Z, HTTP 200, SHA-256 55738edb810d04130fb78631fb4c13cc56b909364c7b956058666ad1bb751714
+Private snapshot SHA-256 (uncompressed): 82a5fa3d8a64d88f1e1ccda2cb549fca78caf7cdc566454d57a76a658a0e943f
