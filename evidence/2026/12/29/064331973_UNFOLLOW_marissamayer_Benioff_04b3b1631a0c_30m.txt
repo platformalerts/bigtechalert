@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064331973_UNFOLLOW_marissamayer_Benioff_04b3b1631a0c.txt
+Original SHA-256: 3c23ea693c632fc85beed107209e5aa68e3b3d86ce2e493730d27440fc087bea
+Change: UNFOLLOW @marissamayer (ID 17503180) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-29T06:43:31.973Z
+Verified at (UTC): 2026-12-29T07:13:33.175Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T06:43:36.133Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 500
+GET https://api.twitter.com/2/users/17503180/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T07:13:32.858Z to 2026-12-29T07:13:33.175Z, HTTP 200, SHA-256 ca621b2d592a31bc0dab12f1fdfa5524e497a58856b1937a35d033cc7a782bc6
+Private snapshot SHA-256 (uncompressed): cb49089906657c27921f2c5a6fd196d7eb5fd2a7e7c05e30fe6c0979350e70fe
