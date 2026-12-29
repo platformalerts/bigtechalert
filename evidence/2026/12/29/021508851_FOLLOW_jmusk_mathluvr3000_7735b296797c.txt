@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 021508851_FOLLOW_jmusk_mathluvr3000_7735b296797c
+Change: FOLLOW (inferred from account IDs)
+Source: @jmusk (ID 1845238708779483138) https://x.com/jmusk
+Target: @mathluvr3000 (ID 2032379217187598336) https://x.com/mathluvr3000
+X account fields (JSON extract): {"id":"2032379217187598336","name":"shannon","username":"mathluvr3000"}
+Observed at (UTC): 2026-12-29T02:15:08.851Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 512
+GET https://api.twitter.com/2/users/1845238708779483138/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T23:28:19.249Z to 2026-12-28T23:28:19.602Z, HTTP 200, SHA-256 c9ca201cb5497f854ebea52a70d849500c8f90496bb43b9ead5851820438acbf
+Private snapshot SHA-256 (uncompressed): 4ae7a9bf2a7702e37cfa7198a3c6cf85e24d788c14152aa34ef31e35bf0ba8e2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 513
+GET https://api.twitter.com/2/users/1845238708779483138/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T02:15:08.550Z to 2026-12-29T02:15:08.851Z, HTTP 200, SHA-256 a9c31a8dd3d406c263846fd34290d75e26c15db67f209023c8a7df907c5304d3
+Private snapshot SHA-256 (uncompressed): fb2b5ddfb280fd3e251ee6a20de0e5223b97d037dfdc044511b9a6622a1df17b
