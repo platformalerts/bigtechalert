@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 020559632_UNFOLLOW_eshear_qephatziel_94701bfca6c9.txt
+Original SHA-256: 6b2a77b1704419a3962f620cf8fd6110538381960c39978e43103c7a576a4beb
+Change: UNFOLLOW @eshear (ID 905201) -> @qephatziel (ID 961853754784886784)
+Original observation (UTC): 2026-12-30T02:05:59.632Z
+Verified at (UTC): 2026-12-30T02:36:06.732Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T02:06:08.011Z
+Profile response SHA-256: 3a5e162fec633322350ba600305b4880940a67e44ae9d626673f446c10f3df78
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1280
+GET https://api.twitter.com/2/users/905201/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T02:36:05.851Z to 2026-12-30T02:36:06.346Z, HTTP 200, SHA-256 dd1568c548d27e86093a98c4cec8f1ac5ee1fedeb1170ef8c455ba706f02f829
+Page 2: 2026-12-30T02:36:06.350Z to 2026-12-30T02:36:06.732Z, HTTP 200, SHA-256 94f95c90d25c2510501a1c4c20cb717d116ef905480d11202dc445bf847eec68
+Private snapshot SHA-256 (uncompressed): 73f830d2fc3d996da7b8253e52cf3b847a9e1388cb0fc4656c42164e3459e776
