@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 120417405_FOLLOW_chrispark_mlosap_72c71429ba37.txt
+Original SHA-256: 3ff62de13ffb198738aa2e0859f43ebfed3bee62d26ef6a7008d5ce314748408
+Change: FOLLOW @chrispark (ID 2533341854) -> @mlosap (ID 158848552)
+Original observation (UTC): 2026-12-30T12:04:17.405Z
+Verified at (UTC): 2026-12-30T12:34:28.137Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T12:04:21.270Z
+Profile response SHA-256: 1653f98fb0cde4f19a63be07c004b59a2827ef2be558f13a8f6f1263f9701fe1
+Latest visible post (UTC): 2026-12-30T05:59:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2000
+GET https://api.twitter.com/2/users/2533341854/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T12:34:27.347Z to 2026-12-30T12:34:27.713Z, HTTP 200, SHA-256 451709e116d0482c21fc300170c4867c3037c494a1ef69c7d7a9f30e684e6c8b
+Page 2: 2026-12-30T12:34:27.716Z to 2026-12-30T12:34:28.137Z, HTTP 200, SHA-256 c07383f8e54593f0ceddb6bb0d6dba9e55fe80de6cb7fbca20a06f722929ef99
+Private snapshot SHA-256 (uncompressed): ab4844c2289f8bba4358b82f9368627516dc58efd5de31f6071092c55d01b71b
