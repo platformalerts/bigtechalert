@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 174115975_FOLLOW_stephengillett_GennaBain_9c7684bb8210
+Change: FOLLOW (inferred from account IDs)
+Source: @stephengillett (ID 16847211) https://x.com/stephengillett
+Target: @GennaBain (ID 16725793) https://x.com/GennaBain
+X account fields (JSON extract): {"id":"16725793","name":"Genna Bain ☁️🐰","username":"GennaBain"}
+Observed at (UTC): 2026-12-30T17:41:15.975Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 968
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T15:51:08.822Z to 2026-12-30T15:51:09.374Z, HTTP 200, SHA-256 1cb0357c4cb0cd5aed66aa6e26f989ca55458cc3902e25c4ecd3404468a2eaf8
+Private snapshot SHA-256 (uncompressed): a560ddc336e078e080c355355bd0cc4dc90cc6814a5515a3d611392261450205
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 969
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T17:41:15.577Z to 2026-12-30T17:41:15.975Z, HTTP 200, SHA-256 77371b7ab3d977c6b3906189e74fab8d536edae12606f04829d5a9f0dff9f84a
+Private snapshot SHA-256 (uncompressed): d7e31de5721b30be78d562d557c8725ab377d5890e4c0ccc0b68ba2a0ce9f60f
