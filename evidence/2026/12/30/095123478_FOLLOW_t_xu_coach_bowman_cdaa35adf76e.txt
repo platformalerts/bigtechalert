@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 095123478_FOLLOW_t_xu_coach_bowman_cdaa35adf76e
+Change: FOLLOW (inferred from account IDs)
+Source: @t_xu (ID 39055217) https://x.com/t_xu
+Target: @coach_bowman (ID 243215480) https://x.com/coach_bowman
+X account fields (JSON extract): {"id":"243215480","name":"Bob Bowman","username":"coach_bowman"}
+Observed at (UTC): 2026-12-30T09:51:23.478Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 449
+GET https://api.twitter.com/2/users/39055217/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T17:47:07.617Z to 2026-12-29T17:47:07.943Z, HTTP 200, SHA-256 566b2453bc6af7f682ccc2007f9feb199c451e882a65b6a5f1865696f9ab47d1
+Private snapshot SHA-256 (uncompressed): 36a7c21ebdeceeee57bc0ab5da7179ce309ddefd5b5ff5182849eade4f2a0801
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 450
+GET https://api.twitter.com/2/users/39055217/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T09:51:23.180Z to 2026-12-30T09:51:23.478Z, HTTP 200, SHA-256 d676d9400abbdfb086539220931f0791a62524bbf2e03d2812f585e4c5fceed5
+Private snapshot SHA-256 (uncompressed): 1cdc60d380bc279818e472aba8a013a944d3e76131e6bd4e17026fdffb65121f
