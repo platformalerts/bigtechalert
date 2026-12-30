@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 020705879_FOLLOW_palmerluckey_brighterlamp_89a9bac2ca1a
+Change: FOLLOW (inferred from account IDs)
+Source: @palmerluckey (ID 294306372) https://x.com/palmerluckey
+Target: @brighterlamp (ID 2015544921940496384) https://x.com/brighterlamp
+X account fields (JSON extract): {"id":"2015544921940496384","name":"Brighter","username":"brighterlamp"}
+Observed at (UTC): 2026-12-30T02:07:05.879Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2357
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T18:45:22.931Z to 2026-12-29T18:45:23.333Z, HTTP 200, SHA-256 f136d470253d1146ae8f5fa0d6394da1fac63c8b17852d5009355b129c15730c
+Page 2: 2026-12-29T18:45:23.337Z to 2026-12-29T18:45:23.783Z, HTTP 200, SHA-256 4751520f52d684b40fe96c40a7a0efa8903bd599cbea2bce7076839dd67fd014
+Page 3: 2026-12-29T18:45:23.790Z to 2026-12-29T18:45:24.108Z, HTTP 200, SHA-256 215d26a3fe38626353822c1ed2164ab00bd045554bc56acdffc6511345d9b888
+Private snapshot SHA-256 (uncompressed): c1c8d91e205af7e1dd8aa348a1d84e630391e1ada7740e299f5c0c2abda14c50
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2362
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T02:07:04.712Z to 2026-12-30T02:07:05.107Z, HTTP 200, SHA-256 60da151580319ee19fec4fc4ce0d60a5f7b635f48d82e825d96f0e1dbd0ed398
+Page 2: 2026-12-30T02:07:05.111Z to 2026-12-30T02:07:05.520Z, HTTP 200, SHA-256 d33c5b4bfb52a8b77252e1ecc6ca1ef45ed7c3dc006bb84e4075d485639ddc44
+Page 3: 2026-12-30T02:07:05.525Z to 2026-12-30T02:07:05.879Z, HTTP 200, SHA-256 64078107a7da8d64e4e47d1c178819cb5954994d2ead34fe888b1705c73595dd
+Private snapshot SHA-256 (uncompressed): 0404bfadbd9ae300987fb5ff262f08696b33ad5c858cc5df2013fc85d1bd3fb7
