@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 124304949_FOLLOW_pter_afterimage_ce07a456611f
+Change: FOLLOW (inferred from account IDs)
+Source: @pter (ID 14472428) https://x.com/pter
+Target: @afterimage (ID 47848166) https://x.com/afterimage
+X account fields (JSON extract): {"id":"47848166","name":"Afterimage","username":"afterimage"}
+Observed at (UTC): 2026-12-30T12:43:04.949Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 832
+GET https://api.twitter.com/2/users/14472428/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T21:56:13.591Z to 2026-12-29T21:56:13.955Z, HTTP 200, SHA-256 33c1561b4e39009c1daba0c8707cddea737412cdd5cb3dc7c735b23af57dc61f
+Private snapshot SHA-256 (uncompressed): b2a22d32a66625ef3bf55adfe36c2e13baa92e2774039fe4244dd26eed30a398
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 834
+GET https://api.twitter.com/2/users/14472428/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T12:43:04.535Z to 2026-12-30T12:43:04.949Z, HTTP 200, SHA-256 723608bc89a99105bddb61f2b3e355bc60ae24ce4fe28f22467bfbaea4515ae4
+Private snapshot SHA-256 (uncompressed): fed0fb6d08b8eb6b8519daaee88a3279e76c7e937e00c6eb261651492a677e38
