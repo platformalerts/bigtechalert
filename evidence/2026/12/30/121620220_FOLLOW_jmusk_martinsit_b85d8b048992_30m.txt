@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 121620220_FOLLOW_jmusk_martinsit_b85d8b048992.txt
+Original SHA-256: bdcbcdb320539fd20be742eb119d944b15d8e1568370fced0f88ffe9fd79332d
+Change: FOLLOW @jmusk (ID 1845238708779483138) -> @martinsit (ID 1843390058256048128)
+Original observation (UTC): 2026-12-30T12:16:20.220Z
+Verified at (UTC): 2026-12-30T12:46:28.274Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T12:16:23.042Z
+Profile response SHA-256: 7fb55869833f091b994d643864c190ed3e36470ebc9223caf8d8e2f19326719a
+Latest visible post (UTC): 2026-12-29T22:04:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 514
+GET https://api.twitter.com/2/users/1845238708779483138/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T12:46:27.981Z to 2026-12-30T12:46:28.274Z, HTTP 200, SHA-256 8c81e7d0338a2e06bea95bc2f5b54cad33951c96058e863797a7b5725be929cf
+Private snapshot SHA-256 (uncompressed): 9b86f24e12589fe461391ce91864405a35d51c6e54e9956de436c0d65884e58a
