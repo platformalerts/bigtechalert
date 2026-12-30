@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200621880_UNFOLLOW_poteto_michaeldupuisjr_c137db3e9d33.txt
+Original SHA-256: fa3a6ef90c3456714adf763462d1246dbbc27fda4d5daf5d37caa6843e31b731
+Change: UNFOLLOW @poteto (ID 2832427459) -> @michaeldupuisjr (ID 23495104)
+Original observation (UTC): 2026-12-30T20:06:21.880Z
+Verified at (UTC): 2026-12-30T20:36:26.946Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T20:06:28.372Z
+Profile response SHA-256: c066648c580f7106a66a0f9f96703217eaff97ef732f90f129672925b5fced87
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 911
+GET https://api.twitter.com/2/users/2832427459/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T20:36:26.519Z to 2026-12-30T20:36:26.946Z, HTTP 200, SHA-256 a83dfe73c956c4416a35cb6934d1ce5b1e555df6a162d19a8a2a498a37b290ca
+Private snapshot SHA-256 (uncompressed): d8b1f6ea870b17c3a3dc2b9e7b24b30c003e5bc1820c56c71b3aebe08bd5a7b3
