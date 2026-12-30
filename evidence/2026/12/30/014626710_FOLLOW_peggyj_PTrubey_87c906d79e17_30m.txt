@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 014626710_FOLLOW_peggyj_PTrubey_87c906d79e17.txt
+Original SHA-256: 51564e1823961cc35c65def86595233b0af92b541a7db390b69d5013aa65fa18
+Change: FOLLOW @peggyj (ID 608523926) -> @PTrubey (ID 990361260)
+Original observation (UTC): 2026-12-30T01:46:26.710Z
+Verified at (UTC): 2026-12-30T02:16:33.187Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T01:46:37.125Z
+Profile response SHA-256: c7c89d60ce10579cda2cec27c79163a543425b93fcce00ac42b02c3afc7d753b
+Latest visible post (UTC): 2026-12-30T01:26:31Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 598
+GET https://api.twitter.com/2/users/608523926/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T02:16:32.841Z to 2026-12-30T02:16:33.187Z, HTTP 200, SHA-256 bdf34034a3ac795e05233357ddf50237108a219a16cfcf8619d346862120b463
+Private snapshot SHA-256 (uncompressed): 8c606e6047de258152b554653735b5f5e042eebfe3dc763dca7e806c32f0f585
