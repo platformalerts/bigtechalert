@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 174115975_FOLLOW_stephengillett_GennaBain_9c7684bb8210.txt
+Original SHA-256: 16fa69021c43b5ea6da4dd6686590cdea95c85f3667cd8d3ade52993727e5b01
+Change: FOLLOW @stephengillett (ID 16847211) -> @GennaBain (ID 16725793)
+Original observation (UTC): 2026-12-30T17:41:15.975Z
+Verified at (UTC): 2026-12-30T18:11:25.604Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T17:41:20.050Z
+Profile response SHA-256: bdf32328f4ec90ea79cd464b684a8fd3bb26d69430528ac0f3af4fe5a8c1e378
+Latest visible post (UTC): 2026-12-30T16:33:28Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 969
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T18:11:25.244Z to 2026-12-30T18:11:25.604Z, HTTP 200, SHA-256 77371b7ab3d977c6b3906189e74fab8d536edae12606f04829d5a9f0dff9f84a
+Private snapshot SHA-256 (uncompressed): 9f0ece66e18779b8074118cd7a3e92b34be362723d293fb108ca2db5826e4332
