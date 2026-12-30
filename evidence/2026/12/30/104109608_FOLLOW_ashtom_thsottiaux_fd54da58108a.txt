@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 104109608_FOLLOW_ashtom_thsottiaux_fd54da58108a
+Change: FOLLOW (inferred from account IDs)
+Source: @ashtom (ID 14237533) https://x.com/ashtom
+Target: @thsottiaux (ID 1953337039510003712) https://x.com/thsottiaux
+X account fields (JSON extract): {"id":"1953337039510003712","name":"Tibo","username":"thsottiaux"}
+Observed at (UTC): 2026-12-30T10:41:09.608Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 515
+GET https://api.twitter.com/2/users/14237533/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T18:28:10.513Z to 2026-12-29T18:28:10.836Z, HTTP 200, SHA-256 43be3bedc523601ae6b036fc08b78ce875f15546e120271682eaef8ae349d841
+Private snapshot SHA-256 (uncompressed): 42544c4c367608446c8f579a9f15cec03a3fe92d4695f3a2b8707e579d39ac16
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 516
+GET https://api.twitter.com/2/users/14237533/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T10:41:09.329Z to 2026-12-30T10:41:09.608Z, HTTP 200, SHA-256 59fa9e119967060ccd91c2411bfdc1b70427a2486c65855e820ce35604b15728
+Private snapshot SHA-256 (uncompressed): 9f1284cfce3636555daa41080da3b7ecb97be5f6ac392bb8b8186860cc87a73d
