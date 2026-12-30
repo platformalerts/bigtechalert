@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 094305072_FOLLOW_vihaniaj_benlee_c5c25a4b9817.txt
+Original SHA-256: 0d28df1f47c55e499f58308aa31657776b2cbcc20e81ec85de05f7ae7df9290d
+Change: FOLLOW @vihaniaj (ID 1019772541613699072) -> @benlee (ID 786148)
+Original observation (UTC): 2026-12-30T09:43:05.072Z
+Verified at (UTC): 2026-12-30T10:13:14.188Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T09:43:10.066Z
+Profile response SHA-256: aed885ca6413aae6cad4518c950b494b9f22196f754c20f633b8a06daa8014e2
+Latest visible post (UTC): 2026-11-24T04:50:44Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 196
+GET https://api.twitter.com/2/users/1019772541613699072/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T10:13:13.945Z to 2026-12-30T10:13:14.188Z, HTTP 200, SHA-256 d2a7e05b3df0d716d70e65b9869464fc72ee13f0ed3df768512a6d3f5f8ba2c5
+Private snapshot SHA-256 (uncompressed): bff5ec290c0aba07f005a03adf508726e49dad4bfef72c0d90cc2873cdce4749
