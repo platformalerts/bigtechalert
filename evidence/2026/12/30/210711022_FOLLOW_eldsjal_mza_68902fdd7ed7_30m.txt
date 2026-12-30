@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 210711022_FOLLOW_eldsjal_mza_68902fdd7ed7.txt
+Original SHA-256: 760793a89979955f3aaf629eb23ac1568f0af97f69e2034e53c1e1c15fa98beb
+Change: FOLLOW @eldsjal (ID 11094232) -> @mza (ID 617133)
+Original observation (UTC): 2026-12-30T21:07:11.022Z
+Verified at (UTC): 2026-12-30T21:37:17.294Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T21:07:17.252Z
+Profile response SHA-256: a9a5c6b3bc49567b092812113fc6fa779cf1c2d450978809e718dcdbd1c482e1
+Latest visible post (UTC): 2026-12-30T20:52:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 993
+GET https://api.twitter.com/2/users/11094232/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T21:37:16.851Z to 2026-12-30T21:37:17.294Z, HTTP 200, SHA-256 8d318cb67b2eaa704aa313246df2a280c7a555647debe819819ff53128ca52eb
+Private snapshot SHA-256 (uncompressed): d3c57bddba8d0c070a85bcb48f0e753a8cf20c568aec95dbb97b9793d9874a0a
