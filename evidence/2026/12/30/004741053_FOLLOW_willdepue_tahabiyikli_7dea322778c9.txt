@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 004741053_FOLLOW_willdepue_tahabiyikli_7dea322778c9
+Change: FOLLOW (inferred from account IDs)
+Source: @willdepue (ID 998575387067142144) https://x.com/willdepue
+Target: @tahabiyikli (ID 1171522711861911553) https://x.com/tahabiyikli
+X account fields (JSON extract): {"id":"1171522711861911553","name":"Taha Biyikli","username":"tahabiyikli"}
+Observed at (UTC): 2026-12-30T00:47:41.053Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2923
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T18:45:10.595Z to 2026-12-29T18:45:11.134Z, HTTP 200, SHA-256 08f91c9f204f0b320f5fa8d7ad4fab6a80e756cf92ec6bccf40c86170502034c
+Page 2: 2026-12-29T18:45:11.140Z to 2026-12-29T18:45:11.525Z, HTTP 200, SHA-256 aca840281112e5f25eae76ec672de134197436d849235a2c4ea4c81a4b04f7b5
+Page 3: 2026-12-29T18:45:11.529Z to 2026-12-29T18:45:11.987Z, HTTP 200, SHA-256 9c63d0a2afde7a8808566f96d339aac797db01a1f7ddfc60df0793aa4f4a83a6
+Private snapshot SHA-256 (uncompressed): b389d8e953ebd8deeed016e4b42dc35195b98b8613bd20612853170e5a1d4c24
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2923
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T00:47:39.907Z to 2026-12-30T00:47:40.329Z, HTTP 200, SHA-256 c85ff35c796fda10e17407cf17516dd2299890448040cd75ce0d0d3c817669ba
+Page 2: 2026-12-30T00:47:40.335Z to 2026-12-30T00:47:40.700Z, HTTP 200, SHA-256 4ba8d4881a13664d2bed75bda97971c0e088ff97fac4860fcaa10fd5fb49c0e4
+Page 3: 2026-12-30T00:47:40.709Z to 2026-12-30T00:47:41.053Z, HTTP 200, SHA-256 9c63d0a2afde7a8808566f96d339aac797db01a1f7ddfc60df0793aa4f4a83a6
+Private snapshot SHA-256 (uncompressed): 9bfafab99cd018e22bd7cdd1fcb24a70893b55f00afebeb2154fe5e282f3e3d2
