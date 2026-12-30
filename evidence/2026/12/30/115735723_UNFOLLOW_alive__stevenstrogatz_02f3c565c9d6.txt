@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 115735723_UNFOLLOW_alive__stevenstrogatz_02f3c565c9d6
+Change: UNFOLLOW (inferred from account IDs)
+Source: @alive_ (ID 14470738) https://x.com/alive_
+Target: @stevenstrogatz (ID 579299426) https://x.com/stevenstrogatz
+X account fields (JSON extract): {"id":"579299426","name":"Steven Strogatz","username":"stevenstrogatz"}
+Observed at (UTC): 2026-12-30T11:57:35.723Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4557
+GET https://api.twitter.com/2/users/14470738/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-29T10:03:19.261Z to 2026-12-29T10:03:19.630Z, HTTP 200, SHA-256 d1a5ebf15aff1911735309bb198bf3136a122558b9eba68941746e2fadcb2df2
+Page 2: 2026-12-29T10:03:19.634Z to 2026-12-29T10:03:20.052Z, HTTP 200, SHA-256 90b3c2a2907b274dfbe7ded68401b8fbdfe400fe4909d693df6fe8d458ba23e9
+Page 3: 2026-12-29T10:03:20.057Z to 2026-12-29T10:03:20.516Z, HTTP 200, SHA-256 86e9ef76dae37e6a8d053c6b40a88cbf44a96c5a9a9556f09eecaaeced86bf58
+Page 4: 2026-12-29T10:03:20.524Z to 2026-12-29T10:03:20.909Z, HTTP 200, SHA-256 f4249187dd71ae59eb0f904877cabf5a35d077564d0c8089d60ee825968f8a04
+Page 5: 2026-12-29T10:03:20.919Z to 2026-12-29T10:03:21.255Z, HTTP 200, SHA-256 1c139d79e1eea3c22e79a23214d6f7be0c15f900c77586a9fd02c0e228313c03
+Private snapshot SHA-256 (uncompressed): 8b389990a8c4f8a2db60e1ba8b20c45c4877c5580d2d21348d120a8dcc67d879
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4556
+GET https://api.twitter.com/2/users/14470738/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T11:57:33.957Z to 2026-12-30T11:57:34.348Z, HTTP 200, SHA-256 d1a5ebf15aff1911735309bb198bf3136a122558b9eba68941746e2fadcb2df2
+Page 2: 2026-12-30T11:57:34.350Z to 2026-12-30T11:57:34.703Z, HTTP 200, SHA-256 90b3c2a2907b274dfbe7ded68401b8fbdfe400fe4909d693df6fe8d458ba23e9
+Page 3: 2026-12-30T11:57:34.708Z to 2026-12-30T11:57:35.060Z, HTTP 200, SHA-256 202ea4c3eb756113e9ba61fa851143b1e0792b4ebc08e8308d0b0b49bc8b7a42
+Page 4: 2026-12-30T11:57:35.065Z to 2026-12-30T11:57:35.417Z, HTTP 200, SHA-256 f4249187dd71ae59eb0f904877cabf5a35d077564d0c8089d60ee825968f8a04
+Page 5: 2026-12-30T11:57:35.425Z to 2026-12-30T11:57:35.723Z, HTTP 200, SHA-256 df5d50a65cb425613bf55afb50e7c4cd4ca7e3a34c15dc9590fd02d9fbd2b6e0
+Private snapshot SHA-256 (uncompressed): 0e20471309b5db92747c0edca5d88dfa577b516f3525ac0e69336a2fd35082f6
