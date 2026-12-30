@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 041604833_FOLLOW_jimkxa_hiwise_aigc_343118a4fe90
+Change: FOLLOW (inferred from account IDs)
+Source: @jimkxa (ID 2596655520) https://x.com/jimkxa
+Target: @hiwise_aigc (ID 1409733095385812993) https://x.com/hiwise_aigc
+X account fields (JSON extract): {"id":"1409733095385812993","name":"启明破晓","username":"hiwise_aigc"}
+Observed at (UTC): 2026-12-30T04:16:04.833Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 177
+GET https://api.twitter.com/2/users/2596655520/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T06:16:20.734Z to 2026-12-29T06:16:20.987Z, HTTP 200, SHA-256 2ede207c5a02f2b0dfc96f6084b3185b66db03ed124c72715842c30dd7e398ce
+Private snapshot SHA-256 (uncompressed): 0c42cadfbe51490295a51038ad30b35e037caa5a7af5656c4da092bf7a6c5772
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 178
+GET https://api.twitter.com/2/users/2596655520/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T04:16:04.594Z to 2026-12-30T04:16:04.833Z, HTTP 200, SHA-256 b8fce7fa0709e3f4a8e031a9bd3bf1dd410432f157833f7671f1029882e95d23
+Private snapshot SHA-256 (uncompressed): 5c9dcf6566a1a62603e6c37d716ebda3d03e76958c7c8cc50cde0d216d44862e
