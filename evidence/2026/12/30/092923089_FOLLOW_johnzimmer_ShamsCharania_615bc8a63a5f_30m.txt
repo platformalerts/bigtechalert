@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 092923089_FOLLOW_johnzimmer_ShamsCharania_615bc8a63a5f.txt
+Original SHA-256: 6e41004f1ef543a361a62b37b37a51ed913015198393c1e39f3257a108016121
+Change: FOLLOW @johnzimmer (ID 17930811) -> @ShamsCharania (ID 178580925)
+Original observation (UTC): 2026-12-30T09:29:23.089Z
+Verified at (UTC): 2026-12-30T09:59:25.106Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T09:29:27.451Z
+Profile response SHA-256: b7b2b2c4e66b3aeb6adb91c19b6402f1bb265ce9ee43a3b0dd69f3af2b961a12
+Latest visible post (UTC): 2026-12-29T23:13:49Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 388
+GET https://api.twitter.com/2/users/17930811/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T09:59:24.844Z to 2026-12-30T09:59:25.106Z, HTTP 200, SHA-256 8935ab2895da271be2437393dc5d100b4b1198fa02100f990b6c6d0db298061d
+Private snapshot SHA-256 (uncompressed): e30a940fe57834df4c96b2644102004af7c2c3d1d5d9c8c9931e12b985f00fe9
