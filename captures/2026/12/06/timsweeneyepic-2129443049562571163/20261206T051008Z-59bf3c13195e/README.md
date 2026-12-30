@@ -1,5 +1,9 @@
 # Archived X screenshot — @timsweeneyepic
 
+> **Original post likely deleted**  
+> First of two “Not found” responses from X · 2026-12-27 23:25:01 UTC  
+> [Observation record](./removal.json)
+
 ![Screenshot of the X post by @timsweeneyepic](./screenshot.png)
 
 [Full-size image](./screenshot.png) · [Full metadata](./metadata.json)
