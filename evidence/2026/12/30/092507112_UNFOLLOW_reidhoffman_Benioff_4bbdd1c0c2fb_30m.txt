@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 092507112_UNFOLLOW_reidhoffman_Benioff_4bbdd1c0c2fb.txt
+Original SHA-256: a3d4c742cd3382806f6c2d54061e614cf01261b525c779de1786a3ba710fa6b3
+Change: UNFOLLOW @reidhoffman (ID 10078) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-30T09:25:07.112Z
+Verified at (UTC): 2026-12-30T09:55:13.138Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T09:25:09.065Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 690
+GET https://api.twitter.com/2/users/10078/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T09:55:12.841Z to 2026-12-30T09:55:13.138Z, HTTP 200, SHA-256 4391bc6b6f402872b3d29b73cbff86c8d2dc5a17628c82d9edf95bcd128c76cc
+Private snapshot SHA-256 (uncompressed): ce8c0149cc1d84da2ba04bf2d76511ac5fa2c85d6d4c9cd2f1ab6b9b5cd49ad8
