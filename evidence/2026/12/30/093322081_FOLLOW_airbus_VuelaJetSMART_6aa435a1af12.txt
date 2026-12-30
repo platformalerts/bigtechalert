@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 093322081_FOLLOW_airbus_VuelaJetSMART_6aa435a1af12
+Change: FOLLOW (inferred from account IDs)
+Source: @airbus (ID 15425377) https://x.com/airbus
+Target: @VuelaJetSMART (ID 852619385789460480) https://x.com/VuelaJetSMART
+X account fields (JSON extract): {"id":"852619385789460480","name":"JetSMART","username":"VuelaJetSMART"}
+Observed at (UTC): 2026-12-30T09:33:22.081Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1160
+GET https://api.twitter.com/2/users/15425377/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T11:46:21.485Z to 2026-12-29T11:46:21.868Z, HTTP 200, SHA-256 63400dc8ad0a9bbd49ad5d689358668b5b3d9b243cea8fa2a36ad07fe2c9be69
+Page 2: 2026-12-29T11:46:21.872Z to 2026-12-29T11:46:22.107Z, HTTP 200, SHA-256 f1affd3a32127d3034aa09e6298ae1dd344e8ff897dbaa1c519a88a1bad5f417
+Private snapshot SHA-256 (uncompressed): 85c02de147758a911d5658eaa6914279aabcaae02ca82aa302b106675b5dab97
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1161
+GET https://api.twitter.com/2/users/15425377/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T09:33:21.387Z to 2026-12-30T09:33:21.833Z, HTTP 200, SHA-256 7eb43304a602047454d426bf942066f059f86088bf50bb64a38acdb87040fd40
+Page 2: 2026-12-30T09:33:21.835Z to 2026-12-30T09:33:22.081Z, HTTP 200, SHA-256 817ec1d5ca1dc2eef8d0b5d7f33598996f30991ba597155ba953df15110074f4
+Private snapshot SHA-256 (uncompressed): 17c24d908baa4e00abb1a95b1c0385ec328e5e0f70e9e3f6fad9ef571cee6934
