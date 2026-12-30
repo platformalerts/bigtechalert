@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 153410828_FOLLOW_turkeybeaver_jordrodell_2bb3da92eafa
+Change: FOLLOW (inferred from account IDs)
+Source: @turkeybeaver (ID 954371342115094528) https://x.com/turkeybeaver
+Target: @jordrodell (ID 1858590167323283456) https://x.com/jordrodell
+X account fields (JSON extract): {"id":"1858590167323283456","name":"Jordan Rodell","username":"jordrodell"}
+Observed at (UTC): 2026-12-30T15:34:10.828Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 527
+GET https://api.twitter.com/2/users/954371342115094528/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T07:12:22.683Z to 2026-12-30T07:12:23.088Z, HTTP 200, SHA-256 40479c0a9ebb483be59cdb0ebe360b4bf0c63d8680822050e7ff4a0a304b2064
+Private snapshot SHA-256 (uncompressed): 57ad527a4265c197b2a66b6a0e33881b49e9d88a7c6858b0d8922482dcd1e0ed
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 528
+GET https://api.twitter.com/2/users/954371342115094528/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T15:34:10.491Z to 2026-12-30T15:34:10.828Z, HTTP 200, SHA-256 fadc79a1dab747208b868765f36e5147b52000ebb893e6ece8d456a53d0aa8fe
+Private snapshot SHA-256 (uncompressed): cf3d9ee0ddcfb53ca886b5a0f7b11a4fc13f410a3e79526dfd39570653a6f63d
