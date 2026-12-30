@@ -1,0 +1,32 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 000633011_FOLLOW_thom_wolf_tenobrus_ef8b53e55c05.txt
+Original SHA-256: 05a25df8a7e24b83868ba764bf4fc70cc58c211be171e047158bbbeee005cf3a
+Change: FOLLOW @thom_wolf (ID 246939962) -> @tenobrus (ID 884616503898910722)
+Original observation (UTC): 2026-12-30T00:06:33.011Z
+Verified at (UTC): 2026-12-30T00:36:42.671Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T00:06:43.356Z
+Profile response SHA-256: 0d7ab7f37b431c1be3568a1d2f0faaa963e8928f99ee863ceb21e62e2005b55a
+Latest visible post (UTC): 2026-12-29T23:25:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 8344
+GET https://api.twitter.com/2/users/246939962/following?max_results=1000
+Pages: 9 (no further token)
+Page 1: 2026-12-30T00:36:38.855Z to 2026-12-30T00:36:39.216Z, HTTP 200, SHA-256 bf0513a4edc025053629b48f8875c5539c80005bf829cfc277a2bccaf8688993
+Page 2: 2026-12-30T00:36:39.219Z to 2026-12-30T00:36:39.658Z, HTTP 200, SHA-256 3c3f3acf1262d2ec746e1238bedbca6f2aa1e9194f40f4e6b3f67a7ac305767b
+Page 3: 2026-12-30T00:36:39.664Z to 2026-12-30T00:36:40.120Z, HTTP 200, SHA-256 e81622f9c3c085938a1a30065db269dcf1bdeafb25edce47e026dd09b1d56f63
+Page 4: 2026-12-30T00:36:40.126Z to 2026-12-30T00:36:40.618Z, HTTP 200, SHA-256 92935cb88d77e7c32bdd5a27519f3ac4c01b57dad68c6bd033238f5c18b33d93
+Page 5: 2026-12-30T00:36:40.626Z to 2026-12-30T00:36:41.112Z, HTTP 200, SHA-256 56dc4fbd1c52b438ebe714546f240a07ebf3bf8ab352a7f93f0271d74186a21f
+Page 6: 2026-12-30T00:36:41.128Z to 2026-12-30T00:36:41.529Z, HTTP 200, SHA-256 265ea0ec37d8ec68b0faf2e92bc27b491ab9f978bfbb6902d1fb769ed9ec3199
+Page 7: 2026-12-30T00:36:41.539Z to 2026-12-30T00:36:41.945Z, HTTP 200, SHA-256 f697c1f7686f61e6ad0a63f8cb17a38ac37640c0ea96d4494f20215af165eff1
+Page 8: 2026-12-30T00:36:41.955Z to 2026-12-30T00:36:42.385Z, HTTP 200, SHA-256 bd69633ab1fcd7b2e690c38dfd447c4a351184919e076abadc6fc55271bdd531
+Page 9: 2026-12-30T00:36:42.398Z to 2026-12-30T00:36:42.671Z, HTTP 200, SHA-256 4e0db83efba27ad2086d3ae782f1c0cca52706ea0d58972a85d7b73d34009928
+Private snapshot SHA-256 (uncompressed): 00fd8213a2f9c6ab4271f6c22597e9eab16f0dac300f4821cc70730d9f65ab85
