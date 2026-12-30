@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 124304949_FOLLOW_pter_nbaschez_bc32a506af83.txt
+Original SHA-256: 6f96c589f142487fdfba372829845f815dec9dc1715b69f6061a7d7732afd0df
+Change: FOLLOW @pter (ID 14472428) -> @nbaschez (ID 17424947)
+Original observation (UTC): 2026-12-30T12:43:04.949Z
+Verified at (UTC): 2026-12-30T13:13:14.179Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T12:43:11.765Z
+Profile response SHA-256: 2173381e4cde2ee791e4c0f5800415a14cd7b204255bbce80f42b36d24372092
+Latest visible post (UTC): 2026-12-30T04:12:41Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 834
+GET https://api.twitter.com/2/users/14472428/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T13:13:13.848Z to 2026-12-30T13:13:14.179Z, HTTP 200, SHA-256 723608bc89a99105bddb61f2b3e355bc60ae24ce4fe28f22467bfbaea4515ae4
+Private snapshot SHA-256 (uncompressed): 715c8c18e2ec2d33a94430f0f0f86c0b67cde6faa645e2814da4d8504fe1db28
