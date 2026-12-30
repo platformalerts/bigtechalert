@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 233611224_UNFOLLOW_yacinemtb_jfbrly_83d05d71b2a2.txt
+Original SHA-256: 8d38310364bd4f401ad1bbd583f7d317ca28c93fa11404ecc07f2577b105c9ce
+Change: UNFOLLOW @yacinemtb (ID 1173552893003255808) -> @jfbrly (ID 1108883316910886912)
+Original observation (UTC): 2026-12-29T23:36:11.224Z
+Verified at (UTC): 2026-12-30T00:06:22.585Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-29T23:36:17.022Z
+Profile response SHA-256: 11046bdfac5d929d3a289690095c6fe8b2c45cf5c4a61ed3f094e1a25d62f4df
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6610
+GET https://api.twitter.com/2/users/1173552893003255808/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-30T00:06:19.845Z to 2026-12-30T00:06:20.257Z, HTTP 200, SHA-256 e788c013872ff3ed78b7ba57baafe63a6c9697019e9c28f3082e94f1aef60d43
+Page 2: 2026-12-30T00:06:20.260Z to 2026-12-30T00:06:20.699Z, HTTP 200, SHA-256 53c5c854e70636208d2ad21f09d34220cc70f550dfaf48179636f5a9126e9d77
+Page 3: 2026-12-30T00:06:20.712Z to 2026-12-30T00:06:21.108Z, HTTP 200, SHA-256 5a867cdef71cdd2770845007b821a42490f1b37c878f3974bf3d0d14cf450ae7
+Page 4: 2026-12-30T00:06:21.112Z to 2026-12-30T00:06:21.517Z, HTTP 200, SHA-256 e6e3bc31ea9f8998c57f3147c68c77bcd64864be5da0f77b33a9ef3902950f12
+Page 5: 2026-12-30T00:06:21.532Z to 2026-12-30T00:06:21.879Z, HTTP 200, SHA-256 1266c12a50d2dd00c2560dec58539382a229e09eab3bb9e24f93e1f84ffabc1f
+Page 6: 2026-12-30T00:06:21.889Z to 2026-12-30T00:06:22.293Z, HTTP 200, SHA-256 742a18fe75cb2517494449a7e2117893e7357ef92ba123429e08fb3794c3636e
+Page 7: 2026-12-30T00:06:22.298Z to 2026-12-30T00:06:22.585Z, HTTP 200, SHA-256 eef4233766a4f49d5d09df3e72d5f994d7e7aafd79cf5974884132246e850272
+Private snapshot SHA-256 (uncompressed): d4709d44ce88fc33e1ad7596464049c9d4e2693142bcb111fd26128dc550cd3b
