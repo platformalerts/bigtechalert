@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 183416202_FOLLOW_supermicro_Wobot_ai_887c5a3dd929
+Change: FOLLOW (inferred from account IDs)
+Source: @supermicro (ID 374598930) https://x.com/supermicro
+Target: @Wobot_ai (ID 1008934902639702018) https://x.com/Wobot_ai
+X account fields (JSON extract): {"id":"1008934902639702018","name":"Wobot.ai","username":"Wobot_ai"}
+Observed at (UTC): 2026-12-30T18:34:16.202Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1973
+GET https://api.twitter.com/2/users/374598930/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T16:54:19.503Z to 2026-12-29T16:54:20.066Z, HTTP 200, SHA-256 89c7f478c25d53d582e0d91576a8890a65f7833bbe96cff9d575c1f7ec43ac3e
+Page 2: 2026-12-29T16:54:20.070Z to 2026-12-29T16:54:20.468Z, HTTP 200, SHA-256 8ded96d4533fa8e8d50a8dc32b46c6a5c0266e443bccfc7841507b4f6a271ab7
+Private snapshot SHA-256 (uncompressed): f2528effeed46f73b70bcb467c1d009055cd6145e59574163e82b58d00af9bd1
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1975
+GET https://api.twitter.com/2/users/374598930/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T18:34:15.389Z to 2026-12-30T18:34:15.777Z, HTTP 200, SHA-256 88a5a173ff206477c7d7f0eafffb3d145f67bbd2348fdc851ec24194093881da
+Page 2: 2026-12-30T18:34:15.781Z to 2026-12-30T18:34:16.202Z, HTTP 200, SHA-256 c3faf2bbf7ae8db707ce98a29576067bbbe29cfbfe4c7eed312cc91d44975482
+Private snapshot SHA-256 (uncompressed): f85db261ff9d6f2f7ce3eaf602da5a2105477e0d6d42e8d8b9e151eb9441928e
