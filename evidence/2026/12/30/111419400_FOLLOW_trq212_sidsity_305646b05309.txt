@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 111419400_FOLLOW_trq212_sidsity_305646b05309
+Change: FOLLOW (inferred from account IDs)
+Source: @trq212 (ID 352806502) https://x.com/trq212
+Target: @sidsity (ID 1482711609206132740) https://x.com/sidsity
+X account fields (JSON extract): {"id":"1482711609206132740","name":"sadeel","username":"sidsity"}
+Observed at (UTC): 2026-12-30T11:14:19.400Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2113
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T15:05:07.767Z to 2026-12-29T15:05:08.225Z, HTTP 200, SHA-256 1e035a8bd8ae03527871ed2d7ad82865dcf1602ec86f45f9dfff68d03777ad7e
+Page 2: 2026-12-29T15:05:08.231Z to 2026-12-29T15:05:08.799Z, HTTP 200, SHA-256 191c9dcd69e426d6e84d14242d38d36e5d95bcf6431c8644a0873540192e4e84
+Page 3: 2026-12-29T15:05:08.807Z to 2026-12-29T15:05:09.036Z, HTTP 200, SHA-256 5c19b81fa91b0320cc24124af83b0998f8c591b0be55c340fca79d707cfd6c7d
+Private snapshot SHA-256 (uncompressed): ac353602a72013a03fea323d76842672d3f86254fd3a722b5c076e34c0371e68
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2118
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T11:14:18.392Z to 2026-12-30T11:14:18.790Z, HTTP 200, SHA-256 d61d1f1497714004e97082f945b5d4199f3910a6444e4782109ef150bb402842
+Page 2: 2026-12-30T11:14:18.794Z to 2026-12-30T11:14:19.164Z, HTTP 200, SHA-256 7af4800929db2a30a36050739b71626ad138b339eed09b87a08a7fae60ac2931
+Page 3: 2026-12-30T11:14:19.170Z to 2026-12-30T11:14:19.400Z, HTTP 200, SHA-256 58c63900dc235edf8d9baf2eea97218884694ee1a8415012a405a053d2c824ca
+Private snapshot SHA-256 (uncompressed): 22fea9635e4534156512a4d4dda9149c79be799e78a381397cb35cd3644477ad
