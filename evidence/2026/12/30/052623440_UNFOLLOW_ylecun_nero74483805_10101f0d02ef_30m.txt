@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 052623440_UNFOLLOW_ylecun_nero74483805_10101f0d02ef.txt
+Original SHA-256: d29e7a0993e0792d3521e8da1f91f5c28c46254999d074a650ee3ea9041b5293
+Change: UNFOLLOW @ylecun (ID 48008938) -> @nero74483805 (ID 1206593000471547904)
+Original observation (UTC): 2026-12-30T05:26:23.440Z
+Verified at (UTC): 2026-12-30T05:56:31.383Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-30T05:26:26.040Z
+Profile response SHA-256: effe2b805c2f78fd8ecc381f195ddd65bf4e865d46946e6f20790af60b6d38ac
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 814
+GET https://api.twitter.com/2/users/48008938/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T05:56:30.882Z to 2026-12-30T05:56:31.383Z, HTTP 200, SHA-256 5bc4da2898359d7c2debad59e81bc62f6de7ccc4c218db2c8cedca9e507e9ef8
+Private snapshot SHA-256 (uncompressed): f8704fa6bc5be36da43afd194cffd34495596cb4715419852f22025c048c07d9
