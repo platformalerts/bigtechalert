@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 171717783_FOLLOW_mer__edith_jon_barron_aefa8c710ee5.txt
+Original SHA-256: 875e4ed6d7ad58026a75a56b344c4e6485c0f625e9443734111816b0ab15ebf6
+Change: FOLLOW @mer__edith (ID 2492917412) -> @jon_barron (ID 142783289)
+Original observation (UTC): 2026-12-30T17:17:17.783Z
+Verified at (UTC): 2026-12-30T17:47:29.776Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T17:17:28.092Z
+Profile response SHA-256: 5fff6518df5e14039ac331e78a4e8311b714fa0d8c021e9579d7474fda47eced
+Latest visible post (UTC): 2026-12-30T04:04:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4326
+GET https://api.twitter.com/2/users/2492917412/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T17:47:27.857Z to 2026-12-30T17:47:28.290Z, HTTP 200, SHA-256 b80ea80c63020c1410bc4bf61c06e4bf10c5e44343d48804d6f59c3e3dccc8b6
+Page 2: 2026-12-30T17:47:28.293Z to 2026-12-30T17:47:28.682Z, HTTP 200, SHA-256 6f938ca1dea7a3ce6a08c962a44968d3d0b7b0504434ec14136a1e77d4c6f9ea
+Page 3: 2026-12-30T17:47:28.687Z to 2026-12-30T17:47:29.084Z, HTTP 200, SHA-256 c58437dbb727470fa7e42d5b75f274b9bd112e3a9ad2bfec9666792949bd113d
+Page 4: 2026-12-30T17:47:29.090Z to 2026-12-30T17:47:29.485Z, HTTP 200, SHA-256 41357a20ba47f46f7bc12b1a71464ec35d84653d6330ffe79f12b7979972cfd8
+Page 5: 2026-12-30T17:47:29.489Z to 2026-12-30T17:47:29.776Z, HTTP 200, SHA-256 96eeaae58888debb2776455d70c64a35adbf19d59f6ee75a7b71428e686a7791
+Private snapshot SHA-256 (uncompressed): c977755eee672d8a5a22948df4797cc490c840c35408546fe2f28afc9e5143b6
