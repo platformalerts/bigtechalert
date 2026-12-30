@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 185912740_UNFOLLOW_yacinemtb_0x0x_0x0x0_cded296da377.txt
+Original SHA-256: cfb2548874d59e5796306cbbf9a6a9f668124acb6cb8fd6bfeddbda123a2a623
+Change: UNFOLLOW @yacinemtb (ID 1173552893003255808) -> @0x0x_0x0x0 (ID 854746255431315456)
+Original observation (UTC): 2026-12-30T18:59:12.740Z
+Verified at (UTC): 2026-12-30T19:29:18.944Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T18:59:25.111Z
+Profile response SHA-256: 40ab3c8bf3e6364597324594318e8cb673ab3010c87d0e0a2cc2e9cf22b08834
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6614
+GET https://api.twitter.com/2/users/1173552893003255808/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-30T19:29:16.087Z to 2026-12-30T19:29:16.499Z, HTTP 200, SHA-256 c7678e9321548e6546753fa6648becbf8e586521936f437e8e35fdc97ecad085
+Page 2: 2026-12-30T19:29:16.501Z to 2026-12-30T19:29:16.943Z, HTTP 200, SHA-256 36ae0e4898c056f7074e348fae56a8bdca23ad195316f79b67694d74c5a4acfa
+Page 3: 2026-12-30T19:29:16.950Z to 2026-12-30T19:29:17.427Z, HTTP 200, SHA-256 d006c922cd0599c2372b3822cb09456023e6335dad9ad66365775e01b707c091
+Page 4: 2026-12-30T19:29:17.432Z to 2026-12-30T19:29:17.781Z, HTTP 200, SHA-256 32d02d3299cb70af9a12fd12e78acd7d3b6fffc15cfe0b1f04d439921b5c0cde
+Page 5: 2026-12-30T19:29:17.797Z to 2026-12-30T19:29:18.142Z, HTTP 200, SHA-256 6bbead51299e5a797a197c0d1bb2845137732db8847ca96781c0a3a961019ba7
+Page 6: 2026-12-30T19:29:18.146Z to 2026-12-30T19:29:18.616Z, HTTP 200, SHA-256 8b8fb12dd0ce4a6423c77091d5c547878cb695ad881daa41e6ea3d63619e6876
+Page 7: 2026-12-30T19:29:18.621Z to 2026-12-30T19:29:18.944Z, HTTP 200, SHA-256 78ab7016f6579f5db35fa38fc116610b720baf12450f080dbc567b0fb272a94b
+Private snapshot SHA-256 (uncompressed): e3545f0cc9f3d1d8d34f286667981fd49fbbbfc3378317eb859a460a55089bce
