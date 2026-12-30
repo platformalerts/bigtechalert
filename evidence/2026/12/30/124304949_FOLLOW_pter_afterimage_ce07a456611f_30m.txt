@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 124304949_FOLLOW_pter_afterimage_ce07a456611f.txt
+Original SHA-256: c525113b42e7e281ad7be6cc6f44d65af3c36679b7db2ef17c742f1657651d9c
+Change: FOLLOW @pter (ID 14472428) -> @afterimage (ID 47848166)
+Original observation (UTC): 2026-12-30T12:43:04.949Z
+Verified at (UTC): 2026-12-30T13:13:14.179Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T12:43:11.400Z
+Profile response SHA-256: f1206f7be584d251728c1178ac62550e973d09081cb7c1fca6632f63fb81ea73
+Latest visible post (UTC): 2026-12-29T16:27:35Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 834
+GET https://api.twitter.com/2/users/14472428/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T13:13:13.848Z to 2026-12-30T13:13:14.179Z, HTTP 200, SHA-256 723608bc89a99105bddb61f2b3e355bc60ae24ce4fe28f22467bfbaea4515ae4
+Private snapshot SHA-256 (uncompressed): 715c8c18e2ec2d33a94430f0f0f86c0b67cde6faa645e2814da4d8504fe1db28
