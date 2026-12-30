@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 094613801_FOLLOW_jgebbia_MorseReport_a3fa371ac1c6.txt
+Original SHA-256: 2525b9bafc1f80f5e2668374433d9f0c0da47d8b1077d797474eacd79dcaefae
+Change: FOLLOW @jgebbia (ID 11417802) -> @MorseReport (ID 3232695672)
+Original observation (UTC): 2026-12-30T09:46:13.801Z
+Verified at (UTC): 2026-12-30T10:16:18.853Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T09:46:18.037Z
+Profile response SHA-256: 2e00be3dc7d77bfeebd92c8795b88533fd57d8ef82095c2d8cd39a21dfa35027
+Latest visible post (UTC): 2026-12-30T08:00:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1506
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T10:16:18.141Z to 2026-12-30T10:16:18.557Z, HTTP 200, SHA-256 e0a9a8c01d4f6304d9db694248063cad7a5249278dcb9a77789a9f4131b05868
+Page 2: 2026-12-30T10:16:18.559Z to 2026-12-30T10:16:18.853Z, HTTP 200, SHA-256 19edf879d6c1399e96eb6c7e2afe3df0bd13afb23fe32a2f5d1529b03bc03779
+Private snapshot SHA-256 (uncompressed): 21cd03d7d6d54c5c0859b779aa366b6c924138b24af2a8d4859468daab3a368a
