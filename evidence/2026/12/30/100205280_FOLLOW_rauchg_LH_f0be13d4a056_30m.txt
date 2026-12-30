@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 100205280_FOLLOW_rauchg_LH_f0be13d4a056.txt
+Original SHA-256: 2baf5d16c57214f3b3a6d586b1d54db399438b8bd6b75f10482d9a2c31a78f54
+Change: FOLLOW @rauchg (ID 15540222) -> @LH (ID 43284947)
+Original observation (UTC): 2026-12-30T10:02:05.280Z
+Verified at (UTC): 2026-12-30T10:32:16.181Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T10:02:10.321Z
+Profile response SHA-256: ab206d11b165298e08728868712bca60fb970c34c70b94d459bed2855c28c28d
+Latest visible post (UTC): 2026-12-30T09:32:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 658
+GET https://api.twitter.com/2/users/15540222/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T10:32:15.863Z to 2026-12-30T10:32:16.181Z, HTTP 200, SHA-256 8f48246c627ce083f89406cf0c01de58f065d183e066a6f35fb782e5bb949126
+Private snapshot SHA-256 (uncompressed): 934b69a996da7f31b632d89e19e4132a9f3ac65669458b0404058ac458350600
