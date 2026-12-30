@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 210124617_UNFOLLOW_jmusk_0x0x_0x0x0_35c9013e4c24.txt
+Original SHA-256: 6b9356ee2f88ec54e0e6069f29d3d6c8fa981b1269d839a43a6b190bc4989f9f
+Change: UNFOLLOW @jmusk (ID 1845238708779483138) -> @0x0x_0x0x0 (ID 854746255431315456)
+Original observation (UTC): 2026-12-30T21:01:24.617Z
+Verified at (UTC): 2026-12-30T21:31:27.205Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T21:01:27.883Z
+Profile response SHA-256: 40ab3c8bf3e6364597324594318e8cb673ab3010c87d0e0a2cc2e9cf22b08834
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 513
+GET https://api.twitter.com/2/users/1845238708779483138/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T21:31:26.880Z to 2026-12-30T21:31:27.205Z, HTTP 200, SHA-256 7219d96f87412638e1b40f05d03edbc4d4647801405c459ce46ab0e7a5a9c3ae
+Private snapshot SHA-256 (uncompressed): 4afc1e145c91aa9112353ebf82be8b7d3c40572d858f988b7891af1f41cff8c4
