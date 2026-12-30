@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 142009794_FOLLOW_dwarkesh_sp_Laneless__2b202345cdd3.txt
+Original SHA-256: 8ec6a7c928c2aff6c55ece3c1e641b41d133cfa916d49ba6f03c951b21890c59
+Change: FOLLOW @dwarkesh_sp (ID 1209960539390201864) -> @Laneless_ (ID 1623365576771964937)
+Original observation (UTC): 2026-12-30T14:20:09.794Z
+Verified at (UTC): 2026-12-30T14:50:12.519Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T14:20:13.781Z
+Profile response SHA-256: 690ab3009069b6473b9ef45927b5e7917d44290cc976d2ef84e8abb3fe4f1a09
+Latest visible post (UTC): 2026-12-30T11:20:06Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1130
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T14:50:11.843Z to 2026-12-30T14:50:12.227Z, HTTP 200, SHA-256 932fc367edd149f0f556c635cb3e45bf2f36d5b285d0ee68c9c8ebcc57a7ed85
+Page 2: 2026-12-30T14:50:12.231Z to 2026-12-30T14:50:12.519Z, HTTP 200, SHA-256 636a4184ad729dd909fb37e6adce95ef083c0c2ac3e3f3e7fee9cb14dd93e171
+Private snapshot SHA-256 (uncompressed): 2c7b57becc35a5b47bed2deb2e5eff6fc54ca1822b27405291f04924ecf8ec75
