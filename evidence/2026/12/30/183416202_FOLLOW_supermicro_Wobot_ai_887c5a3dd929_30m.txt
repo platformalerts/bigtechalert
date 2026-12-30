@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 183416202_FOLLOW_supermicro_Wobot_ai_887c5a3dd929.txt
+Original SHA-256: 994b66c9f9ff277b51fa76e094159048f4e47b81d491907a822fffa618c781b0
+Change: FOLLOW @supermicro (ID 374598930) -> @Wobot_ai (ID 1008934902639702018)
+Original observation (UTC): 2026-12-30T18:34:16.202Z
+Verified at (UTC): 2026-12-30T19:04:20.056Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-30T18:34:17.519Z
+Profile response SHA-256: 27b3dc550dbb60ddde1b929b9950db3562494de24b0f5f2f4474e2b684c5998e
+Latest visible post (UTC): 2023-10-10T15:10:48Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1975
+GET https://api.twitter.com/2/users/374598930/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T19:04:19.356Z to 2026-12-30T19:04:19.703Z, HTTP 200, SHA-256 88a5a173ff206477c7d7f0eafffb3d145f67bbd2348fdc851ec24194093881da
+Page 2: 2026-12-30T19:04:19.705Z to 2026-12-30T19:04:20.056Z, HTTP 200, SHA-256 c3faf2bbf7ae8db707ce98a29576067bbbe29cfbfe4c7eed312cc91d44975482
+Private snapshot SHA-256 (uncompressed): a933810fb418e3fc9641e60436c90a8a8d5626d28531cab5595e83e0d2cc4b3e
