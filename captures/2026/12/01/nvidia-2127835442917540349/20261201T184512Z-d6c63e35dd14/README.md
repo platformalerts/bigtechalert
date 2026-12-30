@@ -1,5 +1,9 @@
 # Archived X screenshot — @nvidia
 
+> **Post likely deleted**  
+> First of two “Not found” responses from X · 2026-12-02 17:30:01 UTC  
+> [Observation record](./removal.json)
+
 ![Screenshot of the X post by @nvidia](./screenshot.png)
 
 [Full-size image](./screenshot.png) · [Full metadata](./metadata.json)
