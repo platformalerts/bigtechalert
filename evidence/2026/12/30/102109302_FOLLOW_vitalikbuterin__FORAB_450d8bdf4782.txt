@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 102109302_FOLLOW_vitalikbuterin__FORAB_450d8bdf4782
+Change: FOLLOW (inferred from account IDs)
+Source: @vitalikbuterin (ID 295218901) https://x.com/vitalikbuterin
+Target: @_FORAB (ID 4848269835) https://x.com/_FORAB
+X account fields (JSON extract): {"id":"4848269835","name":"AB Kuai.Dong","username":"_FORAB"}
+Observed at (UTC): 2026-12-30T10:21:09.302Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 555
+GET https://api.twitter.com/2/users/295218901/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T23:29:15.888Z to 2026-12-28T23:29:16.213Z, HTTP 200, SHA-256 eabaa1c3db8202773b9621954da03280702b2029d9f5eaa44e8a7ee06c704e53
+Private snapshot SHA-256 (uncompressed): eaba041d3e311b6f4d4434f25db879690d55e78d586cb2a3750fb9a4f8190151
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 556
+GET https://api.twitter.com/2/users/295218901/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T10:21:08.990Z to 2026-12-30T10:21:09.302Z, HTTP 200, SHA-256 789e6d83f5cb226cf44e0853b88158975b7a41233583f15c4d6ee41822698c80
+Private snapshot SHA-256 (uncompressed): 9471982fb4ec4c0a7d64313497de480d045b7bd3ea09c422e47392a44374a924
