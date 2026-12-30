@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200621880_FOLLOW_poteto_marklhspace_8879f5fbf4dd.txt
+Original SHA-256: 5f9c779df2d6d30903529da5651e99f3cee6357e9e9af3c607b3150a5b004ac4
+Change: FOLLOW @poteto (ID 2832427459) -> @marklhspace (ID 1659864000837095427)
+Original observation (UTC): 2026-12-30T20:06:21.880Z
+Verified at (UTC): 2026-12-30T20:36:26.946Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T20:06:28.065Z
+Profile response SHA-256: 44a308a0267e4f18775a99778170fa78c346f72bbb3e46a45186dece6ce97c74
+Latest visible post (UTC): 2026-12-30T06:46:47Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 911
+GET https://api.twitter.com/2/users/2832427459/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T20:36:26.519Z to 2026-12-30T20:36:26.946Z, HTTP 200, SHA-256 a83dfe73c956c4416a35cb6934d1ce5b1e555df6a162d19a8a2a498a37b290ca
+Private snapshot SHA-256 (uncompressed): d8b1f6ea870b17c3a3dc2b9e7b24b30c003e5bc1820c56c71b3aebe08bd5a7b3
