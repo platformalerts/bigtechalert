@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 161506470_UNFOLLOW_elonmusk_zerohedge_2d3a3f1f4d4f.txt
+Original SHA-256: b65d13b8a8c6fe809cb269e48baa004d0ada30d9f709394bd7fe0ab74accb5e1
+Change: UNFOLLOW @elonmusk (ID 44196397) -> @zerohedge (ID 18856867)
+Original observation (UTC): 2026-12-30T16:15:06.470Z
+Verified at (UTC): 2026-12-30T16:45:14.530Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T16:15:12.098Z
+Profile response SHA-256: 66715eaff628a3b2d273bc63aba5da4ff7fe303cf5dd7775ccbf4336d8c0ddcf
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1440
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T16:45:13.854Z to 2026-12-30T16:45:14.227Z, HTTP 200, SHA-256 5acf70403d4c61f4381827366e8480265d800d963a3e5bce589e864d4fd7223f
+Page 2: 2026-12-30T16:45:14.231Z to 2026-12-30T16:45:14.530Z, HTTP 200, SHA-256 79bee58e273696221a7e5b9cb681f9a8949d7e32fc4e060c9ca2f5e1ec2d9bd4
+Private snapshot SHA-256 (uncompressed): db496ddb317cf18f886974b9e6a3d480f0a97d2697d1ed4d8a60a9c6f9e89dcb
