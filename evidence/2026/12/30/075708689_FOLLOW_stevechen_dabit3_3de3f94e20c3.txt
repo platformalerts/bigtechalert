@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 075708689_FOLLOW_stevechen_dabit3_3de3f94e20c3
+Change: FOLLOW (inferred from account IDs)
+Source: @stevechen (ID 4458791) https://x.com/stevechen
+Target: @dabit3 (ID 17189394) https://x.com/dabit3
+X account fields (JSON extract): {"id":"17189394","name":"nader dabit","username":"dabit3"}
+Observed at (UTC): 2026-12-30T07:57:08.689Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1591
+GET https://api.twitter.com/2/users/4458791/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T01:06:32.746Z to 2026-12-30T01:06:33.146Z, HTTP 200, SHA-256 476148e9fc9f5cdb92449ffa3c12ee22a9814ebfe826403fd4e9ab3ea7ab6059
+Page 2: 2026-12-30T01:06:33.150Z to 2026-12-30T01:06:33.484Z, HTTP 200, SHA-256 efefc435d21ec79987e2f6004af323ebbca51824b75c634ec4ec01308a831f5a
+Private snapshot SHA-256 (uncompressed): 05f49ac8fbb4ca19bee973d853461c18d7f926aa58aa9d024e55d5e1f3c57032
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1594
+GET https://api.twitter.com/2/users/4458791/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T07:57:07.909Z to 2026-12-30T07:57:08.315Z, HTTP 200, SHA-256 c77f2bc8dde6257751b346d59daf17506bda1eee56c260278046ecf5373bb056
+Page 2: 2026-12-30T07:57:08.319Z to 2026-12-30T07:57:08.689Z, HTTP 200, SHA-256 73b5d93d46cb63e722b10d5e97830ea8fbed1cee9416123c78aee7657c326194
+Private snapshot SHA-256 (uncompressed): c383cf0530f6d3db8e0e4daf1a0f8fb60493f8d1e7bda5c42f8e34b42d73d5e6
