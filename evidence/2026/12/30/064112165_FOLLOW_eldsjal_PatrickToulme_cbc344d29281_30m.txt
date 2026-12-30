@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064112165_FOLLOW_eldsjal_PatrickToulme_cbc344d29281.txt
+Original SHA-256: 8e08a1bb0e5a210aaa5a7c34db7477db0ea7a36f44e4b1c10b9d58bbe7546b90
+Change: FOLLOW @eldsjal (ID 11094232) -> @PatrickToulme (ID 2004705309139374080)
+Original observation (UTC): 2026-12-30T06:41:12.165Z
+Verified at (UTC): 2026-12-30T07:11:17.227Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T06:41:19.044Z
+Profile response SHA-256: 9dfd19c305cba716a62449707b191ad919cf4e3fe65fcf284b079ab92195dc70
+Latest visible post (UTC): 2026-12-30T02:36:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 991
+GET https://api.twitter.com/2/users/11094232/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T07:11:16.856Z to 2026-12-30T07:11:17.227Z, HTTP 200, SHA-256 15ae2ab74bc970255f90ccb5bf8df3f6653542de986984c135876045b45e5138
+Private snapshot SHA-256 (uncompressed): 76d92478bd270fbaf3a07e6c5ec7242d1e42abf1b48370d8bfaec7560a616741
