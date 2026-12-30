@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 224830078_FOLLOW_kcoleman_PopBase_5371a42763e5.txt
+Original SHA-256: ed8940bac40adb81d8ffce5e405c6d33cc6cd0c9bd02f54af52e1a02629fbe49
+Change: FOLLOW @kcoleman (ID 1076061) -> @PopBase (ID 1138458175663988738)
+Original observation (UTC): 2026-12-30T22:48:30.078Z
+Verified at (UTC): 2026-12-30T23:18:39.291Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T22:48:39.042Z
+Profile response SHA-256: a41852d81929473bdb9e852f4d8dbf60f33b25fadc95ad59e1682554ef67a43f
+Latest visible post (UTC): 2026-12-30T22:40:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 944
+GET https://api.twitter.com/2/users/1076061/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T23:18:38.835Z to 2026-12-30T23:18:39.291Z, HTTP 200, SHA-256 631435f6a22e4af2b5910bfd8b32d649c3cea6f3cbcc4b2d417f9720fa683221
+Private snapshot SHA-256 (uncompressed): 3ff1e7ff197916bee148cb4f4841dc38a15441140aaedca179a19e2aa7525eff
