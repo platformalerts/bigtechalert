@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 211417712_FOLLOW_eladgil_TheIcahnist_48142b2a1f1d
+Change: FOLLOW (inferred from account IDs)
+Source: @eladgil (ID 6535212) https://x.com/eladgil
+Target: @TheIcahnist (ID 1661140531274031105) https://x.com/TheIcahnist
+X account fields (JSON extract): {"id":"1661140531274031105","name":"The Icahnist","username":"TheIcahnist"}
+Observed at (UTC): 2026-12-30T21:14:17.712Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1879
+GET https://api.twitter.com/2/users/6535212/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T17:53:11.139Z to 2026-12-30T17:53:11.515Z, HTTP 200, SHA-256 135de48185f1ea9512fb92e00d9223c5d34d7fd146bad9f2a3b56a57ecd1386e
+Page 2: 2026-12-30T17:53:11.518Z to 2026-12-30T17:53:11.892Z, HTTP 200, SHA-256 45e219f8f4135394a85a9f84d1c31462525b1e149ea426f80c2f575a627e1249
+Private snapshot SHA-256 (uncompressed): 1807174b1e55667b693604e3a26430c7bb5c0d5882ade8b167dafced772d6853
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1880
+GET https://api.twitter.com/2/users/6535212/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T21:14:16.792Z to 2026-12-30T21:14:17.361Z, HTTP 200, SHA-256 8ba40b1846f83a5d6506841c57b64b50118466fb3fa0d18117b29e07c04c036a
+Page 2: 2026-12-30T21:14:17.365Z to 2026-12-30T21:14:17.712Z, HTTP 200, SHA-256 7767688b8b1baa640cd3b6943227c40e72fe3ce3fac9eaa20ed1326481f3637e
+Private snapshot SHA-256 (uncompressed): 0fd6e20441b826085b07dd1b1761dfbab99a664da77ce02a432d4b782e8a8859
