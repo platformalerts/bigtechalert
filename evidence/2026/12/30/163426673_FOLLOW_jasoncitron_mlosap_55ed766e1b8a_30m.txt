@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 163426673_FOLLOW_jasoncitron_mlosap_55ed766e1b8a.txt
+Original SHA-256: 0daefd8cf249204ef0d6eb54e2cf11dd3f0617ec2d5c3db9907300268bfe30a0
+Change: FOLLOW @jasoncitron (ID 2803621) -> @mlosap (ID 158848552)
+Original observation (UTC): 2026-12-30T16:34:26.673Z
+Verified at (UTC): 2026-12-30T17:04:33.100Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T16:34:36.876Z
+Profile response SHA-256: 1653f98fb0cde4f19a63be07c004b59a2827ef2be558f13a8f6f1263f9701fe1
+Latest visible post (UTC): 2026-12-30T05:59:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1185
+GET https://api.twitter.com/2/users/2803621/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T17:04:32.488Z to 2026-12-30T17:04:32.826Z, HTTP 200, SHA-256 e8dacf97643364e72ecf32c6cc5838669573fd5332228e43e1e6292ed7be46f9
+Page 2: 2026-12-30T17:04:32.829Z to 2026-12-30T17:04:33.100Z, HTTP 200, SHA-256 96cddf12e8e74f7573a9df4879fe53d02ddfc4e614f114354fea594c646851e3
+Private snapshot SHA-256 (uncompressed): 46e78714061617756c6835b662b4aad6cf1c9cbd0887661abfee24aa251c3873
