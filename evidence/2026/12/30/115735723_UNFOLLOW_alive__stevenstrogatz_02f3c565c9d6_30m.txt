@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 115735723_UNFOLLOW_alive__stevenstrogatz_02f3c565c9d6.txt
+Original SHA-256: 6491d1f3d7f098f225ef333d60a97c9da709863820a811cf4efc75cf406e749b
+Change: UNFOLLOW @alive_ (ID 14470738) -> @stevenstrogatz (ID 579299426)
+Original observation (UTC): 2026-12-30T11:57:35.723Z
+Verified at (UTC): 2026-12-30T12:27:43.243Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T11:57:38.645Z
+Profile response SHA-256: 97a4e2af7987edab7272b49d6691401da05758bca0596f756e0cfb6d5c3b8465
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4556
+GET https://api.twitter.com/2/users/14470738/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T12:27:41.177Z to 2026-12-30T12:27:41.644Z, HTTP 200, SHA-256 d1a5ebf15aff1911735309bb198bf3136a122558b9eba68941746e2fadcb2df2
+Page 2: 2026-12-30T12:27:41.648Z to 2026-12-30T12:27:42.074Z, HTTP 200, SHA-256 90b3c2a2907b274dfbe7ded68401b8fbdfe400fe4909d693df6fe8d458ba23e9
+Page 3: 2026-12-30T12:27:42.084Z to 2026-12-30T12:27:42.555Z, HTTP 200, SHA-256 202ea4c3eb756113e9ba61fa851143b1e0792b4ebc08e8308d0b0b49bc8b7a42
+Page 4: 2026-12-30T12:27:42.559Z to 2026-12-30T12:27:42.930Z, HTTP 200, SHA-256 f4249187dd71ae59eb0f904877cabf5a35d077564d0c8089d60ee825968f8a04
+Page 5: 2026-12-30T12:27:42.936Z to 2026-12-30T12:27:43.243Z, HTTP 200, SHA-256 df5d50a65cb425613bf55afb50e7c4cd4ca7e3a34c15dc9590fd02d9fbd2b6e0
+Private snapshot SHA-256 (uncompressed): 2b27d022d9040504b68b74f60f8d729e960da5225fccb0103763d14026f1d371
