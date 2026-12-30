@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 190624512_FOLLOW_trq212_joodaloop_2c3e4826ec76
+Change: FOLLOW (inferred from account IDs)
+Source: @trq212 (ID 352806502) https://x.com/trq212
+Target: @joodaloop (ID 985174947512438784) https://x.com/joodaloop
+X account fields (JSON extract): {"id":"985174947512438784","name":"judah (balling)","username":"joodaloop"}
+Observed at (UTC): 2026-12-30T19:06:24.512Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2118
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T11:14:18.392Z to 2026-12-30T11:14:18.790Z, HTTP 200, SHA-256 d61d1f1497714004e97082f945b5d4199f3910a6444e4782109ef150bb402842
+Page 2: 2026-12-30T11:14:18.794Z to 2026-12-30T11:14:19.164Z, HTTP 200, SHA-256 7af4800929db2a30a36050739b71626ad138b339eed09b87a08a7fae60ac2931
+Page 3: 2026-12-30T11:14:19.170Z to 2026-12-30T11:14:19.400Z, HTTP 200, SHA-256 58c63900dc235edf8d9baf2eea97218884694ee1a8415012a405a053d2c824ca
+Private snapshot SHA-256 (uncompressed): 22fea9635e4534156512a4d4dda9149c79be799e78a381397cb35cd3644477ad
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2119
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T19:06:23.500Z to 2026-12-30T19:06:23.924Z, HTTP 200, SHA-256 9ec7360b4f613466fd3b08ed7b03ae6d62532a7a79766bf01911064b834ba6be
+Page 2: 2026-12-30T19:06:23.926Z to 2026-12-30T19:06:24.286Z, HTTP 200, SHA-256 8c6dcee878ea0e90beb8db3ecabbc64246c806d6d9397a282cec8b54414c982e
+Page 3: 2026-12-30T19:06:24.288Z to 2026-12-30T19:06:24.512Z, HTTP 200, SHA-256 6a1b0c752a121332bd1ebe56d3b7377b13ce4068459279a4746389a8e247bc80
+Private snapshot SHA-256 (uncompressed): e6be4891d75e3af61d991fcc805c2b65682375cc2bb9dc3031fd327c98a48ed6
