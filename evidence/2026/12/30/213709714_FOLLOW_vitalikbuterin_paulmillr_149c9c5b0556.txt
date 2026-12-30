@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 213709714_FOLLOW_vitalikbuterin_paulmillr_149c9c5b0556
+Change: FOLLOW (inferred from account IDs)
+Source: @vitalikbuterin (ID 295218901) https://x.com/vitalikbuterin
+Target: @paulmillr (ID 66682794) https://x.com/paulmillr
+X account fields (JSON extract): {"id":"66682794","name":"Paul Miller","username":"paulmillr"}
+Observed at (UTC): 2026-12-30T21:37:09.714Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 556
+GET https://api.twitter.com/2/users/295218901/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T14:22:09.207Z to 2026-12-30T14:22:09.705Z, HTTP 200, SHA-256 789e6d83f5cb226cf44e0853b88158975b7a41233583f15c4d6ee41822698c80
+Private snapshot SHA-256 (uncompressed): efd8f608ee9256b459ae985d54dad993df6970a8d356df89df1f663d4647995b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 557
+GET https://api.twitter.com/2/users/295218901/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T21:37:09.385Z to 2026-12-30T21:37:09.714Z, HTTP 200, SHA-256 4ef113e4155991b2eed7433f9ed5c4fc0c8c84d0977b23d3eed0c675cadb64db
+Private snapshot SHA-256 (uncompressed): 379c867b00058998020e35c51575a235e34a1347262dc9e183448f94a0186b56
