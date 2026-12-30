@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 142012870_FOLLOW_elonmusk_marklhspace_e27a4ae1ed7f
+Change: FOLLOW (inferred from account IDs)
+Source: @elonmusk (ID 44196397) https://x.com/elonmusk
+Target: @marklhspace (ID 1659864000837095427) https://x.com/marklhspace
+X account fields (JSON extract): {"id":"1659864000837095427","name":"Mark Hill","username":"marklhspace"}
+Observed at (UTC): 2026-12-30T14:20:12.870Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1440
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T14:15:10.825Z to 2026-12-30T14:15:11.369Z, HTTP 200, SHA-256 164e6ebd5244c0b6823a396e31c7e9e24ea2d591669812a56b5146d6829b71c2
+Page 2: 2026-12-30T14:15:11.372Z to 2026-12-30T14:15:11.724Z, HTTP 200, SHA-256 276ae5e51ae56e0c1244c22f1751f70bfa7621f96d7dcc6c73009fc04ea38b82
+Private snapshot SHA-256 (uncompressed): afe2989d22b8235ad148506b68e7616b1a90608deedf82ae19b67ea277671e9a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1441
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T14:20:12.165Z to 2026-12-30T14:20:12.591Z, HTTP 200, SHA-256 4ab52af9ada3255c78f2b8b9898459e09c9e9c2da1a45336508ccad6cfb5b24b
+Page 2: 2026-12-30T14:20:12.596Z to 2026-12-30T14:20:12.870Z, HTTP 200, SHA-256 14a88cdddc2bed76e2177b50b4126745977546fdbe1dc4303515a53e024316f2
+Private snapshot SHA-256 (uncompressed): 4c26f7e7e9effd66cf49df4a0f8fcd504991c1fee949edc45e8d9232f447d6ad
