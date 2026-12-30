@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 163426673_FOLLOW_jasoncitron_mlosap_55ed766e1b8a
+Change: FOLLOW (inferred from account IDs)
+Source: @jasoncitron (ID 2803621) https://x.com/jasoncitron
+Target: @mlosap (ID 158848552) https://x.com/mlosap
+X account fields (JSON extract): {"id":"158848552","name":"mlo","username":"mlosap"}
+Observed at (UTC): 2026-12-30T16:34:26.673Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1184
+GET https://api.twitter.com/2/users/2803621/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T18:11:21.483Z to 2026-12-29T18:11:21.839Z, HTTP 200, SHA-256 e52d95a956b8e456c39c9f22c31c56ef398eabae6800d97a74670cba5c12a007
+Page 2: 2026-12-29T18:11:21.843Z to 2026-12-29T18:11:22.089Z, HTTP 200, SHA-256 90fc2954c176fef6f3b48f1faab8d6872d2693d84433919aa010966785e6369f
+Private snapshot SHA-256 (uncompressed): 720ab3c1c3c2429bf2eb7ddccbc0e2c1c31424cf1b7ae9b73756b4f14abaf507
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1185
+GET https://api.twitter.com/2/users/2803621/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T16:34:26.040Z to 2026-12-30T16:34:26.425Z, HTTP 200, SHA-256 e8dacf97643364e72ecf32c6cc5838669573fd5332228e43e1e6292ed7be46f9
+Page 2: 2026-12-30T16:34:26.429Z to 2026-12-30T16:34:26.673Z, HTTP 200, SHA-256 96cddf12e8e74f7573a9df4879fe53d02ddfc4e614f114354fea594c646851e3
+Private snapshot SHA-256 (uncompressed): 4b3720fc8a2e2aa54351d0276f44c41b64d5da2134c8d93cb7acf4e01767a56c
