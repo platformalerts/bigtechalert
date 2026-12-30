@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 063652414_FOLLOW_stephengillett_kaplan_jeffrey_753b305ec420.txt
+Original SHA-256: c9f237f5eef245d772cb97e49471e0b9958191f48272548f6085775508ced81a
+Change: FOLLOW @stephengillett (ID 16847211) -> @kaplan_jeffrey (ID 383002690)
+Original observation (UTC): 2026-12-30T06:36:52.414Z
+Verified at (UTC): 2026-12-30T07:06:56.200Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T06:36:57.060Z
+Profile response SHA-256: a2aa8fb84d352e0fd57f4f0d9b4445aa4f525fd595c4bf145198a73fc86276ad
+Latest visible post (UTC): 2026-12-30T00:24:53Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 968
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T07:06:55.847Z to 2026-12-30T07:06:56.200Z, HTTP 200, SHA-256 f0f6a74ed9b7ea75bff347f6ebe4477e13dd11c5a672a88a7adc318bdc788da1
+Private snapshot SHA-256 (uncompressed): 3fb0444145d4213fb2956e9c6d0b86263fde530509d166e4fe3da05dd253f912
