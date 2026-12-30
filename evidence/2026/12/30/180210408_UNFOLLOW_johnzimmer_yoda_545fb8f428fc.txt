@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 180210408_UNFOLLOW_johnzimmer_yoda_545fb8f428fc
+Change: UNFOLLOW (inferred from account IDs)
+Source: @johnzimmer (ID 17930811) https://x.com/johnzimmer
+Target: @yoda (ID 10221) https://x.com/yoda
+X account fields (JSON extract): {"id":"10221","name":"drew olanoff","username":"yoda"}
+Observed at (UTC): 2026-12-30T18:02:10.408Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 388
+GET https://api.twitter.com/2/users/17930811/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T13:23:15.877Z to 2026-12-30T13:23:16.212Z, HTTP 200, SHA-256 8935ab2895da271be2437393dc5d100b4b1198fa02100f990b6c6d0db298061d
+Private snapshot SHA-256 (uncompressed): b9097e17d78c8a9039d769bb5f375905ac651d333153b9821c2a50bd02ec9891
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 387
+GET https://api.twitter.com/2/users/17930811/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T18:02:10.068Z to 2026-12-30T18:02:10.408Z, HTTP 200, SHA-256 9a59a1d377a18ab182b125d6556eedd28d94a7b16d992ffa6e0517f478445cfe
+Private snapshot SHA-256 (uncompressed): c49e8f02f7fc74a6333dde08e218061dc25c5c76cc16b5f610725ef5614047c1
