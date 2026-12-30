@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 100205280_FOLLOW_rauchg_LH_f0be13d4a056
+Change: FOLLOW (inferred from account IDs)
+Source: @rauchg (ID 15540222) https://x.com/rauchg
+Target: @LH (ID 43284947) https://x.com/LH
+X account fields (JSON extract): {"id":"43284947","name":"Luke Hutchison","username":"LH"}
+Observed at (UTC): 2026-12-30T10:02:05.280Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 657
+GET https://api.twitter.com/2/users/15540222/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T18:28:05.137Z to 2026-12-29T18:28:05.486Z, HTTP 200, SHA-256 4588f3807799c5b9071ccf7d3c45ab168f1d1475b2a3c9459fa055c815ddea8e
+Private snapshot SHA-256 (uncompressed): ff8e179bb77907a2ff6758506fffeef9fd643e3505e19000e9925d346cf85c3d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 658
+GET https://api.twitter.com/2/users/15540222/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T10:02:04.971Z to 2026-12-30T10:02:05.280Z, HTTP 200, SHA-256 8f48246c627ce083f89406cf0c01de58f065d183e066a6f35fb782e5bb949126
+Private snapshot SHA-256 (uncompressed): 72a0309049864c0ea6cfb08900115c525c5613bffa715449d5f5249338db60c8
