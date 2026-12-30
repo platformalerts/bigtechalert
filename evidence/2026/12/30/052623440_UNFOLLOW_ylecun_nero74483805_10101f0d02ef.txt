@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 052623440_UNFOLLOW_ylecun_nero74483805_10101f0d02ef
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ylecun (ID 48008938) https://x.com/ylecun
+Target: @nero74483805 (ID 1206593000471547904) https://x.com/nero74483805
+X account fields (JSON extract): {"id":"1206593000471547904","name":"lanslot🌈","username":"nero74483805"}
+Observed at (UTC): 2026-12-30T05:26:23.440Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 815
+GET https://api.twitter.com/2/users/48008938/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T12:22:33.683Z to 2026-12-28T12:22:34.115Z, HTTP 200, SHA-256 5cc2a53ccd69cff82b444a4d29a37118b667d84f1243a4029d22fbdadcb2d021
+Private snapshot SHA-256 (uncompressed): 140fe8d5c0aab0f2072153aafbf56996362583b1a7e894e4c0994265765de321
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 814
+GET https://api.twitter.com/2/users/48008938/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T05:26:23.062Z to 2026-12-30T05:26:23.440Z, HTTP 200, SHA-256 5bc4da2898359d7c2debad59e81bc62f6de7ccc4c218db2c8cedca9e507e9ef8
+Private snapshot SHA-256 (uncompressed): ffc282ad44ea959d0537cad7ea6116f829252c04a6e611ea82e992c2beb134e6
