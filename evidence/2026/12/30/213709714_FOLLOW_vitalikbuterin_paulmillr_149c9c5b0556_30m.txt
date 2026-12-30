@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 213709714_FOLLOW_vitalikbuterin_paulmillr_149c9c5b0556.txt
+Original SHA-256: 66ccb00f6c846b25f71eca5a7eca090ece7ca87227f7e472293ad54890105fef
+Change: FOLLOW @vitalikbuterin (ID 295218901) -> @paulmillr (ID 66682794)
+Original observation (UTC): 2026-12-30T21:37:09.714Z
+Verified at (UTC): 2026-12-30T22:07:15.217Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T21:37:17.525Z
+Profile response SHA-256: 1e0ce74816bbfd677a166264331ed5ac10e97b2783b9a383cd77e7fe4812017e
+Latest visible post (UTC): 2026-12-30T19:59:31Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 557
+GET https://api.twitter.com/2/users/295218901/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T22:07:14.889Z to 2026-12-30T22:07:15.217Z, HTTP 200, SHA-256 4ef113e4155991b2eed7433f9ed5c4fc0c8c84d0977b23d3eed0c675cadb64db
+Private snapshot SHA-256 (uncompressed): 4d0a9ee24fa222dcaa5a3fdde89daf7ff7c426b19f07707922b1cd2b76e9db05
