@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 232321660_UNFOLLOW_johnzimmer_mvanhorn_5dfd81c4aef0
+Change: UNFOLLOW (inferred from account IDs)
+Source: @johnzimmer (ID 17930811) https://x.com/johnzimmer
+Target: @mvanhorn (ID 6238012) https://x.com/mvanhorn
+X account fields (JSON extract): {"id":"6238012","name":"Matt Van Horn","username":"mvanhorn"}
+Observed at (UTC): 2026-12-30T23:23:21.660Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 387
+GET https://api.twitter.com/2/users/17930811/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T18:02:10.068Z to 2026-12-30T18:02:10.408Z, HTTP 200, SHA-256 9a59a1d377a18ab182b125d6556eedd28d94a7b16d992ffa6e0517f478445cfe
+Private snapshot SHA-256 (uncompressed): c49e8f02f7fc74a6333dde08e218061dc25c5c76cc16b5f610725ef5614047c1
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 386
+GET https://api.twitter.com/2/users/17930811/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T23:23:21.329Z to 2026-12-30T23:23:21.660Z, HTTP 200, SHA-256 de4ebfab1b53496de4abbeb975ea9f003dc951e97bca7e0e8c7e8c81ae164720
+Private snapshot SHA-256 (uncompressed): a8db62bee0416a2e341f4c16d7d1625f0a027a40e48a0b9ad28594bf12d3da34
