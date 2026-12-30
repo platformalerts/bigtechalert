@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 115127847_FOLLOW_emiliemc_mlosap_c367fd1b278c.txt
+Original SHA-256: afb5db381128631e3fed94ac9b88ba8a1564f45caac93dce91a0d513c5443830
+Change: FOLLOW @emiliemc (ID 21978309) -> @mlosap (ID 158848552)
+Original observation (UTC): 2026-12-30T11:51:27.847Z
+Verified at (UTC): 2026-12-30T12:21:35.251Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T11:51:29.658Z
+Profile response SHA-256: 1b4a8abe257a05bdf79f0d1c3f8205eca4a56f7a2d429f8a66e0ccf2efc8dbef
+Latest visible post (UTC): 2026-12-30T05:59:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 7323
+GET https://api.twitter.com/2/users/21978309/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-30T12:21:31.695Z to 2026-12-30T12:21:32.072Z, HTTP 200, SHA-256 85321b9e17cd5f13bdb3df71a432f2166d40832506665cfb68bdcfb3a5679f03
+Page 2: 2026-12-30T12:21:32.075Z to 2026-12-30T12:21:32.721Z, HTTP 200, SHA-256 40babfc9e2f3513a56136f1d093035087e550b06b60e883774e24e652207a78d
+Page 3: 2026-12-30T12:21:32.726Z to 2026-12-30T12:21:33.090Z, HTTP 200, SHA-256 8702b463846f95fc33f37d015befda7c7118814fdc04a11203da8c769cd1c0c2
+Page 4: 2026-12-30T12:21:33.094Z to 2026-12-30T12:21:33.515Z, HTTP 200, SHA-256 0039fb19bcf1357630448716578dfa0c6ef597ad1c9b3bdc56cbe060e3f6c001
+Page 5: 2026-12-30T12:21:33.521Z to 2026-12-30T12:21:33.963Z, HTTP 200, SHA-256 4731877c2eaeb480235a0a495cf27f702d890d867c0b483192be3f099a12337f
+Page 6: 2026-12-30T12:21:33.966Z to 2026-12-30T12:21:34.417Z, HTTP 200, SHA-256 581614dafc1cf9e9dcea4dff3ef7b65fb46a2cd43a1c51fccfe023c94db1c7b9
+Page 7: 2026-12-30T12:21:34.419Z to 2026-12-30T12:21:34.952Z, HTTP 200, SHA-256 3e835a827e068e57495f548918aa2949fe847628529d227cf1e5b94dc7bf0cdc
+Page 8: 2026-12-30T12:21:34.956Z to 2026-12-30T12:21:35.251Z, HTTP 200, SHA-256 59e9b8d0d77292112416def20b7bdebffd29b8b514b402c10640bb33b1916673
+Private snapshot SHA-256 (uncompressed): 74c043102aebac602f5c09a966b0b7e6afe321696e2a64b6bbfedd57ae518d85
