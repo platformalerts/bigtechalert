@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 214405937_UNFOLLOW_oriolvinyalsml_zulqarnainjhew_aa21e0b37a48
+Change: UNFOLLOW (inferred from account IDs)
+Source: @oriolvinyalsml (ID 3918111614) https://x.com/oriolvinyalsml
+Target: @zulqarnainjhew (ID 2106058434475175936) https://x.com/zulqarnainjhew
+X account fields (JSON extract): {"id":"2106058434475175936","name":"Zulqarnain","username":"zulqarnainjhew"}
+Observed at (UTC): 2026-12-30T21:44:05.937Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 93
+GET https://api.twitter.com/2/users/3918111614/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T17:53:14.252Z to 2026-12-29T17:53:14.492Z, HTTP 200, SHA-256 f0b86485c10ffc2f14208ed389769a18cb0fd08faa8bef2b34e4ac425e4e40b2
+Private snapshot SHA-256 (uncompressed): 87de5b883ff723bdd2d7acbf9703d9e56fab2d5fc2d82e8638eec894bea77b87
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 92
+GET https://api.twitter.com/2/users/3918111614/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T21:44:05.713Z to 2026-12-30T21:44:05.937Z, HTTP 200, SHA-256 d81823de0ae1f1127424d6d3b6a23e203c3209741c54dbe3378837e37234cd49
+Private snapshot SHA-256 (uncompressed): 43c9b12244df25977c07aa3eaa210a021acfa4e12aef2a34663609e9a7a6fbd7
