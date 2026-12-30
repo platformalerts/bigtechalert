@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 020705879_FOLLOW_palmerluckey_JasonMiller_62ce3be55218.txt
+Original SHA-256: 1a657e8a07d11f527576f924a32a72731b2bf4c284e061c19a16195cc8cdb088
+Change: FOLLOW @palmerluckey (ID 294306372) -> @JasonMiller (ID 1084375028)
+Original observation (UTC): 2026-12-30T02:07:05.879Z
+Verified at (UTC): 2026-12-30T02:37:11.859Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T02:07:15.092Z
+Profile response SHA-256: 858afe91aab95f9833a80cfa144b38e84352000eb88161286b96fb6ab59c37e2
+Latest visible post (UTC): 2026-12-29T22:33:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2363
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T02:37:10.864Z to 2026-12-30T02:37:11.217Z, HTTP 200, SHA-256 11ac6eaf01dcd30859a9c2f8363fc0737a23683320687757b6875109fb84ed66
+Page 2: 2026-12-30T02:37:11.221Z to 2026-12-30T02:37:11.589Z, HTTP 200, SHA-256 14e03671e1f68c33feab18826f81e589c2bd1995fda56ba9edf30c69fbceb5c3
+Page 3: 2026-12-30T02:37:11.594Z to 2026-12-30T02:37:11.859Z, HTTP 200, SHA-256 c9d78ab6f5a7a83c5c853b8b1d62de7e8c60232db9ced0741e977f0bab19f055
+Private snapshot SHA-256 (uncompressed): f69089c753b819abc01732a1b46617abc5609feca7e84fe39d345bd7336cfc9e
