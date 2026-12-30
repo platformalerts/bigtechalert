@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 180210408_UNFOLLOW_johnzimmer_yoda_545fb8f428fc.txt
+Original SHA-256: 9bc5f570c0e46596c20048a63836cd2561d69ff8d93fc4389308cd3470b727f7
+Change: UNFOLLOW @johnzimmer (ID 17930811) -> @yoda (ID 10221)
+Original observation (UTC): 2026-12-30T18:02:10.408Z
+Verified at (UTC): 2026-12-30T18:32:15.995Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T18:02:21.120Z
+Profile response SHA-256: f5e4c840fa02f3faa59e1dd9660415fd5d7b37ec04d8451b0c48d631043d601d
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 387
+GET https://api.twitter.com/2/users/17930811/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T18:32:15.735Z to 2026-12-30T18:32:15.995Z, HTTP 200, SHA-256 9a59a1d377a18ab182b125d6556eedd28d94a7b16d992ffa6e0517f478445cfe
+Private snapshot SHA-256 (uncompressed): 7019083a886c3fcfaa2ab35751417afa34405b294e37ca37a1b30dda6a148d17
