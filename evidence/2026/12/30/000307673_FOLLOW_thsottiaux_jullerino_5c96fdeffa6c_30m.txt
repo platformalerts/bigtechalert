@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 000307673_FOLLOW_thsottiaux_jullerino_5c96fdeffa6c.txt
+Original SHA-256: 0d4c8615c5b13835e21797c00aa4224109884b258846b6fb7e10d5ec2e4ae92e
+Change: FOLLOW @thsottiaux (ID 1953337039510003712) -> @jullerino (ID 3557533403)
+Original observation (UTC): 2026-12-30T00:03:07.673Z
+Verified at (UTC): 2026-12-30T00:33:15.093Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T00:03:18.027Z
+Profile response SHA-256: 49f7e383c0e975adea4423a802791348e518b29f04091ecafd29cc5862463661
+Latest visible post (UTC): 2026-12-29T21:18:22Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 81
+GET https://api.twitter.com/2/users/1953337039510003712/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T00:33:14.870Z to 2026-12-30T00:33:15.093Z, HTTP 200, SHA-256 90045cca1429ab8c780ed618bc5e99f64d134c87ba423592c78ff5832f47722a
+Private snapshot SHA-256 (uncompressed): 3d4aee32db826c6a7aee2d115c65562a7b7b3d108b14983e1da56103880a340b
