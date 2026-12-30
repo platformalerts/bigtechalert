@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 093322081_FOLLOW_airbus_VuelaJetSMART_6aa435a1af12.txt
+Original SHA-256: 481ba992f6ef175ab90b424c7cc58fab8dddb78de77f0d30ea8f7d08c73ad9b7
+Change: FOLLOW @airbus (ID 15425377) -> @VuelaJetSMART (ID 852619385789460480)
+Original observation (UTC): 2026-12-30T09:33:22.081Z
+Verified at (UTC): 2026-12-30T10:03:26.470Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T09:33:27.047Z
+Profile response SHA-256: 154c36a370abc04ed066ceb248117cc73b2bd5e04024b0015887602df2a53b83
+Latest visible post (UTC): 2026-09-26T19:20:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1161
+GET https://api.twitter.com/2/users/15425377/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T10:03:25.890Z to 2026-12-30T10:03:26.225Z, HTTP 200, SHA-256 7eb43304a602047454d426bf942066f059f86088bf50bb64a38acdb87040fd40
+Page 2: 2026-12-30T10:03:26.227Z to 2026-12-30T10:03:26.470Z, HTTP 200, SHA-256 817ec1d5ca1dc2eef8d0b5d7f33598996f30991ba597155ba953df15110074f4
+Private snapshot SHA-256 (uncompressed): cda1ae0ccfc50223d6fb19bc2d7ea1874d09c4b5141bca7a0695dde30128e36f
