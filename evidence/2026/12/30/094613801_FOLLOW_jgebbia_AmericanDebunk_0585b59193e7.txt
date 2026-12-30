@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 094613801_FOLLOW_jgebbia_AmericanDebunk_0585b59193e7
+Change: FOLLOW (inferred from account IDs)
+Source: @jgebbia (ID 11417802) https://x.com/jgebbia
+Target: @AmericanDebunk (ID 1399433770688712704) https://x.com/AmericanDebunk
+X account fields (JSON extract): {"id":"1399433770688712704","name":"American Debunk","username":"AmericanDebunk"}
+Observed at (UTC): 2026-12-30T09:46:13.801Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1504
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T06:52:08.563Z to 2026-12-29T06:52:09.062Z, HTTP 200, SHA-256 1c49e3d3ac20edda029d3b7b2b539a5ecb6586747fb4b4eda7e74c42081aea75
+Page 2: 2026-12-29T06:52:09.066Z to 2026-12-29T06:52:09.345Z, HTTP 200, SHA-256 ca463e2ca53e9e0a801878e9d502b831bae40312e05f4aefd0cbce3105fc32e0
+Private snapshot SHA-256 (uncompressed): 0bc91ea79fd6521bb8b58eb77c19dbe972f292611b991dce8972157642e26048
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1506
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T09:46:12.998Z to 2026-12-30T09:46:13.451Z, HTTP 200, SHA-256 e0a9a8c01d4f6304d9db694248063cad7a5249278dcb9a77789a9f4131b05868
+Page 2: 2026-12-30T09:46:13.456Z to 2026-12-30T09:46:13.801Z, HTTP 200, SHA-256 19edf879d6c1399e96eb6c7e2afe3df0bd13afb23fe32a2f5d1529b03bc03779
+Private snapshot SHA-256 (uncompressed): 22f1650e12c556154b94d3f623153751b16556d8ab8f51f1193aefa2fed1588b
