@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 111419400_FOLLOW_trq212_sidsity_305646b05309.txt
+Original SHA-256: 7bcbbfa4982f0f5832b2440cf97b8fddac2d2016022127afb803ca233229d82f
+Change: FOLLOW @trq212 (ID 352806502) -> @sidsity (ID 1482711609206132740)
+Original observation (UTC): 2026-12-30T11:14:19.400Z
+Verified at (UTC): 2026-12-30T11:44:25.997Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T11:14:26.228Z
+Profile response SHA-256: e8223d743ff132701018aefb3c5aa813834c88bb6b7f60bffba1c794e1bf9c63
+Latest visible post (UTC): 2026-12-30T02:56:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2118
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T11:44:24.848Z to 2026-12-30T11:44:25.330Z, HTTP 200, SHA-256 d61d1f1497714004e97082f945b5d4199f3910a6444e4782109ef150bb402842
+Page 2: 2026-12-30T11:44:25.332Z to 2026-12-30T11:44:25.769Z, HTTP 200, SHA-256 7af4800929db2a30a36050739b71626ad138b339eed09b87a08a7fae60ac2931
+Page 3: 2026-12-30T11:44:25.775Z to 2026-12-30T11:44:25.997Z, HTTP 200, SHA-256 58c63900dc235edf8d9baf2eea97218884694ee1a8415012a405a053d2c824ca
+Private snapshot SHA-256 (uncompressed): ab0589ee25688f5dcd65d973d0fb8b15c5ca58c579f1b0c8c3badeeda80b8c3e
