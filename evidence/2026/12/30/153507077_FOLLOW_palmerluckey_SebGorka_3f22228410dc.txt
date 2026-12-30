@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 153507077_FOLLOW_palmerluckey_SebGorka_3f22228410dc
+Change: FOLLOW (inferred from account IDs)
+Source: @palmerluckey (ID 294306372) https://x.com/palmerluckey
+Target: @SebGorka (ID 2417586104) https://x.com/SebGorka
+X account fields (JSON extract): {"id":"2417586104","name":"Sebastian Gorka DrG","username":"SebGorka"}
+Observed at (UTC): 2026-12-30T15:35:07.077Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2362
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T02:07:04.712Z to 2026-12-30T02:07:05.107Z, HTTP 200, SHA-256 60da151580319ee19fec4fc4ce0d60a5f7b635f48d82e825d96f0e1dbd0ed398
+Page 2: 2026-12-30T02:07:05.111Z to 2026-12-30T02:07:05.520Z, HTTP 200, SHA-256 d33c5b4bfb52a8b77252e1ecc6ca1ef45ed7c3dc006bb84e4075d485639ddc44
+Page 3: 2026-12-30T02:07:05.525Z to 2026-12-30T02:07:05.879Z, HTTP 200, SHA-256 64078107a7da8d64e4e47d1c178819cb5954994d2ead34fe888b1705c73595dd
+Private snapshot SHA-256 (uncompressed): 0404bfadbd9ae300987fb5ff262f08696b33ad5c858cc5df2013fc85d1bd3fb7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2364
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T15:35:05.888Z to 2026-12-30T15:35:06.285Z, HTTP 200, SHA-256 649513386507b3d058d199b4898a685153e673428f3e55f7137c1a32acb4c3db
+Page 2: 2026-12-30T15:35:06.291Z to 2026-12-30T15:35:06.732Z, HTTP 200, SHA-256 0f471b97437e62fa37ea1f74edeec4294a057f7cc4ad7188ff63893a0ae66d64
+Page 3: 2026-12-30T15:35:06.740Z to 2026-12-30T15:35:07.077Z, HTTP 200, SHA-256 1d7f0100a44424670ee6026a17ceca97c3cf616bb13f5f1488976596efaca080
+Private snapshot SHA-256 (uncompressed): 4c85d84f3a0ebc61951cedd2472915ae37b68f855a31f2d82a6f389d31b56f54
