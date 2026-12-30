@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 020559632_UNFOLLOW_eshear_qephatziel_94701bfca6c9
+Change: UNFOLLOW (inferred from account IDs)
+Source: @eshear (ID 905201) https://x.com/eshear
+Target: @qephatziel (ID 961853754784886784) https://x.com/qephatziel
+X account fields (JSON extract): {"id":"961853754784886784","name":"KZL","username":"qephatziel"}
+Observed at (UTC): 2026-12-30T02:05:59.632Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1281
+GET https://api.twitter.com/2/users/905201/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T23:16:26.560Z to 2026-12-29T23:16:26.965Z, HTTP 200, SHA-256 59293c71325e887f5670ec911a2ce6e6f0375b1e1c4060cfac015dd91ecf8800
+Page 2: 2026-12-29T23:16:26.967Z to 2026-12-29T23:16:27.211Z, HTTP 200, SHA-256 4284a64309f8214e3e809375d81f21913a1818f03b362c1bd29501f4f185f357
+Private snapshot SHA-256 (uncompressed): 91396c69099026c8769c618a6e498871efcc5bf9c3da0e8a737eae806a422610
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1280
+GET https://api.twitter.com/2/users/905201/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T02:05:58.998Z to 2026-12-30T02:05:59.374Z, HTTP 200, SHA-256 dd1568c548d27e86093a98c4cec8f1ac5ee1fedeb1170ef8c455ba706f02f829
+Page 2: 2026-12-30T02:05:59.378Z to 2026-12-30T02:05:59.632Z, HTTP 200, SHA-256 94f95c90d25c2510501a1c4c20cb717d116ef905480d11202dc445bf847eec68
+Private snapshot SHA-256 (uncompressed): 50475bddca31eedfb2abf89922513a7d974d4d6302b3c1a2adad8f5692cbdf8b
