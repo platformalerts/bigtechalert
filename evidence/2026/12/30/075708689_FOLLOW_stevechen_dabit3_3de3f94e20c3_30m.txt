@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 075708689_FOLLOW_stevechen_dabit3_3de3f94e20c3.txt
+Original SHA-256: fe5a4091ad0b84dd5060207671f2cc3b45d95d5a9b064d269691663aa39dfb10
+Change: FOLLOW @stevechen (ID 4458791) -> @dabit3 (ID 17189394)
+Original observation (UTC): 2026-12-30T07:57:08.689Z
+Verified at (UTC): 2026-12-30T08:27:10.770Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T07:57:12.048Z
+Profile response SHA-256: f15422338538659cc353a515313826db89ab492d191bf92153713f2a35cfded3
+Latest visible post (UTC): 2026-12-30T02:15:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1594
+GET https://api.twitter.com/2/users/4458791/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T08:27:10.051Z to 2026-12-30T08:27:10.383Z, HTTP 200, SHA-256 c77f2bc8dde6257751b346d59daf17506bda1eee56c260278046ecf5373bb056
+Page 2: 2026-12-30T08:27:10.387Z to 2026-12-30T08:27:10.770Z, HTTP 200, SHA-256 73b5d93d46cb63e722b10d5e97830ea8fbed1cee9416123c78aee7657c326194
+Private snapshot SHA-256 (uncompressed): dea8b5a60163d3deacc49bff3892092ab6150a1aeb6f743849696a0eb61fe357
