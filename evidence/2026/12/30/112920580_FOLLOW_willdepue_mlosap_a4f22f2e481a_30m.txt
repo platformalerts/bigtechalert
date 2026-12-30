@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 112920580_FOLLOW_willdepue_mlosap_a4f22f2e481a.txt
+Original SHA-256: 6863ecb37977141f1e1bdd5fbcfe70c25167744d2ac76f59e860e696018ffd30
+Change: FOLLOW @willdepue (ID 998575387067142144) -> @mlosap (ID 158848552)
+Original observation (UTC): 2026-12-30T11:29:20.580Z
+Verified at (UTC): 2026-12-30T11:59:27.052Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T11:29:27.018Z
+Profile response SHA-256: 1b4a8abe257a05bdf79f0d1c3f8205eca4a56f7a2d429f8a66e0ccf2efc8dbef
+Latest visible post (UTC): 2026-12-30T05:59:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2924
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T11:59:25.842Z to 2026-12-30T11:59:26.265Z, HTTP 200, SHA-256 a32b1a75031a2012d78a3036d234a19584df3b07cf68b56c035017eacf366b29
+Page 2: 2026-12-30T11:59:26.268Z to 2026-12-30T11:59:26.660Z, HTTP 200, SHA-256 1dc2c27cf9837d87f73f09219c382380d89b0d8afd05e5cca5283619dae31cc9
+Page 3: 2026-12-30T11:59:26.667Z to 2026-12-30T11:59:27.052Z, HTTP 200, SHA-256 4a3e322e425c108ba066361d810c3cf28c6a044bf2fcc5d234aa00715b5ea509
+Private snapshot SHA-256 (uncompressed): 83d5b9088608ed212d74317b4be748fbda3a994ce415e044bc4e4575f6d4067d
