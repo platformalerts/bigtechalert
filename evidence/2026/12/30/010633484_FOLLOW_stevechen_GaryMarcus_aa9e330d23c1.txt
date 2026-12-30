@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 010633484_FOLLOW_stevechen_GaryMarcus_aa9e330d23c1
+Change: FOLLOW (inferred from account IDs)
+Source: @stevechen (ID 4458791) https://x.com/stevechen
+Target: @GaryMarcus (ID 232294292) https://x.com/GaryMarcus
+X account fields (JSON extract): {"id":"232294292","name":"Gary Marcus","username":"GaryMarcus"}
+Observed at (UTC): 2026-12-30T01:06:33.484Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1590
+GET https://api.twitter.com/2/users/4458791/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T17:40:11.216Z to 2026-12-29T17:40:11.657Z, HTTP 200, SHA-256 c4ef7ac3464716c7480e3375583781326cc1c932f7e1c904111f5d7f9c247c8d
+Page 2: 2026-12-29T17:40:11.659Z to 2026-12-29T17:40:12.003Z, HTTP 200, SHA-256 7d0fb44d9422be8de337af29a89eef7a139225e1e56b919ddca67a07cef3ec6b
+Private snapshot SHA-256 (uncompressed): 60f9c044ea8321d1c15aa1c68efa87bd51273bbbd81ec61de6a422a375d94787
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1591
+GET https://api.twitter.com/2/users/4458791/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T01:06:32.746Z to 2026-12-30T01:06:33.146Z, HTTP 200, SHA-256 476148e9fc9f5cdb92449ffa3c12ee22a9814ebfe826403fd4e9ab3ea7ab6059
+Page 2: 2026-12-30T01:06:33.150Z to 2026-12-30T01:06:33.484Z, HTTP 200, SHA-256 efefc435d21ec79987e2f6004af323ebbca51824b75c634ec4ec01308a831f5a
+Private snapshot SHA-256 (uncompressed): 05f49ac8fbb4ca19bee973d853461c18d7f926aa58aa9d024e55d5e1f3c57032
