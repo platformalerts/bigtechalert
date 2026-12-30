@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 183227461_FOLLOW_kalshi_TradeandMoney_4071871762de
+Change: FOLLOW (inferred from account IDs)
+Source: @kalshi (ID 1071484733543079936) https://x.com/kalshi
+Target: @TradeandMoney (ID 42955171) https://x.com/TradeandMoney
+X account fields (JSON extract): {"id":"42955171","name":"Doug Campbell","username":"TradeandMoney"}
+Observed at (UTC): 2026-12-30T18:32:27.461Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1988
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T12:21:07.783Z to 2026-12-30T12:21:08.136Z, HTTP 200, SHA-256 7fbedf24e55bd31dad130d724cfcb535bd72cc5cac2b87d4fd601181170e4f23
+Page 2: 2026-12-30T12:21:08.142Z to 2026-12-30T12:21:08.721Z, HTTP 200, SHA-256 06a5f2b6a76e342c5b202133235c77e1b37e814b2df1817adbb8d5a4ae632437
+Private snapshot SHA-256 (uncompressed): 05a013bda9d355540dcb138d8bb6c4e6416167585674d2d649ddca7da353e2e9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1989
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T18:32:26.762Z to 2026-12-30T18:32:27.093Z, HTTP 200, SHA-256 4a15aa344dcf8b87677ac76487f01b8122aecd229214ed7d9e45314a46b87a78
+Page 2: 2026-12-30T18:32:27.098Z to 2026-12-30T18:32:27.461Z, HTTP 200, SHA-256 881f80e74af1ac0673488a7575648222a99cba676d18bb141325d75434006f2e
+Private snapshot SHA-256 (uncompressed): ce252b73890f57c90e459ac059d88c1068aad12598cba50aed8b71ed716624d1
