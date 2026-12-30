@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 140400761_FOLLOW_justinsuntron_siki_hl_9784770de582.txt
+Original SHA-256: 982363ea7ff5d8cd89da563f3cb32bb129b391df5898c48f88f2cfab98879317
+Change: FOLLOW @justinsuntron (ID 902839045356744704) -> @siki_hl (ID 1828084690844356608)
+Original observation (UTC): 2026-12-30T14:04:00.761Z
+Verified at (UTC): 2026-12-30T14:34:09.651Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T14:04:08.266Z
+Profile response SHA-256: 84657a32d4eb622bc302f1a9d2da567f34fe2730cddb408edc959a0456b57661
+Latest visible post (UTC): 2026-12-30T11:18:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4000
+GET https://api.twitter.com/2/users/902839045356744704/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T14:34:07.857Z to 2026-12-30T14:34:08.321Z, HTTP 200, SHA-256 86a8832fd844e04ee407ed4cfe4c3435d02832318a2eb6a7ce83e8a144fbb69d
+Page 2: 2026-12-30T14:34:08.327Z to 2026-12-30T14:34:08.781Z, HTTP 200, SHA-256 b1cdad91dc37bf6aec96f084af33f94728cc75c5d6576876e064bff3ef97f264
+Page 3: 2026-12-30T14:34:08.794Z to 2026-12-30T14:34:09.191Z, HTTP 200, SHA-256 4166829e37b6f31f995f8790855210d6fd966de57afb92db938fd74c528a947f
+Page 4: 2026-12-30T14:34:09.201Z to 2026-12-30T14:34:09.651Z, HTTP 200, SHA-256 dcea79dd9fddf7e7e9477453378d1084e15deee0fcb9bf0598eb90ccd30bb76a
+Private snapshot SHA-256 (uncompressed): b6e3bf248e789dad1b8743f8a24a877ec382fcc7b6c9a5c17a1b28cc5c21e619
