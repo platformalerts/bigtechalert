@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 095123478_FOLLOW_t_xu_coach_bowman_cdaa35adf76e.txt
+Original SHA-256: f770555e40f940970f3fb2a6253162e9b12c34a5b4220ba146847ccfb3f3fd4f
+Change: FOLLOW @t_xu (ID 39055217) -> @coach_bowman (ID 243215480)
+Original observation (UTC): 2026-12-30T09:51:23.478Z
+Verified at (UTC): 2026-12-30T10:21:32.727Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T09:51:35.406Z
+Profile response SHA-256: 0f381c8752d30960565cee900295605b230250d5ce113b33f3d387a397979f11
+Latest visible post (UTC): 2026-12-29T22:37:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 450
+GET https://api.twitter.com/2/users/39055217/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T10:21:32.449Z to 2026-12-30T10:21:32.727Z, HTTP 200, SHA-256 d676d9400abbdfb086539220931f0791a62524bbf2e03d2812f585e4c5fceed5
+Private snapshot SHA-256 (uncompressed): 8e4429ee123d1bc6fc0cc0a8bd0adbf25f63a8f821d84fa5851db1fab7658812
