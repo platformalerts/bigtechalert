@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 044610848_UNFOLLOW_teamspeak_FrClipstar_36120528e1f6.txt
+Original SHA-256: f683570a44b101a98bd02de0d3098fcdeafe6887171ceed420e0fbcc98928450
+Change: UNFOLLOW @teamspeak (ID 14844917) -> @FrClipstar (ID 219995644)
+Original observation (UTC): 2026-12-30T04:46:10.848Z
+Verified at (UTC): 2026-12-30T05:16:16.304Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-30T04:46:21.863Z
+Profile response SHA-256: 514af32d1514ca7a1f01329b617a0f88fc4f056bd8c7b88674bae810665d215e
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 655
+GET https://api.twitter.com/2/users/14844917/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T05:16:15.945Z to 2026-12-30T05:16:16.304Z, HTTP 200, SHA-256 f4ae23ceacb37e831175558066262bfa718edaac8c35c0ba94498cf4536c49cf
+Private snapshot SHA-256 (uncompressed): ecdf2284332721f1e56390aa2711fbfd7017cfd070a260b4ab01f04e336e4b53
