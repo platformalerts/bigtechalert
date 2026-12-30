@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 084045595_UNFOLLOW_yacinemtb_rahulbreddy_67e859722660.txt
+Original SHA-256: 699a73e4424186b6c477b6ce3bf3d6c5a7980166466cf09e2b361c5f168d28e0
+Change: UNFOLLOW @yacinemtb (ID 1173552893003255808) -> @rahulbreddy (ID 234108302)
+Original observation (UTC): 2026-12-30T08:40:45.595Z
+Verified at (UTC): 2026-12-30T09:10:55.597Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T08:40:51.014Z
+Profile response SHA-256: a6bf75e5c192feab587d2a4c6bc864c00a92e7ee1e66b4c3be5df562dbfeb17e
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6612
+GET https://api.twitter.com/2/users/1173552893003255808/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-30T09:10:52.863Z to 2026-12-30T09:10:53.334Z, HTTP 200, SHA-256 adb819fb1ccf726ad9b2e0f2a227c12b5416a13ce070a63726c2b1f18533cc41
+Page 2: 2026-12-30T09:10:53.337Z to 2026-12-30T09:10:53.645Z, HTTP 200, SHA-256 0eb3358d475f298810e18534267a492cf1023113add4324db4268785796d7a61
+Page 3: 2026-12-30T09:10:53.657Z to 2026-12-30T09:10:54.106Z, HTTP 200, SHA-256 99cfb228365f4e4ba820f4d5d7e340c374989ee0dedab51d8b5b2a9ccb5434ff
+Page 4: 2026-12-30T09:10:54.116Z to 2026-12-30T09:10:54.494Z, HTTP 200, SHA-256 6b891a88cd5c3ff8f73350e930b45e98ce5c0711d3edbb79005d4a206b626333
+Page 5: 2026-12-30T09:10:54.502Z to 2026-12-30T09:10:54.866Z, HTTP 200, SHA-256 20a8f17b295a5e612d8712a335add6e695e55e213ea1d320f4cca06cf27c3ccf
+Page 6: 2026-12-30T09:10:54.871Z to 2026-12-30T09:10:55.253Z, HTTP 200, SHA-256 9b384377a41c392d673a9c1115bdb273421499111bccbe3ce0dbd06ba0b33cb5
+Page 7: 2026-12-30T09:10:55.263Z to 2026-12-30T09:10:55.597Z, HTTP 200, SHA-256 2fa139fda6546d5d33ec85d2d9ccb138bc656b5f753d74049cf57c75f8ef7d59
+Private snapshot SHA-256 (uncompressed): b8526061849da902d266f8c9a09e26904bd526c4343d2e9a1d0e7cb8a6d81ce8
