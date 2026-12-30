@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 122826501_FOLLOW_tfadell_mustafasuleyman_81f1c7afd337
+Change: FOLLOW (inferred from account IDs)
+Source: @tfadell (ID 21576543) https://x.com/tfadell
+Target: @mustafasuleyman (ID 2314443930) https://x.com/mustafasuleyman
+X account fields (JSON extract): {"id":"2314443930","name":"Mustafa Suleyman","username":"mustafasuleyman"}
+Observed at (UTC): 2026-12-30T12:28:26.501Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 481
+GET https://api.twitter.com/2/users/21576543/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T07:25:08.913Z to 2026-12-30T07:25:09.241Z, HTTP 200, SHA-256 7d53e9cc89e91f98d5f785f252ab3cf35ea61cc57644ff4cf7d45c0e0c2fe8f8
+Private snapshot SHA-256 (uncompressed): 757c735dfc2bf7ea3951a1e07d21880a2d5b606383b731f663b45f81cad0c447
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 482
+GET https://api.twitter.com/2/users/21576543/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T12:28:26.240Z to 2026-12-30T12:28:26.501Z, HTTP 200, SHA-256 2df85a1c4894e471ce01d8ff92bbabc4c86231e932f0aad26edb01a24eb4bc22
+Private snapshot SHA-256 (uncompressed): 51d1cdeab22662bb93e483dacfe6194c0d05860231ccebf792ab4684d5e3f73e
