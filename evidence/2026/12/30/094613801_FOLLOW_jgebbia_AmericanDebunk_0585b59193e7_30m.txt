@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 094613801_FOLLOW_jgebbia_AmericanDebunk_0585b59193e7.txt
+Original SHA-256: 5a3181541f43bc3b641918a83da71b073e1eacd6c53ea41e5b2b3cae559771f6
+Change: FOLLOW @jgebbia (ID 11417802) -> @AmericanDebunk (ID 1399433770688712704)
+Original observation (UTC): 2026-12-30T09:46:13.801Z
+Verified at (UTC): 2026-12-30T10:16:18.853Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T09:46:17.690Z
+Profile response SHA-256: 50c92815cbda56eec37a9a02352c3c5f457279f00ccc8d3df3ea7bca5c451470
+Latest visible post (UTC): 2026-12-30T04:24:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1506
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T10:16:18.141Z to 2026-12-30T10:16:18.557Z, HTTP 200, SHA-256 e0a9a8c01d4f6304d9db694248063cad7a5249278dcb9a77789a9f4131b05868
+Page 2: 2026-12-30T10:16:18.559Z to 2026-12-30T10:16:18.853Z, HTTP 200, SHA-256 19edf879d6c1399e96eb6c7e2afe3df0bd13afb23fe32a2f5d1529b03bc03779
+Private snapshot SHA-256 (uncompressed): 21cd03d7d6d54c5c0859b779aa366b6c924138b24af2a8d4859468daab3a368a
