@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 142012870_FOLLOW_elonmusk_marklhspace_e27a4ae1ed7f.txt
+Original SHA-256: 87f7bb10ddae7b846be77d31d6e7c11390ab843e6a229e21200080ade5624c97
+Change: FOLLOW @elonmusk (ID 44196397) -> @marklhspace (ID 1659864000837095427)
+Original observation (UTC): 2026-12-30T14:20:12.870Z
+Verified at (UTC): 2026-12-30T14:50:23.558Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T14:20:25.053Z
+Profile response SHA-256: 44a308a0267e4f18775a99778170fa78c346f72bbb3e46a45186dece6ce97c74
+Latest visible post (UTC): 2026-12-30T06:46:47Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1441
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T14:50:22.855Z to 2026-12-30T14:50:23.281Z, HTTP 200, SHA-256 5acf70403d4c61f4381827366e8480265d800d963a3e5bce589e864d4fd7223f
+Page 2: 2026-12-30T14:50:23.284Z to 2026-12-30T14:50:23.558Z, HTTP 200, SHA-256 14a88cdddc2bed76e2177b50b4126745977546fdbe1dc4303515a53e024316f2
+Private snapshot SHA-256 (uncompressed): ea50257e6f4accde759834dfd29f729bef4b963930aab3685c18be2242ceebd4
