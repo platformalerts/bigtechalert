@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 171514663_FOLLOW_kate_rouch_ChicagoMWeather_63afb64aa4c9
+Change: FOLLOW (inferred from account IDs)
+Source: @kate_rouch (ID 2462442644) https://x.com/kate_rouch
+Target: @ChicagoMWeather (ID 1250913123177041921) https://x.com/ChicagoMWeather
+X account fields (JSON extract): {"id":"1250913123177041921","name":"Chicago & Midwest Storm Chasers","username":"ChicagoMWeather"}
+Observed at (UTC): 2026-12-30T17:15:14.663Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2952
+GET https://api.twitter.com/2/users/2462442644/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T04:48:23.304Z to 2026-12-30T04:48:23.720Z, HTTP 200, SHA-256 cdc0158089b0b68ba096bce19dd52df866872ed59c935eb2923e1b00f9b542ad
+Page 2: 2026-12-30T04:48:23.726Z to 2026-12-30T04:48:24.239Z, HTTP 200, SHA-256 ccea0d81792481782f42e5ff72d836d3b715968e8d6eb6032ac3632ac60b51a8
+Page 3: 2026-12-30T04:48:24.243Z to 2026-12-30T04:48:24.655Z, HTTP 200, SHA-256 41ce69f0116ed00bd97e25fb314448d505e7226918590f11ee94f911e96c4545
+Private snapshot SHA-256 (uncompressed): d7145c89a5252db235a647be741c7ba34e657a93981624d0782ab5835c5eb020
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2953
+GET https://api.twitter.com/2/users/2462442644/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T17:15:13.279Z to 2026-12-30T17:15:13.761Z, HTTP 200, SHA-256 383ae542c173b7debdf2ee9560b6c4bbd6f5715a4c4e310a9a4712dc3c6b15b7
+Page 2: 2026-12-30T17:15:13.767Z to 2026-12-30T17:15:14.129Z, HTTP 200, SHA-256 038c15c4021f41c191710cb65649ea7bf3546aaae0236ccacb0ae5c1e94eb7ef
+Page 3: 2026-12-30T17:15:14.132Z to 2026-12-30T17:15:14.663Z, HTTP 200, SHA-256 a103e97d6443d6a73f39845376299a8578b83774c90b3dcd101c10dba941c75f
+Private snapshot SHA-256 (uncompressed): 4565b5880642d33a3e72526a7a152564266fcdf01fb3ecaa641c965946cefb8a
