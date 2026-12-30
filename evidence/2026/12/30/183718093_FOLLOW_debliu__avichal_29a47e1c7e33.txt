@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 183718093_FOLLOW_debliu__avichal_29a47e1c7e33
+Change: FOLLOW (inferred from account IDs)
+Source: @debliu_ (ID 1486435330676989960) https://x.com/debliu_
+Target: @avichal (ID 15152173) https://x.com/avichal
+X account fields (JSON extract): {"id":"15152173","name":"Avichal Garg - Electric ϟ Capital","username":"avichal"}
+Observed at (UTC): 2026-12-30T18:37:18.093Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 341
+GET https://api.twitter.com/2/users/1486435330676989960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T12:52:33.089Z to 2026-12-30T12:52:33.433Z, HTTP 200, SHA-256 8492301d7987b750881256d8c69f66d3fa493253376c74076515579aabbfec90
+Private snapshot SHA-256 (uncompressed): 6077c5462efffcefdb3f11a1ed773c8cd1721ab7db1aa4365a6313460bde0728
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 343
+GET https://api.twitter.com/2/users/1486435330676989960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T18:37:17.768Z to 2026-12-30T18:37:18.093Z, HTTP 200, SHA-256 9cb2e8c4833a7b872500374633e84f4041f58c2dc941d432f88459680eaa6708
+Private snapshot SHA-256 (uncompressed): 605e32364c3583d6fda22962d55284086553befa7db2381e0932879022866b92
