@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190624512_FOLLOW_trq212_joodaloop_2c3e4826ec76.txt
+Original SHA-256: 5cd325ba88cb9a56dbb787071554eb41b2ac3a8789f687bcd45f3f9c7ead4665
+Change: FOLLOW @trq212 (ID 352806502) -> @joodaloop (ID 985174947512438784)
+Original observation (UTC): 2026-12-30T19:06:24.512Z
+Verified at (UTC): 2026-12-30T19:36:33.293Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-30T19:06:32.615Z
+Profile response SHA-256: 0edc87e4432c4213d3d518b4ac05c1fd1172d978857bd1e58c03ef74b3e77056
+Latest visible post (UTC): 2023-07-03T09:29:51Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2119
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T19:36:32.340Z to 2026-12-30T19:36:32.690Z, HTTP 200, SHA-256 9ec7360b4f613466fd3b08ed7b03ae6d62532a7a79766bf01911064b834ba6be
+Page 2: 2026-12-30T19:36:32.692Z to 2026-12-30T19:36:33.053Z, HTTP 200, SHA-256 8c6dcee878ea0e90beb8db3ecabbc64246c806d6d9397a282cec8b54414c982e
+Page 3: 2026-12-30T19:36:33.056Z to 2026-12-30T19:36:33.293Z, HTTP 200, SHA-256 6a1b0c752a121332bd1ebe56d3b7377b13ce4068459279a4746389a8e247bc80
+Private snapshot SHA-256 (uncompressed): 94d2029db22e7f7bd2e7c5713900960507461e9b05403faba5f02b9118e5b28a
