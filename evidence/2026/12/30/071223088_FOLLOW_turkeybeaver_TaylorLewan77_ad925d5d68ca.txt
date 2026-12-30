@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 071223088_FOLLOW_turkeybeaver_TaylorLewan77_ad925d5d68ca
+Change: FOLLOW (inferred from account IDs)
+Source: @turkeybeaver (ID 954371342115094528) https://x.com/turkeybeaver
+Target: @TaylorLewan77 (ID 281284263) https://x.com/TaylorLewan77
+X account fields (JSON extract): {"id":"281284263","name":"Taylor Lewan","username":"TaylorLewan77"}
+Observed at (UTC): 2026-12-30T07:12:23.088Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 526
+GET https://api.twitter.com/2/users/954371342115094528/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T09:47:19.597Z to 2026-12-29T09:47:19.907Z, HTTP 200, SHA-256 5f5f734dcb726bfd587fd5bf924f2e80fad723e9c3a72db3d1af0fc070f94415
+Private snapshot SHA-256 (uncompressed): 967def2f0bd0f8cd62c9c6f3a03a832a2ec86c4383619116af67d8050f9dd876
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 527
+GET https://api.twitter.com/2/users/954371342115094528/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T07:12:22.683Z to 2026-12-30T07:12:23.088Z, HTTP 200, SHA-256 40479c0a9ebb483be59cdb0ebe360b4bf0c63d8680822050e7ff4a0a304b2064
+Private snapshot SHA-256 (uncompressed): 57ad527a4265c197b2a66b6a0e33881b49e9d88a7c6858b0d8922482dcd1e0ed
