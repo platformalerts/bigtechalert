@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 093611048_FOLLOW_sendilpalani_lmckinley_6f1d787b38e9
+Change: FOLLOW (inferred from account IDs)
+Source: @sendilpalani (ID 1009323691451166720) https://x.com/sendilpalani
+Target: @lmckinley (ID 26074226) https://x.com/lmckinley
+X account fields (JSON extract): {"id":"26074226","name":"Lindsay McKinley","username":"lmckinley"}
+Observed at (UTC): 2026-12-30T09:36:11.048Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 229
+GET https://api.twitter.com/2/users/1009323691451166720/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T21:46:05.297Z to 2026-12-29T21:46:05.616Z, HTTP 200, SHA-256 da4f5eec90e8a22b46521196d368c4386610f29fcab8f37cdf7b8563b58f158f
+Private snapshot SHA-256 (uncompressed): 00a0af4618f9657ed7912be0132da2c12e0aafccde2a263802247a83d934baea
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 230
+GET https://api.twitter.com/2/users/1009323691451166720/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T09:36:10.775Z to 2026-12-30T09:36:11.048Z, HTTP 200, SHA-256 17c5183befbc77410cf34cfdfcbe89bf2a0777533d96f0ad3b108d02d293f982
+Private snapshot SHA-256 (uncompressed): 53b6fdb65b012d314b5af123c90678a259e19044eafc3a0425d5bd84ed0602b8
