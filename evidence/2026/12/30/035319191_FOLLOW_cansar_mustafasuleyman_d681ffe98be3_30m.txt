@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 035319191_FOLLOW_cansar_mustafasuleyman_d681ffe98be3.txt
+Original SHA-256: 0b2da40a6b8cb7b5840fea7219fce2bb24a01299d84f8574539720b3938abcd4
+Change: FOLLOW @cansar (ID 15775613) -> @mustafasuleyman (ID 2314443930)
+Original observation (UTC): 2026-12-30T03:53:19.191Z
+Verified at (UTC): 2026-12-30T04:23:22.184Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T03:53:25.048Z
+Profile response SHA-256: 3cd1a025b991970bcd678b897a16a4b5fe41aa526bb9a65a883343a3e01a9124
+Latest visible post (UTC): 2026-12-30T02:59:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 376
+GET https://api.twitter.com/2/users/15775613/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T04:23:21.864Z to 2026-12-30T04:23:22.184Z, HTTP 200, SHA-256 b2cb615663a17db5f5efe6fab1e69ba370f24eaf1e6ffdf018e797d287e1b309
+Private snapshot SHA-256 (uncompressed): 0009d9c2f2a4e4cd9d9075c98684819be24d5a8c664488a3d82b10c2187aa250
