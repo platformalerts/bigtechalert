@@ -1,5 +1,9 @@
 # Archived X screenshot — @photomatt
 
+> **Repost likely undone**  
+> First of two “Not found” responses from X · 2026-12-17 17:55:01 UTC  
+> [Observation record](./removal.json)
+
 ![Screenshot of the X post by @photomatt](./screenshot.png)
 
 [Full-size image](./screenshot.png) · [Full metadata](./metadata.json)
