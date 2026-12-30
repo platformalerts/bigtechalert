@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 232321660_UNFOLLOW_johnzimmer_mvanhorn_5dfd81c4aef0.txt
+Original SHA-256: 602dbafcd64dc7f517068ba9b3210f7b55505c77d0288720ebadfb7d887bce37
+Change: UNFOLLOW @johnzimmer (ID 17930811) -> @mvanhorn (ID 6238012)
+Original observation (UTC): 2026-12-30T23:23:21.660Z
+Verified at (UTC): 2026-12-30T23:53:25.150Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T23:23:22.262Z
+Profile response SHA-256: 36a65525a857dc9c2f4189b4282515b4bb3ab3c4618056b97ffd40fa2425d216
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 386
+GET https://api.twitter.com/2/users/17930811/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T23:53:24.853Z to 2026-12-30T23:53:25.150Z, HTTP 200, SHA-256 de4ebfab1b53496de4abbeb975ea9f003dc951e97bca7e0e8c7e8c81ae164720
+Private snapshot SHA-256 (uncompressed): a18d9cd614a74e497e977b78be2d6644731dfc4f4175c4ac59dcf77e5e449930
