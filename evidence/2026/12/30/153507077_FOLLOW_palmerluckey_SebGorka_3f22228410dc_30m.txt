@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 153507077_FOLLOW_palmerluckey_SebGorka_3f22228410dc.txt
+Original SHA-256: 251fec424c1877f8122af864649c1bc514308a7b7b83c5e13380ecfc9623b1b2
+Change: FOLLOW @palmerluckey (ID 294306372) -> @SebGorka (ID 2417586104)
+Original observation (UTC): 2026-12-30T15:35:07.077Z
+Verified at (UTC): 2026-12-30T16:05:19.230Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T15:35:16.959Z
+Profile response SHA-256: 631abccccd9669e614b8b462b2e03e0f9f88c7eb6fc8e5fde0c32d096aea7e98
+Latest visible post (UTC): 2026-12-30T14:41:46Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2364
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T16:05:18.018Z to 2026-12-30T16:05:18.553Z, HTTP 200, SHA-256 649513386507b3d058d199b4898a685153e673428f3e55f7137c1a32acb4c3db
+Page 2: 2026-12-30T16:05:18.557Z to 2026-12-30T16:05:18.932Z, HTTP 200, SHA-256 0f471b97437e62fa37ea1f74edeec4294a057f7cc4ad7188ff63893a0ae66d64
+Page 3: 2026-12-30T16:05:18.938Z to 2026-12-30T16:05:19.230Z, HTTP 200, SHA-256 1d7f0100a44424670ee6026a17ceca97c3cf616bb13f5f1488976596efaca080
+Private snapshot SHA-256 (uncompressed): eea9c0565de1c2bdd09d207be8bc3bfb3be180b1e7b84db9c1b8b4ad7ae4280b
