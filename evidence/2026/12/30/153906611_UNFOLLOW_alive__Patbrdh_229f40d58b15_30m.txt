@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 153906611_UNFOLLOW_alive__Patbrdh_229f40d58b15.txt
+Original SHA-256: 34d93e0d9229eae7b39edcaf8a55f302e83ed1bdc185a6478f61ca8b79a21054
+Change: UNFOLLOW @alive_ (ID 14470738) -> @Patbrdh (ID 1393488010784739328)
+Original observation (UTC): 2026-12-30T15:39:06.611Z
+Verified at (UTC): 2026-12-30T16:09:10.706Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T15:39:14.199Z
+Profile response SHA-256: b20a0cec971e0a55ec3d9a67670959601bfc47963dba317df81ebbbc3b321633
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4555
+GET https://api.twitter.com/2/users/14470738/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T16:09:08.860Z to 2026-12-30T16:09:09.339Z, HTTP 200, SHA-256 49a28633616ea8f7f64c17c90a8b190fad5445cca37f6c4f5dc7cb82940b75cd
+Page 2: 2026-12-30T16:09:09.342Z to 2026-12-30T16:09:09.701Z, HTTP 200, SHA-256 99af1ca8374dcae302ffaff85e4a9ef8d2f68c74d0b0055dc36377040af690c9
+Page 3: 2026-12-30T16:09:09.706Z to 2026-12-30T16:09:10.073Z, HTTP 200, SHA-256 6218763de409ed8f6cb0b0ba4ca350db99105dda5f10a4b7a97ad3b85eaaf65d
+Page 4: 2026-12-30T16:09:10.076Z to 2026-12-30T16:09:10.409Z, HTTP 200, SHA-256 21c5b149e5724e23c5938826e091972da1e73f94dc9e329237b64afbd4966237
+Page 5: 2026-12-30T16:09:10.413Z to 2026-12-30T16:09:10.706Z, HTTP 200, SHA-256 e3c1aaa0eec8fd57ec3df79f595e449001efad3c325effce2f52728fc4e3cfba
+Private snapshot SHA-256 (uncompressed): a815860f782dd73cd8c50647650d336fbeab513e3ffb15520580fede3002b50f
