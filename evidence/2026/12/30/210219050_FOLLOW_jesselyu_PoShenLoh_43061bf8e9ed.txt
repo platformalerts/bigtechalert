@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 210219050_FOLLOW_jesselyu_PoShenLoh_43061bf8e9ed
+Change: FOLLOW (inferred from account IDs)
+Source: @jesselyu (ID 1454334880679010309) https://x.com/jesselyu
+Target: @PoShenLoh (ID 2262202430) https://x.com/PoShenLoh
+X account fields (JSON extract): {"id":"2262202430","name":"Po-Shen Loh","username":"PoShenLoh"}
+Observed at (UTC): 2026-12-30T21:02:19.050Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 471
+GET https://api.twitter.com/2/users/1454334880679010309/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T14:17:13.312Z to 2026-12-30T14:17:13.601Z, HTTP 200, SHA-256 ece86a5ef11c7cc35479fef101f50a75e29495b6d81bb3c5d54e345914ef5660
+Private snapshot SHA-256 (uncompressed): 3a08517cd9709c672abbb983b0121acc1188fae3f9b498cec9d7be3326078a77
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 472
+GET https://api.twitter.com/2/users/1454334880679010309/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T21:02:18.689Z to 2026-12-30T21:02:19.050Z, HTTP 200, SHA-256 d90b5e1b035ee066e1ec8751d2986dcb7ec522f2a4565f60323661d646d69531
+Private snapshot SHA-256 (uncompressed): 3c416a0f4023d97e96208e486c5e26e43e11ad88e3c113cbd7fef343212c7dfa
