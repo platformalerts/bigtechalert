@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 120131806_FOLLOW_ssankar_mlosap_d35bae911668.txt
+Original SHA-256: 20ef55450630942b57a5191545b7adf17215a81b9b60ab9a3a43244c798c1b62
+Change: FOLLOW @ssankar (ID 16286989) -> @mlosap (ID 158848552)
+Original observation (UTC): 2026-12-30T12:01:31.806Z
+Verified at (UTC): 2026-12-30T12:31:41.202Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T12:01:38.058Z
+Profile response SHA-256: 1653f98fb0cde4f19a63be07c004b59a2827ef2be558f13a8f6f1263f9701fe1
+Latest visible post (UTC): 2026-12-30T05:59:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 305
+GET https://api.twitter.com/2/users/16286989/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T12:31:40.943Z to 2026-12-30T12:31:41.202Z, HTTP 200, SHA-256 4bacad33edb9f43a0b0cd0d47716fa932daebe85218b6a661b9c07c652439b23
+Private snapshot SHA-256 (uncompressed): 1aa86a40dec118e2eb80e3afc3d70c43f345f5c212fd94acbe6b2ad133374ab8
