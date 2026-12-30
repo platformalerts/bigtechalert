@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 000307673_FOLLOW_thsottiaux_jullerino_5c96fdeffa6c
+Change: FOLLOW (inferred from account IDs)
+Source: @thsottiaux (ID 1953337039510003712) https://x.com/thsottiaux
+Target: @jullerino (ID 3557533403) https://x.com/jullerino
+X account fields (JSON extract): {"id":"3557533403","name":"Julius","username":"jullerino"}
+Observed at (UTC): 2026-12-30T00:03:07.673Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 80
+GET https://api.twitter.com/2/users/1953337039510003712/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T17:26:48.787Z to 2026-12-29T17:26:49.016Z, HTTP 200, SHA-256 621d3d57c14f52bc0b79b337c8da77bf9d6c5dcbab71e80f6ca62532fe97018b
+Private snapshot SHA-256 (uncompressed): 002db6cbb3e99b75ee00f5f5444cd1481b72786fa266356a29e71e57fb35e826
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 81
+GET https://api.twitter.com/2/users/1953337039510003712/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T00:03:07.428Z to 2026-12-30T00:03:07.673Z, HTTP 200, SHA-256 90045cca1429ab8c780ed618bc5e99f64d134c87ba423592c78ff5832f47722a
+Private snapshot SHA-256 (uncompressed): 22da00691deb5cf3cd62f752d3b2696707982ebac5fae9b027a38deade475c5f
