@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 231237858_FOLLOW_yacinemtb_0x5E7EC_287be6b3fb6e.txt
+Original SHA-256: 4de03beaabea772d11e0e62d2a600d0a1246886ecf7d6564f1f3a6862213bf02
+Change: FOLLOW @yacinemtb (ID 1173552893003255808) -> @0x5E7EC (ID 1965598083602849794)
+Original observation (UTC): 2026-12-30T23:12:37.858Z
+Verified at (UTC): 2026-12-30T23:42:40.595Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T23:12:43.272Z
+Profile response SHA-256: d0ba4cc00f226d5e4be83f83ad490aafb6c7f69c5622dc52fd23ec90f0c0d59c
+Latest visible post (UTC): 2026-12-30T22:09:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6615
+GET https://api.twitter.com/2/users/1173552893003255808/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-30T23:42:38.044Z to 2026-12-30T23:42:38.373Z, HTTP 200, SHA-256 c7678e9321548e6546753fa6648becbf8e586521936f437e8e35fdc97ecad085
+Page 2: 2026-12-30T23:42:38.375Z to 2026-12-30T23:42:38.732Z, HTTP 200, SHA-256 138c7c16e0e0a7bdfbe11a3f7149c1f6f6be546558505f4760dc673e6550645b
+Page 3: 2026-12-30T23:42:38.741Z to 2026-12-30T23:42:39.142Z, HTTP 200, SHA-256 e55096e71e8023dcca34c48a80efcc9657036e5ff7671f5a877214215fb7f8e3
+Page 4: 2026-12-30T23:42:39.153Z to 2026-12-30T23:42:39.550Z, HTTP 200, SHA-256 f951fedc87ac7de2bc9a5d0cf86b700cb46c676c01a2b9b117014596b4226d7e
+Page 5: 2026-12-30T23:42:39.563Z to 2026-12-30T23:42:39.895Z, HTTP 200, SHA-256 aaf5c672efcea4aa48f6ff2df291ac76e0a8c22888dc9d61f3c1f53fc1f514dc
+Page 6: 2026-12-30T23:42:39.900Z to 2026-12-30T23:42:40.283Z, HTTP 200, SHA-256 5f1841b1d42730295915a23bfb9105cd9651092cb802818cdb3569927c849bdb
+Page 7: 2026-12-30T23:42:40.288Z to 2026-12-30T23:42:40.595Z, HTTP 200, SHA-256 b97ab090ace78aa7a8badd2ffa91f69dec9d5f7e247f777022910815f32a76bd
+Private snapshot SHA-256 (uncompressed): 4b937cb8cfafdb617f91f290068d1978aec037f9b6edbb582c69677b2ebc41e7
