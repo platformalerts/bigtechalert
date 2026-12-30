@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 013027915_FOLLOW_kevinweil_AlexKontorovich_7ab256c17c00
+Change: FOLLOW (inferred from account IDs)
+Source: @kevinweil (ID 3452911) https://x.com/kevinweil
+Target: @AlexKontorovich (ID 1062724264799989761) https://x.com/AlexKontorovich
+X account fields (JSON extract): {"id":"1062724264799989761","name":"Alex Kontorovich","username":"AlexKontorovich"}
+Observed at (UTC): 2026-12-30T01:30:27.915Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2770
+GET https://api.twitter.com/2/users/3452911/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T20:10:11.502Z to 2026-12-29T20:10:11.911Z, HTTP 200, SHA-256 fc207370eefad76300c8a48c5af628c9ee12ab7d855615376cb724faf33152c9
+Page 2: 2026-12-29T20:10:11.916Z to 2026-12-29T20:10:12.305Z, HTTP 200, SHA-256 e55644f4e88e9245577affbec461014b3835880efd6fe02110153a3619c2aaf2
+Page 3: 2026-12-29T20:10:12.310Z to 2026-12-29T20:10:12.664Z, HTTP 200, SHA-256 2649fdf7e24a7e9270536b4b0a48e73a5098cd61944b19ae078e3331cfdb43ee
+Private snapshot SHA-256 (uncompressed): 4369c7208ea381993fcff08269df6ff6be0b6cc1e528acfb74f1f374824fba94
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2771
+GET https://api.twitter.com/2/users/3452911/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T01:30:26.722Z to 2026-12-30T01:30:27.094Z, HTTP 200, SHA-256 b77aff081701706c8e96efc5b9824eb7e559903e1ddd3848422a53e30b851437
+Page 2: 2026-12-30T01:30:27.096Z to 2026-12-30T01:30:27.488Z, HTTP 200, SHA-256 305bde5f857a05a73d2a7d2c9b18b9ba2035e8ce7a887500f3e339216308b182
+Page 3: 2026-12-30T01:30:27.491Z to 2026-12-30T01:30:27.915Z, HTTP 200, SHA-256 e7143a57efe5910bdb11fbe239f7e002c307a9335b949d17d8703bd7df693b59
+Private snapshot SHA-256 (uncompressed): 842d0898a115d50f1e1ba8483c4610890bdb2c5bda785bd6bbef19bb5355be52
