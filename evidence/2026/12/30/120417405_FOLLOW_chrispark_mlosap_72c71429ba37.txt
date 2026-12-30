@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 120417405_FOLLOW_chrispark_mlosap_72c71429ba37
+Change: FOLLOW (inferred from account IDs)
+Source: @chrispark (ID 2533341854) https://x.com/chrispark
+Target: @mlosap (ID 158848552) https://x.com/mlosap
+X account fields (JSON extract): {"id":"158848552","name":"mlo","username":"mlosap"}
+Observed at (UTC): 2026-12-30T12:04:17.405Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1999
+GET https://api.twitter.com/2/users/2533341854/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T21:07:12.764Z to 2026-12-29T21:07:13.117Z, HTTP 200, SHA-256 1b3457287ad415181e9d125b4f4c2ef32822a4c169d0ab6aad8cb9f12e243d9d
+Page 2: 2026-12-29T21:07:13.120Z to 2026-12-29T21:07:13.499Z, HTTP 200, SHA-256 f231eb2a06f2e0cb2f1bbe7dfb204910ad12644506ec46cdc3c3735afef6846d
+Private snapshot SHA-256 (uncompressed): 70786cc681723673ff351717382b9e4f9789f2733ab1ef05200d7c8915398563
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2000
+GET https://api.twitter.com/2/users/2533341854/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T12:04:16.600Z to 2026-12-30T12:04:16.991Z, HTTP 200, SHA-256 451709e116d0482c21fc300170c4867c3037c494a1ef69c7d7a9f30e684e6c8b
+Page 2: 2026-12-30T12:04:16.994Z to 2026-12-30T12:04:17.405Z, HTTP 200, SHA-256 c07383f8e54593f0ceddb6bb0d6dba9e55fe80de6cb7fbca20a06f722929ef99
+Private snapshot SHA-256 (uncompressed): 7175af1a261ce9f0557243b3d1944c3ef5bd8c742e3348923299fe715ac4a852
