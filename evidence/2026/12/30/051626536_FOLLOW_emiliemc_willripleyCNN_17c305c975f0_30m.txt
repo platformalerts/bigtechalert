@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 051626536_FOLLOW_emiliemc_willripleyCNN_17c305c975f0.txt
+Original SHA-256: a72da65187f9b63e3cbd1b34a22d65524b5065756614f1149d3b649baa1f5567
+Change: FOLLOW @emiliemc (ID 21978309) -> @willripleyCNN (ID 22138134)
+Original observation (UTC): 2026-12-30T05:16:26.536Z
+Verified at (UTC): 2026-12-30T05:46:33.327Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T05:16:29.976Z
+Profile response SHA-256: 0e2661452e824906fc27a55dcc7d2cc3018a22e9917733aceee227895bdb88c3
+Latest visible post (UTC): 2026-12-30T02:42:28Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 7319
+GET https://api.twitter.com/2/users/21978309/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-30T05:46:29.954Z to 2026-12-30T05:46:30.324Z, HTTP 200, SHA-256 ad4976f0829159c35ec36643b130797835595d74402e61dbd264b1cf3a3c29a7
+Page 2: 2026-12-30T05:46:30.327Z to 2026-12-30T05:46:30.840Z, HTTP 200, SHA-256 86ebed08dfc7e21c1f7275f5a34754ae5376f16c13251c7dee84966d53b7bd11
+Page 3: 2026-12-30T05:46:30.844Z to 2026-12-30T05:46:31.232Z, HTTP 200, SHA-256 99aceb3c9f0b6b0bb83252b4cfdc0952c3d5df6073c59b69b1c9788d64a5471a
+Page 4: 2026-12-30T05:46:31.240Z to 2026-12-30T05:46:31.601Z, HTTP 200, SHA-256 d01fbcff25fef3931eaa29475f7c9c103e3e834c71abdf81f4424c80f54c9e92
+Page 5: 2026-12-30T05:46:31.607Z to 2026-12-30T05:46:32.116Z, HTTP 200, SHA-256 253821acf488aa778892ee0693982407e9d7f5e9ec5d4a20486186d6dce3f1a7
+Page 6: 2026-12-30T05:46:32.124Z to 2026-12-30T05:46:32.606Z, HTTP 200, SHA-256 69d74ea9a82d2ce6be3a4a6ffebe3a6ea2fbc53fdd91c12640f8394ab8db7d01
+Page 7: 2026-12-30T05:46:32.612Z to 2026-12-30T05:46:33.036Z, HTTP 200, SHA-256 5cca7a3298d2332647ab8c6225e9141d77df3a89db2d84526c2e8c66d8a9db4c
+Page 8: 2026-12-30T05:46:33.038Z to 2026-12-30T05:46:33.327Z, HTTP 200, SHA-256 5115ac2b6c7eeeee130cc8233f0f514c906c8b3ab0db015318b75e36cb2fe0cd
+Private snapshot SHA-256 (uncompressed): 0281dee96bc318810ee4c417ce9d7cef7bd6c584e680250c677238d92d90556b
