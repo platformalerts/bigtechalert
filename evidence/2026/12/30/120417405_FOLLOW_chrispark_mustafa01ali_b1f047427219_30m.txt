@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 120417405_FOLLOW_chrispark_mustafa01ali_b1f047427219.txt
+Original SHA-256: 6aa571b1eaea32ad5c28c2fa9f1d8bf103d43c52dc3ce3ab5830dd9a7592a81c
+Change: FOLLOW @chrispark (ID 2533341854) -> @mustafa01ali (ID 148628641)
+Original observation (UTC): 2026-12-30T12:04:17.405Z
+Verified at (UTC): 2026-12-30T12:34:28.137Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T12:04:21.485Z
+Profile response SHA-256: 57192f0ae22d51920c93e7054a218ea0ebb1630a687930615ffe0e54f55e7d30
+Latest visible post (UTC): 2026-12-30T05:20:12Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2000
+GET https://api.twitter.com/2/users/2533341854/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T12:34:27.347Z to 2026-12-30T12:34:27.713Z, HTTP 200, SHA-256 451709e116d0482c21fc300170c4867c3037c494a1ef69c7d7a9f30e684e6c8b
+Page 2: 2026-12-30T12:34:27.716Z to 2026-12-30T12:34:28.137Z, HTTP 200, SHA-256 c07383f8e54593f0ceddb6bb0d6dba9e55fe80de6cb7fbca20a06f722929ef99
+Private snapshot SHA-256 (uncompressed): ab4844c2289f8bba4358b82f9368627516dc58efd5de31f6071092c55d01b71b
