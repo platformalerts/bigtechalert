@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 234018885_FOLLOW_drewhouston_PhilipJohnston_d8136a168354
+Change: FOLLOW (inferred from account IDs)
+Source: @drewhouston (ID 14225267) https://x.com/drewhouston
+Target: @PhilipJohnston (ID 23651672) https://x.com/PhilipJohnston
+X account fields (JSON extract): {"id":"23651672","name":"Philip Johnston","username":"PhilipJohnston"}
+Observed at (UTC): 2026-12-30T23:40:18.885Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1494
+GET https://api.twitter.com/2/users/14225267/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T22:33:06.089Z to 2026-12-29T22:33:06.524Z, HTTP 200, SHA-256 bb44b9377787d9d9a7f5f24540114242123e4298ac207efc2716a5f6aacb70f0
+Page 2: 2026-12-29T22:33:06.528Z to 2026-12-29T22:33:06.842Z, HTTP 200, SHA-256 e2a9cb64fdf00206de99c520d138685107dfe3835fe31268a7bc1b7ea2b8c0af
+Private snapshot SHA-256 (uncompressed): 055e76bf960d3bf7ab241c9c315d189e0e7539ab17ad25c80730a1ae2fc195c1
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1498
+GET https://api.twitter.com/2/users/14225267/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T23:40:18.250Z to 2026-12-30T23:40:18.586Z, HTTP 200, SHA-256 6de134d02798cd834af34f0085f87d3d7b231c488d03a9ae207d9510df36191c
+Page 2: 2026-12-30T23:40:18.589Z to 2026-12-30T23:40:18.885Z, HTTP 200, SHA-256 cee8841c43a34801bec8ff1b6523a85da094cf8ced5a81ff9285e599b89765e0
+Private snapshot SHA-256 (uncompressed): 069dedce3117ee204bb88e49f9984d16d450b6b84adf82d9dae743841e093ec4
