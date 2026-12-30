@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 175221018_UNFOLLOW_emiliemc_RepGolden_d07cdd59cf6b.txt
+Original SHA-256: f853510603226e056faa22267caeb73d692ff72f215d8f85df886d78abb15b04
+Change: UNFOLLOW @emiliemc (ID 21978309) -> @RepGolden (ID 1080891667308298240)
+Original observation (UTC): 2026-12-30T17:52:21.018Z
+Verified at (UTC): 2026-12-30T18:22:30.591Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T17:52:22.788Z
+Profile response SHA-256: 925b4bcd09f2152ef59aadbe8862848fb8f9de60fa74df210cff2b38c2a81ad5
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 7322
+GET https://api.twitter.com/2/users/21978309/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-30T18:22:27.593Z to 2026-12-30T18:22:28.043Z, HTTP 200, SHA-256 78f1e24d73e0e59c26541e28e41fa7648bfc322ad1b52b73c500085fd374830d
+Page 2: 2026-12-30T18:22:28.046Z to 2026-12-30T18:22:28.413Z, HTTP 200, SHA-256 2cc2315f6e19cc6ce7f6a212bffebc657cc371042abf4c8a572b7b6220e28608
+Page 3: 2026-12-30T18:22:28.423Z to 2026-12-30T18:22:28.847Z, HTTP 200, SHA-256 2da628daa1f1a20131eff89f2856b59b90a59e722bda38e73bb06627c18a2a77
+Page 4: 2026-12-30T18:22:28.852Z to 2026-12-30T18:22:29.248Z, HTTP 200, SHA-256 ec7bc5931a7724f270e718615c4626c6c3495585f284fc4c862711be8a910b6e
+Page 5: 2026-12-30T18:22:29.255Z to 2026-12-30T18:22:29.618Z, HTTP 200, SHA-256 dc840968d768e93181cc90acab10905546c31083d86a302ae6223ec90e47ff14
+Page 6: 2026-12-30T18:22:29.621Z to 2026-12-30T18:22:29.984Z, HTTP 200, SHA-256 eefaa32c4fe42488e693bc63b900323d8514ad99baeb918ffa26611b55205f67
+Page 7: 2026-12-30T18:22:29.987Z to 2026-12-30T18:22:30.318Z, HTTP 200, SHA-256 d0ac2c08627d0fd3d698b84f2e9461f95bf162dce5ef75ea3dbd07c2b48cbac0
+Page 8: 2026-12-30T18:22:30.321Z to 2026-12-30T18:22:30.591Z, HTTP 200, SHA-256 295536a10e6216d04f626c391616827091877d23c1b6e063c0ecc9803dd1082d
+Private snapshot SHA-256 (uncompressed): 65ef271ef65a69f590f7a3ddf4345db96e7cceac863e3b8e1e5a5c937ffb7a6e
