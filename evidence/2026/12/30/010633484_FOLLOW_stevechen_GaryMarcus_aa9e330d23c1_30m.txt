@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 010633484_FOLLOW_stevechen_GaryMarcus_aa9e330d23c1.txt
+Original SHA-256: 37ba7235e26f83056d292aed26c0f51f7ceed9bc32cc49e234d7c2ed959d617b
+Change: FOLLOW @stevechen (ID 4458791) -> @GaryMarcus (ID 232294292)
+Original observation (UTC): 2026-12-30T01:06:33.484Z
+Verified at (UTC): 2026-12-30T01:36:41.680Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T01:06:40.199Z
+Profile response SHA-256: cd8a1f0cf764376e4f6b057abc2b3ffa9a40b7a4dc71d5f8ac83199816af42e4
+Latest visible post (UTC): 2026-12-30T00:01:12Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1591
+GET https://api.twitter.com/2/users/4458791/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T01:36:40.859Z to 2026-12-30T01:36:41.230Z, HTTP 200, SHA-256 476148e9fc9f5cdb92449ffa3c12ee22a9814ebfe826403fd4e9ab3ea7ab6059
+Page 2: 2026-12-30T01:36:41.235Z to 2026-12-30T01:36:41.680Z, HTTP 200, SHA-256 efefc435d21ec79987e2f6004af323ebbca51824b75c634ec4ec01308a831f5a
+Private snapshot SHA-256 (uncompressed): 4ad39a11713633f2fe0ee63246708ee8b13c40299333723d8c043681b7c7b241
