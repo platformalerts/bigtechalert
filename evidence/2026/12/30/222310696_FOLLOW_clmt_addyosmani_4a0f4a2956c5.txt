@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 222310696_FOLLOW_clmt_addyosmani_4a0f4a2956c5
+Change: FOLLOW (inferred from account IDs)
+Source: @clmt (ID 98073161) https://x.com/clmt
+Target: @addyosmani (ID 35432643) https://x.com/addyosmani
+X account fields (JSON extract): {"id":"35432643","name":"Addy Osmani","username":"addyosmani"}
+Observed at (UTC): 2026-12-30T22:23:10.696Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2414
+GET https://api.twitter.com/2/users/98073161/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T23:14:15.086Z to 2026-12-29T23:14:15.476Z, HTTP 200, SHA-256 572f319e5e7305aa5c627865b8a66c1766b7b6c9bc170d3e7124cb737546018a
+Page 2: 2026-12-29T23:14:15.482Z to 2026-12-29T23:14:15.914Z, HTTP 200, SHA-256 4b5c4f8abb05b33c7a1ee0ecd9342211f758890e9a2056675b557f85ddee4a6f
+Page 3: 2026-12-29T23:14:15.920Z to 2026-12-29T23:14:16.266Z, HTTP 200, SHA-256 a10a8ebee62f23f8ba8d96bb139e81ecc088b0e9be172be3e64216c11e3deda4
+Private snapshot SHA-256 (uncompressed): d216838e1329d0cf28349870b47dddaa5e0c2ce0a47c2eff0b1bc6834226a2d3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2415
+GET https://api.twitter.com/2/users/98073161/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T22:23:09.657Z to 2026-12-30T22:23:10.044Z, HTTP 200, SHA-256 f11ec78779c7484271337ac8482bdf656520ffa60271d9ef92bdcac97503d016
+Page 2: 2026-12-30T22:23:10.047Z to 2026-12-30T22:23:10.423Z, HTTP 200, SHA-256 5aad16a94fad1da295c5993d4d3ea125cb08439b5d1674b53e768195292ca5eb
+Page 3: 2026-12-30T22:23:10.426Z to 2026-12-30T22:23:10.696Z, HTTP 200, SHA-256 621625937f162f3d69c46b3d9381ea62088c721c0efa96fd1ea1dd866ddbe381
+Private snapshot SHA-256 (uncompressed): 8ce3eece2f48b3e025f7a273828c29af609804f9e60cfb1da35d670c3e2ea23c
