@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004741053_FOLLOW_willdepue_tahabiyikli_7dea322778c9.txt
+Original SHA-256: eb1f99c72e56187887c48965898093c76657d6a8e8571537f69cab5b13950a69
+Change: FOLLOW @willdepue (ID 998575387067142144) -> @tahabiyikli (ID 1171522711861911553)
+Original observation (UTC): 2026-12-30T00:47:41.053Z
+Verified at (UTC): 2026-12-30T01:17:46.060Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T00:47:46.815Z
+Profile response SHA-256: 5cd88915933a8d51f8687cc418ae92d2f946099b9bcaf9d844cc23667b4c0745
+Latest visible post (UTC): 2026-12-30T00:43:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2923
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T01:17:44.848Z to 2026-12-30T01:17:45.265Z, HTTP 200, SHA-256 c85ff35c796fda10e17407cf17516dd2299890448040cd75ce0d0d3c817669ba
+Page 2: 2026-12-30T01:17:45.270Z to 2026-12-30T01:17:45.688Z, HTTP 200, SHA-256 4ba8d4881a13664d2bed75bda97971c0e088ff97fac4860fcaa10fd5fb49c0e4
+Page 3: 2026-12-30T01:17:45.692Z to 2026-12-30T01:17:46.060Z, HTTP 200, SHA-256 9c63d0a2afde7a8808566f96d339aac797db01a1f7ddfc60df0793aa4f4a83a6
+Private snapshot SHA-256 (uncompressed): 37799478bf3a79b7f27ffecb3666bf56a561a360b8a2cebcc622ffbf21d86fc3
