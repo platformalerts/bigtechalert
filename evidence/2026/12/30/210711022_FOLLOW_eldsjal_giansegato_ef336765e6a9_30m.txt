@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 210711022_FOLLOW_eldsjal_giansegato_ef336765e6a9.txt
+Original SHA-256: c0a7a404f227888e6f3fbaa1f06c3db13cd57fa34fa58b233f4d13ea8404ad96
+Change: FOLLOW @eldsjal (ID 11094232) -> @giansegato (ID 220632491)
+Original observation (UTC): 2026-12-30T21:07:11.022Z
+Verified at (UTC): 2026-12-30T21:37:17.294Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T21:07:17.068Z
+Profile response SHA-256: 22c58b0aab6d77dfcfa3a14a54ad4fb44238f85352277359367835354c0c5dd1
+Latest visible post (UTC): 2026-12-24T17:48:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 993
+GET https://api.twitter.com/2/users/11094232/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T21:37:16.851Z to 2026-12-30T21:37:17.294Z, HTTP 200, SHA-256 8d318cb67b2eaa704aa313246df2a280c7a555647debe819819ff53128ca52eb
+Private snapshot SHA-256 (uncompressed): d3c57bddba8d0c070a85bcb48f0e753a8cf20c568aec95dbb97b9793d9874a0a
