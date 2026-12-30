@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 020705879_FOLLOW_palmerluckey_brighterlamp_89a9bac2ca1a.txt
+Original SHA-256: ad9b95b449505da91ded142231a495f0c20cbf54a81a0706489e03eab1807157
+Change: FOLLOW @palmerluckey (ID 294306372) -> @brighterlamp (ID 2015544921940496384)
+Original observation (UTC): 2026-12-30T02:07:05.879Z
+Verified at (UTC): 2026-12-30T02:37:11.859Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T02:07:16.140Z
+Profile response SHA-256: 80ebd24e911ebcb2d740b978325fc5f4c8fbe350c4f1c4400a39d46657ab5990
+Latest visible post (UTC): 2026-12-18T23:42:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2363
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T02:37:10.864Z to 2026-12-30T02:37:11.217Z, HTTP 200, SHA-256 11ac6eaf01dcd30859a9c2f8363fc0737a23683320687757b6875109fb84ed66
+Page 2: 2026-12-30T02:37:11.221Z to 2026-12-30T02:37:11.589Z, HTTP 200, SHA-256 14e03671e1f68c33feab18826f81e589c2bd1995fda56ba9edf30c69fbceb5c3
+Page 3: 2026-12-30T02:37:11.594Z to 2026-12-30T02:37:11.859Z, HTTP 200, SHA-256 c9d78ab6f5a7a83c5c853b8b1d62de7e8c60232db9ced0741e977f0bab19f055
+Private snapshot SHA-256 (uncompressed): f69089c753b819abc01732a1b46617abc5609feca7e84fe39d345bd7336cfc9e
