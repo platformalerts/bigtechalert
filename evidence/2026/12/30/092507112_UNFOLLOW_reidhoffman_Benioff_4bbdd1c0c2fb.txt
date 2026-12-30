@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 092507112_UNFOLLOW_reidhoffman_Benioff_4bbdd1c0c2fb
+Change: UNFOLLOW (inferred from account IDs)
+Source: @reidhoffman (ID 10078) https://x.com/reidhoffman
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-30T09:25:07.112Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 691
+GET https://api.twitter.com/2/users/10078/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T20:43:17.006Z to 2026-12-28T20:43:17.378Z, HTTP 200, SHA-256 7d1ff7a443712c34cc0aebe909c43c28ff8565dfde3ea454d7372592ab5543a0
+Private snapshot SHA-256 (uncompressed): 67be5a739057eb1f4972b64a3c02f53a36e629a1d4e179ee8371f36d44dbd736
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 690
+GET https://api.twitter.com/2/users/10078/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T09:25:06.781Z to 2026-12-30T09:25:07.112Z, HTTP 200, SHA-256 4391bc6b6f402872b3d29b73cbff86c8d2dc5a17628c82d9edf95bcd128c76cc
+Private snapshot SHA-256 (uncompressed): 86483121913f3c7b7b43576a11287a024bf1f10d5b8617a8fc4baa96f1ee8f45
