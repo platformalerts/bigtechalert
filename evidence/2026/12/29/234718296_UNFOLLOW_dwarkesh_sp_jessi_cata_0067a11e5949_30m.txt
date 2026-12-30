@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234718296_UNFOLLOW_dwarkesh_sp_jessi_cata_0067a11e5949.txt
+Original SHA-256: ee348246796f629338b7b5495e9050355c19b79f6ea202f73903e98100e1fd6d
+Change: UNFOLLOW @dwarkesh_sp (ID 1209960539390201864) -> @jessi_cata (ID 361354984)
+Original observation (UTC): 2026-12-29T23:47:18.296Z
+Verified at (UTC): 2026-12-30T00:17:27.607Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T23:47:20.085Z
+Profile response SHA-256: 520ff6b4c7ab4ce6fe7e54d2f144baff9c343ca358a54c56f0e4fb017c62cc53
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1128
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T00:17:26.972Z to 2026-12-30T00:17:27.337Z, HTTP 200, SHA-256 6888d801a345255ac3e231a1b518b4d69017afc5e67212711c5f8d4a9e515f49
+Page 2: 2026-12-30T00:17:27.346Z to 2026-12-30T00:17:27.607Z, HTTP 200, SHA-256 aed0dbb0fded5d6e7f26e9540a4f12e7782b5008d9358658dea412d4e2757252
+Private snapshot SHA-256 (uncompressed): 5cb52903a80ab3556e7cabc63ea7fac26b1ee30d2e3399242b4e45d0aa424a29
