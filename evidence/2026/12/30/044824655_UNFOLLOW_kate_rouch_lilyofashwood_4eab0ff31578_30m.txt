@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 044824655_UNFOLLOW_kate_rouch_lilyofashwood_4eab0ff31578.txt
+Original SHA-256: 9b8359378e7b91373c9899a92788dae30b0779b07af22d2a0807fe8686a59ca6
+Change: UNFOLLOW @kate_rouch (ID 2462442644) -> @lilyofashwood (ID 1822803493771431936)
+Original observation (UTC): 2026-12-30T04:48:24.655Z
+Verified at (UTC): 2026-12-30T05:18:31.123Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T04:48:31.042Z
+Profile response SHA-256: 1e6a4653e798810ebc627746ad310c414cb321133f82247b60271dc9e9220f82
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2952
+GET https://api.twitter.com/2/users/2462442644/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T05:18:29.887Z to 2026-12-30T05:18:30.240Z, HTTP 200, SHA-256 cdc0158089b0b68ba096bce19dd52df866872ed59c935eb2923e1b00f9b542ad
+Page 2: 2026-12-30T05:18:30.243Z to 2026-12-30T05:18:30.669Z, HTTP 200, SHA-256 ccea0d81792481782f42e5ff72d836d3b715968e8d6eb6032ac3632ac60b51a8
+Page 3: 2026-12-30T05:18:30.676Z to 2026-12-30T05:18:31.123Z, HTTP 200, SHA-256 41ce69f0116ed00bd97e25fb314448d505e7226918590f11ee94f911e96c4545
+Private snapshot SHA-256 (uncompressed): caf83d00b3a750d24df95385806133687422a30561974b19661ba220ebdd7770
