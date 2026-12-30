@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 121620220_FOLLOW_jmusk_martinsit_b85d8b048992
+Change: FOLLOW (inferred from account IDs)
+Source: @jmusk (ID 1845238708779483138) https://x.com/jmusk
+Target: @martinsit (ID 1843390058256048128) https://x.com/martinsit
+X account fields (JSON extract): {"id":"1843390058256048128","name":"martin","username":"martinsit"}
+Observed at (UTC): 2026-12-30T12:16:20.220Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 513
+GET https://api.twitter.com/2/users/1845238708779483138/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T21:47:10.743Z to 2026-12-29T21:47:11.083Z, HTTP 200, SHA-256 a9c31a8dd3d406c263846fd34290d75e26c15db67f209023c8a7df907c5304d3
+Private snapshot SHA-256 (uncompressed): 22acb5eb84cfc3c24f4e3f3e713d47cd92fafc6fa6b7dfa26ef0e7ebe74bfebd
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 514
+GET https://api.twitter.com/2/users/1845238708779483138/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T12:16:19.882Z to 2026-12-30T12:16:20.220Z, HTTP 200, SHA-256 8c81e7d0338a2e06bea95bc2f5b54cad33951c96058e863797a7b5725be929cf
+Private snapshot SHA-256 (uncompressed): 1452a8a5d7a6bc791775792dc543ebb0a0463008b5469f258e681afcee287b39
