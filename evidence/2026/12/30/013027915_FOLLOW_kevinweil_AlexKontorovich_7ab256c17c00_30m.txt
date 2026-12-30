@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 013027915_FOLLOW_kevinweil_AlexKontorovich_7ab256c17c00.txt
+Original SHA-256: eed4f2cb2f89f8fd0712837f2688bb087a27711b8176450bb2e7c2d2c9fe2c1c
+Change: FOLLOW @kevinweil (ID 3452911) -> @AlexKontorovich (ID 1062724264799989761)
+Original observation (UTC): 2026-12-30T01:30:27.915Z
+Verified at (UTC): 2026-12-30T02:00:32.284Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T01:30:37.541Z
+Profile response SHA-256: 6ea96c7b9bad63a79d646215b013d77981f0df99f98b86865056aee887482d53
+Latest visible post (UTC): 2026-12-29T15:37:32Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2771
+GET https://api.twitter.com/2/users/3452911/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T02:00:30.851Z to 2026-12-30T02:00:31.317Z, HTTP 200, SHA-256 b77aff081701706c8e96efc5b9824eb7e559903e1ddd3848422a53e30b851437
+Page 2: 2026-12-30T02:00:31.320Z to 2026-12-30T02:00:31.919Z, HTTP 200, SHA-256 305bde5f857a05a73d2a7d2c9b18b9ba2035e8ce7a887500f3e339216308b182
+Page 3: 2026-12-30T02:00:31.925Z to 2026-12-30T02:00:32.284Z, HTTP 200, SHA-256 e7143a57efe5910bdb11fbe239f7e002c307a9335b949d17d8703bd7df693b59
+Private snapshot SHA-256 (uncompressed): 1a9d8123f0807c6bcd597eb6f6fb7f3f2910e683fe21297f9687957ce27bc7da
