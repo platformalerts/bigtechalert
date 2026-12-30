@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 064508027_FOLLOW___alpoge___Trinkle23897_a3bba9761f79
+Change: FOLLOW (inferred from account IDs)
+Source: @__alpoge__ (ID 1824947668763992064) https://x.com/__alpoge__
+Target: @Trinkle23897 (ID 2593208798) https://x.com/Trinkle23897
+X account fields (JSON extract): {"id":"2593208798","name":"Jiayi Weng","username":"Trinkle23897"}
+Observed at (UTC): 2026-12-30T06:45:08.027Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 265
+GET https://api.twitter.com/2/users/1824947668763992064/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T02:21:29.513Z to 2026-12-30T02:21:29.778Z, HTTP 200, SHA-256 48be54d2367568d5c3ba00b92994142c96593f025ca0a057ac6cedf0e55b8883
+Private snapshot SHA-256 (uncompressed): 3a5f2c0024666eac4db5d14c91c2868dc65859f07a53cbb49530f226a974f846
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 266
+GET https://api.twitter.com/2/users/1824947668763992064/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T06:45:07.727Z to 2026-12-30T06:45:08.027Z, HTTP 200, SHA-256 3ee38a52bcc4aa89adfc35e543c2a16d40553c770dbc2aecd36daf2694715aee
+Private snapshot SHA-256 (uncompressed): d4e973d6328f03bf57285185bbf3301def8a5df4768a6ef429144f8cd3886ee7
