@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 222310696_FOLLOW_clmt_addyosmani_4a0f4a2956c5.txt
+Original SHA-256: 20dc026482c22d7127a3c3e04327e0f04a2c8d12b22e357248663074a2973d74
+Change: FOLLOW @clmt (ID 98073161) -> @addyosmani (ID 35432643)
+Original observation (UTC): 2026-12-30T22:23:10.696Z
+Verified at (UTC): 2026-12-30T22:53:20.026Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T22:23:19.104Z
+Profile response SHA-256: 074460e43661b78579e083fbb4088a41319079510873f5b77831cf7003c23003
+Latest visible post (UTC): 2026-12-30T22:18:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2415
+GET https://api.twitter.com/2/users/98073161/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T22:53:18.873Z to 2026-12-30T22:53:19.307Z, HTTP 200, SHA-256 f11ec78779c7484271337ac8482bdf656520ffa60271d9ef92bdcac97503d016
+Page 2: 2026-12-30T22:53:19.309Z to 2026-12-30T22:53:19.760Z, HTTP 200, SHA-256 5aad16a94fad1da295c5993d4d3ea125cb08439b5d1674b53e768195292ca5eb
+Page 3: 2026-12-30T22:53:19.763Z to 2026-12-30T22:53:20.026Z, HTTP 200, SHA-256 621625937f162f3d69c46b3d9381ea62088c721c0efa96fd1ea1dd866ddbe381
+Private snapshot SHA-256 (uncompressed): 6b032220712ce9233629e198d934e2ea1710363f469e19eb107246e85f842a23
