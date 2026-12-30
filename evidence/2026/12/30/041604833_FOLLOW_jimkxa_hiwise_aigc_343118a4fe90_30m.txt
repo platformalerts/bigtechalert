@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 041604833_FOLLOW_jimkxa_hiwise_aigc_343118a4fe90.txt
+Original SHA-256: ba8d8f7f961cea6cb52d2fad57194fd89eebdc1e8871fe97ec88b186f94d02bf
+Change: FOLLOW @jimkxa (ID 2596655520) -> @hiwise_aigc (ID 1409733095385812993)
+Original observation (UTC): 2026-12-30T04:16:04.833Z
+Verified at (UTC): 2026-12-30T04:46:11.088Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T04:16:07.068Z
+Profile response SHA-256: 67e48a3b861a150c3d3853d6a872f1d25cee36cb2da6545c3df6441571621f09
+Latest visible post (UTC): 2026-12-30T03:59:04Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 178
+GET https://api.twitter.com/2/users/2596655520/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T04:46:10.845Z to 2026-12-30T04:46:11.088Z, HTTP 200, SHA-256 b8fce7fa0709e3f4a8e031a9bd3bf1dd410432f157833f7671f1029882e95d23
+Private snapshot SHA-256 (uncompressed): be2aa21981b24c782174af66a3d0217dfd8322e7cad2886f8c16fd6bd4f642e4
