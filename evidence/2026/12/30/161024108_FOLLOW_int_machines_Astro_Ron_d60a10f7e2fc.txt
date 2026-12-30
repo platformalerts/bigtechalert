@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 161024108_FOLLOW_int_machines_Astro_Ron_d60a10f7e2fc
+Change: FOLLOW (inferred from account IDs)
+Source: @int_machines (ID 1617987241) https://x.com/int_machines
+Target: @Astro_Ron (ID 82453323) https://x.com/Astro_Ron
+X account fields (JSON extract): {"id":"82453323","name":"Ron Garan","username":"Astro_Ron"}
+Observed at (UTC): 2026-12-30T16:10:24.108Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 432
+GET https://api.twitter.com/2/users/1617987241/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T11:56:25.962Z to 2026-12-29T11:56:26.256Z, HTTP 200, SHA-256 30959659a3efb0e47a15234d7294f46b301c91a6b5c687993cfdb0909747cf4c
+Private snapshot SHA-256 (uncompressed): 0f8afe5922c8ae561b8d7447964aeba32995ad21a58ef65844b497a33487afe1
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 433
+GET https://api.twitter.com/2/users/1617987241/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T16:10:23.756Z to 2026-12-30T16:10:24.108Z, HTTP 200, SHA-256 3342301d5819d234aed67a73c940dbf8062b2cd40c54969cee8ae32460620d31
+Private snapshot SHA-256 (uncompressed): 6665a5aeb16c4577b6a64fa9104d8fa3eeb64ae02a9bf1d9494367f652bd2391
