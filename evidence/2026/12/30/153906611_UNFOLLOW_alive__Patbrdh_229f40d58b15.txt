@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 153906611_UNFOLLOW_alive__Patbrdh_229f40d58b15
+Change: UNFOLLOW (inferred from account IDs)
+Source: @alive_ (ID 14470738) https://x.com/alive_
+Target: @Patbrdh (ID 1393488010784739328) https://x.com/Patbrdh
+X account fields (JSON extract): {"id":"1393488010784739328","name":"Pat","username":"Patbrdh"}
+Observed at (UTC): 2026-12-30T15:39:06.611Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4556
+GET https://api.twitter.com/2/users/14470738/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T11:57:33.957Z to 2026-12-30T11:57:34.348Z, HTTP 200, SHA-256 d1a5ebf15aff1911735309bb198bf3136a122558b9eba68941746e2fadcb2df2
+Page 2: 2026-12-30T11:57:34.350Z to 2026-12-30T11:57:34.703Z, HTTP 200, SHA-256 90b3c2a2907b274dfbe7ded68401b8fbdfe400fe4909d693df6fe8d458ba23e9
+Page 3: 2026-12-30T11:57:34.708Z to 2026-12-30T11:57:35.060Z, HTTP 200, SHA-256 202ea4c3eb756113e9ba61fa851143b1e0792b4ebc08e8308d0b0b49bc8b7a42
+Page 4: 2026-12-30T11:57:35.065Z to 2026-12-30T11:57:35.417Z, HTTP 200, SHA-256 f4249187dd71ae59eb0f904877cabf5a35d077564d0c8089d60ee825968f8a04
+Page 5: 2026-12-30T11:57:35.425Z to 2026-12-30T11:57:35.723Z, HTTP 200, SHA-256 df5d50a65cb425613bf55afb50e7c4cd4ca7e3a34c15dc9590fd02d9fbd2b6e0
+Private snapshot SHA-256 (uncompressed): 0e20471309b5db92747c0edca5d88dfa577b516f3525ac0e69336a2fd35082f6
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4555
+GET https://api.twitter.com/2/users/14470738/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T15:39:04.722Z to 2026-12-30T15:39:05.138Z, HTTP 200, SHA-256 d1a5ebf15aff1911735309bb198bf3136a122558b9eba68941746e2fadcb2df2
+Page 2: 2026-12-30T15:39:05.145Z to 2026-12-30T15:39:05.487Z, HTTP 200, SHA-256 99af1ca8374dcae302ffaff85e4a9ef8d2f68c74d0b0055dc36377040af690c9
+Page 3: 2026-12-30T15:39:05.491Z to 2026-12-30T15:39:05.917Z, HTTP 200, SHA-256 6218763de409ed8f6cb0b0ba4ca350db99105dda5f10a4b7a97ad3b85eaaf65d
+Page 4: 2026-12-30T15:39:05.925Z to 2026-12-30T15:39:06.261Z, HTTP 200, SHA-256 21c5b149e5724e23c5938826e091972da1e73f94dc9e329237b64afbd4966237
+Page 5: 2026-12-30T15:39:06.271Z to 2026-12-30T15:39:06.611Z, HTTP 200, SHA-256 e3c1aaa0eec8fd57ec3df79f595e449001efad3c325effce2f52728fc4e3cfba
+Private snapshot SHA-256 (uncompressed): f9d98c4cc63c4088daebe612a512ce2231c8935941c189c425e2c59c16b3e52b
