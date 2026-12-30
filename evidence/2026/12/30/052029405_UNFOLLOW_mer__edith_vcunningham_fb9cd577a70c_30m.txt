@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 052029405_UNFOLLOW_mer__edith_vcunningham_fb9cd577a70c.txt
+Original SHA-256: bc4c785022827b64801a8a4265540f3d8e6c8b94a780d5f8a2bd7a1567cbdad4
+Change: UNFOLLOW @mer__edith (ID 2492917412) -> @vcunningham (ID 146929240)
+Original observation (UTC): 2026-12-30T05:20:29.405Z
+Verified at (UTC): 2026-12-30T05:50:31.734Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T05:20:34.064Z
+Profile response SHA-256: edee199b1097f9a2e03cc1671c709a4deea274610da6419cab8d877e5abaca84
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4325
+GET https://api.twitter.com/2/users/2492917412/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T05:50:29.884Z to 2026-12-30T05:50:30.267Z, HTTP 200, SHA-256 a4f74fe1c9fa3423c24f593cd1f0a4826358cb7c5003ee42f4360091d2795713
+Page 2: 2026-12-30T05:50:30.269Z to 2026-12-30T05:50:30.645Z, HTTP 200, SHA-256 d751b8e31b261f1294a2c1755ace00a928303afe86f8734035bbb491504f3fd1
+Page 3: 2026-12-30T05:50:30.649Z to 2026-12-30T05:50:30.993Z, HTTP 200, SHA-256 f07a30b3e95f6f00ca6aa15fdb96b796b59f45ad0f7725d3cac77a03a3176051
+Page 4: 2026-12-30T05:50:30.996Z to 2026-12-30T05:50:31.463Z, HTTP 200, SHA-256 8df10b88a771bdf94ae49a5766f5c3e001849f22b23867cc9c2aa52cbb6c5d4b
+Page 5: 2026-12-30T05:50:31.465Z to 2026-12-30T05:50:31.734Z, HTTP 200, SHA-256 bc1c6b152ccbcdd999859d3f04860a45603b9fe2106ff7d32f70fbadf8dbd477
+Private snapshot SHA-256 (uncompressed): 0ebe4af7513bd0631aea97b4ad80f4fdc5f2e6c7fef483f3818dd08ba672e50f
