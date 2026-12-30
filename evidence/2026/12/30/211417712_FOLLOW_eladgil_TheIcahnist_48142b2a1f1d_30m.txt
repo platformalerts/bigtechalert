@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 211417712_FOLLOW_eladgil_TheIcahnist_48142b2a1f1d.txt
+Original SHA-256: c306708f95bf4d4f7e2e69bd8023e7041f5a2917b84a4ec788843d46e4756bba
+Change: FOLLOW @eladgil (ID 6535212) -> @TheIcahnist (ID 1661140531274031105)
+Original observation (UTC): 2026-12-30T21:14:17.712Z
+Verified at (UTC): 2026-12-30T21:44:19.993Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T21:14:22.800Z
+Profile response SHA-256: bd5e262cfa021fc1fbdf0152ef4b0e9a47ec1b9fa092fdd4bb178ddec5060562
+Latest visible post (UTC): 2026-12-30T01:52:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1880
+GET https://api.twitter.com/2/users/6535212/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T21:44:19.260Z to 2026-12-30T21:44:19.626Z, HTTP 200, SHA-256 a9e186ea9b55c203cc457d45f21dd7d358cb573a2cb508f09b26d2b22640c93c
+Page 2: 2026-12-30T21:44:19.629Z to 2026-12-30T21:44:19.993Z, HTTP 200, SHA-256 7767688b8b1baa640cd3b6943227c40e72fe3ce3fac9eaa20ed1326481f3637e
+Private snapshot SHA-256 (uncompressed): 07d30657e0d35d945d0c34cbc1b5d0fa96fe67a78a511537959392f4f8f268b2
