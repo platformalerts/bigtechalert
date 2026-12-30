@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 014626710_FOLLOW_peggyj_PTrubey_87c906d79e17
+Change: FOLLOW (inferred from account IDs)
+Source: @peggyj (ID 608523926) https://x.com/peggyj
+Target: @PTrubey (ID 990361260) https://x.com/PTrubey
+X account fields (JSON extract): {"id":"990361260","name":"Phil Trubey","username":"PTrubey"}
+Observed at (UTC): 2026-12-30T01:46:26.710Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 597
+GET https://api.twitter.com/2/users/608523926/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T00:54:17.533Z to 2026-12-29T00:54:17.847Z, HTTP 200, SHA-256 da2f7c36860388f38c3f2e17f127ec3e2393d336412ad45433908c7129932c88
+Private snapshot SHA-256 (uncompressed): 7930f24a6597bf14e9867becb5c74325fdd8993c956a9736f274b86c63b53e50
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 598
+GET https://api.twitter.com/2/users/608523926/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T01:46:26.364Z to 2026-12-30T01:46:26.710Z, HTTP 200, SHA-256 bdf34034a3ac795e05233357ddf50237108a219a16cfcf8619d346862120b463
+Private snapshot SHA-256 (uncompressed): 1802b54500d6c78a45f1130078306af44cf2aa4df1b9a1d31da05bd01ea14e83
