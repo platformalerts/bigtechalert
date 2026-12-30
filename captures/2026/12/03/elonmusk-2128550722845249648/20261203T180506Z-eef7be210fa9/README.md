@@ -1,5 +1,9 @@
 # Archived X screenshot — @elonmusk
 
+> **Original post likely deleted**  
+> X `post.delete` event · 2026-12-03 19:06:06 UTC  
+> [Observation record](./removal.json)
+
 ![Screenshot of the X post by @elonmusk](./screenshot.png)
 
 [Full-size image](./screenshot.png) · [Full metadata](./metadata.json)
