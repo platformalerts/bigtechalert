@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 094305072_FOLLOW_vihaniaj_benlee_c5c25a4b9817
+Change: FOLLOW (inferred from account IDs)
+Source: @vihaniaj (ID 1019772541613699072) https://x.com/vihaniaj
+Target: @benlee (ID 786148) https://x.com/benlee
+X account fields (JSON extract): {"id":"786148","name":"Ben Lee","username":"benlee"}
+Observed at (UTC): 2026-12-30T09:43:05.072Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 193
+GET https://api.twitter.com/2/users/1019772541613699072/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T05:56:12.752Z to 2026-12-28T05:56:13.044Z, HTTP 200, SHA-256 86538f55b70da85efdbd9482571df699fde99b322180b3ea5d1cf2762ae691d8
+Private snapshot SHA-256 (uncompressed): d249a92e3ff4cad17edef52445a1ed3f2a635a7fdaff121470deb7f4bc614a5e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 196
+GET https://api.twitter.com/2/users/1019772541613699072/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T09:43:04.836Z to 2026-12-30T09:43:05.072Z, HTTP 200, SHA-256 d2a7e05b3df0d716d70e65b9869464fc72ee13f0ed3df768512a6d3f5f8ba2c5
+Private snapshot SHA-256 (uncompressed): f93aae74aebcd964de535423310e5c2a586c3a5216f1d352f7c83caf63c66ff0
