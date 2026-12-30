@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 161506470_UNFOLLOW_elonmusk_zerohedge_2d3a3f1f4d4f
+Change: UNFOLLOW (inferred from account IDs)
+Source: @elonmusk (ID 44196397) https://x.com/elonmusk
+Target: @zerohedge (ID 18856867) https://x.com/zerohedge
+X account fields (JSON extract): {"id":"18856867","name":"zerohedge","username":"zerohedge"}
+Observed at (UTC): 2026-12-30T16:15:06.470Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1441
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T16:10:04.760Z to 2026-12-30T16:10:05.178Z, HTTP 200, SHA-256 5acf70403d4c61f4381827366e8480265d800d963a3e5bce589e864d4fd7223f
+Page 2: 2026-12-30T16:10:05.181Z to 2026-12-30T16:10:05.495Z, HTTP 200, SHA-256 14a88cdddc2bed76e2177b50b4126745977546fdbe1dc4303515a53e024316f2
+Private snapshot SHA-256 (uncompressed): 994efedb00e234f3e13160992d9a41235d50386e60b6b1a6fba016b5d67ef330
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1440
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T16:15:05.796Z to 2026-12-30T16:15:06.180Z, HTTP 200, SHA-256 5acf70403d4c61f4381827366e8480265d800d963a3e5bce589e864d4fd7223f
+Page 2: 2026-12-30T16:15:06.184Z to 2026-12-30T16:15:06.470Z, HTTP 200, SHA-256 79bee58e273696221a7e5b9cb681f9a8949d7e32fc4e060c9ca2f5e1ec2d9bd4
+Private snapshot SHA-256 (uncompressed): 1179d548ef3226d58345f0098737207f2a19244aafa448250c9669dce7908dcb
