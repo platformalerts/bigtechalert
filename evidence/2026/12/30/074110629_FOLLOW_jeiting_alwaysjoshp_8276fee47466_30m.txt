@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 074110629_FOLLOW_jeiting_alwaysjoshp_8276fee47466.txt
+Original SHA-256: 5d68725f47ba59cc08e4c07c2e1c502a30dbfce164a4101f0f3805f7e7843b9e
+Change: FOLLOW @jeiting (ID 2381521) -> @alwaysjoshp (ID 1856681090506727424)
+Original observation (UTC): 2026-12-30T07:41:10.629Z
+Verified at (UTC): 2026-12-30T08:11:13.043Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T07:41:14.064Z
+Profile response SHA-256: 42a0489afc58caba2423515697f667dff3f1beefcb4d67d86dd71d2bb6127588
+Latest visible post (UTC): 2026-12-25T09:46:55Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5115
+GET https://api.twitter.com/2/users/2381521/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-30T08:11:10.856Z to 2026-12-30T08:11:11.269Z, HTTP 200, SHA-256 a1ba9515d4420d6afe4a7d7ad349afbf419b77904b15ed76dae29c613104d443
+Page 2: 2026-12-30T08:11:11.273Z to 2026-12-30T08:11:11.614Z, HTTP 200, SHA-256 7adb4a44c85597e920f9ac92b915cafd5bbd0568de65075408a66ab3da9a9ab4
+Page 3: 2026-12-30T08:11:11.618Z to 2026-12-30T08:11:12.039Z, HTTP 200, SHA-256 4c5eb48bcd2c617dea30c3abec26d75b00d39bfbcd43ea171a8b62dc0d3a93af
+Page 4: 2026-12-30T08:11:12.046Z to 2026-12-30T08:11:12.424Z, HTTP 200, SHA-256 8af997f105977917912c72b2dd36667b8cc949348ce818b09481aaa77324c963
+Page 5: 2026-12-30T08:11:12.429Z to 2026-12-30T08:11:12.805Z, HTTP 200, SHA-256 2ddf0dca976d290c082a830910f73d9b2847838ed4afc873dae6d4c9d7479766
+Page 6: 2026-12-30T08:11:12.810Z to 2026-12-30T08:11:13.043Z, HTTP 200, SHA-256 dbf3688404b75090378b2ad52977227a84dd9c3fe92b4f51d84713a52c7cb9fc
+Private snapshot SHA-256 (uncompressed): 6e1cd5219438389a1d06dcddf32faebfd7fbb0046f586f432d07e2006650dd20
