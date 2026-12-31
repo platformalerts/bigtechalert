@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 122619543_FOLLOW_claybavor_mlosap_933ed5b57dc4
+Change: FOLLOW (inferred from account IDs)
+Source: @claybavor (ID 28807412) https://x.com/claybavor
+Target: @mlosap (ID 158848552) https://x.com/mlosap
+X account fields (JSON extract): {"id":"158848552","name":"mlo","username":"mlosap"}
+Observed at (UTC): 2026-12-31T12:26:19.543Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 566
+GET https://api.twitter.com/2/users/28807412/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T01:20:05.326Z to 2026-12-31T01:20:05.804Z, HTTP 200, SHA-256 772428fa6f9eacd8bec13a4d46f3a50449a485b439ea4daed8b0e54d2ecc8606
+Private snapshot SHA-256 (uncompressed): 169a7f9e77eb1e47add8de5803e75ef1786dd75d22c7a42e7d0c2afa56bfd73d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 567
+GET https://api.twitter.com/2/users/28807412/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T12:26:19.262Z to 2026-12-31T12:26:19.543Z, HTTP 200, SHA-256 542620a0aa77a7f9f4c21ae7759749bec16e84762745d1181ea67ef7ee6f60bb
+Private snapshot SHA-256 (uncompressed): f3b58bd9ccb5650bf85b2c967992168fc0272d22e65d94b3f208c51ac12d52aa
