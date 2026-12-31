@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 085311226_UNFOLLOW_kalshi_JAM3SMADDISON_282b6ffbf4da
+Change: UNFOLLOW (inferred from account IDs)
+Source: @kalshi (ID 1071484733543079936) https://x.com/kalshi
+Target: @JAM3SMADDISON (ID 1827542415671963648) https://x.com/JAM3SMADDISON
+X account fields (JSON extract): {"id":"1827542415671963648","name":"🍁","username":"JAM3SMADDISON"}
+Observed at (UTC): 2026-12-31T08:53:11.226Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1989
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T01:10:21.039Z to 2026-12-31T01:10:21.404Z, HTTP 200, SHA-256 4a15aa344dcf8b87677ac76487f01b8122aecd229214ed7d9e45314a46b87a78
+Page 2: 2026-12-31T01:10:21.406Z to 2026-12-31T01:10:21.750Z, HTTP 200, SHA-256 881f80e74af1ac0673488a7575648222a99cba676d18bb141325d75434006f2e
+Private snapshot SHA-256 (uncompressed): 3d8902280dec8379b74738a37dec1f989124e09f4b6b43eca65b570ce7d4c161
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1988
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T08:53:10.475Z to 2026-12-31T08:53:10.864Z, HTTP 200, SHA-256 c130dcd128547fcf4e89f50a14a05f52c473c568ca3c9fc1cfd4e12dd075a487
+Page 2: 2026-12-31T08:53:10.871Z to 2026-12-31T08:53:11.226Z, HTTP 200, SHA-256 06a5f2b6a76e342c5b202133235c77e1b37e814b2df1817adbb8d5a4ae632437
+Private snapshot SHA-256 (uncompressed): b65689543d014a8a7d980e13582e7a10dd3f59ce279e96d985e91466e1139d2f
