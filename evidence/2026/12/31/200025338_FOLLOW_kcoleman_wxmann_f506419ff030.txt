@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 200025338_FOLLOW_kcoleman_wxmann_f506419ff030
+Change: FOLLOW (inferred from account IDs)
+Source: @kcoleman (ID 1076061) https://x.com/kcoleman
+Target: @wxmann (ID 15488142) https://x.com/wxmann
+X account fields (JSON extract): {"id":"15488142","name":"Jim Tang","username":"wxmann"}
+Observed at (UTC): 2026-12-31T20:00:25.338Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 944
+GET https://api.twitter.com/2/users/1076061/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T22:48:29.703Z to 2026-12-30T22:48:30.078Z, HTTP 200, SHA-256 631435f6a22e4af2b5910bfd8b32d649c3cea6f3cbcc4b2d417f9720fa683221
+Private snapshot SHA-256 (uncompressed): 1e5c90f79b318bc3022a510d801fc1dd2f5da1210b4cac58c6a8a0557eab0e98
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 946
+GET https://api.twitter.com/2/users/1076061/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T20:00:24.828Z to 2026-12-31T20:00:25.338Z, HTTP 200, SHA-256 f204d61d95327603f2ec73dd9b171f1822d4e82b9e26237cabecd8d5d784e32b
+Private snapshot SHA-256 (uncompressed): e44367fbe7a4feb62a81ce5d2e9e79edcf7b939641900d52259fb4324900f6b2
