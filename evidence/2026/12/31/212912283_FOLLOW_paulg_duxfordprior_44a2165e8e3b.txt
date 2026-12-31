@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 212912283_FOLLOW_paulg_duxfordprior_44a2165e8e3b
+Change: FOLLOW (inferred from account IDs)
+Source: @paulg (ID 183749519) https://x.com/paulg
+Target: @duxfordprior (ID 1934305698504134656) https://x.com/duxfordprior
+X account fields (JSON extract): {"id":"1934305698504134656","name":"Duxford Prior","username":"duxfordprior"}
+Observed at (UTC): 2026-12-31T21:29:12.283Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 806
+GET https://api.twitter.com/2/users/183749519/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T23:46:15.941Z to 2026-12-30T23:46:16.288Z, HTTP 200, SHA-256 4cd3f6ebd70c02e80ec44f6729e09a040f2cd47ab7757008cdb41f6423712dd3
+Private snapshot SHA-256 (uncompressed): 549068d429380214f06e4cd5db64942e642a03af3a75a38585c65e849875e334
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 807
+GET https://api.twitter.com/2/users/183749519/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T21:29:11.505Z to 2026-12-31T21:29:12.283Z, HTTP 200, SHA-256 c73a7c082eb396ef4e7e6f61344ee3a146086db5c702fdfceeb117e934bd4aa1
+Private snapshot SHA-256 (uncompressed): 0f9d946ae65f21ec2eb99d39aab43cf386ef4a51a1596b3b413f817d8127c877
