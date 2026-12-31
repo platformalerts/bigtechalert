@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 120625966_FOLLOW_garrytan_typesfaster_e4b37a620eff.txt
+Original SHA-256: 55cf235aa1c086468b98f7426622657cfe63f828f49951bc228508c2c3379baa
+Change: FOLLOW @garrytan (ID 11768582) -> @typesfaster (ID 20751203)
+Original observation (UTC): 2026-12-31T12:06:25.966Z
+Verified at (UTC): 2026-12-31T12:36:30.383Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T12:06:34.171Z
+Profile response SHA-256: 5fdae7b4a4d721e79fa972cf50f3843cff7ac817f40ba9cf7288e1c5244db9e0
+Latest visible post (UTC): 2026-12-31T03:44:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5735
+GET https://api.twitter.com/2/users/11768582/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-31T12:36:27.847Z to 2026-12-31T12:36:28.328Z, HTTP 200, SHA-256 a5cf92741fe77261620c4de95846b5c62003ecc55441bb03c2f221707aaea391
+Page 2: 2026-12-31T12:36:28.330Z to 2026-12-31T12:36:28.709Z, HTTP 200, SHA-256 7311a9be5659cfe8e86e83dee6343a382035f71230deb97dcf842c3a5b99f203
+Page 3: 2026-12-31T12:36:28.720Z to 2026-12-31T12:36:29.140Z, HTTP 200, SHA-256 c941feb25fa11fd84e44ada397b3781be9a77497f33b873897e00c5f81c4f7a2
+Page 4: 2026-12-31T12:36:29.146Z to 2026-12-31T12:36:29.489Z, HTTP 200, SHA-256 46680e4ed6a7360d42cc76eb707e4cb23e9f6e1037a24ab2b777984387e1cfe5
+Page 5: 2026-12-31T12:36:29.495Z to 2026-12-31T12:36:29.976Z, HTTP 200, SHA-256 e32117de3a2bc7cdc887ac55acdd2c10af16b3608fb0865b52a8ee8f6dcc0b3e
+Page 6: 2026-12-31T12:36:29.982Z to 2026-12-31T12:36:30.383Z, HTTP 200, SHA-256 ef8cbaaa07df0860005bb2fefafa01d280f02bb15856b2bf6aa10597cd89b062
+Private snapshot SHA-256 (uncompressed): 7350bea17e5fda5673b68e29f383c794265cd37a38b70194c08387ffb22bbadb
