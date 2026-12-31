@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 214228673_FOLLOW_bchesky_BillyM2k_67d51a25105a
+Change: FOLLOW (inferred from account IDs)
+Source: @bchesky (ID 12901712) https://x.com/bchesky
+Target: @BillyM2k (ID 30699048) https://x.com/BillyM2k
+X account fields (JSON extract): {"id":"30699048","name":"Shibetoshi Nakamoto","username":"BillyM2k"}
+Observed at (UTC): 2026-12-31T21:42:28.673Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 159
+GET https://api.twitter.com/2/users/12901712/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T17:40:04.793Z to 2026-12-31T17:40:05.039Z, HTTP 200, SHA-256 55a75efccd2e90ca987be39eef5ecd181c79b4b7edf83530d11fc21c6a1ee9bb
+Private snapshot SHA-256 (uncompressed): 6a47cd2134d88c2d59ea5a1a1c52d73fe8a07543976da89da5734270e8d94faf
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 160
+GET https://api.twitter.com/2/users/12901712/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T21:42:28.391Z to 2026-12-31T21:42:28.673Z, HTTP 200, SHA-256 f25da10f2ad9a2ff09e0ab0c158416d560fc0400189eb84487cebd417d9b7bb7
+Private snapshot SHA-256 (uncompressed): 0ad1179439afd616c1b222840e2b668fbab8c36ef6738b5cfd43a187dd7b559e
