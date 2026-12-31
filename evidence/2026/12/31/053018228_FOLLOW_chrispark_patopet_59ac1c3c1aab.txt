@@ -1,0 +1,27 @@
+Platform Alerts | X following list observation
+Evidence ID: 053018228_FOLLOW_chrispark_patopet_59ac1c3c1aab
+Change: FOLLOW (inferred from account IDs)
+Source: @chrispark (ID 2533341854) https://x.com/chrispark
+Target: @patopet (ID 31044423) https://x.com/patopet
+X account fields (JSON extract): {"id":"31044423","name":"Pat Opet","username":"patopet"}
+Observed at (UTC): 2026-12-31T05:30:18.228Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2000
+GET https://api.twitter.com/2/users/2533341854/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T15:41:08.968Z to 2026-12-30T15:41:09.478Z, HTTP 200, SHA-256 451709e116d0482c21fc300170c4867c3037c494a1ef69c7d7a9f30e684e6c8b
+Page 2: 2026-12-30T15:41:09.481Z to 2026-12-30T15:41:09.899Z, HTTP 200, SHA-256 c07383f8e54593f0ceddb6bb0d6dba9e55fe80de6cb7fbca20a06f722929ef99
+Private snapshot SHA-256 (uncompressed): 633c6efd37eab8e335f822d778a7b398bbf6a8642a46049705065d928a580127
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2001
+GET https://api.twitter.com/2/users/2533341854/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T05:30:17.313Z to 2026-12-31T05:30:17.640Z, HTTP 200, SHA-256 0774371c7bf6aa2a7b4426cb8a4385eb7758b970393453b9058470e42e2de390
+Page 2: 2026-12-31T05:30:17.643Z to 2026-12-31T05:30:18.031Z, HTTP 200, SHA-256 b24e8c31e6ca715db8a7d8fd8e05ef5d1c2f58095b5d50d39206cb2904380ce8
+Page 3: 2026-12-31T05:30:18.035Z to 2026-12-31T05:30:18.228Z, HTTP 200, SHA-256 82969a6ab94173aa2a1bb7762cb128b700f60facfc31b98d40e0e56181e6d54c
+Private snapshot SHA-256 (uncompressed): 5527edee88bb3abb2b4fb599ac9ddd0e6545863d2d5ca7b9810ac8873fa68dbc
