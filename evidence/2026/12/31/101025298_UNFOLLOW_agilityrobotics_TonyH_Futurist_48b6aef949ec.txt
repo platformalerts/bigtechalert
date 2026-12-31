@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 101025298_UNFOLLOW_agilityrobotics_TonyH_Futurist_48b6aef949ec
+Change: UNFOLLOW (inferred from account IDs)
+Source: @agilityrobotics (ID 3216567403) https://x.com/agilityrobotics
+Target: @TonyH_Futurist (ID 1035031611471843328) https://x.com/TonyH_Futurist
+X account fields (JSON extract): {"id":"1035031611471843328","name":"Tony Hunter","username":"TonyH_Futurist"}
+Observed at (UTC): 2026-12-31T10:10:25.298Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1773
+GET https://api.twitter.com/2/users/3216567403/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T16:21:08.140Z to 2026-12-30T16:21:08.542Z, HTTP 200, SHA-256 1a32b712aabbcf8d3fde732c0306154f53c4f21ad3ce6566c3d4d9147656e606
+Page 2: 2026-12-30T16:21:08.546Z to 2026-12-30T16:21:08.915Z, HTTP 200, SHA-256 48b2838784bc477a4ba06d5f2cc4577dad7156aadfd8c7002c31bb4afa1134b6
+Private snapshot SHA-256 (uncompressed): dd0da64ed7c5a1908f9bc2456397cd504869f3e6d6bb031dee400e1a640647a8
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1772
+GET https://api.twitter.com/2/users/3216567403/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T10:10:24.548Z to 2026-12-31T10:10:24.963Z, HTTP 200, SHA-256 c384741f62a4f3609d6723af88cd780bfba35d3fd1c326b3111e19c8644e7d51
+Page 2: 2026-12-31T10:10:24.965Z to 2026-12-31T10:10:25.298Z, HTTP 200, SHA-256 29488c94a0add074ccaf4bd43c972771afeb76aa0e26734a9825594d4d96a9c9
+Private snapshot SHA-256 (uncompressed): 0e7c24cc55bfb1c150a26d60b0cfd07ff4edaba3473afa3f1ea69dab062eb37a
