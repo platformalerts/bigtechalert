@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 120709660_FOLLOW_peggyj_PalmerLuckey_30b1a54939d9.txt
+Original SHA-256: 341ae8703160bc3e48701dc8c8ecef635bf8d6c32cc79772bff47057133108d4
+Change: FOLLOW @peggyj (ID 608523926) -> @PalmerLuckey (ID 294306372)
+Original observation (UTC): 2026-12-31T12:07:09.660Z
+Verified at (UTC): 2026-12-31T12:37:14.133Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T12:07:17.048Z
+Profile response SHA-256: 6b973e2d6649c7cc17b34e5be0a1ab197c424e591db94df327204c259a5ac566
+Latest visible post (UTC): 2026-12-31T10:14:42Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 599
+GET https://api.twitter.com/2/users/608523926/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T12:37:13.853Z to 2026-12-31T12:37:14.133Z, HTTP 200, SHA-256 830d6f6f1e3df0d3ed54b98e085969360aa279ce3df8dd2c34cd5623f4d1827b
+Private snapshot SHA-256 (uncompressed): 657b69d8c3514e6b7cc7416ce3c293ecef2530b5027ea95448b621d24a3c75a4
