@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 224223348_UNFOLLOW_jgebbia_sponsorship_hub_9265487202f4
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jgebbia (ID 11417802) https://x.com/jgebbia
+Target: @sponsorship_hub (ID 1428401415307730962) https://x.com/sponsorship_hub
+X account fields (JSON extract): {"id":"1428401415307730962","name":"Community Sponsorship Hub","username":"sponsorship_hub"}
+Observed at (UTC): 2026-12-31T22:42:23.348Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1506
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T05:42:55.473Z to 2026-12-31T05:42:55.839Z, HTTP 200, SHA-256 e0a9a8c01d4f6304d9db694248063cad7a5249278dcb9a77789a9f4131b05868
+Page 2: 2026-12-31T05:42:55.842Z to 2026-12-31T05:42:56.133Z, HTTP 200, SHA-256 19edf879d6c1399e96eb6c7e2afe3df0bd13afb23fe32a2f5d1529b03bc03779
+Private snapshot SHA-256 (uncompressed): 3d43122eb312a815a6e4c9ae0ef270b3b31af434fb6fafb3fdb3b2d8817d9c05
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1505
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T22:42:22.664Z to 2026-12-31T22:42:23.041Z, HTTP 200, SHA-256 4e010e431264b367c9dedd8864a62f2d6faea0085aee499cd6097030f3b4c844
+Page 2: 2026-12-31T22:42:23.044Z to 2026-12-31T22:42:23.348Z, HTTP 200, SHA-256 f6c22e2656782879e194eaeb6166fde0fea4b1e13831170b47103723fa0cbffb
+Private snapshot SHA-256 (uncompressed): 0842a51e19d3a10a1e0fa29d4e11b9ec57800db5115260d67299ddfbb62e025f
