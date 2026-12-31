@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 045110948_FOLLOW_yacinemtb_cocohearts_d1064951d4e5.txt
+Original SHA-256: 964ed6129530f1fdf98b93e82d99fc2bfbc1ecf13a5b2e4f5a0ceb49cca24ac3
+Change: FOLLOW @yacinemtb (ID 1173552893003255808) -> @cocohearts (ID 1749661083986759680)
+Original observation (UTC): 2026-12-31T04:51:10.948Z
+Verified at (UTC): 2026-12-31T05:21:13.859Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T04:51:16.350Z
+Profile response SHA-256: 8f8015d0c50978ce6e1bec82487855ff4139512ce13ce542454c661875971498
+Latest visible post (UTC): 2026-12-31T01:50:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6616
+GET https://api.twitter.com/2/users/1173552893003255808/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-31T05:21:11.100Z to 2026-12-31T05:21:11.649Z, HTTP 200, SHA-256 66a3b18592065f8b95bd595f7cc4bc1264d26b1e8fa3e456af0cc6ce7983a6d6
+Page 2: 2026-12-31T05:21:11.651Z to 2026-12-31T05:21:12.035Z, HTTP 200, SHA-256 16c38b1b1d6a474b0188a4a178aa9d02e76284c2eacaa311985173f4310e2041
+Page 3: 2026-12-31T05:21:12.043Z to 2026-12-31T05:21:12.402Z, HTTP 200, SHA-256 4dc30834b372b76246f785de2af8f7508afe59ffe88396b5660c4157b622d03c
+Page 4: 2026-12-31T05:21:12.406Z to 2026-12-31T05:21:12.743Z, HTTP 200, SHA-256 bfb05cfdc8d95c558bcec2951ec38e3d7618ebd951d6d18f8b772c76d62ae707
+Page 5: 2026-12-31T05:21:12.749Z to 2026-12-31T05:21:13.177Z, HTTP 200, SHA-256 4c3d85cc55230ba9d4b272c2d3804066a5e2ed10a11a93b529981e8961ce5baf
+Page 6: 2026-12-31T05:21:13.182Z to 2026-12-31T05:21:13.549Z, HTTP 200, SHA-256 b6cd6f5597362776765db2b6ad4410405c7277542d88ebd9c19f5104bbde4da3
+Page 7: 2026-12-31T05:21:13.553Z to 2026-12-31T05:21:13.859Z, HTTP 200, SHA-256 9860fcfc8b44108b9badcfb9eb501d1b341ff384eacbadfdd5d712101cce3989
+Private snapshot SHA-256 (uncompressed): 28140618863823122f75df190bd5a01de03cad46b8e61a1dad515b5e7bbd8f0d
