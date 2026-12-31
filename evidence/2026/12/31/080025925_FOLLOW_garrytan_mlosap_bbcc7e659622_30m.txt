@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 080025925_FOLLOW_garrytan_mlosap_bbcc7e659622.txt
+Original SHA-256: 9199a8ed255305595b832a7fe86df72d132c602a0293638ceffdeb8bfd07cc6f
+Change: FOLLOW @garrytan (ID 11768582) -> @mlosap (ID 158848552)
+Original observation (UTC): 2026-12-31T08:00:25.925Z
+Verified at (UTC): 2026-12-31T08:30:33.425Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T08:00:34.032Z
+Profile response SHA-256: bd43c332a7781da739e00941a08ce82b2de3d54acd931d76da3bd5e2d00d6fb6
+Latest visible post (UTC): 2026-12-31T04:46:25Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5734
+GET https://api.twitter.com/2/users/11768582/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-31T08:30:31.108Z to 2026-12-31T08:30:31.531Z, HTTP 200, SHA-256 25306013b4fd643f77c7ca61cc8d1275d5958d2a2626914f79cbf9793b3e143c
+Page 2: 2026-12-31T08:30:31.533Z to 2026-12-31T08:30:31.878Z, HTTP 200, SHA-256 600a6c259b9611b0ac9a3296566bab0bb844377af5f4e0f407262ec026bf2a19
+Page 3: 2026-12-31T08:30:31.882Z to 2026-12-31T08:30:32.246Z, HTTP 200, SHA-256 be5a443a39e3f3dce9b88ce3ff5d4777438817c6776cd21a4948f82ef3658346
+Page 4: 2026-12-31T08:30:32.249Z to 2026-12-31T08:30:32.660Z, HTTP 200, SHA-256 d0f722f060e88bc5ea49c0f24ee6362be9e3f8ffd598b25996c3af65223d202e
+Page 5: 2026-12-31T08:30:32.663Z to 2026-12-31T08:30:33.092Z, HTTP 200, SHA-256 bc89cc1bfa3db69fe7acd8de7c3d40991000150a5b394642ecdfe56627afe190
+Page 6: 2026-12-31T08:30:33.095Z to 2026-12-31T08:30:33.425Z, HTTP 200, SHA-256 f1b2697094ce79531f07acd3dd4bbc5572a959325ab01284b63a8d2e03b94240
+Private snapshot SHA-256 (uncompressed): 570a57f48863db7662d1c974e2846d9c575eba007c714dc06fbe49ff3af1cac3
