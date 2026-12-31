@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 062124317_FOLLOW_petersellis_Aabbhhz_3d6d64ddc5d1.txt
+Original SHA-256: 0f007920eb0f6e9adebca50294c9f7d153143da05b9e888f7846715ad9778414
+Change: FOLLOW @petersellis (ID 15093118) -> @Aabbhhz (ID 1190243919428087808)
+Original observation (UTC): 2026-12-31T06:21:24.317Z
+Verified at (UTC): 2026-12-31T06:51:27.526Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T06:21:32.742Z
+Profile response SHA-256: 29d2612b690db38e94005cc9283fa91b3592e2b9a74013486204d3816afa28ba
+Latest visible post (UTC): 2026-12-31T06:17:42Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1261
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T06:51:26.918Z to 2026-12-31T06:51:27.277Z, HTTP 200, SHA-256 561df82f07c635826e0ff847b2bd16945ca81d57b42785932276eaf3a3674245
+Page 2: 2026-12-31T06:51:27.279Z to 2026-12-31T06:51:27.526Z, HTTP 200, SHA-256 e00b4578bf394122156613eaff133940d930c550165108767a686e2ae85f82e5
+Private snapshot SHA-256 (uncompressed): 9a5b5502b37e8d04d2b24b56f787e2b7f68228cb86edac555b69d6a35ed21250
