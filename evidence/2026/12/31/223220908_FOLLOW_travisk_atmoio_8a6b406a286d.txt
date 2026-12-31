@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 223220908_FOLLOW_travisk_atmoio_8a6b406a286d
+Change: FOLLOW (inferred from account IDs)
+Source: @travisk (ID 9729502) https://x.com/travisk
+Target: @atmoio (ID 2012653551407808512) https://x.com/atmoio
+X account fields (JSON extract): {"id":"2012653551407808512","name":"Mo","username":"atmoio"}
+Observed at (UTC): 2026-12-31T22:32:20.908Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 911
+GET https://api.twitter.com/2/users/9729502/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T13:30:26.734Z to 2026-12-30T13:30:27.112Z, HTTP 200, SHA-256 0439c6cb4be8f24c91cf25924e8992099ce7d481b2e72dc8651b60ed95b6965b
+Private snapshot SHA-256 (uncompressed): 5a5a35145f2b7ba28f52ce838a191e8e2aeb4bf68686fcd568974968d01da82d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 912
+GET https://api.twitter.com/2/users/9729502/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T22:32:20.571Z to 2026-12-31T22:32:20.908Z, HTTP 200, SHA-256 16991dd63762b0d404a216a6d7361c42fe9dbb93801d0603962552e5625841b5
+Private snapshot SHA-256 (uncompressed): b49cddc45bed62e61d84c3df4c7340ee26f0c81a5ff5e08e810036dcaf0ca662
