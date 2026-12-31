@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004513250_FOLLOW_drfeifei_teortaxesTex_e11b72cee99d.txt
+Original SHA-256: 7100e882e00436186fc1d3d9c3ecca4550e3d354d8312d06bdd4792707210dcc
+Change: FOLLOW @drfeifei (ID 130745589) -> @teortaxesTex (ID 192201556)
+Original observation (UTC): 2026-12-31T00:45:13.250Z
+Verified at (UTC): 2026-12-31T01:15:16.839Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T00:45:14.718Z
+Profile response SHA-256: 83aee12e124bc7928af1a8be2e56d980e995e669f22ba201977e998229af51a6
+Latest visible post (UTC): 2026-12-31T00:42:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1216
+GET https://api.twitter.com/2/users/130745589/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T01:15:16.002Z to 2026-12-31T01:15:16.593Z, HTTP 200, SHA-256 0ff8e288dfbc8fb6e576f8991dcc1f51c43b9007483ea03600c3252ff81b9ff1
+Page 2: 2026-12-31T01:15:16.594Z to 2026-12-31T01:15:16.839Z, HTTP 200, SHA-256 f1d84ae11dbe89c04420f832a15cdcbafe222b41dd0c4ed078960c324a8629e8
+Private snapshot SHA-256 (uncompressed): 333134255d401fcb1e4f7f37424d15b59718f9c68f5d5bbb471395665249f1dd
