@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 011631295_FOLLOW_toly_ratsdk_d5800ff01443.txt
+Original SHA-256: 9b2ab6ebd194105925442025b523e79ccc2086419b242c55ce1e27680bdb5230
+Change: FOLLOW @toly (ID 2327407569) -> @ratsdk (ID 2135363820591939584)
+Original observation (UTC): 2026-12-31T01:16:31.295Z
+Verified at (UTC): 2026-12-31T01:46:44.967Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T01:16:35.998Z
+Profile response SHA-256: 81cc88b2ca4a4810076be29bbd6515224f740a1d39f2a0050314af1941e9a866
+Latest visible post (UTC): 2026-12-31T00:35:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 7540
+GET https://api.twitter.com/2/users/2327407569/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-31T01:46:41.874Z to 2026-12-31T01:46:42.285Z, HTTP 200, SHA-256 71a99e0328391d4a11adac7235352ef18c01930f1f8557fcb2d82a8ebda8a905
+Page 2: 2026-12-31T01:46:42.288Z to 2026-12-31T01:46:42.708Z, HTTP 200, SHA-256 724d9f801305ec6c9499e0423fa7be67e6d23b4e59b0866bf118b1e95ec0f150
+Page 3: 2026-12-31T01:46:42.715Z to 2026-12-31T01:46:43.141Z, HTTP 200, SHA-256 54cdbc9fb49741822a59678cdef440abecb49e3ef024017189e3f5d4d4576689
+Page 4: 2026-12-31T01:46:43.146Z to 2026-12-31T01:46:43.489Z, HTTP 200, SHA-256 89280d196c7614f820de5113e9fd75193e9bdec1f708d32a1dee6efa8279cb10
+Page 5: 2026-12-31T01:46:43.496Z to 2026-12-31T01:46:43.939Z, HTTP 200, SHA-256 aa642843f37ac0a30bafb7fcebca3139153ba890bd04ffc71e1a7907a118cc53
+Page 6: 2026-12-31T01:46:43.945Z to 2026-12-31T01:46:44.310Z, HTTP 200, SHA-256 6b844e5288770e1fe55ca5e994d08746cb174dde08f7f0952c0c7b2bfe69c6ff
+Page 7: 2026-12-31T01:46:44.316Z to 2026-12-31T01:46:44.651Z, HTTP 200, SHA-256 ffb853c29e2eb1f4c61e0ff7bb195690e4696f828a572bbb0582adee821b01e8
+Page 8: 2026-12-31T01:46:44.658Z to 2026-12-31T01:46:44.967Z, HTTP 200, SHA-256 4849cf77f8264aa0dbf4c011478e6b72de9a47c4c6108e12715dda93bcde4549
+Private snapshot SHA-256 (uncompressed): f1ef3cf32ad28f92721179bad2dc4eb7eab04b132238d031feaebe6d33f3ff39
