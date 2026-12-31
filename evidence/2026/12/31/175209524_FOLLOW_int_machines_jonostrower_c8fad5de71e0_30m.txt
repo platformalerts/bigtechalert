@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 175209524_FOLLOW_int_machines_jonostrower_c8fad5de71e0.txt
+Original SHA-256: 31965f366a536ae29022917c1f025f6b59dc103fb5a742f5ac761b1022e8f95c
+Change: FOLLOW @int_machines (ID 1617987241) -> @jonostrower (ID 14892330)
+Original observation (UTC): 2026-12-31T17:52:09.524Z
+Verified at (UTC): 2026-12-31T18:22:14.110Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T17:52:19.052Z
+Profile response SHA-256: 7cb666a0fe6073f8b7b284e4e5c0bd3b7704e239b1ec4225392d3a6ed3c8703f
+Latest visible post (UTC): 2026-12-30T16:25:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 434
+GET https://api.twitter.com/2/users/1617987241/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T18:22:13.833Z to 2026-12-31T18:22:14.110Z, HTTP 200, SHA-256 6a6ce93fd7ae04add0c69714227d10cf75d2616dba22ee571f8abb75eee86b13
+Private snapshot SHA-256 (uncompressed): de6184cdc91f522abb286f3e75b19dba1e2f19a23e15379af333c214d0b921e9
