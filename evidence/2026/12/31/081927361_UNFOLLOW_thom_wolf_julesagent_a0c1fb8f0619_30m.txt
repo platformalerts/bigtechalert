@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 081927361_UNFOLLOW_thom_wolf_julesagent_a0c1fb8f0619.txt
+Original SHA-256: 61eab2f986b0055c30bda4d3aa67bf65c2d071c5ed286621a2548b4f73fcff84
+Change: UNFOLLOW @thom_wolf (ID 246939962) -> @julesagent (ID 1913276705747382273)
+Original observation (UTC): 2026-12-31T08:19:27.361Z
+Verified at (UTC): 2026-12-31T08:49:31.180Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-31T08:19:37.032Z
+Profile response SHA-256: e04610020f10f2f317f7375d79b0472becf42eac11ee07f397496b3abe4d18cb
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 8346
+GET https://api.twitter.com/2/users/246939962/following?max_results=1000
+Pages: 9 (no further token)
+Page 1: 2026-12-31T08:49:27.874Z to 2026-12-31T08:49:28.228Z, HTTP 200, SHA-256 741c0db48be7f667c51569db884125ff688f25f5fa760a0779a7f3bef38f7652
+Page 2: 2026-12-31T08:49:28.231Z to 2026-12-31T08:49:28.621Z, HTTP 200, SHA-256 d2aa10c9254c9743fee1c928fa482569f0b5a3f4ba3d5662efb99a27208de615
+Page 3: 2026-12-31T08:49:28.627Z to 2026-12-31T08:49:29.031Z, HTTP 200, SHA-256 24e24aaff405d7052042728299e912c09cbc1745467411be0a7c96d13d8d44b6
+Page 4: 2026-12-31T08:49:29.041Z to 2026-12-31T08:49:29.431Z, HTTP 200, SHA-256 d07e3f696d24a44a38dbe1affe0735c90134888361f0522b89073ccf279a9093
+Page 5: 2026-12-31T08:49:29.438Z to 2026-12-31T08:49:29.824Z, HTTP 200, SHA-256 ea76c8e61901e7d8e12c860d7ac17cff84d38adc57f64ee8b4990a2f5b19f580
+Page 6: 2026-12-31T08:49:29.829Z to 2026-12-31T08:49:30.207Z, HTTP 200, SHA-256 83e2fb4f4a196d5fd13a37bd848a17954fe21e07752cdf63307e6f2c9bce3398
+Page 7: 2026-12-31T08:49:30.212Z to 2026-12-31T08:49:30.536Z, HTTP 200, SHA-256 7ced382901e831996747615ab334fc73933d91e77b9d6136f3ff5556e1e6e876
+Page 8: 2026-12-31T08:49:30.542Z to 2026-12-31T08:49:30.936Z, HTTP 200, SHA-256 0bf71f37faccc7e1bce5bdd026117c9870d96ea7d7abd45c3fdf78b3f363338f
+Page 9: 2026-12-31T08:49:30.939Z to 2026-12-31T08:49:31.180Z, HTTP 200, SHA-256 c855804ff7f6afcb3fed19535ea53ae9ac730203ea867c800e0fb69413056388
+Private snapshot SHA-256 (uncompressed): 937f0ed3ea1355bb9fab0c8ebbb6cdfe2efb519b97065fcb4ab11e1deeb85fc6
