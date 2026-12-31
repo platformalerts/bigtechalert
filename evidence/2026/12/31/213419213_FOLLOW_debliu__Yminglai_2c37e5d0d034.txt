@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 213419213_FOLLOW_debliu__Yminglai_2c37e5d0d034
+Change: FOLLOW (inferred from account IDs)
+Source: @debliu_ (ID 1486435330676989960) https://x.com/debliu_
+Target: @Yminglai (ID 1795655235068706816) https://x.com/Yminglai
+X account fields (JSON extract): {"id":"1795655235068706816","name":"Minglai Yang","username":"Yminglai"}
+Observed at (UTC): 2026-12-31T21:34:19.213Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 346
+GET https://api.twitter.com/2/users/1486435330676989960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T15:19:10.828Z to 2026-12-31T15:19:11.154Z, HTTP 200, SHA-256 e2f281db1eb3d9881af61479164dd91f2a686100f5cf42cf6cea9f0623326cd6
+Private snapshot SHA-256 (uncompressed): da63c91ea1ef49d3e16315b41a894ba2141408791ef008094d599f2de19d2285
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 347
+GET https://api.twitter.com/2/users/1486435330676989960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T21:34:18.937Z to 2026-12-31T21:34:19.213Z, HTTP 200, SHA-256 c4de40d5541d107aed4eb98a29b1519a05c7ac907e768916b60eff340c7de31e
+Private snapshot SHA-256 (uncompressed): ee7eb9f72fff5402c752280e8294580797d58e6a00bee8fba4d9ab62b4a7ae77
