@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 050612534_FOLLOW_dwarkesh_sp_joodaloop_e42ad9c64455.txt
+Original SHA-256: 48f6727bb52de0fb3e35ecbfa2362596fadaa6fa23307f0af249744f0c01e2ad
+Change: FOLLOW @dwarkesh_sp (ID 1209960539390201864) -> @joodaloop (ID 985174947512438784)
+Original observation (UTC): 2026-12-31T05:06:12.534Z
+Verified at (UTC): 2026-12-31T05:36:22.496Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-31T05:06:25.360Z
+Profile response SHA-256: 0edc87e4432c4213d3d518b4ac05c1fd1172d978857bd1e58c03ef74b3e77056
+Latest visible post (UTC): 2023-07-03T09:29:51Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1132
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T05:36:21.853Z to 2026-12-31T05:36:22.264Z, HTTP 200, SHA-256 3bfcd354177769276d5d4e1ec4e413add9a2cdb42fd5baa14fd9095f20803962
+Page 2: 2026-12-31T05:36:22.267Z to 2026-12-31T05:36:22.496Z, HTTP 200, SHA-256 78c9332f24b46d9a72c87d6ab99dc845efac24abd6bfb62bf6c562f0a39e3550
+Private snapshot SHA-256 (uncompressed): 881718836dcac97c4f69b82f0983b5186cd39267bd4bd93fa6c193089a0997bc
