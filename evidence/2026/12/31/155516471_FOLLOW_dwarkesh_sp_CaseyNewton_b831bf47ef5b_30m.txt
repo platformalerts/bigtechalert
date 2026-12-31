@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 155516471_FOLLOW_dwarkesh_sp_CaseyNewton_b831bf47ef5b.txt
+Original SHA-256: 76569ab7b93d63d4c15f8b3b883d8345ac5245a00ba1e2bf84b6d3b3bb83d806
+Change: FOLLOW @dwarkesh_sp (ID 1209960539390201864) -> @CaseyNewton (ID 69426451)
+Original observation (UTC): 2026-12-31T15:55:16.471Z
+Verified at (UTC): 2026-12-31T16:25:17.597Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T15:55:23.315Z
+Profile response SHA-256: 2b6e6b4c44d0d98db5467ba31b5998f79abb42bb6e7c5c6b71b4fb83831e6fdc
+Latest visible post (UTC): 2026-12-30T22:43:05Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1134
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T16:25:16.933Z to 2026-12-31T16:25:17.357Z, HTTP 200, SHA-256 5de062c4fd3a6edb3fcadc94b0d0cc1410508e14bc379b6c79afcf091106cb0b
+Page 2: 2026-12-31T16:25:17.359Z to 2026-12-31T16:25:17.597Z, HTTP 200, SHA-256 41dd6f080d8bebdbe7f7f4984d25a5f03bfe40bc527deb5fc6df70463a634fdb
+Private snapshot SHA-256 (uncompressed): d3cae4bd2fbba744e4bf19793a54ecad8c7fd444308552a64c8c4c3e08241444
