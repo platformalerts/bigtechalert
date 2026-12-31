@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 101025298_UNFOLLOW_agilityrobotics_TonyH_Futurist_48b6aef949ec.txt
+Original SHA-256: 56d8812e7f5ea823633afee7340fa209f916913982eadc9f4d35ac6333bdb7fc
+Change: UNFOLLOW @agilityrobotics (ID 3216567403) -> @TonyH_Futurist (ID 1035031611471843328)
+Original observation (UTC): 2026-12-31T10:10:25.298Z
+Verified at (UTC): 2026-12-31T10:40:30.628Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-31T10:10:36.087Z
+Profile response SHA-256: 0c4f587f23a60c0a1ae49589b6bae26680f6996ed7fb0acfbec0d822b42ea42e
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1772
+GET https://api.twitter.com/2/users/3216567403/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T10:40:29.839Z to 2026-12-31T10:40:30.196Z, HTTP 200, SHA-256 c384741f62a4f3609d6723af88cd780bfba35d3fd1c326b3111e19c8644e7d51
+Page 2: 2026-12-31T10:40:30.199Z to 2026-12-31T10:40:30.628Z, HTTP 200, SHA-256 29488c94a0add074ccaf4bd43c972771afeb76aa0e26734a9825594d4d96a9c9
+Private snapshot SHA-256 (uncompressed): 9aabcb62c74a89e9d7a77aa6dadffdcad8e1c306e880ff5fa8a4fc99aa042e10
