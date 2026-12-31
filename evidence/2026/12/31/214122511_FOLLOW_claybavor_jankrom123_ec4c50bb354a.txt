@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 214122511_FOLLOW_claybavor_jankrom123_ec4c50bb354a
+Change: FOLLOW (inferred from account IDs)
+Source: @claybavor (ID 28807412) https://x.com/claybavor
+Target: @jankrom123 (ID 842158793395978240) https://x.com/jankrom123
+X account fields (JSON extract): {"id":"842158793395978240","name":"Justin Ankrom","username":"jankrom123"}
+Observed at (UTC): 2026-12-31T21:41:22.511Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 567
+GET https://api.twitter.com/2/users/28807412/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T12:26:19.262Z to 2026-12-31T12:26:19.543Z, HTTP 200, SHA-256 542620a0aa77a7f9f4c21ae7759749bec16e84762745d1181ea67ef7ee6f60bb
+Private snapshot SHA-256 (uncompressed): f3b58bd9ccb5650bf85b2c967992168fc0272d22e65d94b3f208c51ac12d52aa
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 568
+GET https://api.twitter.com/2/users/28807412/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T21:41:22.119Z to 2026-12-31T21:41:22.511Z, HTTP 200, SHA-256 3b79ff6b2f95873c6ee25618546a3f36946b61b11d5415b5a96d9eba16eeca66
+Private snapshot SHA-256 (uncompressed): 31fa1e1cf83c2be23a92ddb832ac3031473349031c03a95183bb6a4710cc976e
