@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 214122511_FOLLOW_claybavor_jankrom123_ec4c50bb354a.txt
+Original SHA-256: 96ffdce354dc072d6e9deb188033c25cb26198c1a2a95818e02597428747fc47
+Change: FOLLOW @claybavor (ID 28807412) -> @jankrom123 (ID 842158793395978240)
+Original observation (UTC): 2026-12-31T21:41:22.511Z
+Verified at (UTC): 2026-12-31T22:11:28.154Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T21:41:29.051Z
+Profile response SHA-256: 2e0e9226b0f288d710c4395c8f7f6d06a4ddd84c2288fcbe5c3139e47f2a1acd
+Latest visible post (UTC): 2026-12-31T17:52:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 568
+GET https://api.twitter.com/2/users/28807412/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T22:11:27.840Z to 2026-12-31T22:11:28.154Z, HTTP 200, SHA-256 3b79ff6b2f95873c6ee25618546a3f36946b61b11d5415b5a96d9eba16eeca66
+Private snapshot SHA-256 (uncompressed): 4bc49b2c318b246a8b662d5649f439ce52c155aa5668a473c2ba60706dc6b9e8
