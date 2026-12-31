@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 070610820_FOLLOW_bradlightcap_JonahDispatch_0e7e9e317f9c.txt
+Original SHA-256: b00aa0aa69676ea58dc8ca82de4773b477850da9bd499a75597130ee92ee1ae0
+Change: FOLLOW @bradlightcap (ID 296566034) -> @JonahDispatch (ID 71627462)
+Original observation (UTC): 2026-12-31T07:06:10.820Z
+Verified at (UTC): 2026-12-31T07:36:18.234Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T07:06:16.051Z
+Profile response SHA-256: 2ba331b4b28fd83a65dddc4bbd92b7f225579d4b84a3fdbadba5ac125a006d50
+Latest visible post (UTC): 2026-12-31T02:28:49Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 997
+GET https://api.twitter.com/2/users/296566034/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T07:36:17.849Z to 2026-12-31T07:36:18.234Z, HTTP 200, SHA-256 0bc1883c5ad721a1e231a5ab7774bf2b9d050679e13f84ce2e1e2d5edfccf922
+Private snapshot SHA-256 (uncompressed): e767c3ffa4d043a643f76206e502a039c0ac6ea66042d1e781aabf06854d26c0
