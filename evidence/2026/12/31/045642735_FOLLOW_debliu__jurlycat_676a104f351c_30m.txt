@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 045642735_FOLLOW_debliu__jurlycat_676a104f351c.txt
+Original SHA-256: 50186d5d37373ae08793685d68469efafb2acc21f9f63c84159d9e0784c4649f
+Change: FOLLOW @debliu_ (ID 1486435330676989960) -> @jurlycat (ID 2058565082628739072)
+Original observation (UTC): 2026-12-31T04:56:42.735Z
+Verified at (UTC): 2026-12-31T05:26:48.184Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T04:56:51.811Z
+Profile response SHA-256: 3f57e001cc15e84df19ad77fee149f48b17e618ed80fdf931a9e817cbf4f6ad9
+Latest visible post (UTC): 2026-12-31T04:39:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 346
+GET https://api.twitter.com/2/users/1486435330676989960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T05:26:47.845Z to 2026-12-31T05:26:48.184Z, HTTP 200, SHA-256 e2f281db1eb3d9881af61479164dd91f2a686100f5cf42cf6cea9f0623326cd6
+Private snapshot SHA-256 (uncompressed): adbb1fd7d0d57a657a24f858cec6f8324b8f7c3b2c8c76ee1b491d0b753f7d5e
