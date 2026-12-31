@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 185227754_FOLLOW_ericschmidt_AnjneyMidha_aa9ca3dc48cc
+Change: FOLLOW (inferred from account IDs)
+Source: @ericschmidt (ID 93957809) https://x.com/ericschmidt
+Target: @AnjneyMidha (ID 295339039) https://x.com/AnjneyMidha
+X account fields (JSON extract): {"id":"295339039","name":"Anjney Midha","username":"AnjneyMidha"}
+Observed at (UTC): 2026-12-31T18:52:27.754Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 256
+GET https://api.twitter.com/2/users/93957809/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T17:25:04.993Z to 2026-12-31T17:25:05.270Z, HTTP 200, SHA-256 1d0e8c35a2f76927cb4e5281adb40eaad5883502463d7e4414c3fd9e2ca52476
+Private snapshot SHA-256 (uncompressed): 9ee0aee5074f68867e7257c96d1cff32a321f32fd2ab7cb80526fad9d9f2611b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 257
+GET https://api.twitter.com/2/users/93957809/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T18:52:27.489Z to 2026-12-31T18:52:27.754Z, HTTP 200, SHA-256 be75170e88f3c244d73d72dc48e85e0034f7a345ea41f8bc7fc93808db174e65
+Private snapshot SHA-256 (uncompressed): d35855df225f930e758b4d579b5bb1f47f1aa7342dacd846cbd05111d5c717d8
