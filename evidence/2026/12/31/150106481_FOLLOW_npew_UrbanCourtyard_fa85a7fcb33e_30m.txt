@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 150106481_FOLLOW_npew_UrbanCourtyard_fa85a7fcb33e.txt
+Original SHA-256: f259e15b77c03194f8c612f935c656594119c4e3e305e605d39f9f1f30d14813
+Change: FOLLOW @npew (ID 134318947) -> @UrbanCourtyard (ID 1795606048767610881)
+Original observation (UTC): 2026-12-31T15:01:06.481Z
+Verified at (UTC): 2026-12-31T15:31:12.199Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T15:01:07.071Z
+Profile response SHA-256: 44df9a9959811c45b672a8d332b3f5e7a31fca60fe543c4c5f4329d12df501d4
+Latest visible post (UTC): 2026-12-31T14:10:49Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 991
+GET https://api.twitter.com/2/users/134318947/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T15:31:11.849Z to 2026-12-31T15:31:12.199Z, HTTP 200, SHA-256 b3041a5f3163d9f34fe249902a47fc98652830e9840e5d01ded72455eb3806e3
+Private snapshot SHA-256 (uncompressed): 75e3b53e534c05119b28c2f2988a4941a584ad0dcc80b5c593b019bd0453d9e2
