@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 045642735_FOLLOW_debliu__jurlycat_676a104f351c
+Change: FOLLOW (inferred from account IDs)
+Source: @debliu_ (ID 1486435330676989960) https://x.com/debliu_
+Target: @jurlycat (ID 2058565082628739072) https://x.com/jurlycat
+X account fields (JSON extract): {"id":"2058565082628739072","name":"Jurly","username":"jurlycat"}
+Observed at (UTC): 2026-12-31T04:56:42.735Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 343
+GET https://api.twitter.com/2/users/1486435330676989960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T18:37:17.768Z to 2026-12-30T18:37:18.093Z, HTTP 200, SHA-256 9cb2e8c4833a7b872500374633e84f4041f58c2dc941d432f88459680eaa6708
+Private snapshot SHA-256 (uncompressed): 605e32364c3583d6fda22962d55284086553befa7db2381e0932879022866b92
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 346
+GET https://api.twitter.com/2/users/1486435330676989960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T04:56:42.470Z to 2026-12-31T04:56:42.735Z, HTTP 200, SHA-256 e2f281db1eb3d9881af61479164dd91f2a686100f5cf42cf6cea9f0623326cd6
+Private snapshot SHA-256 (uncompressed): 5d31cb36456c94fff3bb7e8d848f35337c793ee300919db4e46300887b5eedec
