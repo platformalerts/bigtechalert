@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 102836742_FOLLOW_trq212_RandallKanna_692617294e77
+Change: FOLLOW (inferred from account IDs)
+Source: @trq212 (ID 352806502) https://x.com/trq212
+Target: @RandallKanna (ID 206918128) https://x.com/RandallKanna
+X account fields (JSON extract): {"id":"206918128","name":"Randall Kanna Franson","username":"RandallKanna"}
+Observed at (UTC): 2026-12-31T10:28:36.742Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2119
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T19:06:23.500Z to 2026-12-30T19:06:23.924Z, HTTP 200, SHA-256 9ec7360b4f613466fd3b08ed7b03ae6d62532a7a79766bf01911064b834ba6be
+Page 2: 2026-12-30T19:06:23.926Z to 2026-12-30T19:06:24.286Z, HTTP 200, SHA-256 8c6dcee878ea0e90beb8db3ecabbc64246c806d6d9397a282cec8b54414c982e
+Page 3: 2026-12-30T19:06:24.288Z to 2026-12-30T19:06:24.512Z, HTTP 200, SHA-256 6a1b0c752a121332bd1ebe56d3b7377b13ce4068459279a4746389a8e247bc80
+Private snapshot SHA-256 (uncompressed): e6be4891d75e3af61d991fcc805c2b65682375cc2bb9dc3031fd327c98a48ed6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2120
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T10:28:35.643Z to 2026-12-31T10:28:36.012Z, HTTP 200, SHA-256 57832304bd920ba1aada1b38fb4ec91994c060bdae33b520081065de6ceb4ae5
+Page 2: 2026-12-31T10:28:36.015Z to 2026-12-31T10:28:36.498Z, HTTP 200, SHA-256 cf3aec8370559d5aaa4997fbbf98b6dd61ba3d90634e2d49e40f27f803313f6d
+Page 3: 2026-12-31T10:28:36.502Z to 2026-12-31T10:28:36.742Z, HTTP 200, SHA-256 d551e0c3b76440d4216b393bfaf9c7399d1999fd52f69f76e102b5e720e1d876
+Private snapshot SHA-256 (uncompressed): 9b39989a9bb8d1674fc1c78d538b66f945d272ccd2f6a923e64862e513f257cd
