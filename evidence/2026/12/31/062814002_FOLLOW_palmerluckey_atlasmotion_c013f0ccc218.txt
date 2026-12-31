@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 062814002_FOLLOW_palmerluckey_atlasmotion_c013f0ccc218
+Change: FOLLOW (inferred from account IDs)
+Source: @palmerluckey (ID 294306372) https://x.com/palmerluckey
+Target: @atlasmotion (ID 2041670341978710016) https://x.com/atlasmotion
+X account fields (JSON extract): {"id":"2041670341978710016","name":"Atlas","username":"atlasmotion"}
+Observed at (UTC): 2026-12-31T06:28:14.002Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2364
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T15:35:05.888Z to 2026-12-30T15:35:06.285Z, HTTP 200, SHA-256 649513386507b3d058d199b4898a685153e673428f3e55f7137c1a32acb4c3db
+Page 2: 2026-12-30T15:35:06.291Z to 2026-12-30T15:35:06.732Z, HTTP 200, SHA-256 0f471b97437e62fa37ea1f74edeec4294a057f7cc4ad7188ff63893a0ae66d64
+Page 3: 2026-12-30T15:35:06.740Z to 2026-12-30T15:35:07.077Z, HTTP 200, SHA-256 1d7f0100a44424670ee6026a17ceca97c3cf616bb13f5f1488976596efaca080
+Private snapshot SHA-256 (uncompressed): 4c85d84f3a0ebc61951cedd2472915ae37b68f855a31f2d82a6f389d31b56f54
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2365
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T06:28:12.904Z to 2026-12-31T06:28:13.291Z, HTTP 200, SHA-256 67e4b5b25e2f34fb2bf53a6c7af993e1b7d224d2cfd5de5a485a3f13b39e7ee0
+Page 2: 2026-12-31T06:28:13.294Z to 2026-12-31T06:28:13.673Z, HTTP 200, SHA-256 0bb7593fa389b9dce65ee3afd48d30bc6c552edaef55337ec38d30c19af274ba
+Page 3: 2026-12-31T06:28:13.676Z to 2026-12-31T06:28:14.002Z, HTTP 200, SHA-256 cac66cd7a20fa6c980daeb5036c646ed49eabc2941808f93bfcb8eac0c07e77b
+Private snapshot SHA-256 (uncompressed): 9d38ea733f92f62f38d94e4ddd1d28775f9453cb949a52564878659e63519b39
