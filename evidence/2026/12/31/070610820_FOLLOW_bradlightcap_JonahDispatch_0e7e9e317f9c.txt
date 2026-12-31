@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 070610820_FOLLOW_bradlightcap_JonahDispatch_0e7e9e317f9c
+Change: FOLLOW (inferred from account IDs)
+Source: @bradlightcap (ID 296566034) https://x.com/bradlightcap
+Target: @JonahDispatch (ID 71627462) https://x.com/JonahDispatch
+X account fields (JSON extract): {"id":"71627462","name":"Jonah Goldberg","username":"JonahDispatch"}
+Observed at (UTC): 2026-12-31T07:06:10.820Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 996
+GET https://api.twitter.com/2/users/296566034/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T00:05:06.723Z to 2026-12-30T00:05:07.119Z, HTTP 200, SHA-256 cbf16ee09d973c818a6a99c952e486ffabff5d6a5e1dcdd2d83770f732eb0ddc
+Private snapshot SHA-256 (uncompressed): 57031118c2f5dce6e74eeb3139bc9ffe7ccaab26c46ca2ad4b7176ea3a81e956
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 997
+GET https://api.twitter.com/2/users/296566034/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T07:06:10.411Z to 2026-12-31T07:06:10.820Z, HTTP 200, SHA-256 0bc1883c5ad721a1e231a5ab7774bf2b9d050679e13f84ce2e1e2d5edfccf922
+Private snapshot SHA-256 (uncompressed): 06f3dc783a3b191605f24a2f18011257bd00cfefe16e7af3efdc4831fcf9b741
