@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 003706450_FOLLOW_dtrinh_mlosap_40dceac393b7.txt
+Original SHA-256: fb34a3a1bb5914bfe6982e5a125f4a9acef9ee67a2864781eddea14b9ddb9ceb
+Change: FOLLOW @dtrinh (ID 2146141) -> @mlosap (ID 158848552)
+Original observation (UTC): 2026-12-31T00:37:06.450Z
+Verified at (UTC): 2026-12-31T01:07:10.949Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T00:37:16.673Z
+Profile response SHA-256: 2042929b8971a434a98965476410097a9dc1670f079a27d6d6340f14d390c8f6
+Latest visible post (UTC): 2026-12-30T17:48:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3299
+GET https://api.twitter.com/2/users/2146141/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T01:07:09.234Z to 2026-12-31T01:07:09.814Z, HTTP 200, SHA-256 b939f25062f1a1e25c40541a1a4055dae3354960e2b0fc3823a22715f04b82bc
+Page 2: 2026-12-31T01:07:09.818Z to 2026-12-31T01:07:10.194Z, HTTP 200, SHA-256 96560790bc3194f96e40845faf5f4e8bb5736316677ecbeeda429c996ea68e12
+Page 3: 2026-12-31T01:07:10.198Z to 2026-12-31T01:07:10.639Z, HTTP 200, SHA-256 598f764ccebb6aa71e2b0e95b22c72895078b6e428fadef8a91694d7a4108c99
+Page 4: 2026-12-31T01:07:10.642Z to 2026-12-31T01:07:10.949Z, HTTP 200, SHA-256 6b4f8791aaa90953b779bf0ee6079ff39eb19ae146143d1b23f93a2d0c8585b3
+Private snapshot SHA-256 (uncompressed): a792fa9a2c9d21482524f2d08d1ca662c22bdd18ce60029487814282e0ad164b
