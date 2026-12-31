@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 181537574_FOLLOW_lindayax_TimTebow_4b0594c4b952
+Change: FOLLOW (inferred from account IDs)
+Source: @lindayax (ID 548263294) https://x.com/lindayax
+Target: @TimTebow (ID 166270127) https://x.com/TimTebow
+X account fields (JSON extract): {"id":"166270127","name":"Tim Tebow","username":"TimTebow"}
+Observed at (UTC): 2026-12-31T18:15:37.574Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1670
+GET https://api.twitter.com/2/users/548263294/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T11:05:15.708Z to 2026-12-31T11:05:16.199Z, HTTP 200, SHA-256 0de6588e00e974dc737e06d0e7b962d5ea63d8540e2965a70a4f4cb43e38c297
+Page 2: 2026-12-31T11:05:16.205Z to 2026-12-31T11:05:16.547Z, HTTP 200, SHA-256 85c4870a5cdaa7f02e6d001215fc3aa68acf696b3a65984e0d4856e62ea3590f
+Private snapshot SHA-256 (uncompressed): f8c37694b2a805b0dd5c64e5fcc63363b3245fa1440b743a82601d4526ebfcde
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1670
+GET https://api.twitter.com/2/users/548263294/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T18:15:36.721Z to 2026-12-31T18:15:37.245Z, HTTP 200, SHA-256 94f7dbb0aaaf6c09d76916f8963f14b5bc451d9bec6dff79b9c2b7e73dcf71c1
+Page 2: 2026-12-31T18:15:37.246Z to 2026-12-31T18:15:37.574Z, HTTP 200, SHA-256 3dd4e627d1b8cf0a6ae65615ee9f6bf6c228b0aacb8f01531189d20035ee77ce
+Private snapshot SHA-256 (uncompressed): db2c086dca1d03b6fa8b69dd09b9da2fb8f5a0fb5871c7283ca32ad07e886e63
