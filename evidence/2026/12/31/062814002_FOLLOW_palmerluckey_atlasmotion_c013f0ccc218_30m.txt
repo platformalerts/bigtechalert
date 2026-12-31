@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 062814002_FOLLOW_palmerluckey_atlasmotion_c013f0ccc218.txt
+Original SHA-256: a725fa01f18982f52f4587cc9f15fe26022c7e2b8bd05275dd28c726b9210dc8
+Change: FOLLOW @palmerluckey (ID 294306372) -> @atlasmotion (ID 2041670341978710016)
+Original observation (UTC): 2026-12-31T06:28:14.002Z
+Verified at (UTC): 2026-12-31T06:58:17.843Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T06:28:21.704Z
+Profile response SHA-256: e485bc32269a2dc6a8f682ad8b990ac7264a0c4be9bf400cbc3be838673a0aa4
+Latest visible post (UTC): 2026-12-30T20:08:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2365
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T06:58:16.861Z to 2026-12-31T06:58:17.203Z, HTTP 200, SHA-256 67e4b5b25e2f34fb2bf53a6c7af993e1b7d224d2cfd5de5a485a3f13b39e7ee0
+Page 2: 2026-12-31T06:58:17.206Z to 2026-12-31T06:58:17.555Z, HTTP 200, SHA-256 0bb7593fa389b9dce65ee3afd48d30bc6c552edaef55337ec38d30c19af274ba
+Page 3: 2026-12-31T06:58:17.558Z to 2026-12-31T06:58:17.843Z, HTTP 200, SHA-256 cac66cd7a20fa6c980daeb5036c646ed49eabc2941808f93bfcb8eac0c07e77b
+Private snapshot SHA-256 (uncompressed): db4fa44f951937e38c2b784294e4a363fefb133aba9c5c945f1d2837f65600a3
