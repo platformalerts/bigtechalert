@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 122619543_FOLLOW_claybavor_mlosap_933ed5b57dc4.txt
+Original SHA-256: 36a7a844feff078457b2c3d5b05c4984a7ae84f2d19640b5540362a46b6cd395
+Change: FOLLOW @claybavor (ID 28807412) -> @mlosap (ID 158848552)
+Original observation (UTC): 2026-12-31T12:26:19.543Z
+Verified at (UTC): 2026-12-31T12:56:23.135Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T12:26:27.889Z
+Profile response SHA-256: bd43c332a7781da739e00941a08ce82b2de3d54acd931d76da3bd5e2d00d6fb6
+Latest visible post (UTC): 2026-12-31T04:46:25Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 568
+GET https://api.twitter.com/2/users/28807412/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T12:56:22.850Z to 2026-12-31T12:56:23.135Z, HTTP 200, SHA-256 3b79ff6b2f95873c6ee25618546a3f36946b61b11d5415b5a96d9eba16eeca66
+Private snapshot SHA-256 (uncompressed): c57787b66454c393a1a475f4d4af15179ad4e89b1ffa3d86c26ca77c6f815614
