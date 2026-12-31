@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 075407491_FOLLOW_pdhsu_tomieinlove_8efcfb2e4a54
+Change: FOLLOW (inferred from account IDs)
+Source: @pdhsu (ID 24828810) https://x.com/pdhsu
+Target: @tomieinlove (ID 1837908701140996097) https://x.com/tomieinlove
+X account fields (JSON extract): {"id":"1837908701140996097","name":"tomie","username":"tomieinlove"}
+Observed at (UTC): 2026-12-31T07:54:07.491Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3331
+GET https://api.twitter.com/2/users/24828810/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T01:04:17.773Z to 2026-12-31T01:04:18.166Z, HTTP 200, SHA-256 d3fb5def3aa3e61c5f3f8fe4add2d96405f55c1b779a779bec0561bd20ce2748
+Page 2: 2026-12-31T01:04:18.171Z to 2026-12-31T01:04:18.533Z, HTTP 200, SHA-256 9c7dd6e010df7d41d277ea6515e3881955ef6c80433f80a85f7ee24d6410643a
+Page 3: 2026-12-31T01:04:18.537Z to 2026-12-31T01:04:18.896Z, HTTP 200, SHA-256 faced5a4b885a426c2491790bf5ed7f83aabc7c3ec9e5005694d69f15ef25094
+Page 4: 2026-12-31T01:04:18.898Z to 2026-12-31T01:04:19.151Z, HTTP 200, SHA-256 7a490486dde803df67a618033ec11d280764ee6600d82b0f8115e311e49fd6f0
+Private snapshot SHA-256 (uncompressed): 812ffdd682544216315fd875d62b529d827466bb9161575082d1acb1dec28fb8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3331
+GET https://api.twitter.com/2/users/24828810/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T07:54:05.882Z to 2026-12-31T07:54:06.346Z, HTTP 200, SHA-256 250b5a59c74c6e21b132828250440877e2640682805eb2cdfc0d7498b7f0d901
+Page 2: 2026-12-31T07:54:06.348Z to 2026-12-31T07:54:06.874Z, HTTP 200, SHA-256 9c7dd6e010df7d41d277ea6515e3881955ef6c80433f80a85f7ee24d6410643a
+Page 3: 2026-12-31T07:54:06.885Z to 2026-12-31T07:54:07.216Z, HTTP 200, SHA-256 faced5a4b885a426c2491790bf5ed7f83aabc7c3ec9e5005694d69f15ef25094
+Page 4: 2026-12-31T07:54:07.223Z to 2026-12-31T07:54:07.491Z, HTTP 200, SHA-256 7a490486dde803df67a618033ec11d280764ee6600d82b0f8115e311e49fd6f0
+Private snapshot SHA-256 (uncompressed): 86f2b4f78ffc0feb9a3deaa22e4d7265ca41714926cf8232fe0e4e0760466a42
