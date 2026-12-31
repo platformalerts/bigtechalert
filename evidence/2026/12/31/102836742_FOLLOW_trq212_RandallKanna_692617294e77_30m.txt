@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 102836742_FOLLOW_trq212_RandallKanna_692617294e77.txt
+Original SHA-256: bd33d6d5067934e2c24b3ff4107064059fd84c9174199413d2a0e58251eec9fa
+Change: FOLLOW @trq212 (ID 352806502) -> @RandallKanna (ID 206918128)
+Original observation (UTC): 2026-12-31T10:28:36.742Z
+Verified at (UTC): 2026-12-31T10:58:39.330Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T10:28:45.353Z
+Profile response SHA-256: 2ad3af7ad13830683f42c48e0c792693ec4658b8f5643331197449f7505c77d2
+Latest visible post (UTC): 2026-12-31T06:56:15Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2120
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T10:58:37.997Z to 2026-12-31T10:58:38.708Z, HTTP 200, SHA-256 57832304bd920ba1aada1b38fb4ec91994c060bdae33b520081065de6ceb4ae5
+Page 2: 2026-12-31T10:58:38.710Z to 2026-12-31T10:58:39.084Z, HTTP 200, SHA-256 cf3aec8370559d5aaa4997fbbf98b6dd61ba3d90634e2d49e40f27f803313f6d
+Page 3: 2026-12-31T10:58:39.088Z to 2026-12-31T10:58:39.330Z, HTTP 200, SHA-256 d551e0c3b76440d4216b393bfaf9c7399d1999fd52f69f76e102b5e720e1d876
+Private snapshot SHA-256 (uncompressed): 93d042606adebd4ecbe4979eb697e981db9394acfbffb7d73fcce435fc13347c
