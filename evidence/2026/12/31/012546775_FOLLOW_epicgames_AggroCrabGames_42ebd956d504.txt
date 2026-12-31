@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 012546775_FOLLOW_epicgames_AggroCrabGames_42ebd956d504
+Change: FOLLOW (inferred from account IDs)
+Source: @epicgames (ID 121258930) https://x.com/epicgames
+Target: @AggroCrabGames (ID 1088610898942410752) https://x.com/AggroCrabGames
+X account fields (JSON extract): {"id":"1088610898942410752","name":"AGGRO CRAB 💥","username":"AggroCrabGames"}
+Observed at (UTC): 2026-12-31T01:25:46.775Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 539
+GET https://api.twitter.com/2/users/121258930/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T03:26:10.268Z to 2026-12-30T03:26:10.637Z, HTTP 200, SHA-256 e7288b267d5bf9dbedfc48524d02f67596332cfdf82ad175a09a6005c55ba6eb
+Private snapshot SHA-256 (uncompressed): 52da03c6d3bb7676a8607e18d8981444781449b4fd47937e5e7aa53d06d1ac1f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 540
+GET https://api.twitter.com/2/users/121258930/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T01:25:46.477Z to 2026-12-31T01:25:46.775Z, HTTP 200, SHA-256 3b7432cc6151f82eec05604bd17322bf00ee3a2c8106f4cad9676fe195770598
+Private snapshot SHA-256 (uncompressed): 4d3036b63e35540cfb700263b1b56555babd62a1eaddf90caca2fb4e511de5c0
