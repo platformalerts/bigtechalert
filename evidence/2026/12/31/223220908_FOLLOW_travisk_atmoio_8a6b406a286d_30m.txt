@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 223220908_FOLLOW_travisk_atmoio_8a6b406a286d.txt
+Original SHA-256: 1898f4169c64440a3d92cf61936a10c03f483b77bbed8715e957647cac6da602
+Change: FOLLOW @travisk (ID 9729502) -> @atmoio (ID 2012653551407808512)
+Original observation (UTC): 2026-12-31T22:32:20.908Z
+Verified at (UTC): 2026-12-31T23:02:27.300Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T22:32:32.067Z
+Profile response SHA-256: fe2a13068fbb770db99e40e6aff0fc0963c594590d77d6ea84ac2f4595f068c3
+Latest visible post (UTC): 2026-12-31T17:13:41Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 912
+GET https://api.twitter.com/2/users/9729502/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T23:02:26.866Z to 2026-12-31T23:02:27.300Z, HTTP 200, SHA-256 16991dd63762b0d404a216a6d7361c42fe9dbb93801d0603962552e5625841b5
+Private snapshot SHA-256 (uncompressed): 71487403b4ea0554817aa2a38ed0926deec1bfe3afa4c172e014d185feb554bb
