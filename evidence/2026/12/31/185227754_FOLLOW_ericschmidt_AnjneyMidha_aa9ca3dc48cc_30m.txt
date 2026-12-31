@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 185227754_FOLLOW_ericschmidt_AnjneyMidha_aa9ca3dc48cc.txt
+Original SHA-256: 48c1d4da50d9f7a09298296248fc877cc01ad5c35defb79ec5f1a23126767db5
+Change: FOLLOW @ericschmidt (ID 93957809) -> @AnjneyMidha (ID 295339039)
+Original observation (UTC): 2026-12-31T18:52:27.754Z
+Verified at (UTC): 2026-12-31T19:22:37.180Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T18:52:28.035Z
+Profile response SHA-256: ef010dbed56439bb8101133c8cd3006540ae625631961348f4b25926d089e049
+Latest visible post (UTC): 2026-12-31T02:18:25Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 257
+GET https://api.twitter.com/2/users/93957809/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T19:22:36.923Z to 2026-12-31T19:22:37.180Z, HTTP 200, SHA-256 be75170e88f3c244d73d72dc48e85e0034f7a345ea41f8bc7fc93808db174e65
+Private snapshot SHA-256 (uncompressed): 8d6476a78f4852fb7c6e8ba2ce6d8d44c0c0370477ac95f5c25fc3159c9f9a3d
