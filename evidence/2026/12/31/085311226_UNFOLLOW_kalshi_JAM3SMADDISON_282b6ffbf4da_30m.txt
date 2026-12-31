@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 085311226_UNFOLLOW_kalshi_JAM3SMADDISON_282b6ffbf4da.txt
+Original SHA-256: 8ab0cc43f9df1cbbd5539594c111f5207fa0a0c75a8ca1c453f0727979f35f03
+Change: UNFOLLOW @kalshi (ID 1071484733543079936) -> @JAM3SMADDISON (ID 1827542415671963648)
+Original observation (UTC): 2026-12-31T08:53:11.226Z
+Verified at (UTC): 2026-12-31T09:23:15.604Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-31T08:53:17.065Z
+Profile response SHA-256: 4615060647fd820b4ed7c698120941a8845d30a48d7682a356b67d9fdf60d623
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1988
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T09:23:14.850Z to 2026-12-31T09:23:15.232Z, HTTP 200, SHA-256 c130dcd128547fcf4e89f50a14a05f52c473c568ca3c9fc1cfd4e12dd075a487
+Page 2: 2026-12-31T09:23:15.234Z to 2026-12-31T09:23:15.604Z, HTTP 200, SHA-256 06a5f2b6a76e342c5b202133235c77e1b37e814b2df1817adbb8d5a4ae632437
+Private snapshot SHA-256 (uncompressed): 0afbd9fb31af3b1fd442f7e28be11c7ab3124637e72f40b54d8b757b992c449c
