@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234018885_FOLLOW_drewhouston_baltaaazr_72f4c7e3c4e7.txt
+Original SHA-256: 5b479b506455dfdff00a7fbd2e6ae713a7ec8c29367b11492bc0df4fff7d81df
+Change: FOLLOW @drewhouston (ID 14225267) -> @baltaaazr (ID 1246071224)
+Original observation (UTC): 2026-12-30T23:40:18.885Z
+Verified at (UTC): 2026-12-31T00:10:25.328Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T23:40:29.517Z
+Profile response SHA-256: 7d09e1808bc89d48e5e4d482ad4c304707bf7375bed9e465b2c665f05db2b3c9
+Latest visible post (UTC): 2026-12-30T18:15:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1498
+GET https://api.twitter.com/2/users/14225267/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T00:10:24.527Z to 2026-12-31T00:10:24.924Z, HTTP 200, SHA-256 6de134d02798cd834af34f0085f87d3d7b231c488d03a9ae207d9510df36191c
+Page 2: 2026-12-31T00:10:24.927Z to 2026-12-31T00:10:25.328Z, HTTP 200, SHA-256 cee8841c43a34801bec8ff1b6523a85da094cf8ced5a81ff9285e599b89765e0
+Private snapshot SHA-256 (uncompressed): 955f511e7a3253b55692c7b21279353323c2a5504ea2b6f8890595848648cf97
