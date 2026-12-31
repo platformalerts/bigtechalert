@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 181537574_FOLLOW_lindayax_TimTebow_4b0594c4b952.txt
+Original SHA-256: a999736a36a3d22e83869dbffde3b83ef93cdbab1a67c45a59a255bca9fe9cb2
+Change: FOLLOW @lindayax (ID 548263294) -> @TimTebow (ID 166270127)
+Original observation (UTC): 2026-12-31T18:15:37.574Z
+Verified at (UTC): 2026-12-31T18:45:39.517Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T18:15:43.338Z
+Profile response SHA-256: 04b69b0b282a1ca02109856475203982047da2456d9074ecd589d53b3acfd286
+Latest visible post (UTC): 2026-12-30T16:04:35Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1670
+GET https://api.twitter.com/2/users/548263294/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T18:45:38.876Z to 2026-12-31T18:45:39.221Z, HTTP 200, SHA-256 94f7dbb0aaaf6c09d76916f8963f14b5bc451d9bec6dff79b9c2b7e73dcf71c1
+Page 2: 2026-12-31T18:45:39.225Z to 2026-12-31T18:45:39.517Z, HTTP 200, SHA-256 3dd4e627d1b8cf0a6ae65615ee9f6bf6c228b0aacb8f01531189d20035ee77ce
+Private snapshot SHA-256 (uncompressed): 6a725f5ea246953dfe6586294934ea1c4600ffca7c3e738c75817eec5dddc348
