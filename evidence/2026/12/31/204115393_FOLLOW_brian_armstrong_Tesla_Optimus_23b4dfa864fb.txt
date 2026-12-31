@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 204115393_FOLLOW_brian_armstrong_Tesla_Optimus_23b4dfa864fb
+Change: FOLLOW (inferred from account IDs)
+Source: @brian_armstrong (ID 14379660) https://x.com/brian_armstrong
+Target: @Tesla_Optimus (ID 1616163256413863943) https://x.com/Tesla_Optimus
+X account fields (JSON extract): {"id":"1616163256413863943","name":"Tesla Optimus","username":"Tesla_Optimus"}
+Observed at (UTC): 2026-12-31T20:41:15.393Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 848
+GET https://api.twitter.com/2/users/14379660/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T08:44:08.369Z to 2026-12-31T08:44:08.755Z, HTTP 200, SHA-256 da3622f735d9d90ab43b21c8d6ae1b55418d53711acccd340743e0b1208a70fe
+Private snapshot SHA-256 (uncompressed): ee13925abff4996f1fb8b0aff2f2816f07d13fa15e5ef6a2e3b38436d5bd82b5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 849
+GET https://api.twitter.com/2/users/14379660/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T20:41:15.038Z to 2026-12-31T20:41:15.393Z, HTTP 200, SHA-256 88d10395a7475d873d65e752de6bea88bbe85d05381a1797397be1314fe7e180
+Private snapshot SHA-256 (uncompressed): 21ccfd379d071bdcafd79352c79cf5cc550296afb7a5e6bfe706aae2366c2e87
