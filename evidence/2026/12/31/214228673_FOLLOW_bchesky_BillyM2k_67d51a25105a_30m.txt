@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 214228673_FOLLOW_bchesky_BillyM2k_67d51a25105a.txt
+Original SHA-256: 8799bd4e6930520819e3e314a4752b1bd26f8366402853de8828d8cf23262c45
+Change: FOLLOW @bchesky (ID 12901712) -> @BillyM2k (ID 30699048)
+Original observation (UTC): 2026-12-31T21:42:28.673Z
+Verified at (UTC): 2026-12-31T22:12:34.096Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T21:42:34.069Z
+Profile response SHA-256: 610e9abbf91d70ea8a0dfaa948cf0dc0f9bdc71882ba614bbd948db1e14d7f4b
+Latest visible post (UTC): 2026-12-31T19:58:05Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 160
+GET https://api.twitter.com/2/users/12901712/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T22:12:33.853Z to 2026-12-31T22:12:34.096Z, HTTP 200, SHA-256 f25da10f2ad9a2ff09e0ab0c158416d560fc0400189eb84487cebd417d9b7bb7
+Private snapshot SHA-256 (uncompressed): 0ba883f533238a97dc3bc12d9a9a23057a19f1c3b5e2183dc6c7db057bbfa201
