@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 174410531_FOLLOW_andymstone_MMOOREorLESS_be733be81277.txt
+Original SHA-256: c664b106051d6d7278b0e476e9ba563500d407cd2191bfdb5cbc7c532a292f49
+Change: FOLLOW @andymstone (ID 40319114) -> @MMOOREorLESS (ID 229470061)
+Original observation (UTC): 2026-12-31T17:44:10.531Z
+Verified at (UTC): 2026-12-31T18:14:17.538Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T17:44:11.066Z
+Profile response SHA-256: 489c9bdfb51bda0d9f49a650865dd02e728f483e4d251feaf48d87bd8f34ce8c
+Latest visible post (UTC): 2026-07-22T08:45:57Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1811
+GET https://api.twitter.com/2/users/40319114/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T18:14:16.772Z to 2026-12-31T18:14:17.150Z, HTTP 200, SHA-256 6f0b0d28f6b34522d8c92a502cd064fad21a1512f86b7a3d3c6349a58ccfa5cd
+Page 2: 2026-12-31T18:14:17.153Z to 2026-12-31T18:14:17.538Z, HTTP 200, SHA-256 d12db90c993ea98396b2d8dfbc9ab274ee28e2546ec5e23246a005bfa7acd6dd
+Private snapshot SHA-256 (uncompressed): 1ffc7a04bc6a9baae9734a6c27b1da95616919b68b53ad17e06f29b8d0c67ebb
