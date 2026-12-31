@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 102811384_UNFOLLOW_binance_alexis_bnb_9665b10a6d52
+Change: UNFOLLOW (inferred from account IDs)
+Source: @binance (ID 877807935493033984) https://x.com/binance
+Target: @alexis_bnb (ID 1433254394879959041) https://x.com/alexis_bnb
+X account fields (JSON extract): {"id":"1433254394879959041","name":"alexisvqm","username":"alexis_bnb"}
+Observed at (UTC): 2026-12-31T10:28:11.384Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 565
+GET https://api.twitter.com/2/users/877807935493033984/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T19:54:17.701Z to 2026-12-30T19:54:18.056Z, HTTP 200, SHA-256 4c559630892adc749b6c63ac6de190201c236480298180f8cfd19f6b7c7b82b9
+Private snapshot SHA-256 (uncompressed): 46554795633d0b109b6428f5406416f376640bdefb64edbd0f1921c206bfd7bf
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 564
+GET https://api.twitter.com/2/users/877807935493033984/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T10:28:11.071Z to 2026-12-31T10:28:11.384Z, HTTP 200, SHA-256 860079a0d544b462f9cf1ae8395c364a63dcf5aa9723e5c2d0fa78d781071a07
+Private snapshot SHA-256 (uncompressed): 8a8245d98f1e2a259246a1053949f88902a662393742c8296ed723a363d54e02
