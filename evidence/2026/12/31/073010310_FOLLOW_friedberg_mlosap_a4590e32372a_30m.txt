@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 073010310_FOLLOW_friedberg_mlosap_a4590e32372a.txt
+Original SHA-256: fdbdbf65e100138270ed127817787cc0c3b868fcc0af48b75ec17a24ec0af712
+Change: FOLLOW @friedberg (ID 16359535) -> @mlosap (ID 158848552)
+Original observation (UTC): 2026-12-31T07:30:10.310Z
+Verified at (UTC): 2026-12-31T08:00:12.179Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T07:30:13.036Z
+Profile response SHA-256: bd43c332a7781da739e00941a08ce82b2de3d54acd931d76da3bd5e2d00d6fb6
+Latest visible post (UTC): 2026-12-31T04:46:25Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 991
+GET https://api.twitter.com/2/users/16359535/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T08:00:11.846Z to 2026-12-31T08:00:12.179Z, HTTP 200, SHA-256 13d9393e71406b9cbf6c66e87cdbf0a6e082e9dd6ec4757fa290a122150503db
+Private snapshot SHA-256 (uncompressed): c790afd15548e46a995cf0ad3dc95972fd43ebfe38bca8195c0e7bb0dd1ad68f
