@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 211006406_FOLLOW_elonmusk_ngundotra_62e2baed41fe.txt
+Original SHA-256: e41be9f25bf9a6dd3098917a8c8ff295cba23802f8543e976228f531c7a4fd01
+Change: FOLLOW @elonmusk (ID 44196397) -> @ngundotra (ID 2316628692)
+Original observation (UTC): 2026-12-31T21:10:06.406Z
+Verified at (UTC): 2026-12-31T21:40:14.572Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T21:10:08.053Z
+Profile response SHA-256: d75af8a9b542803b14e25c283e76ea8cdb89812bb56e107301a67fc201f818b1
+Latest visible post (UTC): 2026-12-31T20:57:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1441
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T21:40:13.865Z to 2026-12-31T21:40:14.304Z, HTTP 200, SHA-256 14414b4c75899d0923b9d280692234a9f1ae5f5ad0cf430d196656e626c40fda
+Page 2: 2026-12-31T21:40:14.307Z to 2026-12-31T21:40:14.572Z, HTTP 200, SHA-256 75ae7a01fc3de915f142e0a492cba427841584bb6cecea5a1bf7f71932c5bc04
+Private snapshot SHA-256 (uncompressed): 507beecc8a90222aa9849a9e71fe9ad3867b6715d47c2caf0a3a9a4e0d750b8b
