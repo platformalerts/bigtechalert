@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 113541540_FOLLOW_zizhpan_npew_6f0d59cd690a.txt
+Original SHA-256: b5dceb9516da234e8a00438b83a1e641fc11b065ad5a11e9a16b5d3aeef573cd
+Change: FOLLOW @zizhpan (ID 1496348031494819842) -> @npew (ID 134318947)
+Original observation (UTC): 2026-12-31T11:35:41.540Z
+Verified at (UTC): 2026-12-31T12:05:50.513Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T11:35:44.574Z
+Profile response SHA-256: ccbccc523a90248acfedd6aa92d591e3c2fd9c80d380db33a47950a697b60e01
+Latest visible post (UTC): 2026-12-29T20:21:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1089
+GET https://api.twitter.com/2/users/1496348031494819842/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T12:05:49.873Z to 2026-12-31T12:05:50.218Z, HTTP 200, SHA-256 c7d3429e82347d4acd03a6ad5897232b10f25741a1150e41ae462fbd6984a905
+Page 2: 2026-12-31T12:05:50.223Z to 2026-12-31T12:05:50.513Z, HTTP 200, SHA-256 00cfdc12d4912e174a663a3d05c62906b894ce8a5afdbaf008c86b3b4b39f6b5
+Private snapshot SHA-256 (uncompressed): 0670b0022cfdce0818c9af076ad097dcd009dcaced7fefe6f09cafc97512ba76
