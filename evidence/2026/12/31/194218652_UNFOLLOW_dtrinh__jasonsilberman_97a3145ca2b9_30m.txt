@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 194218652_UNFOLLOW_dtrinh__jasonsilberman_97a3145ca2b9.txt
+Original SHA-256: ebc5a952a087c86bd0401e07bbdb2280223250d88f6e3b533657aa33a8c95312
+Change: UNFOLLOW @dtrinh (ID 2146141) -> @_jasonsilberman (ID 396740626)
+Original observation (UTC): 2026-12-31T19:42:18.652Z
+Verified at (UTC): 2026-12-31T20:12:26.342Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T19:42:24.528Z
+Profile response SHA-256: 22c74001cd1f63e9011d9dc26188243f31997fe4998d431132633b0292a1bc86
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3298
+GET https://api.twitter.com/2/users/2146141/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T20:12:24.867Z to 2026-12-31T20:12:25.324Z, HTTP 200, SHA-256 64ec68dc3199b2d850763f28b57521a14249863e67d50387d180581103e5d242
+Page 2: 2026-12-31T20:12:25.326Z to 2026-12-31T20:12:25.692Z, HTTP 200, SHA-256 4506f9686917f6e205107e7992a483f4adf527a161f5296e62e7dac844238791
+Page 3: 2026-12-31T20:12:25.699Z to 2026-12-31T20:12:26.068Z, HTTP 200, SHA-256 0670f6a4bf2810a362bc63942977e357d63179a7752e0cd723c8f2cc017d03b4
+Page 4: 2026-12-31T20:12:26.072Z to 2026-12-31T20:12:26.342Z, HTTP 200, SHA-256 e5143875d54fb8ecda8f4a35767561b2b8bdee1eb78e2d872bd72799ebd90868
+Private snapshot SHA-256 (uncompressed): 8637c159a1cb458bf0bcdf7240193cc6f71a5d3b8075185f146317c6cba7330a
