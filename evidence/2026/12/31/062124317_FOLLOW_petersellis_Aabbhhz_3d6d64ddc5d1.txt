@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 062124317_FOLLOW_petersellis_Aabbhhz_3d6d64ddc5d1
+Change: FOLLOW (inferred from account IDs)
+Source: @petersellis (ID 15093118) https://x.com/petersellis
+Target: @Aabbhhz (ID 1190243919428087808) https://x.com/Aabbhhz
+X account fields (JSON extract): {"id":"1190243919428087808","name":"Abhz 💭","username":"Aabbhhz"}
+Observed at (UTC): 2026-12-31T06:21:24.317Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1260
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T00:42:22.550Z to 2026-12-30T00:42:22.989Z, HTTP 200, SHA-256 2400c12320df99144d84f870aaae32eeb68fee5b3005bab1f5cd0905a9b5b8b5
+Page 2: 2026-12-30T00:42:22.993Z to 2026-12-30T00:42:23.233Z, HTTP 200, SHA-256 c7c2cbc39b180d1a0934d512cda3397a542d6f1d46b631dfeb402b3df4a6b7da
+Private snapshot SHA-256 (uncompressed): 26f2d0bc97791925bb41b8ff104a39d46e4d70fb449b6c4c3badb88172300141
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1261
+GET https://api.twitter.com/2/users/15093118/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T06:21:23.692Z to 2026-12-31T06:21:24.078Z, HTTP 200, SHA-256 561df82f07c635826e0ff847b2bd16945ca81d57b42785932276eaf3a3674245
+Page 2: 2026-12-31T06:21:24.080Z to 2026-12-31T06:21:24.317Z, HTTP 200, SHA-256 e00b4578bf394122156613eaff133940d930c550165108767a686e2ae85f82e5
+Private snapshot SHA-256 (uncompressed): 9eec24400d73b6ce1d357bbc94b3b3fddbf97117a0e6585d286377c627b4de2f
