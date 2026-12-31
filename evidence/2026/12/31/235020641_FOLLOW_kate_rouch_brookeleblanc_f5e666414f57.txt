@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 235020641_FOLLOW_kate_rouch_brookeleblanc_f5e666414f57
+Change: FOLLOW (inferred from account IDs)
+Source: @kate_rouch (ID 2462442644) https://x.com/kate_rouch
+Target: @brookeleblanc (ID 331382754) https://x.com/brookeleblanc
+X account fields (JSON extract): {"id":"331382754","name":"Brooke LeBlanc","username":"brookeleblanc"}
+Observed at (UTC): 2026-12-31T23:50:20.641Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2954
+GET https://api.twitter.com/2/users/2462442644/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T12:30:13.805Z to 2026-12-31T12:30:14.228Z, HTTP 200, SHA-256 c93f5d9d4fcc73235ad7f65e41e8430091d443fe37d7df509df4c76e87f242ac
+Page 2: 2026-12-31T12:30:14.230Z to 2026-12-31T12:30:14.816Z, HTTP 200, SHA-256 5d580563c0c6cc222c457537aa2b0b36bdbd263271f3807fe3a2f06c1bdd4cc1
+Page 3: 2026-12-31T12:30:14.819Z to 2026-12-31T12:30:15.149Z, HTTP 200, SHA-256 c395e8c6af6758a002e461f820499106963880bb3b2f3fd2abe91864e8d599c6
+Private snapshot SHA-256 (uncompressed): 473831c651dad3449aa9d7059acf37a3396631354fe96b034215508cd04ba649
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2956
+GET https://api.twitter.com/2/users/2462442644/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T23:50:19.300Z to 2026-12-31T23:50:19.668Z, HTTP 200, SHA-256 a5703c6d4c6fbf6d2ef805a12d23f78bb5b979fe6148f08bd676a02da2c8b3c9
+Page 2: 2026-12-31T23:50:19.672Z to 2026-12-31T23:50:20.180Z, HTTP 200, SHA-256 12939e4c222c13e3aef2463b7cf8f73524b3ea90beedfaab17dcf7f29b90fb85
+Page 3: 2026-12-31T23:50:20.187Z to 2026-12-31T23:50:20.641Z, HTTP 200, SHA-256 73917f3fc8cc53eb151426f3b0731194687d76cfa165179b005bb1dd372d8fdd
+Private snapshot SHA-256 (uncompressed): e09eae6b18bd860d84cd33a9174b60c3e54e89ee89d954a5fdbf2f7b6bf5e4e6
