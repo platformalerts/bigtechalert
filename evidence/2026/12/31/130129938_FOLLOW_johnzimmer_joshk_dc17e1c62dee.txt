@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 130129938_FOLLOW_johnzimmer_joshk_dc17e1c62dee
+Change: FOLLOW (inferred from account IDs)
+Source: @johnzimmer (ID 17930811) https://x.com/johnzimmer
+Target: @joshk (ID 295) https://x.com/joshk
+X account fields (JSON extract): {"id":"295","name":"Josh Kopelman","username":"joshk"}
+Observed at (UTC): 2026-12-31T13:01:29.938Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 386
+GET https://api.twitter.com/2/users/17930811/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T23:23:21.329Z to 2026-12-30T23:23:21.660Z, HTTP 200, SHA-256 de4ebfab1b53496de4abbeb975ea9f003dc951e97bca7e0e8c7e8c81ae164720
+Private snapshot SHA-256 (uncompressed): a8db62bee0416a2e341f4c16d7d1625f0a027a40e48a0b9ad28594bf12d3da34
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 391
+GET https://api.twitter.com/2/users/17930811/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T13:01:29.645Z to 2026-12-31T13:01:29.938Z, HTTP 200, SHA-256 1aecac9b1ab11378d3738063b7d0efde7fde21425b4f5bac9af3df2a0a41aaf8
+Private snapshot SHA-256 (uncompressed): 08331ca386462d111aa88219998cc708132d64eb91a57d7ffb099b0ff5784c35
