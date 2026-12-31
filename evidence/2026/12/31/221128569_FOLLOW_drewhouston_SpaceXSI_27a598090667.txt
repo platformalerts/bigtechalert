@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 221128569_FOLLOW_drewhouston_SpaceXSI_27a598090667
+Change: FOLLOW (inferred from account IDs)
+Source: @drewhouston (ID 14225267) https://x.com/drewhouston
+Target: @SpaceXSI (ID 1661523610111193088) https://x.com/SpaceXSI
+X account fields (JSON extract): {"id":"1661523610111193088","name":"SpaceX Super Intelligence","username":"SpaceXSI"}
+Observed at (UTC): 2026-12-31T22:11:28.569Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1498
+GET https://api.twitter.com/2/users/14225267/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T08:32:19.755Z to 2026-12-31T08:32:20.141Z, HTTP 200, SHA-256 6de134d02798cd834af34f0085f87d3d7b231c488d03a9ae207d9510df36191c
+Page 2: 2026-12-31T08:32:20.144Z to 2026-12-31T08:32:20.657Z, HTTP 200, SHA-256 cee8841c43a34801bec8ff1b6523a85da094cf8ced5a81ff9285e599b89765e0
+Private snapshot SHA-256 (uncompressed): f464d59aba58029d9fdf46c6df285a7fe943c63b6d64dd73e867689128587a88
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1499
+GET https://api.twitter.com/2/users/14225267/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T22:11:27.793Z to 2026-12-31T22:11:28.234Z, HTTP 200, SHA-256 cb8cbf3d26fdfac0cf60a67cd2ac0458f3222676af5e0e9b4bb244acb4b291b8
+Page 2: 2026-12-31T22:11:28.239Z to 2026-12-31T22:11:28.569Z, HTTP 200, SHA-256 c0776e3cd08d4182fb97f8e7b54b48c6b899f2cb5c74cce47cb10d4ed81fc06b
+Private snapshot SHA-256 (uncompressed): e50dba5937d3b29548121dde4303abe421e16b8e37f80bd272b5a04dc70f5849
