@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 233716006_FOLLOW_benjitaylor_brookeleblanc_924cd33c7064
+Change: FOLLOW (inferred from account IDs)
+Source: @benjitaylor (ID 2606432720) https://x.com/benjitaylor
+Target: @brookeleblanc (ID 331382754) https://x.com/brookeleblanc
+X account fields (JSON extract): {"id":"331382754","name":"Brooke LeBlanc","username":"brookeleblanc"}
+Observed at (UTC): 2026-12-31T23:37:16.006Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 493
+GET https://api.twitter.com/2/users/2606432720/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T11:24:04.601Z to 2026-12-31T11:24:04.910Z, HTTP 200, SHA-256 da99fdf69f50519fba7af40e191d77de5b665d3ef6e7ead0a084e5f655144f33
+Private snapshot SHA-256 (uncompressed): 37ba6ced6b89b6fc0f872b89b7328e5845d4c23ed37f42b7af5acb171061670b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 494
+GET https://api.twitter.com/2/users/2606432720/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T23:37:15.646Z to 2026-12-31T23:37:16.006Z, HTTP 200, SHA-256 cba887f184a9699384ebcdcdc4400eeebc4b7c4b654405b707e6598788bc2a85
+Private snapshot SHA-256 (uncompressed): bdd6454787992a6a6d620f58f5e168b3f83c8927964c13c2bfc8d3c48e39b01f
