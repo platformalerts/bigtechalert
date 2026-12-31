@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 174410531_FOLLOW_andymstone_MMOOREorLESS_be733be81277
+Change: FOLLOW (inferred from account IDs)
+Source: @andymstone (ID 40319114) https://x.com/andymstone
+Target: @MMOOREorLESS (ID 229470061) https://x.com/MMOOREorLESS
+X account fields (JSON extract): {"id":"229470061","name":"Marshall Moore","username":"MMOOREorLESS"}
+Observed at (UTC): 2026-12-31T17:44:10.531Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1810
+GET https://api.twitter.com/2/users/40319114/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T14:55:23.745Z to 2026-12-31T14:55:24.174Z, HTTP 200, SHA-256 7f6de28c56ae7c6157e41dd38733d312090193cdd5fe83f712e4e0594d7270e7
+Page 2: 2026-12-31T14:55:24.177Z to 2026-12-31T14:55:24.541Z, HTTP 200, SHA-256 2036d0ba6c1f6714ed6a8262a2144e758131f45c6b0286a50a3cee0a19504a9b
+Private snapshot SHA-256 (uncompressed): f60153771f7aabf4567de934eb47a017f9d55ad9698d346b1de69e91abb70823
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1811
+GET https://api.twitter.com/2/users/40319114/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T17:44:09.843Z to 2026-12-31T17:44:10.183Z, HTTP 200, SHA-256 6f0b0d28f6b34522d8c92a502cd064fad21a1512f86b7a3d3c6349a58ccfa5cd
+Page 2: 2026-12-31T17:44:10.189Z to 2026-12-31T17:44:10.531Z, HTTP 200, SHA-256 d12db90c993ea98396b2d8dfbc9ab274ee28e2546ec5e23246a005bfa7acd6dd
+Private snapshot SHA-256 (uncompressed): a17a6fea48413da5c90c9c5f10b594bfbb00f8129d2b53a2311cbc59a77440e6
