@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 212020020_FOLLOW_timsweeneyepic_jenzhuscott_ecd52ac24137.txt
+Original SHA-256: 849c2187a25dbc4e5dac784b53752ba10ccc64e479906b742a92f165d165d9be
+Change: FOLLOW @timsweeneyepic (ID 1686323288) -> @jenzhuscott (ID 348197129)
+Original observation (UTC): 2026-12-31T21:20:20.020Z
+Verified at (UTC): 2026-12-31T21:50:26.107Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T21:20:25.114Z
+Profile response SHA-256: 20d818ed10c0ed92a419823bc92ba455c6524a539641aacbeea0fad7577e9fae
+Latest visible post (UTC): 2026-12-31T16:38:53Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1285
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T21:50:25.342Z to 2026-12-31T21:50:25.853Z, HTTP 200, SHA-256 ee8bb4297f162b9c7507a572a36e6476a4706bc9c958add24dfce16852fcde6b
+Page 2: 2026-12-31T21:50:25.856Z to 2026-12-31T21:50:26.107Z, HTTP 200, SHA-256 3d7f2e5c94cf962e29b8d9f38d55a670996ccae51fabc188d6366b25e2e4f2d9
+Private snapshot SHA-256 (uncompressed): 9d4eb8b743dc606ba4240cb7ce4b3f040e00e4102db16b4c0948600c70917673
