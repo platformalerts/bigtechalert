@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 150106481_FOLLOW_npew_UrbanCourtyard_fa85a7fcb33e
+Change: FOLLOW (inferred from account IDs)
+Source: @npew (ID 134318947) https://x.com/npew
+Target: @UrbanCourtyard (ID 1795606048767610881) https://x.com/UrbanCourtyard
+X account fields (JSON extract): {"id":"1795606048767610881","name":"Alicia, Courtyard Urbanist","username":"UrbanCourtyard"}
+Observed at (UTC): 2026-12-31T15:01:06.481Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 990
+GET https://api.twitter.com/2/users/134318947/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T05:53:07.766Z to 2026-12-30T05:53:08.216Z, HTTP 200, SHA-256 47ad900d5b9a1b8d4421b986c165129b5c30005cb4abde097086e4759b7564d8
+Private snapshot SHA-256 (uncompressed): 884367ba432ea43a515d48d6d044f11ac033138485325c9c11d006bf2b283f1c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 991
+GET https://api.twitter.com/2/users/134318947/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T15:01:06.125Z to 2026-12-31T15:01:06.481Z, HTTP 200, SHA-256 b3041a5f3163d9f34fe249902a47fc98652830e9840e5d01ded72455eb3806e3
+Private snapshot SHA-256 (uncompressed): 2fb05909a74a3caaf7cd03a637fec58828fb201e155d9b1e20ed2a27bd8edc5b
