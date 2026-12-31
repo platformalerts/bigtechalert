@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 212020020_FOLLOW_timsweeneyepic_jenzhuscott_ecd52ac24137
+Change: FOLLOW (inferred from account IDs)
+Source: @timsweeneyepic (ID 1686323288) https://x.com/timsweeneyepic
+Target: @jenzhuscott (ID 348197129) https://x.com/jenzhuscott
+X account fields (JSON extract): {"id":"348197129","name":"Jen Zhu","username":"jenzhuscott"}
+Observed at (UTC): 2026-12-31T21:20:20.020Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1284
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T08:54:06.460Z to 2026-12-30T08:54:06.971Z, HTTP 200, SHA-256 3c73e718febc6e1c572ecb97d58f3028bc896c9d54803097ee1164b8629102f0
+Page 2: 2026-12-30T08:54:06.974Z to 2026-12-30T08:54:07.226Z, HTTP 200, SHA-256 a0f391145ab1ec6955449ebfa2ee42f6e54e3c3f0aeefde0b770b3da863bf8a4
+Private snapshot SHA-256 (uncompressed): a5501eb49e4e163aa545f225ffce89aead7f82992c6b3f766115c992f405d05b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1285
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T21:20:19.405Z to 2026-12-31T21:20:19.745Z, HTTP 200, SHA-256 ee8bb4297f162b9c7507a572a36e6476a4706bc9c958add24dfce16852fcde6b
+Page 2: 2026-12-31T21:20:19.750Z to 2026-12-31T21:20:20.020Z, HTTP 200, SHA-256 3d7f2e5c94cf962e29b8d9f38d55a670996ccae51fabc188d6366b25e2e4f2d9
+Private snapshot SHA-256 (uncompressed): 4a1f1a775a87c0a2ea26a7ec001b42c4b0f9b90dcc79781e66940a5fd6cd7580
