@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 233826370_FOLLOW_plaid_SierraPlatform_ffb79e01608b
+Change: FOLLOW (inferred from account IDs)
+Source: @plaid (ID 575818188) https://x.com/plaid
+Target: @SierraPlatform (ID 1756113959550382081) https://x.com/SierraPlatform
+X account fields (JSON extract): {"id":"1756113959550382081","name":"Sierra","username":"SierraPlatform"}
+Observed at (UTC): 2026-12-31T23:38:26.370Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 515
+GET https://api.twitter.com/2/users/575818188/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T15:13:22.980Z to 2026-12-31T15:13:23.313Z, HTTP 200, SHA-256 4d6133d65c112424893a6801743bd2ebb083e1f4ad5451df2a5eaced123a3c4e
+Private snapshot SHA-256 (uncompressed): fec2a2a6009f9ac4bf577d602f1c19c000510f0475af4ef16d5f7fde38ab5deb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 517
+GET https://api.twitter.com/2/users/575818188/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T23:38:26.055Z to 2026-12-31T23:38:26.370Z, HTTP 200, SHA-256 a662ac1bb857c0823c1793e99c35a9896a73e5e3365d95046185da1c8f655298
+Private snapshot SHA-256 (uncompressed): f7e75f3c626cc049fff617465849d4656f9adf84f7fad9aa04004b885487f0d8
