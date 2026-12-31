@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200025338_FOLLOW_kcoleman_wxmann_f506419ff030.txt
+Original SHA-256: 10517f2009b7b129f925c0b8f312cf18187306f06aadbc78ed01f7232338d24b
+Change: FOLLOW @kcoleman (ID 1076061) -> @wxmann (ID 15488142)
+Original observation (UTC): 2026-12-31T20:00:25.338Z
+Verified at (UTC): 2026-12-31T20:30:26.194Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T20:00:27.759Z
+Profile response SHA-256: 4a20132eab49b6ecb605fa50f872ea83a091a126316f3bcc9c84285ba410ba42
+Latest visible post (UTC): 2026-12-31T18:48:41Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 946
+GET https://api.twitter.com/2/users/1076061/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T20:30:25.853Z to 2026-12-31T20:30:26.194Z, HTTP 200, SHA-256 f204d61d95327603f2ec73dd9b171f1822d4e82b9e26237cabecd8d5d784e32b
+Private snapshot SHA-256 (uncompressed): 1e3831903e3ee7dbdaccc7a65e8da46174e2a3370db65221a945b64d625029bd
