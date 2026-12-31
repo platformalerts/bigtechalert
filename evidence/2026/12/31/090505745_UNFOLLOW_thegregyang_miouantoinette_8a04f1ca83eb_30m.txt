@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 090505745_UNFOLLOW_thegregyang_miouantoinette_8a04f1ca83eb.txt
+Original SHA-256: 1bce66a672c575aa8dca0a171b76d2b3c864749a065a6bc957f1ce2640432a16
+Change: UNFOLLOW @thegregyang (ID 1092693586263457792) -> @miouantoinette (ID 987088439463088128)
+Original observation (UTC): 2026-12-31T09:05:05.745Z
+Verified at (UTC): 2026-12-31T09:35:06.340Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-31T09:05:12.473Z
+Profile response SHA-256: a2ce048ee622ddf9ad32cfdbce6d00939f3d04423168304a16bdd06cf40267e9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 777
+GET https://api.twitter.com/2/users/1092693586263457792/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T09:35:05.850Z to 2026-12-31T09:35:06.340Z, HTTP 200, SHA-256 ec6506470aa2599762bce239386754385774081af6d9ea781a1a3935073663ac
+Private snapshot SHA-256 (uncompressed): c5ea7d3f22fb3817307d0a9ce7bdb7d647cc442fc05d2e3a3ef73e4f8840d5ee
