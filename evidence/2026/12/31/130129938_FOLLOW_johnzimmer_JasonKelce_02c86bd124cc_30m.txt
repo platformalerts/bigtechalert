@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 130129938_FOLLOW_johnzimmer_JasonKelce_02c86bd124cc.txt
+Original SHA-256: 63d868b70d9fadce4b6a3e598787efe58ddd46b294f700db53f6766c33f65d95
+Change: FOLLOW @johnzimmer (ID 17930811) -> @JasonKelce (ID 1541765403235467264)
+Original observation (UTC): 2026-12-31T13:01:29.938Z
+Verified at (UTC): 2026-12-31T13:31:38.147Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T13:01:34.300Z
+Profile response SHA-256: f58f60facd063e187c2f257c99b3013cf216b13efebc5a944d84b87e2970ba82
+Latest visible post (UTC): 2026-12-30T20:36:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 391
+GET https://api.twitter.com/2/users/17930811/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T13:31:37.852Z to 2026-12-31T13:31:38.147Z, HTTP 200, SHA-256 1aecac9b1ab11378d3738063b7d0efde7fde21425b4f5bac9af3df2a0a41aaf8
+Private snapshot SHA-256 (uncompressed): 6c4532588b758c4385471210b4b6d3ea049ec02252367e29967630ad977309ee
