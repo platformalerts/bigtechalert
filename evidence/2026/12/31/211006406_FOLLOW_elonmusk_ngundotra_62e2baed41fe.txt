@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 211006406_FOLLOW_elonmusk_ngundotra_62e2baed41fe
+Change: FOLLOW (inferred from account IDs)
+Source: @elonmusk (ID 44196397) https://x.com/elonmusk
+Target: @ngundotra (ID 2316628692) https://x.com/ngundotra
+X account fields (JSON extract): {"id":"2316628692","name":"noah gundotra","username":"ngundotra"}
+Observed at (UTC): 2026-12-31T21:10:06.406Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1440
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T21:05:06.065Z to 2026-12-31T21:05:06.508Z, HTTP 200, SHA-256 5acf70403d4c61f4381827366e8480265d800d963a3e5bce589e864d4fd7223f
+Page 2: 2026-12-31T21:05:06.511Z to 2026-12-31T21:05:06.821Z, HTTP 200, SHA-256 13b680d636678dad9e59ceb1dbe676a7e70ab012b72df4d2569cc51f16b3ceaf
+Private snapshot SHA-256 (uncompressed): cd378f6e631a3114c5dd73329458f1f4b003d5b96c83ff8b460d5eb2d541e400
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1441
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T21:10:05.737Z to 2026-12-31T21:10:06.108Z, HTTP 200, SHA-256 14414b4c75899d0923b9d280692234a9f1ae5f5ad0cf430d196656e626c40fda
+Page 2: 2026-12-31T21:10:06.114Z to 2026-12-31T21:10:06.406Z, HTTP 200, SHA-256 75ae7a01fc3de915f142e0a492cba427841584bb6cecea5a1bf7f71932c5bc04
+Private snapshot SHA-256 (uncompressed): 0695cb96ce69ab5c7bcbc5b43aa5d162c635a814820c3700e1182642e495040a
