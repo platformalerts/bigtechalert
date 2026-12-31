@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 075407491_FOLLOW_pdhsu_tomieinlove_8efcfb2e4a54.txt
+Original SHA-256: 4fc789fab75144e185eb4ccba6a3ee6803615dd5d2d5bbf49c5b9412b199fec2
+Change: FOLLOW @pdhsu (ID 24828810) -> @tomieinlove (ID 1837908701140996097)
+Original observation (UTC): 2026-12-31T07:54:07.491Z
+Verified at (UTC): 2026-12-31T08:24:10.691Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T07:54:13.463Z
+Profile response SHA-256: b0bc532b527acadfb063b413f8eeea85c7a20170c55f73fc0a35a0055dc66166
+Latest visible post (UTC): 2026-12-31T03:03:11Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3331
+GET https://api.twitter.com/2/users/24828810/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T08:24:09.232Z to 2026-12-31T08:24:09.619Z, HTTP 200, SHA-256 250b5a59c74c6e21b132828250440877e2640682805eb2cdfc0d7498b7f0d901
+Page 2: 2026-12-31T08:24:09.622Z to 2026-12-31T08:24:09.970Z, HTTP 200, SHA-256 9c7dd6e010df7d41d277ea6515e3881955ef6c80433f80a85f7ee24d6410643a
+Page 3: 2026-12-31T08:24:09.973Z to 2026-12-31T08:24:10.366Z, HTTP 200, SHA-256 faced5a4b885a426c2491790bf5ed7f83aabc7c3ec9e5005694d69f15ef25094
+Page 4: 2026-12-31T08:24:10.373Z to 2026-12-31T08:24:10.691Z, HTTP 200, SHA-256 7a490486dde803df67a618033ec11d280764ee6600d82b0f8115e311e49fd6f0
+Private snapshot SHA-256 (uncompressed): dee40ed782e688c59e9a162cdcb53e8d25cfa16f7fc8039091f186bb0dd8f77e
