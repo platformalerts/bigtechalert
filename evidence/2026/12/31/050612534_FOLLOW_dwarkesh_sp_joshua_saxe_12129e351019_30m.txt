@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 050612534_FOLLOW_dwarkesh_sp_joshua_saxe_12129e351019.txt
+Original SHA-256: 74b7d56e796e5abb4c24f7a229fb5ad9d68843609611495dd2c8689f64718206
+Change: FOLLOW @dwarkesh_sp (ID 1209960539390201864) -> @joshua_saxe (ID 1397281496)
+Original observation (UTC): 2026-12-31T05:06:12.534Z
+Verified at (UTC): 2026-12-31T05:36:22.496Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T05:06:25.549Z
+Profile response SHA-256: 06c0f6d263e53386a2e94a3e6bef6a4bc18e20ec4bc920dbb356ae4f7bcbb127
+Latest visible post (UTC): 2026-12-31T02:47:24Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1132
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T05:36:21.853Z to 2026-12-31T05:36:22.264Z, HTTP 200, SHA-256 3bfcd354177769276d5d4e1ec4e413add9a2cdb42fd5baa14fd9095f20803962
+Page 2: 2026-12-31T05:36:22.267Z to 2026-12-31T05:36:22.496Z, HTTP 200, SHA-256 78c9332f24b46d9a72c87d6ab99dc845efac24abd6bfb62bf6c562f0a39e3550
+Private snapshot SHA-256 (uncompressed): 881718836dcac97c4f69b82f0983b5186cd39267bd4bd93fa6c193089a0997bc
