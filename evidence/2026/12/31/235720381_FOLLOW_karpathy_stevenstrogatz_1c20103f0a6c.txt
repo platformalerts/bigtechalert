@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 235720381_FOLLOW_karpathy_stevenstrogatz_1c20103f0a6c
+Change: FOLLOW (inferred from account IDs)
+Source: @karpathy (ID 33836629) https://x.com/karpathy
+Target: @stevenstrogatz (ID 579299426) https://x.com/stevenstrogatz
+X account fields (JSON extract): {"id":"579299426","name":"Steven Strogatz","username":"stevenstrogatz"}
+Observed at (UTC): 2026-12-31T23:57:20.381Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1154
+GET https://api.twitter.com/2/users/33836629/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T19:44:18.341Z to 2026-12-31T19:44:18.694Z, HTTP 200, SHA-256 eed13a1611d4777d6dfb8fa9999c6fd47291a2a9a44d35e2ff3f870db2190bc2
+Page 2: 2026-12-31T19:44:18.702Z to 2026-12-31T19:44:19.003Z, HTTP 200, SHA-256 c806300780e3547e2b934ef0f2e814fc073fdd4d4abe237cae092cbcbd9e17a0
+Private snapshot SHA-256 (uncompressed): ea35198beb953c1473ae533f5169a89ee6a6d874abefa4258e036f29a0926c8f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1155
+GET https://api.twitter.com/2/users/33836629/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T23:57:19.759Z to 2026-12-31T23:57:20.135Z, HTTP 200, SHA-256 6e7c5454d6281ff16b9ad7ced0476058dfc48d643397aefd5f948c27650099a1
+Page 2: 2026-12-31T23:57:20.140Z to 2026-12-31T23:57:20.381Z, HTTP 200, SHA-256 21b3ddc8c83c8264470a6e96cec904ce991bf9bda1e7e10de607718116e62268
+Private snapshot SHA-256 (uncompressed): 97d4856deba5007cd116d5a7e245392efdf21d092d71502287530e4b6f81ed00
