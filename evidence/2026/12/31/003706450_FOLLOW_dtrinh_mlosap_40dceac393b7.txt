@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 003706450_FOLLOW_dtrinh_mlosap_40dceac393b7
+Change: FOLLOW (inferred from account IDs)
+Source: @dtrinh (ID 2146141) https://x.com/dtrinh
+Target: @mlosap (ID 158848552) https://x.com/mlosap
+X account fields (JSON extract): {"id":"158848552","name":"mlo","username":"mlosap"}
+Observed at (UTC): 2026-12-31T00:37:06.450Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3298
+GET https://api.twitter.com/2/users/2146141/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T21:13:06.723Z to 2026-12-30T21:13:07.045Z, HTTP 200, SHA-256 1e6405ba1774171e4775c1f0612e94e07704c1553d36366e562a3221149d0412
+Page 2: 2026-12-30T21:13:07.049Z to 2026-12-30T21:13:07.459Z, HTTP 200, SHA-256 4506f9686917f6e205107e7992a483f4adf527a161f5296e62e7dac844238791
+Page 3: 2026-12-30T21:13:07.461Z to 2026-12-30T21:13:07.916Z, HTTP 200, SHA-256 a9a20b83d2fe9943c2d91930233e50252de5071e532747c38e189364cf8649f9
+Page 4: 2026-12-30T21:13:07.917Z to 2026-12-30T21:13:08.188Z, HTTP 200, SHA-256 e5143875d54fb8ecda8f4a35767561b2b8bdee1eb78e2d872bd72799ebd90868
+Private snapshot SHA-256 (uncompressed): e24b8235ce4dd3c0ed8f25779be033a9ca2d6cee5f30f8c0b643f94ffa48fa90
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3299
+GET https://api.twitter.com/2/users/2146141/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T00:37:04.987Z to 2026-12-31T00:37:05.354Z, HTTP 200, SHA-256 b939f25062f1a1e25c40541a1a4055dae3354960e2b0fc3823a22715f04b82bc
+Page 2: 2026-12-31T00:37:05.356Z to 2026-12-31T00:37:05.735Z, HTTP 200, SHA-256 96560790bc3194f96e40845faf5f4e8bb5736316677ecbeeda429c996ea68e12
+Page 3: 2026-12-31T00:37:05.738Z to 2026-12-31T00:37:06.105Z, HTTP 200, SHA-256 598f764ccebb6aa71e2b0e95b22c72895078b6e428fadef8a91694d7a4108c99
+Page 4: 2026-12-31T00:37:06.109Z to 2026-12-31T00:37:06.450Z, HTTP 200, SHA-256 6b4f8791aaa90953b779bf0ee6079ff39eb19ae146143d1b23f93a2d0c8585b3
+Private snapshot SHA-256 (uncompressed): e16137ce0f756095a32c40ec8a42692be3af18932f0362a8f4e788aa3cff8dab
