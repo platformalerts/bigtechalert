@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200025338_FOLLOW_kcoleman_SouthernValue95_cf2144133e57.txt
+Original SHA-256: 0ca648196d0f6b97d28c0ae66154643798c26e593d527ad7ab1717f39279923f
+Change: FOLLOW @kcoleman (ID 1076061) -> @SouthernValue95 (ID 1142421861176942592)
+Original observation (UTC): 2026-12-31T20:00:25.338Z
+Verified at (UTC): 2026-12-31T20:30:26.194Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T20:00:27.536Z
+Profile response SHA-256: 224da58cd3ff5aeb1aeb2a854a5e1b79fabf7753301b6f7c1e0973bdb597e5ef
+Latest visible post (UTC): 2026-12-31T18:41:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 946
+GET https://api.twitter.com/2/users/1076061/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T20:30:25.853Z to 2026-12-31T20:30:26.194Z, HTTP 200, SHA-256 f204d61d95327603f2ec73dd9b171f1822d4e82b9e26237cabecd8d5d784e32b
+Private snapshot SHA-256 (uncompressed): 1e3831903e3ee7dbdaccc7a65e8da46174e2a3370db65221a945b64d625029bd
