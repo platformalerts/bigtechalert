@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 202917785_UNFOLLOW_addyosmani_julianharris_761e2845e723
+Change: UNFOLLOW (inferred from account IDs)
+Source: @addyosmani (ID 35432643) https://x.com/addyosmani
+Target: @julianharris (ID 790614) https://x.com/julianharris
+X account fields (JSON extract): {"id":"790614","name":"Julian Harris","username":"julianharris"}
+Observed at (UTC): 2026-12-31T20:29:17.785Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2841
+GET https://api.twitter.com/2/users/35432643/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T17:41:16.182Z to 2026-12-31T17:41:16.562Z, HTTP 200, SHA-256 0c2daf4e60d63953d771129742df5e6576c89a1e9d1f999ce3fd6a4b63e21022
+Page 2: 2026-12-31T17:41:16.568Z to 2026-12-31T17:41:16.932Z, HTTP 200, SHA-256 2601b9e266386817dbb0b73bd7de1bf19c631fa480ddaa1b758596216bec8590
+Page 3: 2026-12-31T17:41:16.934Z to 2026-12-31T17:41:17.261Z, HTTP 200, SHA-256 894a6aa2bfd30b411fe7ef079f21da3df53c73edd9911189298d930f27eda9c3
+Private snapshot SHA-256 (uncompressed): 1bb3d3562af3bd00fb7fabec4e713da26dfe514c947e7490cce556bd617840a4
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2840
+GET https://api.twitter.com/2/users/35432643/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T20:29:16.708Z to 2026-12-31T20:29:17.075Z, HTTP 200, SHA-256 9d8bab73b7b50d7d1909c48b106672d3c6f82ed9e6bf2440b8edd5327ddb7c0c
+Page 2: 2026-12-31T20:29:17.083Z to 2026-12-31T20:29:17.454Z, HTTP 200, SHA-256 ee9141aa838da2b0e3cdfa004cc444a45da394535dc48d3fbc3b30eea9cbac90
+Page 3: 2026-12-31T20:29:17.457Z to 2026-12-31T20:29:17.785Z, HTTP 200, SHA-256 2fe9ebc7f58691f6a3979611ab24845d41e4ec758c9cc4082cc0cbab4a847698
+Private snapshot SHA-256 (uncompressed): 7372e55e35da8eeafb7f408b70b902e9fbefc16ab298a9ff6c706ee581816d24
