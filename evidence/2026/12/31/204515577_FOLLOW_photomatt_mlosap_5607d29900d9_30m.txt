@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 204515577_FOLLOW_photomatt_mlosap_5607d29900d9.txt
+Original SHA-256: 067d569d5b6e05d22ad329c0645d99562c96658fd9f2a0a12e2e2d326200090f
+Change: FOLLOW @photomatt (ID 13479) -> @mlosap (ID 158848552)
+Original observation (UTC): 2026-12-31T20:45:15.577Z
+Verified at (UTC): 2026-12-31T21:15:24.049Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T20:45:19.179Z
+Profile response SHA-256: 71490c2e15e6114ff1119df7f120e51e06ca5a29c606c4dea243b575405d2f99
+Latest visible post (UTC): 2026-12-31T17:32:46Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4793
+GET https://api.twitter.com/2/users/13479/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-31T21:15:21.877Z to 2026-12-31T21:15:22.246Z, HTTP 200, SHA-256 b5a4c5041023576c83841c8cca49ceb916e0e4afb1a3b95acad61aca66867ceb
+Page 2: 2026-12-31T21:15:22.248Z to 2026-12-31T21:15:22.699Z, HTTP 200, SHA-256 e63498802640d2d7e1ccd412a6e1b3dd67d9519a990e56833cacb29ded52249c
+Page 3: 2026-12-31T21:15:22.701Z to 2026-12-31T21:15:23.061Z, HTTP 200, SHA-256 46a36ed5b4e1c488cbf2f5acbfdadfa1f0beb07b66255099f4f689f96885c884
+Page 4: 2026-12-31T21:15:23.067Z to 2026-12-31T21:15:23.578Z, HTTP 200, SHA-256 3cf62596fdbd1c411a9a9ee009b17ee44481a392f54f7ce60eef06f1b7d42a5a
+Page 5: 2026-12-31T21:15:23.584Z to 2026-12-31T21:15:24.049Z, HTTP 200, SHA-256 d76a43e92f25ac55afc85cd7ae1a543db6f3bb27a22cadf4ba4a00757e0c36c5
+Private snapshot SHA-256 (uncompressed): a3f0051dac4746ba9d2229a8c8f79288a5356437869fa22a267150108e6a1c70
