@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 054030865_FOLLOW_jeiting_Colin_Hurd_1f92a7584b5e.txt
+Original SHA-256: 295c79551d3f2a9e5397bce951e497e3d6faf3d6b6c89bc4890572176779522e
+Change: FOLLOW @jeiting (ID 2381521) -> @Colin_Hurd (ID 771982030619889664)
+Original observation (UTC): 2026-12-31T05:40:30.865Z
+Verified at (UTC): 2026-12-31T06:10:41.131Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T05:40:38.317Z
+Profile response SHA-256: 23b43a45f85937f5e3279dc53b0135cf6a786f678d8ff0066e461c447c413da1
+Latest visible post (UTC): 2026-12-31T04:31:24Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5118
+GET https://api.twitter.com/2/users/2381521/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-31T06:10:38.842Z to 2026-12-31T06:10:39.233Z, HTTP 200, SHA-256 e2bf861cac2e4bb69e42d8f95079c132f4d79eb14973552370560d2e7d5203d7
+Page 2: 2026-12-31T06:10:39.236Z to 2026-12-31T06:10:39.580Z, HTTP 200, SHA-256 c88fba69bf6fec97acc3fae885ec631f9320ab862b3e4f8120fb886edadd5c8e
+Page 3: 2026-12-31T06:10:39.594Z to 2026-12-31T06:10:39.926Z, HTTP 200, SHA-256 b3ea8e34ef502890f57e221feade4ce7bbec69d1e7ef28b7bf2bd45500beee91
+Page 4: 2026-12-31T06:10:39.928Z to 2026-12-31T06:10:40.282Z, HTTP 200, SHA-256 f25607a8a757acd950dc0d68da962389301c75aef21763187e27bf8f6c52684e
+Page 5: 2026-12-31T06:10:40.287Z to 2026-12-31T06:10:40.840Z, HTTP 200, SHA-256 06624467f3f28d5944b3dfa8a92c87b3effd1bd11003779ac893809c185a9cbd
+Page 6: 2026-12-31T06:10:40.846Z to 2026-12-31T06:10:41.131Z, HTTP 200, SHA-256 a405857a918ee213f63150febbf713b11c8b1e8c4f26a2a3f7eb09997e6727d7
+Private snapshot SHA-256 (uncompressed): 16e49f98b5f8f96d7b1929d23167c076c6e7b454da164a426707971f98fa4a6d
