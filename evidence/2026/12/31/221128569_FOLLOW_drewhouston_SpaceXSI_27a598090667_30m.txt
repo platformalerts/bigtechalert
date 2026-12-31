@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 221128569_FOLLOW_drewhouston_SpaceXSI_27a598090667.txt
+Original SHA-256: a9b27b3581538da84d2f1428755f7000437d8c1e88f6005c8f05c8def625848f
+Change: FOLLOW @drewhouston (ID 14225267) -> @SpaceXSI (ID 1661523610111193088)
+Original observation (UTC): 2026-12-31T22:11:28.569Z
+Verified at (UTC): 2026-12-31T22:41:33.590Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T22:11:38.873Z
+Profile response SHA-256: 73d92610359e390410f966ff7cee2b0cf2c547ab313df3a5fe24c410d1b9b2ab
+Latest visible post (UTC): 2026-12-31T20:43:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1499
+GET https://api.twitter.com/2/users/14225267/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T22:41:32.869Z to 2026-12-31T22:41:33.275Z, HTTP 200, SHA-256 cb8cbf3d26fdfac0cf60a67cd2ac0458f3222676af5e0e9b4bb244acb4b291b8
+Page 2: 2026-12-31T22:41:33.278Z to 2026-12-31T22:41:33.590Z, HTTP 200, SHA-256 c0776e3cd08d4182fb97f8e7b54b48c6b899f2cb5c74cce47cb10d4ed81fc06b
+Private snapshot SHA-256 (uncompressed): 103c479c00757744c00789d467a89a6d987ee6d8601a45cc6b0f694d7d383829
