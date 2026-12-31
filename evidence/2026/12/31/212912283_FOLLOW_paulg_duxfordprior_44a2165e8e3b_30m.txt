@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 212912283_FOLLOW_paulg_duxfordprior_44a2165e8e3b.txt
+Original SHA-256: 9061fa46c430176d04a0e8da1dc5874f27566a7f18deac2a7e8f34b13a13f0b5
+Change: FOLLOW @paulg (ID 183749519) -> @duxfordprior (ID 1934305698504134656)
+Original observation (UTC): 2026-12-31T21:29:12.283Z
+Verified at (UTC): 2026-12-31T21:59:14.198Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T21:29:22.103Z
+Profile response SHA-256: f7fcaa7f51bd55fed4b8bec610f7deb31763c2a52a668728e2b7e1036bcb287b
+Latest visible post (UTC): 2026-11-17T00:20:57Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 807
+GET https://api.twitter.com/2/users/183749519/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T21:59:13.876Z to 2026-12-31T21:59:14.198Z, HTTP 200, SHA-256 c73a7c082eb396ef4e7e6f61344ee3a146086db5c702fdfceeb117e934bd4aa1
+Private snapshot SHA-256 (uncompressed): 3fa19198190fe1e662b6777ce5f5eaa68623088e289508e3c86be4b4649f0761
