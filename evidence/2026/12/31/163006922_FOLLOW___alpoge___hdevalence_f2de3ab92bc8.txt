@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 163006922_FOLLOW___alpoge___hdevalence_f2de3ab92bc8
+Change: FOLLOW (inferred from account IDs)
+Source: @__alpoge__ (ID 1824947668763992064) https://x.com/__alpoge__
+Target: @hdevalence (ID 529148230) https://x.com/hdevalence
+X account fields (JSON extract): {"id":"529148230","name":"henry 🌘","username":"hdevalence"}
+Observed at (UTC): 2026-12-31T16:30:06.922Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 266
+GET https://api.twitter.com/2/users/1824947668763992064/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T06:45:07.727Z to 2026-12-30T06:45:08.027Z, HTTP 200, SHA-256 3ee38a52bcc4aa89adfc35e543c2a16d40553c770dbc2aecd36daf2694715aee
+Private snapshot SHA-256 (uncompressed): d4e973d6328f03bf57285185bbf3301def8a5df4768a6ef429144f8cd3886ee7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 267
+GET https://api.twitter.com/2/users/1824947668763992064/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T16:30:06.663Z to 2026-12-31T16:30:06.922Z, HTTP 200, SHA-256 1126d0f43c179c7d223be07fcf30f1e0fc1a3d659f01c06c16a12efecdd5fd2c
+Private snapshot SHA-256 (uncompressed): d389d4b4f76a78e47860750bc68c6e31de073ad561b9817f9de97ba8635c8207
