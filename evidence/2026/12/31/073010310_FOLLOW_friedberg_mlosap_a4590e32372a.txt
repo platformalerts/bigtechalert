@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 073010310_FOLLOW_friedberg_mlosap_a4590e32372a
+Change: FOLLOW (inferred from account IDs)
+Source: @friedberg (ID 16359535) https://x.com/friedberg
+Target: @mlosap (ID 158848552) https://x.com/mlosap
+X account fields (JSON extract): {"id":"158848552","name":"mlo","username":"mlosap"}
+Observed at (UTC): 2026-12-31T07:30:10.310Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 990
+GET https://api.twitter.com/2/users/16359535/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T02:14:43.394Z to 2026-12-31T02:14:43.810Z, HTTP 200, SHA-256 a74f573bebf8ee13b4142f95b43df51f34029a22f60b3a6d8f50640121a7d6ea
+Private snapshot SHA-256 (uncompressed): cb3870fcc5d1712308b1518b4843531bd77997f8e2ca343cadde6f0709a6e5e5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 991
+GET https://api.twitter.com/2/users/16359535/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T07:30:09.951Z to 2026-12-31T07:30:10.310Z, HTTP 200, SHA-256 13d9393e71406b9cbf6c66e87cdbf0a6e082e9dd6ec4757fa290a122150503db
+Private snapshot SHA-256 (uncompressed): 2099e13bf0dee41569d8f7b9b5d6bf691a417cc6c09d61d5b3422356945d6cc6
