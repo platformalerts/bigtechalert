@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 033717488_FOLLOW_toly_stockleague_ai_2f930db45062.txt
+Original SHA-256: 07af55c00922b46aad7ad97eb6fbe37d7686bc91e89c4cd02830d21bc5bb635e
+Change: FOLLOW @toly (ID 2327407569) -> @stockleague_ai (ID 2102086054723375104)
+Original observation (UTC): 2026-12-31T03:37:17.488Z
+Verified at (UTC): 2026-12-31T04:07:29.985Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T03:37:24.775Z
+Profile response SHA-256: 56cda734c27e6bc5507eb56c081eb30f6570eae6e05bc35265f3602005301e96
+Latest visible post (UTC): 2026-12-31T01:43:48Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 7541
+GET https://api.twitter.com/2/users/2327407569/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-31T04:07:26.676Z to 2026-12-31T04:07:27.103Z, HTTP 200, SHA-256 abf579fb54faf647e321697e55a49f648344fddd5d0d12c12d174abd1acbe90c
+Page 2: 2026-12-31T04:07:27.109Z to 2026-12-31T04:07:27.504Z, HTTP 200, SHA-256 be7de25726c05221789b069ebcd7f977bc42c52b5e3b4629c84439e0c1eb76b4
+Page 3: 2026-12-31T04:07:27.509Z to 2026-12-31T04:07:27.893Z, HTTP 200, SHA-256 5b344a324b7b7852ef517bb6cd1239e17389c2d4911400e3efa06b7b323ed1cb
+Page 4: 2026-12-31T04:07:27.899Z to 2026-12-31T04:07:28.302Z, HTTP 200, SHA-256 e147a0e3b045ad7c6409d2e15997831ca86bd5ae11c990f105f868800f3135b2
+Page 5: 2026-12-31T04:07:28.310Z to 2026-12-31T04:07:28.665Z, HTTP 200, SHA-256 2559d259913d730134ff5f11bffe5e29c97c12281d5b0f8d52103366449050ff
+Page 6: 2026-12-31T04:07:28.671Z to 2026-12-31T04:07:29.023Z, HTTP 200, SHA-256 567299477915bac524e23853d71626c4a1c781ff6d1713eee156f45751f93d47
+Page 7: 2026-12-31T04:07:29.033Z to 2026-12-31T04:07:29.544Z, HTTP 200, SHA-256 a9db2038cabfbccf21fc096c569b55a3d9a21292c3b86532e13f8542abed9e51
+Page 8: 2026-12-31T04:07:29.550Z to 2026-12-31T04:07:29.985Z, HTTP 200, SHA-256 5c6eee933ff39d842965a2bbc3d1fd024f6755bbc2b1983da61f012610f21b38
+Private snapshot SHA-256 (uncompressed): eeaaaecaef496cad9fea1ef5dbcdd4fbfc4a5ba97f7e0ca171e5d548247a80d8
