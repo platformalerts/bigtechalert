@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 204115393_FOLLOW_brian_armstrong_Tesla_Optimus_23b4dfa864fb.txt
+Original SHA-256: 67f69cb6753e698846757e45ffa9c23eff87d4cc3b45a204418dc4b55e7ef53f
+Change: FOLLOW @brian_armstrong (ID 14379660) -> @Tesla_Optimus (ID 1616163256413863943)
+Original observation (UTC): 2026-12-31T20:41:15.393Z
+Verified at (UTC): 2026-12-31T21:11:23.211Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T20:41:21.806Z
+Profile response SHA-256: 251220be573f710f2a0a85d77fb794f5ba97a5e5e0814620aa0c9d1eff66d15a
+Latest visible post (UTC): 2026-12-31T16:54:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 849
+GET https://api.twitter.com/2/users/14379660/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T21:11:22.860Z to 2026-12-31T21:11:23.211Z, HTTP 200, SHA-256 88d10395a7475d873d65e752de6bea88bbe85d05381a1797397be1314fe7e180
+Private snapshot SHA-256 (uncompressed): 364296a08e765f200e4e05c2c27582bca339edb6b853bb3bced44b3647a96b3f
