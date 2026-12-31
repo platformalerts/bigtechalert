@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 175209524_FOLLOW_int_machines_jonostrower_c8fad5de71e0
+Change: FOLLOW (inferred from account IDs)
+Source: @int_machines (ID 1617987241) https://x.com/int_machines
+Target: @jonostrower (ID 14892330) https://x.com/jonostrower
+X account fields (JSON extract): {"id":"14892330","name":"Jon Ostrower","username":"jonostrower"}
+Observed at (UTC): 2026-12-31T17:52:09.524Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 433
+GET https://api.twitter.com/2/users/1617987241/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T08:33:36.841Z to 2026-12-31T08:33:37.110Z, HTTP 200, SHA-256 3342301d5819d234aed67a73c940dbf8062b2cd40c54969cee8ae32460620d31
+Private snapshot SHA-256 (uncompressed): edbd879aaeb8f0bf06fb531292ae22346fe26faa7e31a660f8e7b643e74e76b9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 434
+GET https://api.twitter.com/2/users/1617987241/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T17:52:09.158Z to 2026-12-31T17:52:09.524Z, HTTP 200, SHA-256 6a6ce93fd7ae04add0c69714227d10cf75d2616dba22ee571f8abb75eee86b13
+Private snapshot SHA-256 (uncompressed): 0a63a2b73c88cc66ef258e9b9cb998c1ce1b067ccdea990c2b0bbc8a2eb4ccf1
