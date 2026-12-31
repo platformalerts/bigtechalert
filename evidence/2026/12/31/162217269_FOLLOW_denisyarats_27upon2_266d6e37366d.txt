@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 162217269_FOLLOW_denisyarats_27upon2_266d6e37366d
+Change: FOLLOW (inferred from account IDs)
+Source: @denisyarats (ID 3279117936) https://x.com/denisyarats
+Target: @27upon2 (ID 757396885086703616) https://x.com/27upon2
+X account fields (JSON extract): {"id":"757396885086703616","name":"Sriraam","username":"27upon2"}
+Observed at (UTC): 2026-12-31T16:22:17.269Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 774
+GET https://api.twitter.com/2/users/3279117936/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T00:09:11.521Z to 2026-12-31T00:09:11.829Z, HTTP 200, SHA-256 0c93e1991729d1ee2ce462c9e12def9b2d2d27b57b1a5e894ac15eb6bd33a25a
+Private snapshot SHA-256 (uncompressed): 4623ac822a6004489f8e2c19e2752c78163c5a056ea711223e92fe3ac4e93d00
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 775
+GET https://api.twitter.com/2/users/3279117936/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T16:22:16.903Z to 2026-12-31T16:22:17.269Z, HTTP 200, SHA-256 885e9d6e0683b068e5d5c5cafcc78c8d03076c677993606c89a541535c6333d1
+Private snapshot SHA-256 (uncompressed): 70f9553d18449df0491c0f800ea2e132aaf92b28ff55db991fe081cd9430150f
