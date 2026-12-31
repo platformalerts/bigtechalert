@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202917785_UNFOLLOW_addyosmani_julianharris_761e2845e723.txt
+Original SHA-256: c242992a7705953fe4a298aa3835e1f05baed0611109979800e77bf6a2a77493
+Change: UNFOLLOW @addyosmani (ID 35432643) -> @julianharris (ID 790614)
+Original observation (UTC): 2026-12-31T20:29:17.785Z
+Verified at (UTC): 2026-12-31T20:59:19.926Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T20:29:20.055Z
+Profile response SHA-256: 08d0ed7d6b2eb3c73ad750c0fa282f6e346c6cb330eda1b1d3f4dec50c14bfd1
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2840
+GET https://api.twitter.com/2/users/35432643/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T20:59:18.853Z to 2026-12-31T20:59:19.181Z, HTTP 200, SHA-256 9d8bab73b7b50d7d1909c48b106672d3c6f82ed9e6bf2440b8edd5327ddb7c0c
+Page 2: 2026-12-31T20:59:19.183Z to 2026-12-31T20:59:19.557Z, HTTP 200, SHA-256 ee9141aa838da2b0e3cdfa004cc444a45da394535dc48d3fbc3b30eea9cbac90
+Page 3: 2026-12-31T20:59:19.562Z to 2026-12-31T20:59:19.926Z, HTTP 200, SHA-256 2fe9ebc7f58691f6a3979611ab24845d41e4ec758c9cc4082cc0cbab4a847698
+Private snapshot SHA-256 (uncompressed): 5a874ae7eda95539893e56a33058060db7eb368496e7061e4e46ca29f1f34971
