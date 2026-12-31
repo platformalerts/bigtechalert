@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 033712377_FOLLOW_alexolegimas_decorated_dust_b73ddadba75d
+Change: FOLLOW (inferred from account IDs)
+Source: @alexolegimas (ID 1761533439566639105) https://x.com/alexolegimas
+Target: @decorated_dust (ID 1817750466715176960) https://x.com/decorated_dust
+X account fields (JSON extract): {"id":"1817750466715176960","name":"Wes Russell","username":"decorated_dust"}
+Observed at (UTC): 2026-12-31T03:37:12.377Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2194
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T08:50:08.287Z to 2026-12-30T08:50:08.752Z, HTTP 200, SHA-256 8776d2b70d821a629667793b5c2498a7e834bd290a7c6381397b0fd52ed14617
+Page 2: 2026-12-30T08:50:08.757Z to 2026-12-30T08:50:09.249Z, HTTP 200, SHA-256 bd8520379678f41d6edd1a5f8a337cd21319e5802ede84051ba83ba95a9d5bb2
+Page 3: 2026-12-30T08:50:09.252Z to 2026-12-30T08:50:09.519Z, HTTP 200, SHA-256 da7f07e084b600059cb98b040b1ec5fef1c5db3405547cb904016239946fdb43
+Private snapshot SHA-256 (uncompressed): 0f6bb87118df8e4d18198e9ffbdc5356334075ba4368b797ed263bc1961aab16
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2195
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T03:37:11.375Z to 2026-12-31T03:37:11.750Z, HTTP 200, SHA-256 3d62a5e13431b4fe267e9a1fc5c7e6a5646c3d68e66d39bd782fd6d9799202b7
+Page 2: 2026-12-31T03:37:11.754Z to 2026-12-31T03:37:12.100Z, HTTP 200, SHA-256 06a1c4ae11ae26eb51563c9d1bfc7056a4e7b570bbf96f92dc30f52a68f442c5
+Page 3: 2026-12-31T03:37:12.116Z to 2026-12-31T03:37:12.377Z, HTTP 200, SHA-256 9136a61128f5a8b8e90dab401fa5fdbf8549fdc4f325687be29e2f6a5b139d82
+Private snapshot SHA-256 (uncompressed): 1c4c0947eccd7ca5263204de2b921c386621be63bdc877b9a31516a25cd90386
