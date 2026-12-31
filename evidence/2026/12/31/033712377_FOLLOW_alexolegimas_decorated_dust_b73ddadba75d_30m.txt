@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 033712377_FOLLOW_alexolegimas_decorated_dust_b73ddadba75d.txt
+Original SHA-256: 36a089e901818d30725d89f149a896a99b308d57d68c7b7dc00d3466f26c0c75
+Change: FOLLOW @alexolegimas (ID 1761533439566639105) -> @decorated_dust (ID 1817750466715176960)
+Original observation (UTC): 2026-12-31T03:37:12.377Z
+Verified at (UTC): 2026-12-31T04:07:15.852Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T03:37:24.251Z
+Profile response SHA-256: f52fc0d5f8c77e7a217430a245db538155676f5153d6a1384dcbb21a7d1d887d
+Latest visible post (UTC): 2026-12-31T03:33:24Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2195
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T04:07:14.839Z to 2026-12-31T04:07:15.233Z, HTTP 200, SHA-256 3d62a5e13431b4fe267e9a1fc5c7e6a5646c3d68e66d39bd782fd6d9799202b7
+Page 2: 2026-12-31T04:07:15.236Z to 2026-12-31T04:07:15.600Z, HTTP 200, SHA-256 06a1c4ae11ae26eb51563c9d1bfc7056a4e7b570bbf96f92dc30f52a68f442c5
+Page 3: 2026-12-31T04:07:15.605Z to 2026-12-31T04:07:15.852Z, HTTP 200, SHA-256 9136a61128f5a8b8e90dab401fa5fdbf8549fdc4f325687be29e2f6a5b139d82
+Private snapshot SHA-256 (uncompressed): 5ed20a397b05d6fc622c52dffcc1419d2ffd73b7a697b7432c836ce7f023c636
