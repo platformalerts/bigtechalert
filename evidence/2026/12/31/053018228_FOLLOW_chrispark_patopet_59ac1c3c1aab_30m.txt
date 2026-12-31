@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 053018228_FOLLOW_chrispark_patopet_59ac1c3c1aab.txt
+Original SHA-256: f2b7b1a638f421a07097dfd057d1c3c0edd5edf42da6e16a100a6edfb88f920f
+Change: FOLLOW @chrispark (ID 2533341854) -> @patopet (ID 31044423)
+Original observation (UTC): 2026-12-31T05:30:18.228Z
+Verified at (UTC): 2026-12-31T06:00:19.727Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T05:30:25.135Z
+Profile response SHA-256: cd77f8b77f9aa2ab077550b92b2cf46324641316f8e9d5f3f4d17c7812c5fc16
+Latest visible post (UTC): 2026-12-30T13:39:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2001
+GET https://api.twitter.com/2/users/2533341854/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T06:00:18.869Z to 2026-12-31T06:00:19.222Z, HTTP 200, SHA-256 0774371c7bf6aa2a7b4426cb8a4385eb7758b970393453b9058470e42e2de390
+Page 2: 2026-12-31T06:00:19.226Z to 2026-12-31T06:00:19.544Z, HTTP 200, SHA-256 b24e8c31e6ca715db8a7d8fd8e05ef5d1c2f58095b5d50d39206cb2904380ce8
+Page 3: 2026-12-31T06:00:19.546Z to 2026-12-31T06:00:19.727Z, HTTP 200, SHA-256 82969a6ab94173aa2a1bb7762cb128b700f60facfc31b98d40e0e56181e6d54c
+Private snapshot SHA-256 (uncompressed): 124685f9bc201b1d80d4fad1c8886e4c20bc084696d5da3a6fe931f125dfaa25
