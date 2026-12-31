@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 120709660_FOLLOW_peggyj_PalmerLuckey_30b1a54939d9
+Change: FOLLOW (inferred from account IDs)
+Source: @peggyj (ID 608523926) https://x.com/peggyj
+Target: @PalmerLuckey (ID 294306372) https://x.com/PalmerLuckey
+X account fields (JSON extract): {"id":"294306372","name":"Palmer Luckey","username":"PalmerLuckey"}
+Observed at (UTC): 2026-12-31T12:07:09.660Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 598
+GET https://api.twitter.com/2/users/608523926/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T02:15:18.271Z to 2026-12-31T02:15:18.573Z, HTTP 200, SHA-256 47a757af9a827a0ccb73298d843c1630ffb14070400f54f3f711fcb57c5b2583
+Private snapshot SHA-256 (uncompressed): 889694786f932e434518513454c01e27f835ea1ca91b0681e8523e8a29ec980c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 599
+GET https://api.twitter.com/2/users/608523926/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T12:07:09.253Z to 2026-12-31T12:07:09.660Z, HTTP 200, SHA-256 830d6f6f1e3df0d3ed54b98e085969360aa279ce3df8dd2c34cd5623f4d1827b
+Private snapshot SHA-256 (uncompressed): 7dd19c263246105ced9a62cbc02885118c56aa49970b5fafa0141b3945d2718f
