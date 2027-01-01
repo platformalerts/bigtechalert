@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064617918_FOLLOW_mntruell_tstorm_98af478afb65.txt
+Original SHA-256: d03d6eabb10e07c362f0efbf3508749f5cee0b27b3056f3aa308e1f1eaf2ca80
+Change: FOLLOW @mntruell (ID 2755860644) -> @tstorm (ID 899720210084765696)
+Original observation (UTC): 2027-01-01T06:46:17.918Z
+Verified at (UTC): 2027-01-01T07:16:28.164Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T06:46:28.169Z
+Profile response SHA-256: f05867a58c6804699f12a112fb26cd10a9469157dce4476f6b4133879203f35d
+Latest visible post (UTC): 2027-01-01T02:40:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 973
+GET https://api.twitter.com/2/users/2755860644/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T07:16:27.838Z to 2027-01-01T07:16:28.164Z, HTTP 200, SHA-256 a620aa6f9270e30c29787efc38ebc7b0b7f110079b59b0598679107415012f55
+Private snapshot SHA-256 (uncompressed): 19ff848d9204e610493cafe973c711bc2100fbc69e23152effc074048a99e255
