@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 002012109_FOLLOW_elonmusk_EthanReidMorro_f4d521128a3e
+Change: FOLLOW (inferred from account IDs)
+Source: @elonmusk (ID 44196397) https://x.com/elonmusk
+Target: @EthanReidMorro (ID 1601764910639108096) https://x.com/EthanReidMorro
+X account fields (JSON extract): {"id":"1601764910639108096","name":"Ethan Reid","username":"EthanReidMorro"}
+Observed at (UTC): 2027-01-01T00:20:12.109Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1441
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T00:15:10.515Z to 2027-01-01T00:15:11.077Z, HTTP 200, SHA-256 14414b4c75899d0923b9d280692234a9f1ae5f5ad0cf430d196656e626c40fda
+Page 2: 2027-01-01T00:15:11.083Z to 2027-01-01T00:15:11.349Z, HTTP 200, SHA-256 75ae7a01fc3de915f142e0a492cba427841584bb6cecea5a1bf7f71932c5bc04
+Private snapshot SHA-256 (uncompressed): 481397e7ffb3c8b4e100279fc7982c874f257511ed323252b37cc6f2014d620d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1442
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T00:20:11.401Z to 2027-01-01T00:20:11.793Z, HTTP 200, SHA-256 59f0a416feea9cd0d587f70c21cf361830863734d23010f9b0d69c576db0c412
+Page 2: 2027-01-01T00:20:11.795Z to 2027-01-01T00:20:12.109Z, HTTP 200, SHA-256 a7ee5fc9ade5c426f516dc0732f3b0ce45fd94c2657d7d47529b8f9d4dd37e87
+Private snapshot SHA-256 (uncompressed): 905870af6c39c12a7485f067a904cc149354730c8ef2971bfa46131d0a2510b8
