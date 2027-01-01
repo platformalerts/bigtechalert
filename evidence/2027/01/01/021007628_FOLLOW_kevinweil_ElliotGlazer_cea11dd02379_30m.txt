@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 021007628_FOLLOW_kevinweil_ElliotGlazer_cea11dd02379.txt
+Original SHA-256: a7bba560f2037cec056d9adc6d2fd89180992a4e1d330cfdbd74a143a781762d
+Change: FOLLOW @kevinweil (ID 3452911) -> @ElliotGlazer (ID 1855096503993556992)
+Original observation (UTC): 2027-01-01T02:10:07.628Z
+Verified at (UTC): 2027-01-01T02:40:13.936Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T02:10:09.048Z
+Profile response SHA-256: 2feb1db012c19a8862470c57c235774d6259f1f6de55f295d9ac66c752c06c70
+Latest visible post (UTC): 2027-01-01T01:07:55Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2775
+GET https://api.twitter.com/2/users/3452911/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T02:40:12.858Z to 2027-01-01T02:40:13.228Z, HTTP 200, SHA-256 656a6046ef1c3ae4a4186a25078c8bb3d27f8afb074327e0a07c709fadabd8f6
+Page 2: 2027-01-01T02:40:13.234Z to 2027-01-01T02:40:13.619Z, HTTP 200, SHA-256 228d43bb4a710a1a704c93c365598fce88652d7a10e380bc78f0a91282e1a680
+Page 3: 2027-01-01T02:40:13.621Z to 2027-01-01T02:40:13.936Z, HTTP 200, SHA-256 c07b83aeefd463261479b2a0acecac7e4bab3cd94c387a6b73892f26bace85dc
+Private snapshot SHA-256 (uncompressed): 158de755929d53d3147c321625c38f84703fb6c6a2ad519cedf36f605599c069
