@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 030811632_FOLLOW_jonkmd_dhirajpangal_d1cff50c138f
+Change: FOLLOW (inferred from account IDs)
+Source: @jonkmd (ID 2810368777) https://x.com/jonkmd
+Target: @dhirajpangal (ID 486324882) https://x.com/dhirajpangal
+X account fields (JSON extract): {"id":"486324882","name":"Dhiraj Pangal MD","username":"dhirajpangal"}
+Observed at (UTC): 2027-01-01T03:08:11.632Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1046
+GET https://api.twitter.com/2/users/2810368777/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T14:10:18.901Z to 2026-12-31T14:10:19.254Z, HTTP 200, SHA-256 efafe688042ab5187f2fd7f4c4f07bbb2dd72aea71065df31cbce645b29e94a9
+Page 2: 2026-12-31T14:10:19.257Z to 2026-12-31T14:10:19.483Z, HTTP 200, SHA-256 ac9008ced07e540b3d542d6549b83dba888829fe09d1d74cab822eb3053a2755
+Private snapshot SHA-256 (uncompressed): e613cdad46eaf45ed80b4ef8dfa1324837bfd6485729ea06a72b3f7618903902
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1048
+GET https://api.twitter.com/2/users/2810368777/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T03:08:10.943Z to 2027-01-01T03:08:11.425Z, HTTP 200, SHA-256 cc8b2192fd6cbc3e9598b98646e69fd6e8700f17c158ef7787750e172c4d6c65
+Page 2: 2027-01-01T03:08:11.427Z to 2027-01-01T03:08:11.632Z, HTTP 200, SHA-256 a442e7f39339cfc4efeca0bdc5fba6575e0970decb7f798ecd372095b553970e
+Private snapshot SHA-256 (uncompressed): d4eabeffa534a4f74f21c113e2ad1ac9e0135169852abd04203256d5fedce8dd
