@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 002012109_FOLLOW_elonmusk_EthanReidMorro_f4d521128a3e.txt
+Original SHA-256: 8f4b48070d5f05685f0a42e624722f0b2bc0632b596bd74e2938af18d81be104
+Change: FOLLOW @elonmusk (ID 44196397) -> @EthanReidMorro (ID 1601764910639108096)
+Original observation (UTC): 2027-01-01T00:20:12.109Z
+Verified at (UTC): 2027-01-01T00:50:19.562Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T00:20:17.065Z
+Profile response SHA-256: 204c903662cd069100a96c0b185bb2a7fcce279d71f548abd325ee8a4086c0ab
+Latest visible post (UTC): 2027-01-01T00:14:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1442
+GET https://api.twitter.com/2/users/44196397/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T00:50:18.853Z to 2027-01-01T00:50:19.240Z, HTTP 200, SHA-256 59f0a416feea9cd0d587f70c21cf361830863734d23010f9b0d69c576db0c412
+Page 2: 2027-01-01T00:50:19.244Z to 2027-01-01T00:50:19.562Z, HTTP 200, SHA-256 a7ee5fc9ade5c426f516dc0732f3b0ce45fd94c2657d7d47529b8f9d4dd37e87
+Private snapshot SHA-256 (uncompressed): 4176c8a09c857570030c2c758d80717f51a22b8efb86d4b898f780c638f1d384
