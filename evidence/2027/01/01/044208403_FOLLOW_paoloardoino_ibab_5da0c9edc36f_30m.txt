@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 044208403_FOLLOW_paoloardoino_ibab_5da0c9edc36f.txt
+Original SHA-256: b0fe518eb2d9b084dff54c54836165e958d7826b61a57901dce99cca918f2f74
+Change: FOLLOW @paoloardoino (ID 109404961) -> @ibab (ID 1233216503626924033)
+Original observation (UTC): 2027-01-01T04:42:08.403Z
+Verified at (UTC): 2027-01-01T05:12:17.208Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T04:42:17.072Z
+Profile response SHA-256: cae73aedd17e548e98db198c8ce8935e983b6d12ce3f5829440dc1c13aa34657
+Latest visible post (UTC): 2027-01-01T00:05:44Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 911
+GET https://api.twitter.com/2/users/109404961/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T05:12:16.850Z to 2027-01-01T05:12:17.208Z, HTTP 200, SHA-256 5c97235b197cf5de632fda0394bde6c5c9062245941344332a89b4774c518da5
+Private snapshot SHA-256 (uncompressed): dc89e45e737f99f7b9e40787dbca1477b53f0dff647846b9cff617349ee9e74c
