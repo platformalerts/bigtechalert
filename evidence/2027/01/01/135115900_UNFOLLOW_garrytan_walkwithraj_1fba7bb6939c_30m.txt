@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 135115900_UNFOLLOW_garrytan_walkwithraj_1fba7bb6939c.txt
+Original SHA-256: 0e381d197ea047ac69d36ab565de93ce4d5907fe9b709580041ce3a85d0f40d8
+Change: UNFOLLOW @garrytan (ID 11768582) -> @walkwithraj (ID 1662142116)
+Original observation (UTC): 2027-01-01T13:51:15.900Z
+Verified at (UTC): 2027-01-01T14:21:18.682Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2027-01-01T13:51:22.234Z
+Profile response SHA-256: 38506b34c90285bd53c8398d11b475ea14100f024ff3248a3910cfd72b76953d
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5735
+GET https://api.twitter.com/2/users/11768582/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2027-01-01T14:21:16.224Z to 2027-01-01T14:21:16.635Z, HTTP 200, SHA-256 84ca24af1adca00f62ade21cdc5d6c0984b2fd4f9e5d0923200155fafdbf9e99
+Page 2: 2027-01-01T14:21:16.639Z to 2027-01-01T14:21:17.097Z, HTTP 200, SHA-256 a9e989758107b3f515ed63c646d41b8de4a4aba0ae8278bb9eb8e057e63e54c9
+Page 3: 2027-01-01T14:21:17.106Z to 2027-01-01T14:21:17.549Z, HTTP 200, SHA-256 547ef339024d6a2cc38c44283672e6e46e0ba5eb783f46317938ea5e3d05ada8
+Page 4: 2027-01-01T14:21:17.555Z to 2027-01-01T14:21:17.944Z, HTTP 200, SHA-256 46680e4ed6a7360d42cc76eb707e4cb23e9f6e1037a24ab2b777984387e1cfe5
+Page 5: 2027-01-01T14:21:17.951Z to 2027-01-01T14:21:18.340Z, HTTP 200, SHA-256 e32117de3a2bc7cdc887ac55acdd2c10af16b3608fb0865b52a8ee8f6dcc0b3e
+Page 6: 2027-01-01T14:21:18.344Z to 2027-01-01T14:21:18.682Z, HTTP 200, SHA-256 ef8cbaaa07df0860005bb2fefafa01d280f02bb15856b2bf6aa10597cd89b062
+Private snapshot SHA-256 (uncompressed): a3feb2156cc02f113e4a5e0a34d3f11184ea9f471b8cc706c76cbdca54873566
