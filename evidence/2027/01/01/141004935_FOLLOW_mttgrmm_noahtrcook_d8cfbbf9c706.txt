@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 141004935_FOLLOW_mttgrmm_noahtrcook_d8cfbbf9c706
+Change: FOLLOW (inferred from account IDs)
+Source: @mttgrmm (ID 3256920204) https://x.com/mttgrmm
+Target: @noahtrcook (ID 1472722442472808456) https://x.com/noahtrcook
+X account fields (JSON extract): {"id":"1472722442472808456","name":"Noah Cook","username":"noahtrcook"}
+Observed at (UTC): 2027-01-01T14:10:04.935Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 782
+GET https://api.twitter.com/2/users/3256920204/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T00:26:56.293Z to 2027-01-01T00:26:56.628Z, HTTP 200, SHA-256 120dee2cf5737a28e4609c7dba50b897d3a4617ef543fe43a80ec04ab6e23c94
+Private snapshot SHA-256 (uncompressed): ffc99d3ffbce461b5778d50e0d11c6a4e730d110ee998fb09ce82f500c73a252
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 783
+GET https://api.twitter.com/2/users/3256920204/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T14:10:04.602Z to 2027-01-01T14:10:04.935Z, HTTP 200, SHA-256 f6bd8dbbca8ea046a0548dc8bbf799be8633e9e6276a84c62ea06faaa532143c
+Private snapshot SHA-256 (uncompressed): f33bbb7b16edc3fa76d12a88a618110d6cbc443fc705ec2f1618c5924319fa95
