@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 070010317_FOLLOW_jimkxa_caomei_nz_12cc66aa2152.txt
+Original SHA-256: 2b64b88e4c5486ccbfe46201325b15a7cd8d70b549144c8d5ffdbf4ba6e38d7a
+Change: FOLLOW @jimkxa (ID 2596655520) -> @caomei_nz (ID 810779795214581760)
+Original observation (UTC): 2027-01-01T07:00:10.317Z
+Verified at (UTC): 2027-01-01T07:30:11.120Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T07:00:11.273Z
+Profile response SHA-256: 7079268444187c5178cf13daa10d3e519880bd32067b21146075c4febf585785
+Latest visible post (UTC): 2027-01-01T06:36:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 180
+GET https://api.twitter.com/2/users/2596655520/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T07:30:10.862Z to 2027-01-01T07:30:11.120Z, HTTP 200, SHA-256 3ca7497587538b2283236ab833e9b751c2cccc31ee14fbe56be5ebfca736f007
+Private snapshot SHA-256 (uncompressed): deb0a2b8b9642045cca892e938592880b9272bd4cc548cf0433f1386cefb00c4
