@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 041337576_FOLLOW_bradsmi_XChiefMI6_ffe29f74636e
+Change: FOLLOW (inferred from account IDs)
+Source: @bradsmi (ID 14505546) https://x.com/bradsmi
+Target: @XChiefMI6 (ID 2221096082) https://x.com/XChiefMI6
+X account fields (JSON extract): {"id":"2221096082","name":"Richard Moore","username":"XChiefMI6"}
+Observed at (UTC): 2027-01-01T04:13:37.576Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 925
+GET https://api.twitter.com/2/users/14505546/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T13:40:06.883Z to 2026-12-31T13:40:07.321Z, HTTP 200, SHA-256 8ea18cf61dc13718671d0abe4488cb3650610535773a409a3fb757d4d27a115c
+Private snapshot SHA-256 (uncompressed): 54cbb1c9c7af4fe85578def4dd6905a201b3de1c25d4c4cfb1b3e22a422aa633
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 926
+GET https://api.twitter.com/2/users/14505546/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T04:13:37.216Z to 2027-01-01T04:13:37.576Z, HTTP 200, SHA-256 d61140ca43aad794c4b2efc85edf5f6f0b63d83d619696b15058112ea1bd3b18
+Private snapshot SHA-256 (uncompressed): 3b54b9a33f147363c5c51cd83a88b5c390693512931b6218c00051a65b933548
