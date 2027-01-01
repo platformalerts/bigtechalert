@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 233415145_FOLLOW_drfeifei_stevenstrogatz_581f60994a70.txt
+Original SHA-256: 3669c4853a991c91cf2c5ab1665ae9f3adc6e90ea2f4fbc3f9addba16da67ad2
+Change: FOLLOW @drfeifei (ID 130745589) -> @stevenstrogatz (ID 579299426)
+Original observation (UTC): 2026-12-31T23:34:15.145Z
+Verified at (UTC): 2027-01-01T00:04:18.509Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T23:34:17.069Z
+Profile response SHA-256: 20f5d4535f5dd9a1d276d7a16e12c50060a617514c8dff3b195b7d654d5d880d
+Latest visible post (UTC): 2026-12-28T19:17:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1217
+GET https://api.twitter.com/2/users/130745589/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T00:04:17.849Z to 2027-01-01T00:04:18.233Z, HTTP 200, SHA-256 08475045c6ef4f00aa4f51918e4c6247bd472d722d483550295258ff3b5fbc9e
+Page 2: 2027-01-01T00:04:18.236Z to 2027-01-01T00:04:18.509Z, HTTP 200, SHA-256 319cd422889a0bef6e7e230cecac6d3bd43f1fbf70eac4358446ff9941272b97
+Private snapshot SHA-256 (uncompressed): 338f0b9845d158a40f836e07424ac016805abaf868dd6356b142f85b010a7eb9
