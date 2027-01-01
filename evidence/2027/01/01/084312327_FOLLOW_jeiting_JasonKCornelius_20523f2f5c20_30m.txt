@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 084312327_FOLLOW_jeiting_JasonKCornelius_20523f2f5c20.txt
+Original SHA-256: 0cb73f8fa590c2bd10e5808b8644f932dd6e5bb963482de99f8ee91b2e2773ce
+Change: FOLLOW @jeiting (ID 2381521) -> @JasonKCornelius (ID 2117397398796582912)
+Original observation (UTC): 2027-01-01T08:43:12.327Z
+Verified at (UTC): 2027-01-01T09:13:18.341Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T08:43:22.277Z
+Profile response SHA-256: 82b3980a7369b1d62a0723839afeaf663bc6b354eb1428b390a66319e5eb3dc1
+Latest visible post (UTC): 2027-01-01T03:02:57Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5119
+GET https://api.twitter.com/2/users/2381521/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2027-01-01T09:13:15.852Z to 2027-01-01T09:13:16.208Z, HTTP 200, SHA-256 54e6fcc52ac60a274fc70c031636d605434f755071db9ef63dc1d5f6cc6a921a
+Page 2: 2027-01-01T09:13:16.212Z to 2027-01-01T09:13:16.600Z, HTTP 200, SHA-256 4e0038d2a29e2bf9abe78a31f60705fa9a947fc25b0b7e775103a10fba0650eb
+Page 3: 2027-01-01T09:13:16.609Z to 2027-01-01T09:13:17.216Z, HTTP 200, SHA-256 5511fa09066cb341065743f3a897414788a449f89e6dbd87f6a3d4ebb7949341
+Page 4: 2027-01-01T09:13:17.225Z to 2027-01-01T09:13:17.651Z, HTTP 200, SHA-256 31b09b258d55cba86508ce7e32bf41e4a3bf1cc6885399750ff3cee3ee5d7ee2
+Page 5: 2027-01-01T09:13:17.657Z to 2027-01-01T09:13:18.065Z, HTTP 200, SHA-256 e295cd922fcd09e8bbd0cc638a471ae2cbd1779f9dd77c95042d6526f98022cb
+Page 6: 2027-01-01T09:13:18.070Z to 2027-01-01T09:13:18.341Z, HTTP 200, SHA-256 dad251fe9bc246ee43b9f0c3266067c964ed16ebb46938159f6ff0accd2d309d
+Private snapshot SHA-256 (uncompressed): bd29995718e7d25939e3ae10bad0951ca7e91e43e53f5b632eddabab51e47f02
