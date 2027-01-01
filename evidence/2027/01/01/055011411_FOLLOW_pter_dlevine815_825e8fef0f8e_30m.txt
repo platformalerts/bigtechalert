@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 055011411_FOLLOW_pter_dlevine815_825e8fef0f8e.txt
+Original SHA-256: a52d05a5cd1b4db9214711b4e82e5062733f910543a0e4ad5fd072e2e9df271d
+Change: FOLLOW @pter (ID 14472428) -> @dlevine815 (ID 1480516261)
+Original observation (UTC): 2027-01-01T05:50:11.411Z
+Verified at (UTC): 2027-01-01T06:20:22.360Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T05:50:12.503Z
+Profile response SHA-256: 30197d63ec633ddeae5040369376267447cdbd72b0bc77efbfc8be2ab312c69d
+Latest visible post (UTC): 2026-12-30T23:38:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 836
+GET https://api.twitter.com/2/users/14472428/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T06:20:21.849Z to 2027-01-01T06:20:22.360Z, HTTP 200, SHA-256 5cfc771f4abb872b381d841d557d6030af963eaa722ea2046484aceb05efa2e9
+Private snapshot SHA-256 (uncompressed): a0c20a6c2992d089091c111702eace39fe5b507d21f63dd2f9d8672dfff75214
