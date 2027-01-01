@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 090916513_UNFOLLOW___alpoge___howdyimjules_318f44a267fc
+Change: UNFOLLOW (inferred from account IDs)
+Source: @__alpoge__ (ID 1824947668763992064) https://x.com/__alpoge__
+Target: @howdyimjules (ID 1057677199321583617) https://x.com/howdyimjules
+X account fields (JSON extract): {"id":"1057677199321583617","name":"jules","username":"howdyimjules"}
+Observed at (UTC): 2027-01-01T09:09:16.513Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 267
+GET https://api.twitter.com/2/users/1824947668763992064/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T17:44:22.204Z to 2026-12-31T17:44:22.458Z, HTTP 200, SHA-256 1126d0f43c179c7d223be07fcf30f1e0fc1a3d659f01c06c16a12efecdd5fd2c
+Private snapshot SHA-256 (uncompressed): 2bd0b98020cba9fa1592f999e0c865f8083321adff7c2c35bf37c3ebda027d22
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 266
+GET https://api.twitter.com/2/users/1824947668763992064/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T09:09:16.259Z to 2027-01-01T09:09:16.513Z, HTTP 200, SHA-256 a05a21801d3c1d1b245238a33993d5645e2d47f2a1dc25896339ddc39fa39f10
+Private snapshot SHA-256 (uncompressed): 6235e84d03cdceea936e136eee4afeaa7385449ae356055543c4bebd434e68e2
