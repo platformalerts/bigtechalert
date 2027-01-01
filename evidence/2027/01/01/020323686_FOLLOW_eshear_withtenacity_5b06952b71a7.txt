@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 020323686_FOLLOW_eshear_withtenacity_5b06952b71a7
+Change: FOLLOW (inferred from account IDs)
+Source: @eshear (ID 905201) https://x.com/eshear
+Target: @withtenacity (ID 1841645962026221570) https://x.com/withtenacity
+X account fields (JSON extract): {"id":"1841645962026221570","name":"Ally Bell","username":"withtenacity"}
+Observed at (UTC): 2027-01-01T02:03:23.686Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1280
+GET https://api.twitter.com/2/users/905201/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T04:23:10.638Z to 2026-12-31T04:23:10.974Z, HTTP 200, SHA-256 c58e298a6313d474dbf9fc23a023464c2a4e33a4117b02062d2b4f68564b5a6d
+Page 2: 2026-12-31T04:23:10.976Z to 2026-12-31T04:23:11.262Z, HTTP 200, SHA-256 94f95c90d25c2510501a1c4c20cb717d116ef905480d11202dc445bf847eec68
+Private snapshot SHA-256 (uncompressed): 7bb641212dcb6fef73a8be277eff583eaceef9e657a8cee1fdcb5e357fd0ae0b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1281
+GET https://api.twitter.com/2/users/905201/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T02:03:22.998Z to 2027-01-01T02:03:23.405Z, HTTP 200, SHA-256 ae573b7523dd2753efd11ab3ce15c60cc98f2c5f4200d2c8c1d63dac58c2bc61
+Page 2: 2027-01-01T02:03:23.410Z to 2027-01-01T02:03:23.686Z, HTTP 200, SHA-256 4284a64309f8214e3e809375d81f21913a1818f03b362c1bd29501f4f185f357
+Private snapshot SHA-256 (uncompressed): 6e34b048327ab7e262ff3e88fbac2a84d776d556d55ec116299a34c8b6572b76
