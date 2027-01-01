@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 013333169_FOLLOW_ssankar_KrisLuckPhoto_558a3bcb59e8
+Change: FOLLOW (inferred from account IDs)
+Source: @ssankar (ID 16286989) https://x.com/ssankar
+Target: @KrisLuckPhoto (ID 1059948007599235072) https://x.com/KrisLuckPhoto
+X account fields (JSON extract): {"id":"1059948007599235072","name":"Kris Luckenbach","username":"KrisLuckPhoto"}
+Observed at (UTC): 2027-01-01T01:33:33.169Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 305
+GET https://api.twitter.com/2/users/16286989/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T03:30:27.081Z to 2026-12-31T03:30:27.338Z, HTTP 200, SHA-256 4bacad33edb9f43a0b0cd0d47716fa932daebe85218b6a661b9c07c652439b23
+Private snapshot SHA-256 (uncompressed): 2346be48ecee079649d2af6764d5c6ff1a915f38d9f72aa232ba6b9ee5c8c78c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 306
+GET https://api.twitter.com/2/users/16286989/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T01:33:32.897Z to 2027-01-01T01:33:33.169Z, HTTP 200, SHA-256 ec9bd1db2af30d97245dacb80e23cbddfa706478f05c0ebde9521cee91d01866
+Private snapshot SHA-256 (uncompressed): 0308f3704b33c2de4663ae16dda7372b65604b77596db0dcb65092a17f5e86fc
