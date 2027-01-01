@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 204805811_FOLLOW_andymstone_tylerpager_86be8db7bb85.txt
+Original SHA-256: 74c0e4a6ba80780b8aff712ea261a765e53858b04c772fbc9f1bede23c45d61e
+Change: FOLLOW @andymstone (ID 40319114) -> @tylerpager (ID 14167059)
+Original observation (UTC): 2027-01-01T20:48:05.811Z
+Verified at (UTC): 2027-01-01T21:18:10.630Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T20:48:08.033Z
+Profile response SHA-256: 723c9f624b05821f98c402ab9a863cabfb94f39326b0c6b45581a81d0a59cabf
+Latest visible post (UTC): 2026-12-29T19:47:27Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1812
+GET https://api.twitter.com/2/users/40319114/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T21:18:09.862Z to 2027-01-01T21:18:10.303Z, HTTP 200, SHA-256 51399e8d03ae035ba71997d390f72417bcfb57691043ab8c76fea6abc5566262
+Page 2: 2027-01-01T21:18:10.305Z to 2027-01-01T21:18:10.630Z, HTTP 200, SHA-256 53d81059c6deb14c109f9d6634c012666580591627efe24829a81d9554f77cf8
+Private snapshot SHA-256 (uncompressed): c3a88c951f7ebfb9abb23f184013abd8b2f77b2f28f0b19d1abfd0b5644a370c
