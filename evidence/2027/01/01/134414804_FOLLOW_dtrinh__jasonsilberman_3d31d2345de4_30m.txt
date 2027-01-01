@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 134414804_FOLLOW_dtrinh__jasonsilberman_3d31d2345de4.txt
+Original SHA-256: df229ddef83587a88c48077c5f1cafb4da2660dd4982d69fc770a1d1648fa9b4
+Change: FOLLOW @dtrinh (ID 2146141) -> @_jasonsilberman (ID 396740626)
+Original observation (UTC): 2027-01-01T13:44:14.804Z
+Verified at (UTC): 2027-01-01T14:14:26.533Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T13:44:21.047Z
+Profile response SHA-256: ce531c9fcc020726199365c83e3050cd500d35c258234101b1c38ebdf2cd1b6d
+Latest visible post (UTC): 2027-01-01T08:46:26Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3299
+GET https://api.twitter.com/2/users/2146141/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T14:14:24.860Z to 2027-01-01T14:14:25.218Z, HTTP 200, SHA-256 1ec4af17041645be4fb25f43de12bd69c2e69b07e594368c57bf92ae70ded1a1
+Page 2: 2027-01-01T14:14:25.222Z to 2027-01-01T14:14:25.795Z, HTTP 200, SHA-256 96560790bc3194f96e40845faf5f4e8bb5736316677ecbeeda429c996ea68e12
+Page 3: 2027-01-01T14:14:25.801Z to 2027-01-01T14:14:26.253Z, HTTP 200, SHA-256 0085bdf9789f2e932f215516ebf8fe77c917d95f3afd83e162897067f0687d4c
+Page 4: 2027-01-01T14:14:26.258Z to 2027-01-01T14:14:26.533Z, HTTP 200, SHA-256 6b4f8791aaa90953b779bf0ee6079ff39eb19ae146143d1b23f93a2d0c8585b3
+Private snapshot SHA-256 (uncompressed): b07d801b20d25fc1a3b01156f18e486fff3542543928ff15c8d517722bc0cda3
