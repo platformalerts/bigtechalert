@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 133421002_UNFOLLOW_eladgil_brookeleblanc_73ed42f826ea.txt
+Original SHA-256: 8b3ce1f30f5cd29023e3907b4567aa77a272ec1ea5a4f5af81d78c83fc83248e
+Change: UNFOLLOW @eladgil (ID 6535212) -> @brookeleblanc (ID 331382754)
+Original observation (UTC): 2027-01-01T13:34:21.002Z
+Verified at (UTC): 2027-01-01T14:04:32.719Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T13:34:30.876Z
+Profile response SHA-256: b4289473c623c8bac7d62d959f4147eb4e0c8182c8022a1e975b2a17294905ea
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1879
+GET https://api.twitter.com/2/users/6535212/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T14:04:31.842Z to 2027-01-01T14:04:32.204Z, HTTP 200, SHA-256 4cd088553848c0bb80a12e913baf6ef3465fe6995cc23ff86dddd6feb178dcb4
+Page 2: 2027-01-01T14:04:32.211Z to 2027-01-01T14:04:32.719Z, HTTP 200, SHA-256 b51fb54b19ee6c6fcfcb35b0ff29ec07ef8b0ac56b0c1e8919b299336f4647e5
+Private snapshot SHA-256 (uncompressed): 65c574cc4c084ef18e95f56836f1b0774279147f377b54c512d7a8a9f05fe593
