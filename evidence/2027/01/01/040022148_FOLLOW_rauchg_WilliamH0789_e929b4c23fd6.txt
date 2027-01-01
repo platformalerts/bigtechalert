@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 040022148_FOLLOW_rauchg_WilliamH0789_e929b4c23fd6
+Change: FOLLOW (inferred from account IDs)
+Source: @rauchg (ID 15540222) https://x.com/rauchg
+Target: @WilliamH0789 (ID 2102355781832065024) https://x.com/WilliamH0789
+X account fields (JSON extract): {"id":"2102355781832065024","name":"William","username":"WilliamH0789"}
+Observed at (UTC): 2027-01-01T04:00:22.148Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 658
+GET https://api.twitter.com/2/users/15540222/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T23:36:11.703Z to 2026-12-31T23:36:12.122Z, HTTP 200, SHA-256 8f48246c627ce083f89406cf0c01de58f065d183e066a6f35fb782e5bb949126
+Private snapshot SHA-256 (uncompressed): e7797f28d84cc4e72ed7dceab42524f1f986194ec68b3ab51ae324eb6536ad2d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 659
+GET https://api.twitter.com/2/users/15540222/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T04:00:21.832Z to 2027-01-01T04:00:22.148Z, HTTP 200, SHA-256 cfe0740a275e4be4b03bf7a88b8acb150467f6c20377438e81cd2f03f0e302f8
+Private snapshot SHA-256 (uncompressed): a3689b9cc2fac16fe57dcf01966deee995cf3b414c82017df79544bcf30d3488
