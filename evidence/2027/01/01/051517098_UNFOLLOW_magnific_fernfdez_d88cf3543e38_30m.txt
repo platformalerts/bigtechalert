@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 051517098_UNFOLLOW_magnific_fernfdez_d88cf3543e38.txt
+Original SHA-256: 24f5931c95fbbf1939d40435466fbfe79d9efd458e345752200d1ec64f98b1b4
+Change: UNFOLLOW @magnific (ID 586453534) -> @fernfdez (ID 160352576)
+Original observation (UTC): 2027-01-01T05:15:17.098Z
+Verified at (UTC): 2027-01-01T05:45:20.555Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2027-01-01T05:15:20.986Z
+Profile response SHA-256: e05962d2cc4345a67fd8e73a6b162e70ea04a0e2ad64c95c12e5ce424c732ad8
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1208
+GET https://api.twitter.com/2/users/586453534/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T05:45:19.918Z to 2027-01-01T05:45:20.311Z, HTTP 200, SHA-256 f74265ca04811617a5870ae21f182624a3bc0e45754bb01e5302f5c48f0fb681
+Page 2: 2027-01-01T05:45:20.313Z to 2027-01-01T05:45:20.555Z, HTTP 200, SHA-256 8489a43c510358f8e7374a7c63bec07b2bc849fc5a560c3498a87e19300067b9
+Private snapshot SHA-256 (uncompressed): 20086b56ba2a21d2cd3bae2759d69632e93f467adbcbf45d32f5f9de26cb7001
