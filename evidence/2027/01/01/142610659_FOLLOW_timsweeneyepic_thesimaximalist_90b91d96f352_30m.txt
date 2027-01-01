@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 142610659_FOLLOW_timsweeneyepic_thesimaximalist_90b91d96f352.txt
+Original SHA-256: a15fd0cefe944d341ad950dacda77049c4e0c55a1f9d7dd722beaca7adac7579
+Change: FOLLOW @timsweeneyepic (ID 1686323288) -> @thesimaximalist (ID 417508671)
+Original observation (UTC): 2027-01-01T14:26:10.659Z
+Verified at (UTC): 2027-01-01T14:56:17.508Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T14:26:16.280Z
+Profile response SHA-256: a4532e9b7a34675180e1d68ee942ba9941bd18ebb85b4de17ca86cce2aed472e
+Latest visible post (UTC): 2027-01-01T13:42:55Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1286
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T14:56:16.852Z to 2027-01-01T14:56:17.234Z, HTTP 200, SHA-256 0fd44e2ce409e1d87bffc781a01f5e8a7c2bc3bb5a35d02934599b594ee6da0e
+Page 2: 2027-01-01T14:56:17.237Z to 2027-01-01T14:56:17.508Z, HTTP 200, SHA-256 745e460b099d16bf700ec2ff60efcd6c2418499b9dd08d339784247635270519
+Private snapshot SHA-256 (uncompressed): dd4b58d897a8091e42361a9f611c5be09325b8f351439d2f96a481e15ca45a3b
