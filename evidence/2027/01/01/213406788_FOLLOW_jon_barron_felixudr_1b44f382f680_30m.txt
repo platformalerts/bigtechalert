@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 213406788_FOLLOW_jon_barron_felixudr_1b44f382f680.txt
+Original SHA-256: 8e1c880d6df463cc60c70596a88bb02c7201d3d3623f29eec4566c2fa04b71f4
+Change: FOLLOW @jon_barron (ID 142783289) -> @felixudr (ID 148639030)
+Original observation (UTC): 2027-01-01T21:34:06.788Z
+Verified at (UTC): 2027-01-01T22:04:08.458Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T21:34:07.065Z
+Profile response SHA-256: 418216cfe7a21bfc296f303d76be420dca53ee3979575b4e86890f0b5cdcd3f8
+Latest visible post (UTC): 2027-01-01T02:37:47Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1460
+GET https://api.twitter.com/2/users/142783289/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T22:04:07.854Z to 2027-01-01T22:04:08.182Z, HTTP 200, SHA-256 8e7994b5ec29f0e6ed7d018c25da7f0f1915fb0a0b181339e23d65e3e18f64b7
+Page 2: 2027-01-01T22:04:08.185Z to 2027-01-01T22:04:08.458Z, HTTP 200, SHA-256 ca3c0bdebaf20bc7a2aaa222ef38e00b7ad0f30a174824dd48b20107ba7c2369
+Private snapshot SHA-256 (uncompressed): 9a5b66cee8cb8a72706e60720affaba4dbc2927cdd78a5d8fa8af2bd6bbd7934
