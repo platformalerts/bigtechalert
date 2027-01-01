@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 193712817_FOLLOW_jgebbia_IAMCaptainCrush_ae89ef2562b2.txt
+Original SHA-256: 16322e57cb04df069ca58dd48f64b7d9851b8ba282fbf2ff6430cba08f937578
+Change: FOLLOW @jgebbia (ID 11417802) -> @IAMCaptainCrush (ID 1577702080948600834)
+Original observation (UTC): 2027-01-01T19:37:12.817Z
+Verified at (UTC): 2027-01-01T20:07:21.601Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T19:37:20.843Z
+Profile response SHA-256: 5830b9ec523edeadd59e826a8efdcd2bd38e49b0ebb7e5c7f1d94f161465d9c0
+Latest visible post (UTC): 2027-01-01T18:20:30Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1506
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T20:07:20.879Z to 2027-01-01T20:07:21.253Z, HTTP 200, SHA-256 2bad59e83a3d387d95dd484b356cf02a7e7f271e40e51a2776ffcea9613208bc
+Page 2: 2027-01-01T20:07:21.256Z to 2027-01-01T20:07:21.601Z, HTTP 200, SHA-256 19edf879d6c1399e96eb6c7e2afe3df0bd13afb23fe32a2f5d1529b03bc03779
+Private snapshot SHA-256 (uncompressed): d889588b0c11f38b7583f80126bd9b212443af1abdb7e306156e92484ee44ea6
