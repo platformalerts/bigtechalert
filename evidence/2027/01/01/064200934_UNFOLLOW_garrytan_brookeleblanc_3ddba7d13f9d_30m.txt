@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064200934_UNFOLLOW_garrytan_brookeleblanc_3ddba7d13f9d.txt
+Original SHA-256: 0828c9d10e261471f692c496ca21a11000fd8b3aa84e7fba3d459f23bb6b0282
+Change: UNFOLLOW @garrytan (ID 11768582) -> @brookeleblanc (ID 331382754)
+Original observation (UTC): 2027-01-01T06:42:00.934Z
+Verified at (UTC): 2027-01-01T07:12:05.050Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T06:42:06.661Z
+Profile response SHA-256: b4289473c623c8bac7d62d959f4147eb4e0c8182c8022a1e975b2a17294905ea
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5735
+GET https://api.twitter.com/2/users/11768582/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2027-01-01T07:12:02.862Z to 2027-01-01T07:12:03.252Z, HTTP 200, SHA-256 84ca24af1adca00f62ade21cdc5d6c0984b2fd4f9e5d0923200155fafdbf9e99
+Page 2: 2027-01-01T07:12:03.256Z to 2027-01-01T07:12:03.613Z, HTTP 200, SHA-256 a9e989758107b3f515ed63c646d41b8de4a4aba0ae8278bb9eb8e057e63e54c9
+Page 3: 2027-01-01T07:12:03.620Z to 2027-01-01T07:12:04.030Z, HTTP 200, SHA-256 547ef339024d6a2cc38c44283672e6e46e0ba5eb783f46317938ea5e3d05ada8
+Page 4: 2027-01-01T07:12:04.034Z to 2027-01-01T07:12:04.398Z, HTTP 200, SHA-256 46680e4ed6a7360d42cc76eb707e4cb23e9f6e1037a24ab2b777984387e1cfe5
+Page 5: 2027-01-01T07:12:04.402Z to 2027-01-01T07:12:04.737Z, HTTP 200, SHA-256 e32117de3a2bc7cdc887ac55acdd2c10af16b3608fb0865b52a8ee8f6dcc0b3e
+Page 6: 2027-01-01T07:12:04.740Z to 2027-01-01T07:12:05.050Z, HTTP 200, SHA-256 ef8cbaaa07df0860005bb2fefafa01d280f02bb15856b2bf6aa10597cd89b062
+Private snapshot SHA-256 (uncompressed): b1c5cde02db626e1253c4a09a61c343b2a72976e690f82101ee08e545c9ae0af
