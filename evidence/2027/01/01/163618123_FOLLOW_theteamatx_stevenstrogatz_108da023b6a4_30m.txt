@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 163618123_FOLLOW_theteamatx_stevenstrogatz_108da023b6a4.txt
+Original SHA-256: eea4a9cbce2987745a6c9d301553fecdb51cc4fc65ced1d147ec9cd4dd727f63
+Change: FOLLOW @theteamatx (ID 1963617619) -> @stevenstrogatz (ID 579299426)
+Original observation (UTC): 2027-01-01T16:36:18.123Z
+Verified at (UTC): 2027-01-01T17:06:22.038Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T16:36:30.058Z
+Profile response SHA-256: 20f5d4535f5dd9a1d276d7a16e12c50060a617514c8dff3b195b7d654d5d880d
+Latest visible post (UTC): 2026-12-28T19:17:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2108
+GET https://api.twitter.com/2/users/1963617619/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T17:06:20.843Z to 2027-01-01T17:06:21.360Z, HTTP 200, SHA-256 0c031c320f5dfcf5ac63c9524c553902f055cc2f755111d0184a2d2540d83536
+Page 2: 2027-01-01T17:06:21.362Z to 2027-01-01T17:06:21.780Z, HTTP 200, SHA-256 83d30070265ec6b606d815c67fc475a774cec3903f2a090cd04c58a4a0753f1c
+Page 3: 2027-01-01T17:06:21.782Z to 2027-01-01T17:06:22.038Z, HTTP 200, SHA-256 f656cfcd2de3d67fb3cc2bcb413fc67440c9497e6bf0baf26da3bcde04a345da
+Private snapshot SHA-256 (uncompressed): b16f9b90458933a545ae60854c66c84eb702222843a16164601ad3db09544393
