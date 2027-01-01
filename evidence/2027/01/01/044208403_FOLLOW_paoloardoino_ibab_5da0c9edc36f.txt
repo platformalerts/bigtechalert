@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 044208403_FOLLOW_paoloardoino_ibab_5da0c9edc36f
+Change: FOLLOW (inferred from account IDs)
+Source: @paoloardoino (ID 109404961) https://x.com/paoloardoino
+Target: @ibab (ID 1233216503626924033) https://x.com/ibab
+X account fields (JSON extract): {"id":"1233216503626924033","name":"Igor Babuschkin","username":"ibab"}
+Observed at (UTC): 2027-01-01T04:42:08.403Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 910
+GET https://api.twitter.com/2/users/109404961/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T08:26:09.126Z to 2026-12-31T08:26:09.555Z, HTTP 200, SHA-256 7eccc907c3e6b312ffb2648f19cc8e286c0d13b0a8016eae6a029522db3ad059
+Private snapshot SHA-256 (uncompressed): ed9dd8740b6bf77be1f52fe21322ee0a7eba99a537991d1b29c99955ee9f55d8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 911
+GET https://api.twitter.com/2/users/109404961/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T04:42:07.967Z to 2027-01-01T04:42:08.403Z, HTTP 200, SHA-256 5c97235b197cf5de632fda0394bde6c5c9062245941344332a89b4774c518da5
+Private snapshot SHA-256 (uncompressed): a621f77c5c4236f1de1dc545bf4bd8ebb75c7f035be7d9bb2d84f1d1ae92c129
