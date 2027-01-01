@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 115225281_FOLLOW_dok2001_mlosap_db702486280b.txt
+Original SHA-256: d66d92f8c06a58a0d0ec6e879f552de29731b6c6036de542f04dabf75290e6bb
+Change: FOLLOW @dok2001 (ID 34799361) -> @mlosap (ID 158848552)
+Original observation (UTC): 2027-01-01T11:52:25.281Z
+Verified at (UTC): 2027-01-01T12:22:33.979Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T11:52:26.078Z
+Profile response SHA-256: 4cfed04676c7e3004ccdabb9554613688ee203fd6652a18e5eab66c223dded1c
+Latest visible post (UTC): 2027-01-01T01:39:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2292
+GET https://api.twitter.com/2/users/34799361/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T12:22:32.858Z to 2027-01-01T12:22:33.270Z, HTTP 200, SHA-256 02194e7edc6f6cea306fddccad5161fc0c915b55c3b4ad5e25fd777975a4e91d
+Page 2: 2027-01-01T12:22:33.274Z to 2027-01-01T12:22:33.706Z, HTTP 200, SHA-256 183d53da23c62172d8315cef9d2636e43efa0bf6d44fc1226680c4d03e8239c5
+Page 3: 2027-01-01T12:22:33.712Z to 2027-01-01T12:22:33.979Z, HTTP 200, SHA-256 6dcfd904826363d00fcee9ba1829c8c7c9579ea4187caae407d9b47ae4b05f51
+Private snapshot SHA-256 (uncompressed): ec701ba70f1d2c80059b457e77c4b7c5757e79ff4baa69149d3be1c833f7130c
