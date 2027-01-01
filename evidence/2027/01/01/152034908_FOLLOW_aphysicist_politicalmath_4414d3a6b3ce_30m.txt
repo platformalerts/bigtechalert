@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 152034908_FOLLOW_aphysicist_politicalmath_4414d3a6b3ce.txt
+Original SHA-256: 435b46a9fb2859fc917957255ed9938a630a0075dd73ab11a2ee557821abab31
+Change: FOLLOW @aphysicist (ID 24197908) -> @politicalmath (ID 36667104)
+Original observation (UTC): 2027-01-01T15:20:34.908Z
+Verified at (UTC): 2027-01-01T15:50:48.055Z
+Elapsed seconds: 1814
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T15:20:36.307Z
+Profile response SHA-256: a5efd5ce9eb0413d3f2a72086d20c68a42aec15c07791451522485dfd5f8ff2d
+Latest visible post (UTC): 2027-01-01T14:15:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5054
+GET https://api.twitter.com/2/users/24197908/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2027-01-01T15:50:45.851Z to 2027-01-01T15:50:46.234Z, HTTP 200, SHA-256 eb0ffa9491a20a32ab295e20b44fb478827093b9f75ad3a1642e8af15fcd3a9b
+Page 2: 2027-01-01T15:50:46.236Z to 2027-01-01T15:50:46.608Z, HTTP 200, SHA-256 4b5f419262d75062d588d6a1ac7209235c9549501627f5489595edd85dee68e7
+Page 3: 2027-01-01T15:50:46.618Z to 2027-01-01T15:50:46.994Z, HTTP 200, SHA-256 0a456cf567b71e006f578e65eb97e196d442f5fa0601193eff5e19dd21e53145
+Page 4: 2027-01-01T15:50:47.002Z to 2027-01-01T15:50:47.376Z, HTTP 200, SHA-256 b4267f1d61d0c6978502cd7462a456be13f9e51f086e123e8400af1e5563341d
+Page 5: 2027-01-01T15:50:47.384Z to 2027-01-01T15:50:47.816Z, HTTP 200, SHA-256 3764fb4c40901ff376018c08eb29fc2d5938e57bed23491a228cec4d5f78c512
+Page 6: 2027-01-01T15:50:47.822Z to 2027-01-01T15:50:48.055Z, HTTP 200, SHA-256 7d3232688d7caa9b97092cefea92e0c5b625ff616c43f1cae984985c52537ef1
+Private snapshot SHA-256 (uncompressed): a7aed7301f0b018e2aa2ea5f235a728f6a8d172472a5c03855eb7e6b1b69e269
