@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200924815_FOLLOW_eladgil_jillianrhickey_77a8a0004f13.txt
+Original SHA-256: 247f19c4421cea5a6a0efbb702f0cd09f0375b46f862b95c47324acb3a7da1f2
+Change: FOLLOW @eladgil (ID 6535212) -> @jillianrhickey (ID 325365830)
+Original observation (UTC): 2027-01-01T20:09:24.815Z
+Verified at (UTC): 2027-01-01T20:39:28.885Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T20:09:32.064Z
+Profile response SHA-256: 05198b70d0e5e1b935cf432b33f9097ab938e2f2cc57e751808e555e0bddbbea
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1880
+GET https://api.twitter.com/2/users/6535212/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T20:39:28.106Z to 2027-01-01T20:39:28.531Z, HTTP 200, SHA-256 9e7c623a3a2c3a1f1f08342bcb811f7fee5c430dfd8e7bdee704106855d528fb
+Page 2: 2027-01-01T20:39:28.534Z to 2027-01-01T20:39:28.885Z, HTTP 200, SHA-256 a284220d59d000a90d3ddbf3e936c3dec4f248847baa62e280848e27de0d3843
+Private snapshot SHA-256 (uncompressed): f1b651e370847a5c1089db23e236491441ae5436ca2ae2a9b535490a54603abf
