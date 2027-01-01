@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 225537278_FOLLOW_kate_rouch_RyanWeather_48113b412286.txt
+Original SHA-256: 0ebcc79dfa6619453df2ad9bbf1dd910962c8a0c1748319fc95945c7b5bcc178
+Change: FOLLOW @kate_rouch (ID 2462442644) -> @RyanWeather (ID 16117029)
+Original observation (UTC): 2027-01-01T22:55:37.278Z
+Verified at (UTC): 2027-01-01T23:25:40.810Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T22:55:47.056Z
+Profile response SHA-256: 7243106fb04f8de6dd0f3173c7c1356cc184fcc6dda636d67f2be2baf3b081f1
+Latest visible post (UTC): 2027-01-01T21:45:27Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2956
+GET https://api.twitter.com/2/users/2462442644/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T23:25:39.371Z to 2027-01-01T23:25:39.891Z, HTTP 200, SHA-256 de44e7e06a88aa5c666bef7d9226f5f16e276e24fe081dd0c56c372ff434d282
+Page 2: 2027-01-01T23:25:39.895Z to 2027-01-01T23:25:40.388Z, HTTP 200, SHA-256 9a6c31403e9aeca65d401586d4dfb384e5d73b597ad1f92c4d310ac87e443ef1
+Page 3: 2027-01-01T23:25:40.393Z to 2027-01-01T23:25:40.810Z, HTTP 200, SHA-256 1a576d8c40f737dc72c9026f13902fab490476a8b46cb6cfda3e7eafebc23f01
+Private snapshot SHA-256 (uncompressed): 31205f52083bd04e8699809efcdb87cd25bbf8d5ac5e7d016375e0f30b3195df
