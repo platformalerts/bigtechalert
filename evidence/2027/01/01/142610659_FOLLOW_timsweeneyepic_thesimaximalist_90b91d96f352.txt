@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 142610659_FOLLOW_timsweeneyepic_thesimaximalist_90b91d96f352
+Change: FOLLOW (inferred from account IDs)
+Source: @timsweeneyepic (ID 1686323288) https://x.com/timsweeneyepic
+Target: @thesimaximalist (ID 417508671) https://x.com/thesimaximalist
+X account fields (JSON extract): {"id":"417508671","name":"The SI Maximalist 🎬💙","username":"thesimaximalist"}
+Observed at (UTC): 2027-01-01T14:26:10.659Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1285
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T04:21:09.762Z to 2027-01-01T04:21:10.187Z, HTTP 200, SHA-256 ee8bb4297f162b9c7507a572a36e6476a4706bc9c958add24dfce16852fcde6b
+Page 2: 2027-01-01T04:21:10.190Z to 2027-01-01T04:21:10.497Z, HTTP 200, SHA-256 3d7f2e5c94cf962e29b8d9f38d55a670996ccae51fabc188d6366b25e2e4f2d9
+Private snapshot SHA-256 (uncompressed): 26c68a15004c81f2e6f6e1bbdfe052c1c6e1dbedf6b32af989bfe840faf4019b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1286
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T14:26:09.953Z to 2027-01-01T14:26:10.386Z, HTTP 200, SHA-256 0fd44e2ce409e1d87bffc781a01f5e8a7c2bc3bb5a35d02934599b594ee6da0e
+Page 2: 2027-01-01T14:26:10.392Z to 2027-01-01T14:26:10.659Z, HTTP 200, SHA-256 745e460b099d16bf700ec2ff60efcd6c2418499b9dd08d339784247635270519
+Private snapshot SHA-256 (uncompressed): 6158aa0f9b003434f1acc1fbe4d8a9027d7bad3e31621fa50b8bf9adfed32a74
