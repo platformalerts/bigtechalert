@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 051337269_UNFOLLOW_poteto_eaf4_8a97837b3b52.txt
+Original SHA-256: 2f69528521644a539b53b4fba971bf7383248163afd4fa30c3c4915f999d21c9
+Change: UNFOLLOW @poteto (ID 2832427459) -> @eaf4 (ID 21065000)
+Original observation (UTC): 2027-01-01T05:13:37.269Z
+Verified at (UTC): 2027-01-01T05:43:43.224Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T05:13:42.800Z
+Profile response SHA-256: f90fc18cb836a836e96695d2f32d425778d97296b0537b819f137615027a8727
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 911
+GET https://api.twitter.com/2/users/2832427459/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T05:43:42.862Z to 2027-01-01T05:43:43.224Z, HTTP 200, SHA-256 5dfd1f7621f3c72b2f3b01484586a87e5ee3e2ef4fa37286ef182617b2281a32
+Private snapshot SHA-256 (uncompressed): 9ea1cb7b970d6f5c6fc389994fa6a750a7ee7ee03410181e6e858c214e0dd456
