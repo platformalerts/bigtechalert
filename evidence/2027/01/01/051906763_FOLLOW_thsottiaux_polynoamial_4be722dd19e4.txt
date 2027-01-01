@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 051906763_FOLLOW_thsottiaux_polynoamial_4be722dd19e4
+Change: FOLLOW (inferred from account IDs)
+Source: @thsottiaux (ID 1953337039510003712) https://x.com/thsottiaux
+Target: @polynoamial (ID 825088493764407298) https://x.com/polynoamial
+X account fields (JSON extract): {"id":"825088493764407298","name":"Noam Brown","username":"polynoamial"}
+Observed at (UTC): 2027-01-01T05:19:06.763Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 82
+GET https://api.twitter.com/2/users/1953337039510003712/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T02:46:42.368Z to 2026-12-31T02:46:42.574Z, HTTP 200, SHA-256 2964038ebe4f8f6c559b6753709a920286e9a848a60c74411768f965d12c9694
+Private snapshot SHA-256 (uncompressed): 77cac271e9fe1ce34cee59fa7504c2daa4185526fecc1d44d1bde0885a2c5675
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 83
+GET https://api.twitter.com/2/users/1953337039510003712/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T05:19:06.536Z to 2027-01-01T05:19:06.763Z, HTTP 200, SHA-256 f9085e0789f850d86d9f0c967bdf8df9af4a90a948fb4524552ada1149b4b77b
+Private snapshot SHA-256 (uncompressed): db33c15140c046b8c82d65c354a3c5847ead695d05159addb553ef9be89ca562
