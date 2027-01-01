@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 070408123_UNFOLLOW_willdepue_brookeleblanc_d7c1694be913.txt
+Original SHA-256: d49eaff81740c1753202b5b3ac8384fe8ab60bd57bc36eda7a3cfbed564f7c90
+Change: UNFOLLOW @willdepue (ID 998575387067142144) -> @brookeleblanc (ID 331382754)
+Original observation (UTC): 2027-01-01T07:04:08.123Z
+Verified at (UTC): 2027-01-01T07:34:12.194Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T07:04:10.251Z
+Profile response SHA-256: b4289473c623c8bac7d62d959f4147eb4e0c8182c8022a1e975b2a17294905ea
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2931
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T07:34:10.845Z to 2027-01-01T07:34:11.344Z, HTTP 200, SHA-256 351717391fb612b9403d34b5810daf21e805c78d40de8b70a6e1d9099ff3c43d
+Page 2: 2027-01-01T07:34:11.347Z to 2027-01-01T07:34:11.756Z, HTTP 200, SHA-256 d8c48cce55d9d21352a5784eab523cb4df70f664e31fcff78b37c247828f5b68
+Page 3: 2027-01-01T07:34:11.766Z to 2027-01-01T07:34:12.194Z, HTTP 200, SHA-256 57ecf2eb2800e5d414a5145aa8e73f85d03441d6c817cad3846d40c427b96723
+Private snapshot SHA-256 (uncompressed): df82de7f5a5de236c440f67cfb5bef7223286848971555554e8bce6972503f7c
