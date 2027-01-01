@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 235720381_FOLLOW_karpathy_stevenstrogatz_1c20103f0a6c.txt
+Original SHA-256: 528d747d4d7d82fe03faf8f605d482c483543bb43fea2f81cbc5df6b1636abd0
+Change: FOLLOW @karpathy (ID 33836629) -> @stevenstrogatz (ID 579299426)
+Original observation (UTC): 2026-12-31T23:57:20.381Z
+Verified at (UTC): 2027-01-01T00:27:24.499Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T23:57:22.045Z
+Profile response SHA-256: 20f5d4535f5dd9a1d276d7a16e12c50060a617514c8dff3b195b7d654d5d880d
+Latest visible post (UTC): 2026-12-28T19:17:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1155
+GET https://api.twitter.com/2/users/33836629/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T00:27:23.842Z to 2027-01-01T00:27:24.258Z, HTTP 200, SHA-256 6e7c5454d6281ff16b9ad7ced0476058dfc48d643397aefd5f948c27650099a1
+Page 2: 2027-01-01T00:27:24.261Z to 2027-01-01T00:27:24.499Z, HTTP 200, SHA-256 21b3ddc8c83c8264470a6e96cec904ce991bf9bda1e7e10de607718116e62268
+Private snapshot SHA-256 (uncompressed): a998c7c4a9ef062379f82a9e3cc29781dbf0adb1451eddc2410093a8000ad330
