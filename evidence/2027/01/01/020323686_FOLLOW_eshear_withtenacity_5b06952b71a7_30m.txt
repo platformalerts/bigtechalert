@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 020323686_FOLLOW_eshear_withtenacity_5b06952b71a7.txt
+Original SHA-256: f7f3db90aff204590e745a0eac396441edada7ba1f1aebd398b6ee2be44d1e6d
+Change: FOLLOW @eshear (ID 905201) -> @withtenacity (ID 1841645962026221570)
+Original observation (UTC): 2027-01-01T02:03:23.686Z
+Verified at (UTC): 2027-01-01T02:33:29.503Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T02:03:26.041Z
+Profile response SHA-256: f2442cdf99144e3936f3f5b7d81c2fdae3c4d9500e799287ae3ae34872152852
+Latest visible post (UTC): 2026-12-30T23:50:47Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1281
+GET https://api.twitter.com/2/users/905201/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T02:33:28.866Z to 2027-01-01T02:33:29.233Z, HTTP 200, SHA-256 ae573b7523dd2753efd11ab3ce15c60cc98f2c5f4200d2c8c1d63dac58c2bc61
+Page 2: 2027-01-01T02:33:29.236Z to 2027-01-01T02:33:29.503Z, HTTP 200, SHA-256 4284a64309f8214e3e809375d81f21913a1818f03b362c1bd29501f4f185f357
+Private snapshot SHA-256 (uncompressed): 33e9d466f5f233f3c2979fc1b5d311086ab356ccf7a6338a7e2e81a0839c62d3
