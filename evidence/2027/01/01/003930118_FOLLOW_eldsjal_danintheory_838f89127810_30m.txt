@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 003930118_FOLLOW_eldsjal_danintheory_838f89127810.txt
+Original SHA-256: 9bd199be3fc41cb17fee07807f64e6f024b9d0c2c54e4e1df1d6220177114751
+Change: FOLLOW @eldsjal (ID 11094232) -> @danintheory (ID 45825798)
+Original observation (UTC): 2027-01-01T00:39:30.118Z
+Verified at (UTC): 2027-01-01T01:09:41.182Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T00:39:34.418Z
+Profile response SHA-256: 55fd71fc15a0f5b115111a3d78a6303525843b7bc3dd68dd110b0b061eea2946
+Latest visible post (UTC): 2027-01-01T00:23:22Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 994
+GET https://api.twitter.com/2/users/11094232/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T01:09:40.860Z to 2027-01-01T01:09:41.182Z, HTTP 200, SHA-256 183cbda9ec1609398453cdaf99cd678ca5e03d15c925ff48f2918ede5e1aecd8
+Private snapshot SHA-256 (uncompressed): 1541e87c7fe3902679e01678ef6169d9ef670443e410f51ccaa4789e705bb32d
