@@ -1,5 +1,9 @@
 # Archived X screenshot — @timsweeneyepic
 
+> **Reply deleted**  
+> X `post.delete` event · 2027-01-01 00:51:44 UTC  
+> [View parent post](https://x.com/i/status/2138716695275696574) · [Observation record](./removal.json)
+
 ![Screenshot of the X post by @timsweeneyepic](./screenshot.png)
 
 [Full-size image](./screenshot.png) · [Full metadata](./metadata.json)
