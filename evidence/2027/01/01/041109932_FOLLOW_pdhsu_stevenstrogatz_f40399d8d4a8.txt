@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 041109932_FOLLOW_pdhsu_stevenstrogatz_f40399d8d4a8
+Change: FOLLOW (inferred from account IDs)
+Source: @pdhsu (ID 24828810) https://x.com/pdhsu
+Target: @stevenstrogatz (ID 579299426) https://x.com/stevenstrogatz
+X account fields (JSON extract): {"id":"579299426","name":"Steven Strogatz","username":"stevenstrogatz"}
+Observed at (UTC): 2027-01-01T04:11:09.932Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3331
+GET https://api.twitter.com/2/users/24828810/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T21:55:08.497Z to 2026-12-31T21:55:08.827Z, HTTP 200, SHA-256 f8bf905070d1a334b4c771ae76152a081fcafc98e1a7cd5af0cabd9fed806d19
+Page 2: 2026-12-31T21:55:08.835Z to 2026-12-31T21:55:09.232Z, HTTP 200, SHA-256 9c7dd6e010df7d41d277ea6515e3881955ef6c80433f80a85f7ee24d6410643a
+Page 3: 2026-12-31T21:55:09.235Z to 2026-12-31T21:55:09.573Z, HTTP 200, SHA-256 faced5a4b885a426c2491790bf5ed7f83aabc7c3ec9e5005694d69f15ef25094
+Page 4: 2026-12-31T21:55:09.580Z to 2026-12-31T21:55:09.865Z, HTTP 200, SHA-256 7a490486dde803df67a618033ec11d280764ee6600d82b0f8115e311e49fd6f0
+Private snapshot SHA-256 (uncompressed): cda352bc574ef9a6351db3a86e85c08cb8429f480ced5e9011eeeb25fb019a57
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3332
+GET https://api.twitter.com/2/users/24828810/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T04:11:08.206Z to 2027-01-01T04:11:08.576Z, HTTP 200, SHA-256 79624b366a6491a9751344ea6505e1d1b5c88d478c0721555228f945fe4f31fa
+Page 2: 2027-01-01T04:11:08.582Z to 2027-01-01T04:11:09.269Z, HTTP 200, SHA-256 a683510455c5dd8b75bc081a9349fa028b357d91af1d6d5ef9d59dd3b71e5552
+Page 3: 2027-01-01T04:11:09.278Z to 2027-01-01T04:11:09.665Z, HTTP 200, SHA-256 b497f85e2e85e015d99e5b4a69a1557bbfc1171c0948ab6f4102751fb76d1e95
+Page 4: 2027-01-01T04:11:09.673Z to 2027-01-01T04:11:09.932Z, HTTP 200, SHA-256 cc6e5f6bdff06b156bc0b1ab1f0963e94658da2412ce5ed4cf0773307319e0e2
+Private snapshot SHA-256 (uncompressed): 1991c754cb28bcbd63cf50c7d1bce89b69f066257ea374ba34585d8305f26c3c
