@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 105023130_FOLLOW_turkeybeaver_trbrashears_df5f06d04941
+Change: FOLLOW (inferred from account IDs)
+Source: @turkeybeaver (ID 954371342115094528) https://x.com/turkeybeaver
+Target: @trbrashears (ID 2418631819) https://x.com/trbrashears
+X account fields (JSON extract): {"id":"2418631819","name":"Travis Brashears","username":"trbrashears"}
+Observed at (UTC): 2027-01-01T10:50:23.130Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 528
+GET https://api.twitter.com/2/users/954371342115094528/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T19:23:18.967Z to 2026-12-30T19:23:19.296Z, HTTP 200, SHA-256 fadc79a1dab747208b868765f36e5147b52000ebb893e6ece8d456a53d0aa8fe
+Private snapshot SHA-256 (uncompressed): 77a13228e4f52056e4e94fe5c34663f2deb5ecdc946aefc8f2230f9b0831d2b6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 529
+GET https://api.twitter.com/2/users/954371342115094528/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T10:50:22.847Z to 2027-01-01T10:50:23.130Z, HTTP 200, SHA-256 6c83be2f07d479f920ff1bbac984a97d319e68d84a6928ca7e9a6522e838de3c
+Private snapshot SHA-256 (uncompressed): b20cf31baa5ccb06751471e876b722f23320f77f1a10ee7ac7882b4b04f34fb6
