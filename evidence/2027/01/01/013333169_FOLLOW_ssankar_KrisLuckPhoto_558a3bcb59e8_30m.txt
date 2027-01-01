@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 013333169_FOLLOW_ssankar_KrisLuckPhoto_558a3bcb59e8.txt
+Original SHA-256: 49515a7eae098c1dbd988832c211fa93c313a40b12e079639f0f4a0a56c0e17c
+Change: FOLLOW @ssankar (ID 16286989) -> @KrisLuckPhoto (ID 1059948007599235072)
+Original observation (UTC): 2027-01-01T01:33:33.169Z
+Verified at (UTC): 2027-01-01T02:03:37.432Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T01:33:42.130Z
+Profile response SHA-256: d4530d34be3c89bac140b5b46075491136724ba3b35d384fb01244b7dc76df9e
+Latest visible post (UTC): 2026-12-31T22:55:12Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 306
+GET https://api.twitter.com/2/users/16286989/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T02:03:37.184Z to 2027-01-01T02:03:37.432Z, HTTP 200, SHA-256 ec9bd1db2af30d97245dacb80e23cbddfa706478f05c0ebde9521cee91d01866
+Private snapshot SHA-256 (uncompressed): 48402307d7d59d445cf15e40932147b40733b4e2a7abba53d540a5fd267dc531
