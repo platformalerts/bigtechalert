@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 032410966_FOLLOW_ylecun_anshuman1_f84e70faefd6.txt
+Original SHA-256: 6734087299924f278cd694418affab5ca9e7449bfc7d838824ea51826fb920ac
+Change: FOLLOW @ylecun (ID 48008938) -> @anshuman1 (ID 44418213)
+Original observation (UTC): 2027-01-01T03:24:10.966Z
+Verified at (UTC): 2027-01-01T03:54:12.147Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T03:24:21.047Z
+Profile response SHA-256: 819ae42f86c2062388cc9007acb7692bb2a2bb657e65af588fc459508d1e0077
+Latest visible post (UTC): 2027-01-01T02:41:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 816
+GET https://api.twitter.com/2/users/48008938/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T03:54:11.842Z to 2027-01-01T03:54:12.147Z, HTTP 200, SHA-256 951d6e501d830e381160c02aaaed9a80416785c9d11cccc1c8042e98a17c5b19
+Private snapshot SHA-256 (uncompressed): 389710c55bfbab252652cb0b61d50fb522c83af44d73e04c74190e6ad4bc18f4
