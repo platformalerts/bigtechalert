@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 141114487_UNFOLLOW_thom_wolf_daniellellecco_3c4d511bf19f.txt
+Original SHA-256: 7658a1fc5e35c31bc8c9001991fc9e6aaf6b0c10c6dd724133f5dcda1439667f
+Change: UNFOLLOW @thom_wolf (ID 246939962) -> @daniellellecco (ID 1275841444310286339)
+Original observation (UTC): 2027-01-01T14:11:14.487Z
+Verified at (UTC): 2027-01-01T14:41:24.772Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T14:11:21.014Z
+Profile response SHA-256: d383942667ce2d1ab4f44c087cc6242dd111f964c9f2cb0dc22afe19036be20f
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 8353
+GET https://api.twitter.com/2/users/246939962/following?max_results=1000
+Pages: 9 (no further token)
+Page 1: 2027-01-01T14:41:20.858Z to 2027-01-01T14:41:21.253Z, HTTP 200, SHA-256 b3769e300828c1a11f4f667e38f921ce50228b187ca26c38bbf4337decf8d5e3
+Page 2: 2027-01-01T14:41:21.257Z to 2027-01-01T14:41:21.671Z, HTTP 200, SHA-256 6a75a8d4909b21a353c066341ca66fcbf3419a1deaa791a8f3479b4ef380843b
+Page 3: 2027-01-01T14:41:21.684Z to 2027-01-01T14:41:22.054Z, HTTP 200, SHA-256 a386e02b306f44eae4fa591f08ba75290ebd1b2de74f5ce905c7c37dee9e6c4e
+Page 4: 2027-01-01T14:41:22.066Z to 2027-01-01T14:41:22.558Z, HTTP 200, SHA-256 a96ca5a50f23ed74a20d0ddd232caa66efaedddaa5d3da1b104885717f466ef8
+Page 5: 2027-01-01T14:41:22.573Z to 2027-01-01T14:41:23.231Z, HTTP 200, SHA-256 80d6edc61e32c2e1f330d0ac8d264fb4a198a1dd6aa0379271ad77956a6630d6
+Page 6: 2027-01-01T14:41:23.245Z to 2027-01-01T14:41:23.671Z, HTTP 200, SHA-256 c555b063d79a46a206f590ae9b1f7a24fce97223af436ab66a13e9a261f656fb
+Page 7: 2027-01-01T14:41:23.682Z to 2027-01-01T14:41:24.146Z, HTTP 200, SHA-256 6cb2424ff9fffcf89d4ad59c60b4c38e7356b11524cb105c9ce604cb886498da
+Page 8: 2027-01-01T14:41:24.151Z to 2027-01-01T14:41:24.508Z, HTTP 200, SHA-256 c0d2ba3735d311af240d15fa413e15f7d2c118c9a5a48137e20ddb3272f8e412
+Page 9: 2027-01-01T14:41:24.518Z to 2027-01-01T14:41:24.772Z, HTTP 200, SHA-256 dfc8fb989ed2a49cfaf161cf3b3b9a7dd6e48799980f5afef58227b071deb65d
+Private snapshot SHA-256 (uncompressed): 080c322bc3f8e907d955915584729d3772916058f2f5b633a478aac626e22ce6
