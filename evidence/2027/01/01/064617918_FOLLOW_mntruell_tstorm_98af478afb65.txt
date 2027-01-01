@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 064617918_FOLLOW_mntruell_tstorm_98af478afb65
+Change: FOLLOW (inferred from account IDs)
+Source: @mntruell (ID 2755860644) https://x.com/mntruell
+Target: @tstorm (ID 899720210084765696) https://x.com/tstorm
+X account fields (JSON extract): {"id":"899720210084765696","name":"Tyler Storm","username":"tstorm"}
+Observed at (UTC): 2027-01-01T06:46:17.918Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 972
+GET https://api.twitter.com/2/users/2755860644/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T19:37:25.467Z to 2026-12-31T19:37:25.868Z, HTTP 200, SHA-256 c0f4beef9278b99dc139b7d7ec3d6ca972eb0207527cdc00ec7aaa46e8a9da49
+Private snapshot SHA-256 (uncompressed): c7139989f95b42ad4875788d3b4ffe2d8190d988fe235ad1ba3bd3c958ee375f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 973
+GET https://api.twitter.com/2/users/2755860644/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T06:46:17.475Z to 2027-01-01T06:46:17.918Z, HTTP 200, SHA-256 a620aa6f9270e30c29787efc38ebc7b0b7f110079b59b0598679107415012f55
+Private snapshot SHA-256 (uncompressed): 39227e4217e5834c885a6c966c785a128a0d08dd56e55a8659d543b3bf8a502b
