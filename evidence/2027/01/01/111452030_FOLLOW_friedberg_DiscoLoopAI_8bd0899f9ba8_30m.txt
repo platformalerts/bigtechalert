@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 111452030_FOLLOW_friedberg_DiscoLoopAI_8bd0899f9ba8.txt
+Original SHA-256: 121a4806e9b9dd69d78b60c58c0b04f857ebf655565c354fddd402452828f394
+Change: FOLLOW @friedberg (ID 16359535) -> @DiscoLoopAI (ID 2081473393866788864)
+Original observation (UTC): 2027-01-01T11:14:52.030Z
+Verified at (UTC): 2027-01-01T11:45:02.500Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T11:14:53.028Z
+Profile response SHA-256: fcd9ce66cf06b2c2f8588f8ab957f7e2f779fcba5a958b4855e81e3ba21d4cbd
+Latest visible post (UTC): 2026-08-05T16:00:43Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 992
+GET https://api.twitter.com/2/users/16359535/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T11:45:01.842Z to 2027-01-01T11:45:02.500Z, HTTP 200, SHA-256 0bf66fe166170f657b51d93ae33b098ecea8d95499c2563db6120268a5ddd203
+Private snapshot SHA-256 (uncompressed): 31edca7f83827750a4b5c1f3e09fcfd786cd3ccea8b7b849a90f5fc0bb97aefa
