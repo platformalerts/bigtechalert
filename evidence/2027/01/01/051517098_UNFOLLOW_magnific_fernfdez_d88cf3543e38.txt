@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 051517098_UNFOLLOW_magnific_fernfdez_d88cf3543e38
+Change: UNFOLLOW (inferred from account IDs)
+Source: @magnific (ID 586453534) https://x.com/magnific
+Target: @fernfdez (ID 160352576) https://x.com/fernfdez
+X account fields (JSON extract): {"id":"160352576","name":"Fer ⚜️","username":"fernfdez"}
+Observed at (UTC): 2027-01-01T05:15:17.098Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1209
+GET https://api.twitter.com/2/users/586453534/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T17:29:20.238Z to 2026-12-31T17:29:20.694Z, HTTP 200, SHA-256 64103eef42b84b866d514423ea55e8a2771d1dd50546351c4e04c26ee236ce8d
+Page 2: 2026-12-31T17:29:20.696Z to 2026-12-31T17:29:20.935Z, HTTP 200, SHA-256 d853db8779cd5b084fe308e843b5a1ea5b725e8257afe1e4de10625b408b416c
+Private snapshot SHA-256 (uncompressed): 8eed618268fca1266fa1f8728acfd672325373b89b39f56dd09c3fee7b2f30ae
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1208
+GET https://api.twitter.com/2/users/586453534/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T05:15:16.469Z to 2027-01-01T05:15:16.834Z, HTTP 200, SHA-256 f74265ca04811617a5870ae21f182624a3bc0e45754bb01e5302f5c48f0fb681
+Page 2: 2027-01-01T05:15:16.839Z to 2027-01-01T05:15:17.098Z, HTTP 200, SHA-256 8489a43c510358f8e7374a7c63bec07b2bc849fc5a560c3498a87e19300067b9
+Private snapshot SHA-256 (uncompressed): 71587e7ef816dc35660fff290960d3dc467725dccb8b92051be7a5bfa33c63ef
