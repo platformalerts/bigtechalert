@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 010935733_FOLLOW_jackclarksf_SydneyVonArx_790c9bdcdcf7.txt
+Original SHA-256: f452cb2cfe26ac244c1acafd76da20cb71372f436f954bf75edc5b3873db66b1
+Change: FOLLOW @jackclarksf (ID 86351835) -> @SydneyVonArx (ID 3066008905)
+Original observation (UTC): 2027-01-01T01:09:35.733Z
+Verified at (UTC): 2027-01-01T01:39:43.799Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T01:09:41.793Z
+Profile response SHA-256: 9471af5e377cd625fabcda593fade378ff47ad5421f990d69e0478906c88e14d
+Latest visible post (UTC): 2026-12-30T01:45:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4616
+GET https://api.twitter.com/2/users/86351835/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T01:39:41.838Z to 2027-01-01T01:39:42.284Z, HTTP 200, SHA-256 693cda8eee2f35f2d77d2ff63c749295eafb197e19a318fe6e3b8ef83c0ec0ec
+Page 2: 2027-01-01T01:39:42.287Z to 2027-01-01T01:39:42.712Z, HTTP 200, SHA-256 4c57ff7ee349e3cbaa8e88cacdf8482f4deab0fad044177bd9690fbe4fc98a26
+Page 3: 2027-01-01T01:39:42.717Z to 2027-01-01T01:39:43.090Z, HTTP 200, SHA-256 cd88cf361471525bf9388a43fff3e88cf4e138954baf4a94ed2cb43a03e4eb6f
+Page 4: 2027-01-01T01:39:43.097Z to 2027-01-01T01:39:43.487Z, HTTP 200, SHA-256 7296dcf37013b42a682b616b8805e9078d459c5d9ce029880fd80ae6c9d8b64a
+Page 5: 2027-01-01T01:39:43.489Z to 2027-01-01T01:39:43.799Z, HTTP 200, SHA-256 94431e318d70a98156753d8a20936e0612f3054e1b7a98a52499f5f0d440872f
+Private snapshot SHA-256 (uncompressed): d0d24121622d4fb92b5b110ad51dd11cad46d20a54d8cf9c5804bf1d3c73f7ce
