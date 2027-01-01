@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 062905067_FOLLOW_thegregyang_stevenstrogatz_426dd97f521b
+Change: FOLLOW (inferred from account IDs)
+Source: @thegregyang (ID 1092693586263457792) https://x.com/thegregyang
+Target: @stevenstrogatz (ID 579299426) https://x.com/stevenstrogatz
+X account fields (JSON extract): {"id":"579299426","name":"Steven Strogatz","username":"stevenstrogatz"}
+Observed at (UTC): 2027-01-01T06:29:05.067Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 777
+GET https://api.twitter.com/2/users/1092693586263457792/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T20:53:15.735Z to 2026-12-31T20:53:16.054Z, HTTP 200, SHA-256 d81aff629df5d938efcbd791357bf223485dc28af697baf755f35c2625fbc34e
+Private snapshot SHA-256 (uncompressed): 46c73d6b10ad6b4a9a3521730d014bd7d4bfe9d774174765b9f00a34218aa976
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 778
+GET https://api.twitter.com/2/users/1092693586263457792/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T06:29:04.704Z to 2027-01-01T06:29:05.067Z, HTTP 200, SHA-256 4a409c95573bdedf3bf90dbd6cd195c3c4ed25800ed2da70e735b714fdc9950f
+Private snapshot SHA-256 (uncompressed): 30762eb59e5ff368174ebcc2c2454273bcd507efbb20334079141a465b407785
