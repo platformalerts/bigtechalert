@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 115306796_UNFOLLOW_sbf_ftx_Waiting4theDawn_6cc08cdda4af
+Change: UNFOLLOW (inferred from account IDs)
+Source: @sbf_ftx (ID 1110877798820777986) https://x.com/sbf_ftx
+Target: @Waiting4theDawn (ID 1728318237853822976) https://x.com/Waiting4theDawn
+X account fields (JSON extract): {"id":"1728318237853822976","name":"Benjamin.狂奔","username":"Waiting4theDawn"}
+Observed at (UTC): 2027-01-01T11:53:06.796Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3410
+GET https://api.twitter.com/2/users/1110877798820777986/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T09:46:17.081Z to 2027-01-01T09:46:17.454Z, HTTP 200, SHA-256 4d75db2de8508d7f0e1d3a63409585515e901125525295707a51edeed83f6180
+Page 2: 2027-01-01T09:46:17.460Z to 2027-01-01T09:46:17.997Z, HTTP 200, SHA-256 355425290284c223899821bb93128b9f978754f8feadde0da436400afcd33e28
+Page 3: 2027-01-01T09:46:18.005Z to 2027-01-01T09:46:18.527Z, HTTP 200, SHA-256 841922276ecf7b7a7e92035dc5bdf8d1cb46f62785dbed40510badafebf5834f
+Page 4: 2027-01-01T09:46:18.537Z to 2027-01-01T09:46:18.837Z, HTTP 200, SHA-256 123d32b0ab8d3eb1b4430657f884f1446ae227efcb219aa0626066a9eb0c9167
+Private snapshot SHA-256 (uncompressed): 3cfa30bd4e2551920b47be03ef52cf1b1c5e2940fc0c212bad5336d51c541947
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3409
+GET https://api.twitter.com/2/users/1110877798820777986/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T11:53:05.281Z to 2027-01-01T11:53:05.633Z, HTTP 200, SHA-256 53f202243549e89f80f23a324d0c379607e79b652112cd0bcb67f549f2b16ad2
+Page 2: 2027-01-01T11:53:05.639Z to 2027-01-01T11:53:06.018Z, HTTP 200, SHA-256 0259a71ebe49596005e3400f627f2304e31e42ea8701892434c3466c78852cc9
+Page 3: 2027-01-01T11:53:06.027Z to 2027-01-01T11:53:06.510Z, HTTP 200, SHA-256 2b3e2aeb7593cd46dc585903f517742ebce8b79c227f9b34af5de7660952cfb7
+Page 4: 2027-01-01T11:53:06.519Z to 2027-01-01T11:53:06.796Z, HTTP 200, SHA-256 03733cad7359d02bffa95b5d7aa649fb706520c1c47613587fc1ef03dc5dbb8a
+Private snapshot SHA-256 (uncompressed): 0321ae341bdbf8919977401c46045e58476a20670f6ba9791bf97cf9027be10f
