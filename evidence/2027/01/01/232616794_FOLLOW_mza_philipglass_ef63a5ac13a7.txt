@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 232616794_FOLLOW_mza_philipglass_ef63a5ac13a7
+Change: FOLLOW (inferred from account IDs)
+Source: @mza (ID 617133) https://x.com/mza
+Target: @philipglass (ID 386021243) https://x.com/philipglass
+X account fields (JSON extract): {"id":"386021243","name":"Philip Glass","username":"philipglass"}
+Observed at (UTC): 2027-01-01T23:26:16.794Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 821
+GET https://api.twitter.com/2/users/617133/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T13:26:36.217Z to 2027-01-01T13:26:36.669Z, HTTP 200, SHA-256 92bec02532dee2763b02d41b334f78d71d76758a7c8002683a6bf1981e36fffc
+Private snapshot SHA-256 (uncompressed): a5b479125f7089304b663a770d30b49e652ee194d6f22ab5adcee77c0e416d3d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 822
+GET https://api.twitter.com/2/users/617133/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T23:26:16.462Z to 2027-01-01T23:26:16.794Z, HTTP 200, SHA-256 3d41f42e3695354d6808bcb0733a101974e243de7bf613d33795e7d59980af9c
+Private snapshot SHA-256 (uncompressed): 4267a03e7cd4595f29b6b37553b15990017ce81ba6b1ed8189c62bec107e43bf
