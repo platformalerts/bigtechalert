@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 111452030_FOLLOW_friedberg_DiscoLoopAI_8bd0899f9ba8
+Change: FOLLOW (inferred from account IDs)
+Source: @friedberg (ID 16359535) https://x.com/friedberg
+Target: @DiscoLoopAI (ID 2081473393866788864) https://x.com/DiscoLoopAI
+X account fields (JSON extract): {"id":"2081473393866788864","name":"Discovery Loop","username":"DiscoLoopAI"}
+Observed at (UTC): 2027-01-01T11:14:52.030Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 991
+GET https://api.twitter.com/2/users/16359535/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T17:23:10.869Z to 2026-12-31T17:23:11.296Z, HTTP 200, SHA-256 608ebf9d4e9e0280f68674d1268248486a6f97a73370d4efddaafb5df787a7e9
+Private snapshot SHA-256 (uncompressed): abc4cca2d4ba27549a18b457a769e5179a4c70d43f2585b79c90a4dde1c0bfa7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 992
+GET https://api.twitter.com/2/users/16359535/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T11:14:51.625Z to 2027-01-01T11:14:52.030Z, HTTP 200, SHA-256 8756722401f94b3dddb6ced3ab25ca1f0adc89d57858ced8c9a5e37c55e91baa
+Private snapshot SHA-256 (uncompressed): 67a071207d9766580589ac5caafe2b47fe0bbc1bfda724b188ab8e0ca6bc1f81
