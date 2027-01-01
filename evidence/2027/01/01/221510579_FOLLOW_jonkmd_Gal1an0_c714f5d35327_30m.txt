@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 221510579_FOLLOW_jonkmd_Gal1an0_c714f5d35327.txt
+Original SHA-256: ffd5e1646f93912c8abe6f22db09a3a8952d77a390a59ba32700d970d689cdbe
+Change: FOLLOW @jonkmd (ID 2810368777) -> @Gal1an0 (ID 2131531148404662272)
+Original observation (UTC): 2027-01-01T22:15:10.579Z
+Verified at (UTC): 2027-01-01T22:45:21.446Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T22:15:17.215Z
+Profile response SHA-256: 4c9b66e8e36e062335a40402a18d5f1c1945eb8baab4b8c669b0b1b4fff4fad8
+Latest visible post (UTC): 2027-01-01T22:00:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1049
+GET https://api.twitter.com/2/users/2810368777/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T22:45:20.845Z to 2027-01-01T22:45:21.195Z, HTTP 200, SHA-256 d868d643a2db84e6e47c9822546bf7c9e01596b5cdda3b29a28386670e566882
+Page 2: 2027-01-01T22:45:21.198Z to 2027-01-01T22:45:21.446Z, HTTP 200, SHA-256 c99a72380b1aaa65ae6ec4b1a7bdd31f2c406a7b2fe097222fabc953bddd79ad
+Private snapshot SHA-256 (uncompressed): 19f1e249a8683b1a23f3999928d7cb8e95a5404cad0fa59d29452cbb076c5585
