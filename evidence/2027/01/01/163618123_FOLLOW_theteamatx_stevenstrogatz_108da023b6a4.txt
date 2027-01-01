@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 163618123_FOLLOW_theteamatx_stevenstrogatz_108da023b6a4
+Change: FOLLOW (inferred from account IDs)
+Source: @theteamatx (ID 1963617619) https://x.com/theteamatx
+Target: @stevenstrogatz (ID 579299426) https://x.com/stevenstrogatz
+X account fields (JSON extract): {"id":"579299426","name":"Steven Strogatz","username":"stevenstrogatz"}
+Observed at (UTC): 2027-01-01T16:36:18.123Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2107
+GET https://api.twitter.com/2/users/1963617619/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T10:59:23.394Z to 2026-12-31T10:59:23.792Z, HTTP 200, SHA-256 63248eb5e5173cb1d188dbec332db3f3d7ece06f540d44bc156156455087cd51
+Page 2: 2026-12-31T10:59:23.797Z to 2026-12-31T10:59:24.330Z, HTTP 200, SHA-256 4eb31b7f9b85bfc78f55f1f0fb8ddd12ad1422865f28f7d5d0522bdb27c0dd1c
+Page 3: 2026-12-31T10:59:24.331Z to 2026-12-31T10:59:24.592Z, HTTP 200, SHA-256 c37ac031bd90c39c544d12271720dcfeca3a9870fe7ed8734c233bbf3f64a0b5
+Private snapshot SHA-256 (uncompressed): f89b6ff82d70f72cefaee4e046b3f18d95ae3831805330664d29f432770ed19b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2108
+GET https://api.twitter.com/2/users/1963617619/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T16:36:16.688Z to 2027-01-01T16:36:17.407Z, HTTP 200, SHA-256 0c031c320f5dfcf5ac63c9524c553902f055cc2f755111d0184a2d2540d83536
+Page 2: 2027-01-01T16:36:17.410Z to 2027-01-01T16:36:17.873Z, HTTP 200, SHA-256 83d30070265ec6b606d815c67fc475a774cec3903f2a090cd04c58a4a0753f1c
+Page 3: 2027-01-01T16:36:17.875Z to 2027-01-01T16:36:18.123Z, HTTP 200, SHA-256 f656cfcd2de3d67fb3cc2bcb413fc67440c9497e6bf0baf26da3bcde04a345da
+Private snapshot SHA-256 (uncompressed): 881e6b176ab6ca3905defe012080930a42432b1705a2a20ae3fe347a997a2c8e
