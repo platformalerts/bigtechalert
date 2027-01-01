@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 221510579_FOLLOW_jonkmd_Gal1an0_c714f5d35327
+Change: FOLLOW (inferred from account IDs)
+Source: @jonkmd (ID 2810368777) https://x.com/jonkmd
+Target: @Gal1an0 (ID 2131531148404662272) https://x.com/Gal1an0
+X account fields (JSON extract): {"id":"2131531148404662272","name":"Galiano","username":"Gal1an0"}
+Observed at (UTC): 2027-01-01T22:15:10.579Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1048
+GET https://api.twitter.com/2/users/2810368777/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T11:44:11.718Z to 2027-01-01T11:44:12.261Z, HTTP 200, SHA-256 8da5cfbff6ab232fe628811c62b4a56c09428a8a819660f6d01e7d3386740e5e
+Page 2: 2027-01-01T11:44:12.265Z to 2027-01-01T11:44:12.492Z, HTTP 200, SHA-256 a442e7f39339cfc4efeca0bdc5fba6575e0970decb7f798ecd372095b553970e
+Private snapshot SHA-256 (uncompressed): 267435ff742cf794a9a8a1b32a7fd274d97cfcc6b965972db5c5ea54739de048
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1049
+GET https://api.twitter.com/2/users/2810368777/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T22:15:09.939Z to 2027-01-01T22:15:10.344Z, HTTP 200, SHA-256 d868d643a2db84e6e47c9822546bf7c9e01596b5cdda3b29a28386670e566882
+Page 2: 2027-01-01T22:15:10.347Z to 2027-01-01T22:15:10.579Z, HTTP 200, SHA-256 c99a72380b1aaa65ae6ec4b1a7bdd31f2c406a7b2fe097222fabc953bddd79ad
+Private snapshot SHA-256 (uncompressed): 2e73a5181dc6d4b216512b61045505ceb2e552a42e57eed6fe78db6f5e8cf892
