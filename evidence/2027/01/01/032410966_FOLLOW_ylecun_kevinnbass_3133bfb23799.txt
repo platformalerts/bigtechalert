@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 032410966_FOLLOW_ylecun_kevinnbass_3133bfb23799
+Change: FOLLOW (inferred from account IDs)
+Source: @ylecun (ID 48008938) https://x.com/ylecun
+Target: @kevinnbass (ID 1038726722) https://x.com/kevinnbass
+X account fields (JSON extract): {"id":"1038726722","name":"Kevin Bass","username":"kevinnbass"}
+Observed at (UTC): 2027-01-01T03:24:10.966Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 814
+GET https://api.twitter.com/2/users/48008938/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T19:46:50.999Z to 2026-12-30T19:46:51.340Z, HTTP 200, SHA-256 5bc4da2898359d7c2debad59e81bc62f6de7ccc4c218db2c8cedca9e507e9ef8
+Private snapshot SHA-256 (uncompressed): cf7690b987d1463894a2bd5a539cde8d6245f11b675958469a18e04085ed06a1
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 816
+GET https://api.twitter.com/2/users/48008938/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T03:24:10.629Z to 2027-01-01T03:24:10.966Z, HTTP 200, SHA-256 951d6e501d830e381160c02aaaed9a80416785c9d11cccc1c8042e98a17c5b19
+Private snapshot SHA-256 (uncompressed): c673049ab3851f7d4344b91f836c42f14f4341b301307e572829b6f3f0aee773
