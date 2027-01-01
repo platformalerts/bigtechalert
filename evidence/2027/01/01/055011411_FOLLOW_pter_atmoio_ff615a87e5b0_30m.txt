@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 055011411_FOLLOW_pter_atmoio_ff615a87e5b0.txt
+Original SHA-256: 693a19292308a6952bd678ed16271ae75fdd7d439539aec29f02d73e1308e43d
+Change: FOLLOW @pter (ID 14472428) -> @atmoio (ID 2012653551407808512)
+Original observation (UTC): 2027-01-01T05:50:11.411Z
+Verified at (UTC): 2027-01-01T06:20:22.360Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T05:50:12.060Z
+Profile response SHA-256: fe2a13068fbb770db99e40e6aff0fc0963c594590d77d6ea84ac2f4595f068c3
+Latest visible post (UTC): 2026-12-31T17:13:41Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 836
+GET https://api.twitter.com/2/users/14472428/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T06:20:21.849Z to 2027-01-01T06:20:22.360Z, HTTP 200, SHA-256 5cfc771f4abb872b381d841d557d6030af963eaa722ea2046484aceb05efa2e9
+Private snapshot SHA-256 (uncompressed): a0c20a6c2992d089091c111702eace39fe5b507d21f63dd2f9d8672dfff75214
