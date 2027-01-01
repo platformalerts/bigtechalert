@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 144129045_FOLLOW_stevechen_Jeremybtc_c3044c1b86a0.txt
+Original SHA-256: 12fdf5ad4c99331849ac463bae109fae4028ac2f8cc959fd027b2bd3818891b0
+Change: FOLLOW @stevechen (ID 4458791) -> @Jeremybtc (ID 1456163056829046785)
+Original observation (UTC): 2027-01-01T14:41:29.045Z
+Verified at (UTC): 2027-01-01T15:11:37.390Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T14:41:35.783Z
+Profile response SHA-256: f9345ac47f474141ee26fa9333010232cf413cec9db69d44099032dc78eb07e0
+Latest visible post (UTC): 2027-01-01T13:00:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1594
+GET https://api.twitter.com/2/users/4458791/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T15:11:36.494Z to 2027-01-01T15:11:36.973Z, HTTP 200, SHA-256 aeb7bf9c05dc8669b5b957b2863c9fde1848b1b53e1609868777b68f25ede799
+Page 2: 2027-01-01T15:11:36.976Z to 2027-01-01T15:11:37.390Z, HTTP 200, SHA-256 4bb6e7b0a2d67e41e673d1924211aeea8346b625693d55084661869c6ff360a3
+Private snapshot SHA-256 (uncompressed): c24eb964c2ff68db9599e563335d7c9cb8a803652e1215ff01a4312a721646f1
