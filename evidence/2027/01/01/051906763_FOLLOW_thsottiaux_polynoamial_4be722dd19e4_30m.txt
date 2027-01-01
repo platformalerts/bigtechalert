@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 051906763_FOLLOW_thsottiaux_polynoamial_4be722dd19e4.txt
+Original SHA-256: e5303ddb740dbfd7885767891fa2868c8694d426cbb038ff18582d14e1eb84ca
+Change: FOLLOW @thsottiaux (ID 1953337039510003712) -> @polynoamial (ID 825088493764407298)
+Original observation (UTC): 2027-01-01T05:19:06.763Z
+Verified at (UTC): 2027-01-01T05:49:09.083Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T05:19:09.089Z
+Profile response SHA-256: 33c456910c32c4d41562f017398a017ed1e7ca079045037d6c42e1a6cb46618e
+Latest visible post (UTC): 2026-12-31T23:17:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 83
+GET https://api.twitter.com/2/users/1953337039510003712/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T05:49:08.870Z to 2027-01-01T05:49:09.083Z, HTTP 200, SHA-256 f9085e0789f850d86d9f0c967bdf8df9af4a90a948fb4524552ada1149b4b77b
+Private snapshot SHA-256 (uncompressed): bf06a4b5c7abd0222c36de804b116037f304ed49eb44b45f25a24ebc7e40a61a
