@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 225537278_FOLLOW_kate_rouch_RyanWeather_48113b412286
+Change: FOLLOW (inferred from account IDs)
+Source: @kate_rouch (ID 2462442644) https://x.com/kate_rouch
+Target: @RyanWeather (ID 16117029) https://x.com/RyanWeather
+X account fields (JSON extract): {"id":"16117029","name":"Ryan Maue","username":"RyanWeather"}
+Observed at (UTC): 2027-01-01T22:55:37.278Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2956
+GET https://api.twitter.com/2/users/2462442644/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T23:50:19.300Z to 2026-12-31T23:50:19.668Z, HTTP 200, SHA-256 a5703c6d4c6fbf6d2ef805a12d23f78bb5b979fe6148f08bd676a02da2c8b3c9
+Page 2: 2026-12-31T23:50:19.672Z to 2026-12-31T23:50:20.180Z, HTTP 200, SHA-256 12939e4c222c13e3aef2463b7cf8f73524b3ea90beedfaab17dcf7f29b90fb85
+Page 3: 2026-12-31T23:50:20.187Z to 2026-12-31T23:50:20.641Z, HTTP 200, SHA-256 73917f3fc8cc53eb151426f3b0731194687d76cfa165179b005bb1dd372d8fdd
+Private snapshot SHA-256 (uncompressed): e09eae6b18bd860d84cd33a9174b60c3e54e89ee89d954a5fdbf2f7b6bf5e4e6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2956
+GET https://api.twitter.com/2/users/2462442644/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T22:55:35.908Z to 2027-01-01T22:55:36.479Z, HTTP 200, SHA-256 de44e7e06a88aa5c666bef7d9226f5f16e276e24fe081dd0c56c372ff434d282
+Page 2: 2027-01-01T22:55:36.481Z to 2027-01-01T22:55:36.861Z, HTTP 200, SHA-256 9a6c31403e9aeca65d401586d4dfb384e5d73b597ad1f92c4d310ac87e443ef1
+Page 3: 2027-01-01T22:55:36.869Z to 2027-01-01T22:55:37.278Z, HTTP 200, SHA-256 1a576d8c40f737dc72c9026f13902fab490476a8b46cb6cfda3e7eafebc23f01
+Private snapshot SHA-256 (uncompressed): aa213c71d90f5b022637acdde51cf95d767a6c98e6260a5bc0e63833ff11460e
