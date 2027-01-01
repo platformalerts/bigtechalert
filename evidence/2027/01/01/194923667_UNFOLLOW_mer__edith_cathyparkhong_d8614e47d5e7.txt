@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 194923667_UNFOLLOW_mer__edith_cathyparkhong_d8614e47d5e7
+Change: UNFOLLOW (inferred from account IDs)
+Source: @mer__edith (ID 2492917412) https://x.com/mer__edith
+Target: @cathyparkhong (ID 371794405) https://x.com/cathyparkhong
+X account fields (JSON extract): {"id":"371794405","name":"cph","username":"cathyparkhong"}
+Observed at (UTC): 2027-01-01T19:49:23.667Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4326
+GET https://api.twitter.com/2/users/2492917412/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-31T20:28:11.831Z to 2026-12-31T20:28:12.343Z, HTTP 200, SHA-256 b80ea80c63020c1410bc4bf61c06e4bf10c5e44343d48804d6f59c3e3dccc8b6
+Page 2: 2026-12-31T20:28:12.346Z to 2026-12-31T20:28:12.762Z, HTTP 200, SHA-256 6f938ca1dea7a3ce6a08c962a44968d3d0b7b0504434ec14136a1e77d4c6f9ea
+Page 3: 2026-12-31T20:28:12.764Z to 2026-12-31T20:28:13.155Z, HTTP 200, SHA-256 afba5ccb330aab9ad0313ed2efd0c49658245045f79b45df9cd6464e9ab3007a
+Page 4: 2026-12-31T20:28:13.158Z to 2026-12-31T20:28:13.599Z, HTTP 200, SHA-256 41357a20ba47f46f7bc12b1a71464ec35d84653d6330ffe79f12b7979972cfd8
+Page 5: 2026-12-31T20:28:13.602Z to 2026-12-31T20:28:13.863Z, HTTP 200, SHA-256 96eeaae58888debb2776455d70c64a35adbf19d59f6ee75a7b71428e686a7791
+Private snapshot SHA-256 (uncompressed): 6d17eea22380c40c249745b94fa41fa26e4ad2df4d7278e2647ad9b1ce209a2f
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4324
+GET https://api.twitter.com/2/users/2492917412/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T19:49:21.748Z to 2027-01-01T19:49:22.161Z, HTTP 200, SHA-256 b80ea80c63020c1410bc4bf61c06e4bf10c5e44343d48804d6f59c3e3dccc8b6
+Page 2: 2027-01-01T19:49:22.163Z to 2027-01-01T19:49:22.554Z, HTTP 200, SHA-256 04731c8673b85e4a392da60e1a19a7fad0beebff89c030f804314d98a0a499ba
+Page 3: 2027-01-01T19:49:22.557Z to 2027-01-01T19:49:22.996Z, HTTP 200, SHA-256 317a4f456f97eea6493e7b7c3761762fbe56c7ed8fca8fccb98572701b1a1d2d
+Page 4: 2027-01-01T19:49:23.002Z to 2027-01-01T19:49:23.385Z, HTTP 200, SHA-256 098343485197302c6b937832e14c93c4a2496111887d1b8c0e20d6c1c43c0665
+Page 5: 2027-01-01T19:49:23.389Z to 2027-01-01T19:49:23.667Z, HTTP 200, SHA-256 b76fce0bcb6938db2cd2548d79b041edee1424190f40eaaba3cca3aa388057c2
+Private snapshot SHA-256 (uncompressed): 14d2570d68f17d1a01a9934c021211845099707af16291e10d9c725e6f6ecd13
