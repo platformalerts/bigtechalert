@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 124318614_FOLLOW_justinsuntron_stevenstrogatz_b2faa42b4be4.txt
+Original SHA-256: 0770fe75d37c38366153af98b27a22bab813644aa289d0d6faab1ed806650aa6
+Change: FOLLOW @justinsuntron (ID 902839045356744704) -> @stevenstrogatz (ID 579299426)
+Original observation (UTC): 2027-01-01T12:43:18.614Z
+Verified at (UTC): 2027-01-01T13:13:28.818Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T12:43:22.097Z
+Profile response SHA-256: 20f5d4535f5dd9a1d276d7a16e12c50060a617514c8dff3b195b7d654d5d880d
+Latest visible post (UTC): 2026-12-28T19:17:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4001
+GET https://api.twitter.com/2/users/902839045356744704/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T13:13:26.855Z to 2027-01-01T13:13:27.285Z, HTTP 200, SHA-256 2288fc35efbd82b8fc84492b2ce670d0b23851a68eae85e6f2c35fc1fb439827
+Page 2: 2027-01-01T13:13:27.288Z to 2027-01-01T13:13:27.671Z, HTTP 200, SHA-256 4fc6e2aadc09abcffad7878cc3cfe84dd3ac82a528d1f5f4506b3f8ceb963cc6
+Page 3: 2027-01-01T13:13:27.684Z to 2027-01-01T13:13:28.070Z, HTTP 200, SHA-256 fb2cdcf5a12749d611924c3e02e700e302bc325d55d057e1e7b27011162fca1f
+Page 4: 2027-01-01T13:13:28.078Z to 2027-01-01T13:13:28.593Z, HTTP 200, SHA-256 40cc1913a321546b97c64ea85469111ae71ffdfb289802b21244b3518162f4b8
+Page 5: 2027-01-01T13:13:28.602Z to 2027-01-01T13:13:28.818Z, HTTP 200, SHA-256 edb35b2ce79eccd7c5e20ae173a187cc17548b25e9f721b77cb688865d3a428a
+Private snapshot SHA-256 (uncompressed): 7ca6092bf436b78adc1e37a553a3519808df0d7df22bf6e17e2acb7cbff8a5aa
