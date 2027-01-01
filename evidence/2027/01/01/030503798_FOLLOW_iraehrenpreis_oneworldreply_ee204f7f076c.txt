@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 030503798_FOLLOW_iraehrenpreis_oneworldreply_ee204f7f076c
+Change: FOLLOW (inferred from account IDs)
+Source: @iraehrenpreis (ID 1319781188) https://x.com/iraehrenpreis
+Target: @oneworldreply (ID 1763308762524188672) https://x.com/oneworldreply
+X account fields (JSON extract): {"id":"1763308762524188672","name":"oneWorldReply","username":"oneworldreply"}
+Observed at (UTC): 2027-01-01T03:05:03.798Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 222
+GET https://api.twitter.com/2/users/1319781188/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T19:15:26.018Z to 2026-12-30T19:15:26.282Z, HTTP 200, SHA-256 57cfce6992fd8aecd49c8538d8ae593dea447222b350b780bf2d9e91b8491ef3
+Private snapshot SHA-256 (uncompressed): 02c06d978c19bfab4c6d974333a679e90d9994cb5ead03abefc056237ca5c635
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 223
+GET https://api.twitter.com/2/users/1319781188/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T03:05:03.559Z to 2027-01-01T03:05:03.798Z, HTTP 200, SHA-256 50892ce1acd22dd75b9c9cf7752bf4b61546e76bf44f579e56683049cf6cf46c
+Private snapshot SHA-256 (uncompressed): 0be250108fb69fc3c4025d483b5a4b952620ec7308e8c18251a65f6d07abd1b4
