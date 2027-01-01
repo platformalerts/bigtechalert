@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 193712817_FOLLOW_jgebbia_IAMCaptainCrush_ae89ef2562b2
+Change: FOLLOW (inferred from account IDs)
+Source: @jgebbia (ID 11417802) https://x.com/jgebbia
+Target: @IAMCaptainCrush (ID 1577702080948600834) https://x.com/IAMCaptainCrush
+X account fields (JSON extract): {"id":"1577702080948600834","name":"CaptainCrush","username":"IAMCaptainCrush"}
+Observed at (UTC): 2027-01-01T19:37:12.817Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1505
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T02:51:10.338Z to 2027-01-01T02:51:10.737Z, HTTP 200, SHA-256 4e010e431264b367c9dedd8864a62f2d6faea0085aee499cd6097030f3b4c844
+Page 2: 2027-01-01T02:51:10.739Z to 2027-01-01T02:51:11.046Z, HTTP 200, SHA-256 f6c22e2656782879e194eaeb6166fde0fea4b1e13831170b47103723fa0cbffb
+Private snapshot SHA-256 (uncompressed): e8eb84ed21638777071b9d2a35fe735b4df088868352c0143a449ec27f7f5e55
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1506
+GET https://api.twitter.com/2/users/11417802/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T19:37:12.014Z to 2027-01-01T19:37:12.489Z, HTTP 200, SHA-256 2bad59e83a3d387d95dd484b356cf02a7e7f271e40e51a2776ffcea9613208bc
+Page 2: 2027-01-01T19:37:12.493Z to 2027-01-01T19:37:12.817Z, HTTP 200, SHA-256 19edf879d6c1399e96eb6c7e2afe3df0bd13afb23fe32a2f5d1529b03bc03779
+Private snapshot SHA-256 (uncompressed): 08aacc6374907066fc75f6e3de0532b26b177223ed82ee7f0e78acbae0747c31
