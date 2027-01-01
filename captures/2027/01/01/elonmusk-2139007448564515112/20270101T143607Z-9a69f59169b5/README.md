@@ -1,5 +1,9 @@
 # Archived X screenshot — @elonmusk
 
+> **Repost unavailable. Cause unknown.**  
+> X `post.delete` event · 2027-01-01 14:37:03 UTC  
+> [Observation record](./removal.json)
+
 ![Screenshot of the X post by @elonmusk](./screenshot.png)
 
 [Full-size image](./screenshot.png) · [Full metadata](./metadata.json)
