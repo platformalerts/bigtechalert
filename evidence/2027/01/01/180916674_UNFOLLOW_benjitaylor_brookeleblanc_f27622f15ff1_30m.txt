@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 180916674_UNFOLLOW_benjitaylor_brookeleblanc_f27622f15ff1.txt
+Original SHA-256: d11f1239c53f444d5cab1389dc7d849a7d00b2eb5eb749063f51a47258b26150
+Change: UNFOLLOW @benjitaylor (ID 2606432720) -> @brookeleblanc (ID 331382754)
+Original observation (UTC): 2027-01-01T18:09:16.674Z
+Verified at (UTC): 2027-01-01T18:39:24.162Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T18:09:27.036Z
+Profile response SHA-256: b4289473c623c8bac7d62d959f4147eb4e0c8182c8022a1e975b2a17294905ea
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 493
+GET https://api.twitter.com/2/users/2606432720/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T18:39:23.854Z to 2027-01-01T18:39:24.162Z, HTTP 200, SHA-256 da99fdf69f50519fba7af40e191d77de5b665d3ef6e7ead0a084e5f655144f33
+Private snapshot SHA-256 (uncompressed): b7cd3023603e75ad5ea5b45f80e8c99eb3b4d8b7836f01f9531580b7c35b7a46
