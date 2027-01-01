@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 041109932_FOLLOW_pdhsu_stevenstrogatz_f40399d8d4a8.txt
+Original SHA-256: 994591267ec04098032434c3aa87a3d0172a9eb75a43dc5c7538669d71ea5084
+Change: FOLLOW @pdhsu (ID 24828810) -> @stevenstrogatz (ID 579299426)
+Original observation (UTC): 2027-01-01T04:11:09.932Z
+Verified at (UTC): 2027-01-01T04:41:12.261Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T04:11:12.038Z
+Profile response SHA-256: 20f5d4535f5dd9a1d276d7a16e12c50060a617514c8dff3b195b7d654d5d880d
+Latest visible post (UTC): 2026-12-28T19:17:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3332
+GET https://api.twitter.com/2/users/24828810/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T04:41:10.598Z to 2027-01-01T04:41:10.944Z, HTTP 200, SHA-256 79624b366a6491a9751344ea6505e1d1b5c88d478c0721555228f945fe4f31fa
+Page 2: 2027-01-01T04:41:10.947Z to 2027-01-01T04:41:11.275Z, HTTP 200, SHA-256 a683510455c5dd8b75bc081a9349fa028b357d91af1d6d5ef9d59dd3b71e5552
+Page 3: 2027-01-01T04:41:11.279Z to 2027-01-01T04:41:11.767Z, HTTP 200, SHA-256 b497f85e2e85e015d99e5b4a69a1557bbfc1171c0948ab6f4102751fb76d1e95
+Page 4: 2027-01-01T04:41:11.770Z to 2027-01-01T04:41:12.261Z, HTTP 200, SHA-256 cc6e5f6bdff06b156bc0b1ab1f0963e94658da2412ce5ed4cf0773307319e0e2
+Private snapshot SHA-256 (uncompressed): 774e4091839b822a91bb866d78947caa980a2e7eee6fb55dc9d15b3700ffbeef
