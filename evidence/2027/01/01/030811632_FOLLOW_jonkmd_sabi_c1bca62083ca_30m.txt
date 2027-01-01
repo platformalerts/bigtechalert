@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 030811632_FOLLOW_jonkmd_sabi_c1bca62083ca.txt
+Original SHA-256: bf023f189291a6ef558b97d94c717fd676be87c7d275fea587f6ea2669c00588
+Change: FOLLOW @jonkmd (ID 2810368777) -> @sabi (ID 2043920477354098689)
+Original observation (UTC): 2027-01-01T03:08:11.632Z
+Verified at (UTC): 2027-01-01T03:38:20.414Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T03:08:21.416Z
+Profile response SHA-256: f409be95c40a79a24a073c499193b7cd1daf40adfb2494d5d92e53ceec8c6ba9
+Latest visible post (UTC): 2026-12-22T20:31:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1048
+GET https://api.twitter.com/2/users/2810368777/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T03:38:19.855Z to 2027-01-01T03:38:20.187Z, HTTP 200, SHA-256 cc8b2192fd6cbc3e9598b98646e69fd6e8700f17c158ef7787750e172c4d6c65
+Page 2: 2027-01-01T03:38:20.190Z to 2027-01-01T03:38:20.414Z, HTTP 200, SHA-256 a442e7f39339cfc4efeca0bdc5fba6575e0970decb7f798ecd372095b553970e
+Private snapshot SHA-256 (uncompressed): 5ebf07e31088bd686f5c28f110bbc3022f4a52840353f1112bfe71d04c2b87a2
