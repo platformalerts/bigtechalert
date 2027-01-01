@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 113724074_UNFOLLOW_kalshi_MarxIsMyNigga_05247c74685b
+Change: UNFOLLOW (inferred from account IDs)
+Source: @kalshi (ID 1071484733543079936) https://x.com/kalshi
+Target: @MarxIsMyNigga (ID 768706803068571648) https://x.com/MarxIsMyNigga
+X account fields (JSON extract): {"id":"768706803068571648","name":"This Nigga Spittin","username":"MarxIsMyNigga"}
+Observed at (UTC): 2027-01-01T11:37:24.074Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1988
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T08:53:10.475Z to 2026-12-31T08:53:10.864Z, HTTP 200, SHA-256 c130dcd128547fcf4e89f50a14a05f52c473c568ca3c9fc1cfd4e12dd075a487
+Page 2: 2026-12-31T08:53:10.871Z to 2026-12-31T08:53:11.226Z, HTTP 200, SHA-256 06a5f2b6a76e342c5b202133235c77e1b37e814b2df1817adbb8d5a4ae632437
+Private snapshot SHA-256 (uncompressed): b65689543d014a8a7d980e13582e7a10dd3f59ce279e96d985e91466e1139d2f
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1987
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T11:37:23.313Z to 2027-01-01T11:37:23.720Z, HTTP 200, SHA-256 94377086ed5693db2add04a76b56a0113829415bbe41943b72fe9986ce174a51
+Page 2: 2027-01-01T11:37:23.725Z to 2027-01-01T11:37:24.074Z, HTTP 200, SHA-256 98d25e720984513ed3326bcdee30714ad456269f6919def8449a38d32d123dd0
+Private snapshot SHA-256 (uncompressed): eebd42b047c5ab35c090d0076875e6b4a512ab93f8328f0463324ebfc6f7ad05
