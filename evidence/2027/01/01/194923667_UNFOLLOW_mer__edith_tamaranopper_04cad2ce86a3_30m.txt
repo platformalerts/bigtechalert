@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 194923667_UNFOLLOW_mer__edith_tamaranopper_04cad2ce86a3.txt
+Original SHA-256: 6fd9167f9420c2b530c7e8ad2b2be44660576461fb3840aa2ab4bcf39480cb47
+Change: UNFOLLOW @mer__edith (ID 2492917412) -> @tamaranopper (ID 2646866478)
+Original observation (UTC): 2027-01-01T19:49:23.667Z
+Verified at (UTC): 2027-01-01T20:19:26.800Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T19:49:25.283Z
+Profile response SHA-256: 7e5934b1899da866a32a1488080f99d84ff78c2f85cf1ee003075f3f7db49a08
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4324
+GET https://api.twitter.com/2/users/2492917412/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T20:19:24.857Z to 2027-01-01T20:19:25.345Z, HTTP 200, SHA-256 b80ea80c63020c1410bc4bf61c06e4bf10c5e44343d48804d6f59c3e3dccc8b6
+Page 2: 2027-01-01T20:19:25.348Z to 2027-01-01T20:19:25.724Z, HTTP 200, SHA-256 04731c8673b85e4a392da60e1a19a7fad0beebff89c030f804314d98a0a499ba
+Page 3: 2027-01-01T20:19:25.730Z to 2027-01-01T20:19:26.077Z, HTTP 200, SHA-256 317a4f456f97eea6493e7b7c3761762fbe56c7ed8fca8fccb98572701b1a1d2d
+Page 4: 2027-01-01T20:19:26.080Z to 2027-01-01T20:19:26.499Z, HTTP 200, SHA-256 098343485197302c6b937832e14c93c4a2496111887d1b8c0e20d6c1c43c0665
+Page 5: 2027-01-01T20:19:26.503Z to 2027-01-01T20:19:26.800Z, HTTP 200, SHA-256 b76fce0bcb6938db2cd2548d79b041edee1424190f40eaaba3cca3aa388057c2
+Private snapshot SHA-256 (uncompressed): 3b525ecefd47427d70f6b91d97c8f4c85c07368349251a2b7ca127f97e60329f
