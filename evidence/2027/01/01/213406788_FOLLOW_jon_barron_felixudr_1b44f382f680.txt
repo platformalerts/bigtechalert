@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 213406788_FOLLOW_jon_barron_felixudr_1b44f382f680
+Change: FOLLOW (inferred from account IDs)
+Source: @jon_barron (ID 142783289) https://x.com/jon_barron
+Target: @felixudr (ID 148639030) https://x.com/felixudr
+X account fields (JSON extract): {"id":"148639030","name":"Felix Xu","username":"felixudr"}
+Observed at (UTC): 2027-01-01T21:34:06.788Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1459
+GET https://api.twitter.com/2/users/142783289/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T13:45:10.036Z to 2027-01-01T13:45:10.415Z, HTTP 200, SHA-256 549d1cf10960236bf9b18bbac163c66acf04246b87863c39988711a50e3129ad
+Page 2: 2027-01-01T13:45:10.420Z to 2027-01-01T13:45:10.707Z, HTTP 200, SHA-256 334f66e1a6280d8560ddd19093384b337acac5e9ade4e1dd8160465f38f7cae6
+Private snapshot SHA-256 (uncompressed): c0cec7b3c987e766d9592b9a9d17541a0f3b388145450ad9cfaf3761b8e2c506
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1460
+GET https://api.twitter.com/2/users/142783289/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T21:34:05.928Z to 2027-01-01T21:34:06.493Z, HTTP 200, SHA-256 8e7994b5ec29f0e6ed7d018c25da7f0f1915fb0a0b181339e23d65e3e18f64b7
+Page 2: 2027-01-01T21:34:06.495Z to 2027-01-01T21:34:06.788Z, HTTP 200, SHA-256 ca3c0bdebaf20bc7a2aaa222ef38e00b7ad0f30a174824dd48b20107ba7c2369
+Private snapshot SHA-256 (uncompressed): 441dcc0033396eb8eda40587e596595b4dc950809044a009a630a07d6ef294d9
