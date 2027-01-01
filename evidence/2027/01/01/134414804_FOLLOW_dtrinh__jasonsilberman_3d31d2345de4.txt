@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 134414804_FOLLOW_dtrinh__jasonsilberman_3d31d2345de4
+Change: FOLLOW (inferred from account IDs)
+Source: @dtrinh (ID 2146141) https://x.com/dtrinh
+Target: @_jasonsilberman (ID 396740626) https://x.com/_jasonsilberman
+X account fields (JSON extract): {"id":"396740626","name":"jason silberman","username":"_jasonsilberman"}
+Observed at (UTC): 2027-01-01T13:44:14.804Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3298
+GET https://api.twitter.com/2/users/2146141/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T19:42:17.013Z to 2026-12-31T19:42:17.435Z, HTTP 200, SHA-256 64ec68dc3199b2d850763f28b57521a14249863e67d50387d180581103e5d242
+Page 2: 2026-12-31T19:42:17.440Z to 2026-12-31T19:42:17.822Z, HTTP 200, SHA-256 4506f9686917f6e205107e7992a483f4adf527a161f5296e62e7dac844238791
+Page 3: 2026-12-31T19:42:17.829Z to 2026-12-31T19:42:18.344Z, HTTP 200, SHA-256 0670f6a4bf2810a362bc63942977e357d63179a7752e0cd723c8f2cc017d03b4
+Page 4: 2026-12-31T19:42:18.349Z to 2026-12-31T19:42:18.652Z, HTTP 200, SHA-256 e5143875d54fb8ecda8f4a35767561b2b8bdee1eb78e2d872bd72799ebd90868
+Private snapshot SHA-256 (uncompressed): 3e7b38efdc4180bbed3765fc102b943647b60a4fe7f81fb5c86b754b352a9fe0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3299
+GET https://api.twitter.com/2/users/2146141/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T13:44:13.292Z to 2027-01-01T13:44:13.670Z, HTTP 200, SHA-256 1ec4af17041645be4fb25f43de12bd69c2e69b07e594368c57bf92ae70ded1a1
+Page 2: 2027-01-01T13:44:13.675Z to 2027-01-01T13:44:14.104Z, HTTP 200, SHA-256 96560790bc3194f96e40845faf5f4e8bb5736316677ecbeeda429c996ea68e12
+Page 3: 2027-01-01T13:44:14.108Z to 2027-01-01T13:44:14.512Z, HTTP 200, SHA-256 0085bdf9789f2e932f215516ebf8fe77c917d95f3afd83e162897067f0687d4c
+Page 4: 2027-01-01T13:44:14.516Z to 2027-01-01T13:44:14.804Z, HTTP 200, SHA-256 6b4f8791aaa90953b779bf0ee6079ff39eb19ae146143d1b23f93a2d0c8585b3
+Private snapshot SHA-256 (uncompressed): 4fe05094476ede1a668f2437ef2429db307b6ad6290dad715eb3bc954319a8d3
