@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 070408123_FOLLOW_willdepue_flenfrie_67f5fc65e3c2.txt
+Original SHA-256: 3ce5bf3421d2a9d0e1059786c0d4c07a92c9cadfdb9b41f84cb477b5e5d26197
+Change: FOLLOW @willdepue (ID 998575387067142144) -> @flenfrie (ID 1565996561171066880)
+Original observation (UTC): 2027-01-01T07:04:08.123Z
+Verified at (UTC): 2027-01-01T07:34:12.194Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T07:04:10.029Z
+Profile response SHA-256: c3f02e676cd585e0daa70a9172fc10afd04071457fe47a3f7d9f3304002b9fe2
+Latest visible post (UTC): 2027-01-01T05:55:47Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2931
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T07:34:10.845Z to 2027-01-01T07:34:11.344Z, HTTP 200, SHA-256 351717391fb612b9403d34b5810daf21e805c78d40de8b70a6e1d9099ff3c43d
+Page 2: 2027-01-01T07:34:11.347Z to 2027-01-01T07:34:11.756Z, HTTP 200, SHA-256 d8c48cce55d9d21352a5784eab523cb4df70f664e31fcff78b37c247828f5b68
+Page 3: 2027-01-01T07:34:11.766Z to 2027-01-01T07:34:12.194Z, HTTP 200, SHA-256 57ecf2eb2800e5d414a5145aa8e73f85d03441d6c817cad3846d40c427b96723
+Private snapshot SHA-256 (uncompressed): df82de7f5a5de236c440f67cfb5bef7223286848971555554e8bce6972503f7c
