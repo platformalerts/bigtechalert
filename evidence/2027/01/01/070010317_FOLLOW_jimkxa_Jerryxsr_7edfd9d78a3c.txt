@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 070010317_FOLLOW_jimkxa_Jerryxsr_7edfd9d78a3c
+Change: FOLLOW (inferred from account IDs)
+Source: @jimkxa (ID 2596655520) https://x.com/jimkxa
+Target: @Jerryxsr (ID 1185512385773096960) https://x.com/Jerryxsr
+X account fields (JSON extract): {"id":"1185512385773096960","name":"Jerry","username":"Jerryxsr"}
+Observed at (UTC): 2027-01-01T07:00:10.317Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 178
+GET https://api.twitter.com/2/users/2596655520/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T18:10:17.965Z to 2026-12-30T18:10:18.221Z, HTTP 200, SHA-256 b8fce7fa0709e3f4a8e031a9bd3bf1dd410432f157833f7671f1029882e95d23
+Private snapshot SHA-256 (uncompressed): 37561204dd154ed02e70985adba81a18a755a0207a33f4916735cad579fbb35c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 180
+GET https://api.twitter.com/2/users/2596655520/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T07:00:10.068Z to 2027-01-01T07:00:10.317Z, HTTP 200, SHA-256 3ca7497587538b2283236ab833e9b751c2cccc31ee14fbe56be5ebfca736f007
+Private snapshot SHA-256 (uncompressed): 2f8836f8b33974905fce5b85a4b40ed5b5a67aee80e688ab551ea59bc246b27d
