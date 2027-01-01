@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 040022148_FOLLOW_rauchg_WilliamH0789_e929b4c23fd6.txt
+Original SHA-256: 4da48077a34789cd88399218b9676d7aa221b1af4c006b65486e98cbab584303
+Change: FOLLOW @rauchg (ID 15540222) -> @WilliamH0789 (ID 2102355781832065024)
+Original observation (UTC): 2027-01-01T04:00:22.148Z
+Verified at (UTC): 2027-01-01T04:30:25.221Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T04:00:30.865Z
+Profile response SHA-256: 3ff50e88fdf76eb8622d9c3f7943d950866b70001fb6c90f3466f609f080caab
+Latest visible post (UTC): 2026-12-31T16:44:30Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 659
+GET https://api.twitter.com/2/users/15540222/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T04:30:24.876Z to 2027-01-01T04:30:25.221Z, HTTP 200, SHA-256 cfe0740a275e4be4b03bf7a88b8acb150467f6c20377438e81cd2f03f0e302f8
+Private snapshot SHA-256 (uncompressed): bd7f3cea106e1a20025bf93d9ed270accd9f68eee3b8118adda49740e879e701
