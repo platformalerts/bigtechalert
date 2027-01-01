@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 070010317_FOLLOW_jimkxa_Jerryxsr_7edfd9d78a3c.txt
+Original SHA-256: ae987f457114a49c31b1fad6373bb143bfb9ada0065c942ade89a9b5d0c94f11
+Change: FOLLOW @jimkxa (ID 2596655520) -> @Jerryxsr (ID 1185512385773096960)
+Original observation (UTC): 2027-01-01T07:00:10.317Z
+Verified at (UTC): 2027-01-01T07:30:11.120Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T07:00:11.058Z
+Profile response SHA-256: e54fdff06dc68517355fbce8d6c077ea85429b97424e8597968b26cbed502867
+Latest visible post (UTC): 2026-12-31T15:26:48Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 180
+GET https://api.twitter.com/2/users/2596655520/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T07:30:10.862Z to 2027-01-01T07:30:11.120Z, HTTP 200, SHA-256 3ca7497587538b2283236ab833e9b751c2cccc31ee14fbe56be5ebfca736f007
+Private snapshot SHA-256 (uncompressed): deb0a2b8b9642045cca892e938592880b9272bd4cc548cf0433f1386cefb00c4
