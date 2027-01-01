@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 141004935_FOLLOW_mttgrmm_noahtrcook_d8cfbbf9c706.txt
+Original SHA-256: 748e1529c783f723da8eacf3a7b82d2f19fe19f5bfd959bbdeded386d442f0f2
+Change: FOLLOW @mttgrmm (ID 3256920204) -> @noahtrcook (ID 1472722442472808456)
+Original observation (UTC): 2027-01-01T14:10:04.935Z
+Verified at (UTC): 2027-01-01T14:40:14.188Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T14:10:06.041Z
+Profile response SHA-256: e5337e47913f19a7543b909fdaa835f12741d8b839ca61a54080018aabfe609b
+Latest visible post (UTC): 2027-01-01T05:12:11Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 783
+GET https://api.twitter.com/2/users/3256920204/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T14:40:13.862Z to 2027-01-01T14:40:14.188Z, HTTP 200, SHA-256 f6bd8dbbca8ea046a0548dc8bbf799be8633e9e6276a84c62ea06faaa532143c
+Private snapshot SHA-256 (uncompressed): 7cfd4dd52861660c8e9a41d16814fa4d2aa00b52c811adb7249baaf60ec45ba4
