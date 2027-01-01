@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 062309580_UNFOLLOW_bchesky_milesdeutscher_9aede54a7ea5
+Change: UNFOLLOW (inferred from account IDs)
+Source: @bchesky (ID 12901712) https://x.com/bchesky
+Target: @milesdeutscher (ID 1530033576) https://x.com/milesdeutscher
+X account fields (JSON extract): {"id":"1530033576","name":"Miles Deutscher","username":"milesdeutscher"}
+Observed at (UTC): 2027-01-01T06:23:09.580Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 160
+GET https://api.twitter.com/2/users/12901712/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T21:42:28.391Z to 2026-12-31T21:42:28.673Z, HTTP 200, SHA-256 f25da10f2ad9a2ff09e0ab0c158416d560fc0400189eb84487cebd417d9b7bb7
+Private snapshot SHA-256 (uncompressed): 0ad1179439afd616c1b222840e2b668fbab8c36ef6738b5cfd43a187dd7b559e
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 159
+GET https://api.twitter.com/2/users/12901712/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T06:23:09.320Z to 2027-01-01T06:23:09.580Z, HTTP 200, SHA-256 a7a4094c86c2b140d2afa94020a602ccb982c2f69893fd995a4fe7c7f53e1c52
+Private snapshot SHA-256 (uncompressed): 767cf5ccda7bb39e5925772ee9c5d20da2224e628caab30bbaaa4b3b78478014
