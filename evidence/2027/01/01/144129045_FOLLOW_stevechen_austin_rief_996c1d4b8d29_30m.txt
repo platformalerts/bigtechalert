@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 144129045_FOLLOW_stevechen_austin_rief_996c1d4b8d29.txt
+Original SHA-256: 5a54a3e161da72ebf340ec299891fef93a2e2d7faaecbfee674748980bf6fde0
+Change: FOLLOW @stevechen (ID 4458791) -> @austin_rief (ID 158610400)
+Original observation (UTC): 2027-01-01T14:41:29.045Z
+Verified at (UTC): 2027-01-01T15:11:37.390Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T14:41:35.990Z
+Profile response SHA-256: 907cc4e35c539b19bf37b8bc3b2896993c3e04b3b198c37a083af155eb5ded31
+Latest visible post (UTC): 2027-01-01T04:04:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1594
+GET https://api.twitter.com/2/users/4458791/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T15:11:36.494Z to 2027-01-01T15:11:36.973Z, HTTP 200, SHA-256 aeb7bf9c05dc8669b5b957b2863c9fde1848b1b53e1609868777b68f25ede799
+Page 2: 2027-01-01T15:11:36.976Z to 2027-01-01T15:11:37.390Z, HTTP 200, SHA-256 4bb6e7b0a2d67e41e673d1924211aeea8346b625693d55084661869c6ff360a3
+Private snapshot SHA-256 (uncompressed): c24eb964c2ff68db9599e563335d7c9cb8a803652e1215ff01a4312a721646f1
