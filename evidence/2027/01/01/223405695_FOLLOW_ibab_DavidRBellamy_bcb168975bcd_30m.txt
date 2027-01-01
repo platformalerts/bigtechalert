@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 223405695_FOLLOW_ibab_DavidRBellamy_bcb168975bcd.txt
+Original SHA-256: 441a31e5e21be867abe0c74702f6ff1b6ae5eb470c101b82618030b263b9c88f
+Change: FOLLOW @ibab (ID 1233216503626924033) -> @DavidRBellamy (ID 48723316)
+Original observation (UTC): 2027-01-01T22:34:05.695Z
+Verified at (UTC): 2027-01-01T23:04:15.226Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T22:34:10.421Z
+Profile response SHA-256: d0b0a982362d6264af2eb6bbc20ee802f099f6a1cd37702497dca96e288310f2
+Latest visible post (UTC): 2027-01-01T22:22:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 913
+GET https://api.twitter.com/2/users/1233216503626924033/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T23:04:14.856Z to 2027-01-01T23:04:15.226Z, HTTP 200, SHA-256 f4b1786e79e49de97fb1a5352a77dedf9644ff8de418f1458729b3c7c76fa395
+Private snapshot SHA-256 (uncompressed): 3439b765675be80871a7b486f533e9b3642ea4c4729e3a82104d9b8af7d5486b
