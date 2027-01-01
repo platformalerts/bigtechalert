@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 133421002_UNFOLLOW_eladgil_brookeleblanc_73ed42f826ea
+Change: UNFOLLOW (inferred from account IDs)
+Source: @eladgil (ID 6535212) https://x.com/eladgil
+Target: @brookeleblanc (ID 331382754) https://x.com/brookeleblanc
+X account fields (JSON extract): {"id":"331382754","name":"Brooke LeBlanc","username":"brookeleblanc"}
+Observed at (UTC): 2027-01-01T13:34:21.002Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1880
+GET https://api.twitter.com/2/users/6535212/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T03:51:16.022Z to 2027-01-01T03:51:16.430Z, HTTP 200, SHA-256 9e187945c866e52cc869f022475e6044d7438979a4c5ab5cd9747140beb7f926
+Page 2: 2027-01-01T03:51:16.436Z to 2027-01-01T03:51:16.786Z, HTTP 200, SHA-256 7767688b8b1baa640cd3b6943227c40e72fe3ce3fac9eaa20ed1326481f3637e
+Private snapshot SHA-256 (uncompressed): 54ede1f58ffcbc5d94d37cd3fda3f0d32405353eb2a0b51e452e76df9e4ebcf5
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1879
+GET https://api.twitter.com/2/users/6535212/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T13:34:20.300Z to 2027-01-01T13:34:20.701Z, HTTP 200, SHA-256 4cd088553848c0bb80a12e913baf6ef3465fe6995cc23ff86dddd6feb178dcb4
+Page 2: 2027-01-01T13:34:20.704Z to 2027-01-01T13:34:21.002Z, HTTP 200, SHA-256 b51fb54b19ee6c6fcfcb35b0ff29ec07ef8b0ac56b0c1e8919b299336f4647e5
+Private snapshot SHA-256 (uncompressed): bbad394816a6066fdbbeac0712206903e033cdad3041e44becf70d115e3a009a
