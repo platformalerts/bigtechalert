@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 144129045_FOLLOW_stevechen_Jeremybtc_c3044c1b86a0
+Change: FOLLOW (inferred from account IDs)
+Source: @stevechen (ID 4458791) https://x.com/stevechen
+Target: @Jeremybtc (ID 1456163056829046785) https://x.com/Jeremybtc
+X account fields (JSON extract): {"id":"1456163056829046785","name":"Jeremy","username":"Jeremybtc"}
+Observed at (UTC): 2027-01-01T14:41:29.045Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1594
+GET https://api.twitter.com/2/users/4458791/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T00:30:04.890Z to 2026-12-31T00:30:05.332Z, HTTP 200, SHA-256 29d20ba4f9ef1bdb321fa227950345568e3678371f0cd05779a3218d8890c5f9
+Page 2: 2026-12-31T00:30:05.341Z to 2026-12-31T00:30:05.692Z, HTTP 200, SHA-256 73b5d93d46cb63e722b10d5e97830ea8fbed1cee9416123c78aee7657c326194
+Private snapshot SHA-256 (uncompressed): b305b47537ed6611eeb2194ee028d1bfb001b123de0d4ffe28cfe5a0f355a54b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1594
+GET https://api.twitter.com/2/users/4458791/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T14:41:28.201Z to 2027-01-01T14:41:28.736Z, HTTP 200, SHA-256 aeb7bf9c05dc8669b5b957b2863c9fde1848b1b53e1609868777b68f25ede799
+Page 2: 2027-01-01T14:41:28.741Z to 2027-01-01T14:41:29.045Z, HTTP 200, SHA-256 4bb6e7b0a2d67e41e673d1924211aeea8346b625693d55084661869c6ff360a3
+Private snapshot SHA-256 (uncompressed): 666c60d3cafd83013f95409366835888885db5eaaee54e29452513a5b0baa04d
