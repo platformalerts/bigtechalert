@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 003606433_FOLLOW_palmerluckey_heinenbros_13ccd49ece4f
+Change: FOLLOW (inferred from account IDs)
+Source: @palmerluckey (ID 294306372) https://x.com/palmerluckey
+Target: @heinenbros (ID 1686459124031045646) https://x.com/heinenbros
+X account fields (JSON extract): {"id":"1686459124031045646","name":"Daniel Heinen","username":"heinenbros"}
+Observed at (UTC): 2027-01-01T00:36:06.433Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2365
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T23:35:10.376Z to 2026-12-31T23:35:10.777Z, HTTP 200, SHA-256 d73d89c4456ed53f930fcc73c49bfacbb76937d5b817d7327dce589ebdc14727
+Page 2: 2026-12-31T23:35:10.780Z to 2026-12-31T23:35:11.177Z, HTTP 200, SHA-256 63308fb6af8e9d00af61c37e2f0993957d7759c78d25afb7819aa9b6f7e1975f
+Page 3: 2026-12-31T23:35:11.183Z to 2026-12-31T23:35:11.499Z, HTTP 200, SHA-256 eb958d1452fbdf282536df9548144b3cd2ca769be9a4b2a06ac5026f8f4e4934
+Private snapshot SHA-256 (uncompressed): 1310efbf1a1f26f55f54e0705c21b6737aaa5faa04f1687159cf6e156b870e1a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2366
+GET https://api.twitter.com/2/users/294306372/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T00:36:05.116Z to 2027-01-01T00:36:05.567Z, HTTP 200, SHA-256 98df31536ce79368bab029fee192bfef911498bd91d4fb41b91a3ca27d84a0f1
+Page 2: 2027-01-01T00:36:05.570Z to 2027-01-01T00:36:06.099Z, HTTP 200, SHA-256 2096b4de51d075b5c09f74d6471b3e6241f232e9bb33a1012612416ad564d492
+Page 3: 2027-01-01T00:36:06.103Z to 2027-01-01T00:36:06.433Z, HTTP 200, SHA-256 2445322913222d9954b19ee6131eee7bc8eb435bdeacdca1c6974dcf67d47aaf
+Private snapshot SHA-256 (uncompressed): e4a62caa5824fd1d7b36baf3fb93ba80a86026f501689073acd608c87ccfe62b
