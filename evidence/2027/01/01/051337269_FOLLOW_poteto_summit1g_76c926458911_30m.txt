@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 051337269_FOLLOW_poteto_summit1g_76c926458911.txt
+Original SHA-256: 768a51f359a954f96b91c35882422e30f6c30af9c90a3850c533b9d435e4421a
+Change: FOLLOW @poteto (ID 2832427459) -> @summit1g (ID 1708443876)
+Original observation (UTC): 2027-01-01T05:13:37.269Z
+Verified at (UTC): 2027-01-01T05:43:43.224Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T05:13:42.539Z
+Profile response SHA-256: 51c908900b2706b17a5b74152fb272587ba81da26e71100b19c3aa8ee8fcf2f2
+Latest visible post (UTC): 2027-01-01T03:12:06Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 911
+GET https://api.twitter.com/2/users/2832427459/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T05:43:42.862Z to 2027-01-01T05:43:43.224Z, HTTP 200, SHA-256 5dfd1f7621f3c72b2f3b01484586a87e5ee3e2ef4fa37286ef182617b2281a32
+Private snapshot SHA-256 (uncompressed): 9ea1cb7b970d6f5c6fc389994fa6a750a7ee7ee03410181e6e858c214e0dd456
