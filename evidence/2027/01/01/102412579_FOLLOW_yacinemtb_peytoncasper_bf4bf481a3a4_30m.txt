@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 102412579_FOLLOW_yacinemtb_peytoncasper_bf4bf481a3a4.txt
+Original SHA-256: 73eb25756b5e038f32cd261f57dee87d1bffa55be9757dbf2109f4438b7e11ca
+Change: FOLLOW @yacinemtb (ID 1173552893003255808) -> @peytoncasper (ID 1102310576)
+Original observation (UTC): 2027-01-01T10:24:12.579Z
+Verified at (UTC): 2027-01-01T10:54:21.779Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T10:24:14.043Z
+Profile response SHA-256: 1f2b0ed2ee09f88635b6f869fec253048d66d72be410a4634ea59420a8ececba
+Latest visible post (UTC): 2027-01-01T07:44:30Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6616
+GET https://api.twitter.com/2/users/1173552893003255808/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2027-01-01T10:54:18.867Z to 2027-01-01T10:54:19.275Z, HTTP 200, SHA-256 ab2b99982c279595af09644a7546cf03d3c300fd97cf13a9d4a02049cc4efd95
+Page 2: 2027-01-01T10:54:19.278Z to 2027-01-01T10:54:19.737Z, HTTP 200, SHA-256 59bd744d269f527b3db591615cab754d2d244d5c09c923c42d44769f09a06e76
+Page 3: 2027-01-01T10:54:19.743Z to 2027-01-01T10:54:20.239Z, HTTP 200, SHA-256 ad40751c892aa384a3bf61956d99767928b09f464780a880e28fcc2a5cedf3f1
+Page 4: 2027-01-01T10:54:20.244Z to 2027-01-01T10:54:20.619Z, HTTP 200, SHA-256 01c293e192674291be1c35193e4726f527c1267de8491934d4fb5796a9eac180
+Page 5: 2027-01-01T10:54:20.634Z to 2027-01-01T10:54:21.019Z, HTTP 200, SHA-256 51f6a82a9184c658b4e41603feb929936a916053a3560a3c59fc17f52d1079ae
+Page 6: 2027-01-01T10:54:21.029Z to 2027-01-01T10:54:21.418Z, HTTP 200, SHA-256 5db8a5cd08e203c2bf84f5a61f60e4efb7b94ea1dc51b6ea119580218d7a2b0d
+Page 7: 2027-01-01T10:54:21.431Z to 2027-01-01T10:54:21.779Z, HTTP 200, SHA-256 4cffaa7f15e7180609f2b48aae8fc6935fc3f480f12a80503ae0d80a0dc3dae6
+Private snapshot SHA-256 (uncompressed): d918aef3c2dcb1a83c73b7467d18994df2a8c552da3a81af1f05bbd9bf4fc279
