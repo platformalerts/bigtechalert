@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 223405695_FOLLOW_ibab_TheRealRPuri_f97f461acca3
+Change: FOLLOW (inferred from account IDs)
+Source: @ibab (ID 1233216503626924033) https://x.com/ibab
+Target: @TheRealRPuri (ID 2402715362) https://x.com/TheRealRPuri
+X account fields (JSON extract): {"id":"2402715362","name":"raulpuri.eth","username":"TheRealRPuri"}
+Observed at (UTC): 2027-01-01T22:34:05.695Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 911
+GET https://api.twitter.com/2/users/1233216503626924033/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T09:25:05.949Z to 2026-12-31T09:25:06.425Z, HTTP 200, SHA-256 357adadaf9051dc383c1f47cb6f5c7a92546f81fe0938db659a0ebb56114c71b
+Private snapshot SHA-256 (uncompressed): 4bbca93f92e8554ce491682aad71dbeb5066f5ac5026893bf187b5441a6d8e93
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 913
+GET https://api.twitter.com/2/users/1233216503626924033/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T22:34:05.016Z to 2027-01-01T22:34:05.695Z, HTTP 200, SHA-256 f4b1786e79e49de97fb1a5352a77dedf9644ff8de418f1458729b3c7c76fa395
+Private snapshot SHA-256 (uncompressed): dc63511aa9be50b61e2f398fa74569395d1b5046b8123bf5e1758f7f2cd36c00
