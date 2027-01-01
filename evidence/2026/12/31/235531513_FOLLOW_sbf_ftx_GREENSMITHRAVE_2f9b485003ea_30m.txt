@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 235531513_FOLLOW_sbf_ftx_GREENSMITHRAVE_2f9b485003ea.txt
+Original SHA-256: 5b4c2293cdb87269a27d84009283bb7f61cac315a510defc1fd04276c35a9d90
+Change: FOLLOW @sbf_ftx (ID 1110877798820777986) -> @GREENSMITHRAVE (ID 1698697184894439424)
+Original observation (UTC): 2026-12-31T23:55:31.513Z
+Verified at (UTC): 2027-01-01T00:25:49.231Z
+Elapsed seconds: 1818
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T23:55:43.434Z
+Profile response SHA-256: 8a76ca08a9493203a41545ab5f9f2644f12df1b760c5a992142ee5298e98cb89
+Latest visible post (UTC): 2026-12-31T23:07:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3410
+GET https://api.twitter.com/2/users/1110877798820777986/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T00:25:47.718Z to 2027-01-01T00:25:48.064Z, HTTP 200, SHA-256 fdeed64639196554fecdafc442290c0227d704b4fe7341a5331fb85b52da6519
+Page 2: 2027-01-01T00:25:48.071Z to 2027-01-01T00:25:48.497Z, HTTP 200, SHA-256 d1914893e1fe17b4a8091d1964c97c4debae63f2245e7408e188ac6d808d439f
+Page 3: 2027-01-01T00:25:48.505Z to 2027-01-01T00:25:48.920Z, HTTP 200, SHA-256 841922276ecf7b7a7e92035dc5bdf8d1cb46f62785dbed40510badafebf5834f
+Page 4: 2027-01-01T00:25:48.925Z to 2027-01-01T00:25:49.231Z, HTTP 200, SHA-256 123d32b0ab8d3eb1b4430657f884f1446ae227efcb219aa0626066a9eb0c9167
+Private snapshot SHA-256 (uncompressed): d1ca3697e46099902c1f5098bfaae76207cbb635c0af63f03d5095417dca9994
