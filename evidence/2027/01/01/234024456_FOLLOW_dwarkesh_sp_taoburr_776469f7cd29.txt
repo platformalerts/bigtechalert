@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 234024456_FOLLOW_dwarkesh_sp_taoburr_776469f7cd29
+Change: FOLLOW (inferred from account IDs)
+Source: @dwarkesh_sp (ID 1209960539390201864) https://x.com/dwarkesh_sp
+Target: @taoburr (ID 3949342757) https://x.com/taoburr
+X account fields (JSON extract): {"id":"3949342757","name":"Tao Burga","username":"taoburr"}
+Observed at (UTC): 2027-01-01T23:40:24.456Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1136
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T23:56:04.330Z to 2026-12-31T23:56:04.851Z, HTTP 200, SHA-256 c9c048bf3354e6065af5d8fa3f8a9eb2e91b7ce2e0be8f763406c53809481bec
+Page 2: 2026-12-31T23:56:04.856Z to 2026-12-31T23:56:05.109Z, HTTP 200, SHA-256 0c591a1ba3820c8c955dc4f93b5e6e5fe5f4e862544b8fd9a69c7a6ab2fed7f7
+Private snapshot SHA-256 (uncompressed): 258e1c07032285382320a2fa6e1e53bc4caf6a67d4f7cec36c3495ca541c2625
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1138
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T23:40:23.805Z to 2027-01-01T23:40:24.186Z, HTTP 200, SHA-256 8e1a77d95ddd666ef2c0412df72b6d30b68ea38c8fd68f4ce122984165ac0719
+Page 2: 2027-01-01T23:40:24.187Z to 2027-01-01T23:40:24.456Z, HTTP 200, SHA-256 3d79912ecf8d54615c97d7a008fd5b686c199dd30ab963e806c2bce0f26b953b
+Private snapshot SHA-256 (uncompressed): dba071800e9f2af6ccce1696b55a16ec220cd39ad22defb680a4816ae07ee41f
