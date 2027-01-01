@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 123812489_UNFOLLOW_alive__brookeleblanc_a3b6fb9709aa.txt
+Original SHA-256: 8eb66ba7d599c0589b385303f4bb6c2d9d13ef00bfabeb3e1a385868a05698a3
+Change: UNFOLLOW @alive_ (ID 14470738) -> @brookeleblanc (ID 331382754)
+Original observation (UTC): 2027-01-01T12:38:12.489Z
+Verified at (UTC): 2027-01-01T13:08:21.885Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T12:38:18.032Z
+Profile response SHA-256: b4289473c623c8bac7d62d959f4147eb4e0c8182c8022a1e975b2a17294905ea
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4556
+GET https://api.twitter.com/2/users/14470738/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T13:08:19.963Z to 2027-01-01T13:08:20.390Z, HTTP 200, SHA-256 de83fd252cf83537fa7e93c7c6617e95efe8e68b6671a9d3e38cc259a8dd37f3
+Page 2: 2027-01-01T13:08:20.395Z to 2027-01-01T13:08:20.738Z, HTTP 200, SHA-256 99af1ca8374dcae302ffaff85e4a9ef8d2f68c74d0b0055dc36377040af690c9
+Page 3: 2027-01-01T13:08:20.745Z to 2027-01-01T13:08:21.159Z, HTTP 200, SHA-256 d4ac32d3196d6e9af9943fd6794ca6de6a6d99f9231a954eaa0b21cc26079446
+Page 4: 2027-01-01T13:08:21.167Z to 2027-01-01T13:08:21.588Z, HTTP 200, SHA-256 21c5b149e5724e23c5938826e091972da1e73f94dc9e329237b64afbd4966237
+Page 5: 2027-01-01T13:08:21.597Z to 2027-01-01T13:08:21.885Z, HTTP 200, SHA-256 36902c608ae8c3c04a10c29cf6d3bd839c4bce2e47713fca8cccaa37639a6708
+Private snapshot SHA-256 (uncompressed): ca96135db1f867b3979a0d9e1e6cf6d4345bc1c9fd24d6406674377a3ee8bf39
