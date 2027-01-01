@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 062905067_FOLLOW_thegregyang_stevenstrogatz_426dd97f521b.txt
+Original SHA-256: eae08530f658a1b39aa707ea190154ecd49944471075fe78e9be1f09a3b998df
+Change: FOLLOW @thegregyang (ID 1092693586263457792) -> @stevenstrogatz (ID 579299426)
+Original observation (UTC): 2027-01-01T06:29:05.067Z
+Verified at (UTC): 2027-01-01T06:59:06.200Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T06:29:13.058Z
+Profile response SHA-256: 20f5d4535f5dd9a1d276d7a16e12c50060a617514c8dff3b195b7d654d5d880d
+Latest visible post (UTC): 2026-12-28T19:17:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 778
+GET https://api.twitter.com/2/users/1092693586263457792/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T06:59:05.851Z to 2027-01-01T06:59:06.200Z, HTTP 200, SHA-256 4a409c95573bdedf3bf90dbd6cd195c3c4ed25800ed2da70e735b714fdc9950f
+Private snapshot SHA-256 (uncompressed): c2f19b8f603ce2691a08981e68b57166a05a8f971932ca82563ef486bb4a43f0
