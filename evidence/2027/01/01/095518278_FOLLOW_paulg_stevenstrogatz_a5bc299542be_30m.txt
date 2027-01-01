@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 095518278_FOLLOW_paulg_stevenstrogatz_a5bc299542be.txt
+Original SHA-256: e988a7f08534b0a7d9dacab7b8265ed7e065559e5be1cd5326edec57a3e06d22
+Change: FOLLOW @paulg (ID 183749519) -> @stevenstrogatz (ID 579299426)
+Original observation (UTC): 2027-01-01T09:55:18.278Z
+Verified at (UTC): 2027-01-01T10:25:21.165Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T09:55:23.806Z
+Profile response SHA-256: 20f5d4535f5dd9a1d276d7a16e12c50060a617514c8dff3b195b7d654d5d880d
+Latest visible post (UTC): 2026-12-28T19:17:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 808
+GET https://api.twitter.com/2/users/183749519/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T10:25:20.853Z to 2027-01-01T10:25:21.165Z, HTTP 200, SHA-256 d4d41ed539f755e3c43bb859cd4a39739f57d977e752790aaa82730f7a9338fd
+Private snapshot SHA-256 (uncompressed): 28b075ddc7a89f91c0d9ae6e8f2eb93bd76b4f45b618f36d934c521d2e81f422
