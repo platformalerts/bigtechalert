@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 233826370_FOLLOW_plaid_SierraPlatform_ffb79e01608b.txt
+Original SHA-256: 98ec1ae8caf6729f98503844b8ead659fee56bf07b56a569b8e68cef1d90879d
+Change: FOLLOW @plaid (ID 575818188) -> @SierraPlatform (ID 1756113959550382081)
+Original observation (UTC): 2026-12-31T23:38:26.370Z
+Verified at (UTC): 2027-01-01T00:08:34.275Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T23:38:35.812Z
+Profile response SHA-256: 78af93b5adb135466dbdc873adbc30eadcc1bfe51cb171a186ec3a1021f7e4af
+Latest visible post (UTC): 2026-12-31T23:20:28Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 517
+GET https://api.twitter.com/2/users/575818188/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T00:08:33.864Z to 2027-01-01T00:08:34.275Z, HTTP 200, SHA-256 a662ac1bb857c0823c1793e99c35a9896a73e5e3365d95046185da1c8f655298
+Private snapshot SHA-256 (uncompressed): 1d1268f2e11981ad8cdfe7e776ca881f8a1fe94e6d9af1c051b555ecc77f430d
