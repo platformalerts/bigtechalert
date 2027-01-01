@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 062309580_UNFOLLOW_bchesky_milesdeutscher_9aede54a7ea5.txt
+Original SHA-256: 65edcf70d6310eb2fd994916ea705beeed53919c88089c888589309884a7e2c7
+Change: UNFOLLOW @bchesky (ID 12901712) -> @milesdeutscher (ID 1530033576)
+Original observation (UTC): 2027-01-01T06:23:09.580Z
+Verified at (UTC): 2027-01-01T06:53:11.083Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T06:23:16.041Z
+Profile response SHA-256: b65cdf8ce2e26cddfb744470867e61432d379e1bd1d582728a52a7a9bac8a2a2
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 159
+GET https://api.twitter.com/2/users/12901712/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T06:53:10.844Z to 2027-01-01T06:53:11.083Z, HTTP 200, SHA-256 a7a4094c86c2b140d2afa94020a602ccb982c2f69893fd995a4fe7c7f53e1c52
+Private snapshot SHA-256 (uncompressed): 27f7f33e4c5b79c346d5cd4e9e4a2c24828d3243e21b2d66bc0d0cefa7c0f36b
