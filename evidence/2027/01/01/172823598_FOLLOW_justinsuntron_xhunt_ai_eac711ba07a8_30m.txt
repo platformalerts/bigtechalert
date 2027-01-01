@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 172823598_FOLLOW_justinsuntron_xhunt_ai_eac711ba07a8.txt
+Original SHA-256: 7bbbb0ea11c7aafbba85661916934a04096758eb50d402c3adfb3a2197ee2bea
+Change: FOLLOW @justinsuntron (ID 902839045356744704) -> @xhunt_ai (ID 1668887123217510401)
+Original observation (UTC): 2027-01-01T17:28:23.598Z
+Verified at (UTC): 2027-01-01T17:58:26.001Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T17:28:33.782Z
+Profile response SHA-256: 7d8b3c09e4a95f9dde8f4f8a6a5003998df7572b4fee71781d7717e39816dec9
+Latest visible post (UTC): 2027-01-01T05:53:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4003
+GET https://api.twitter.com/2/users/902839045356744704/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T17:58:23.901Z to 2027-01-01T17:58:24.345Z, HTTP 200, SHA-256 c1a78fcfca1cca0ee1b77fffd6952705e228811de9c5b6d5f05f19023fb536d8
+Page 2: 2027-01-01T17:58:24.348Z to 2027-01-01T17:58:24.710Z, HTTP 200, SHA-256 61b90cea9079772a7998a390cfa615976bb938ed2f8c88391592e6ed71bfed42
+Page 3: 2027-01-01T17:58:24.723Z to 2027-01-01T17:58:25.228Z, HTTP 200, SHA-256 dbeb4c860ca3096af9db4a9ab869ab7bb3eb272c80236c023e517fde34121c19
+Page 4: 2027-01-01T17:58:25.233Z to 2027-01-01T17:58:25.687Z, HTTP 200, SHA-256 50bf2c035ba210b69f62e1f85f629c49dba90e45d927bf2a6f011401c6cea655
+Page 5: 2027-01-01T17:58:25.693Z to 2027-01-01T17:58:26.001Z, HTTP 200, SHA-256 ba4387fc3f856cf9758e4b348687128a3a78cc8b3cfc4329b955608b60f53f3a
+Private snapshot SHA-256 (uncompressed): cc21aa3c5d3b10b6f6724106e45f3eca02688c3b527f2e48fc2261cfe573f53a
