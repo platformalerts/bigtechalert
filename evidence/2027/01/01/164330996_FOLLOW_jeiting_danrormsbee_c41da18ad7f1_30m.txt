@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 164330996_FOLLOW_jeiting_danrormsbee_c41da18ad7f1.txt
+Original SHA-256: 8fc0113a738f55977c55801aefa9dd6ef0d7dbd25ef73765f7630b20ef2d225d
+Change: FOLLOW @jeiting (ID 2381521) -> @danrormsbee (ID 1664998902045769728)
+Original observation (UTC): 2027-01-01T16:43:30.996Z
+Verified at (UTC): 2027-01-01T17:13:44.066Z
+Elapsed seconds: 1814
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T16:43:37.791Z
+Profile response SHA-256: c28503cd69af8b3776f5acce0b89c02329fba615da0c477452e5550d356119d6
+Latest visible post (UTC): 2026-12-31T23:15:30Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5120
+GET https://api.twitter.com/2/users/2381521/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2027-01-01T17:13:41.870Z to 2027-01-01T17:13:42.295Z, HTTP 200, SHA-256 490d49e962518ecec46cd1d8d15bbc0dd6997931638fd089f0c69f654a6dcf6d
+Page 2: 2027-01-01T17:13:42.298Z to 2027-01-01T17:13:42.701Z, HTTP 200, SHA-256 73ef549914dca0561d2c9334e1afe2fa595a1816ab19f548c64511e8f493affd
+Page 3: 2027-01-01T17:13:42.706Z to 2027-01-01T17:13:43.046Z, HTTP 200, SHA-256 bd9a367f809edc7db05ed518dd8d31cd669ba5cb10a0a5f79820421f16b8d3f5
+Page 4: 2027-01-01T17:13:43.052Z to 2027-01-01T17:13:43.435Z, HTTP 200, SHA-256 e8afd8cfff602883ec86dd9a3b61ed446db64b055b8fd26a8f94109ad703cec6
+Page 5: 2027-01-01T17:13:43.439Z to 2027-01-01T17:13:43.799Z, HTTP 200, SHA-256 b21a68142e974a1f1dc0f2a90becda84c6ca9913e48b79a52b54cb80e7e1060f
+Page 6: 2027-01-01T17:13:43.801Z to 2027-01-01T17:13:44.066Z, HTTP 200, SHA-256 df35eb31fc2aaabf83c6166ad3f0ec157ddde8730bc411ca2f4b5d00be2d1bc4
+Private snapshot SHA-256 (uncompressed): e0ffd63a37c32aa5a094767006ad2669095847e1ef96ddc3e3033ca752f27cc9
