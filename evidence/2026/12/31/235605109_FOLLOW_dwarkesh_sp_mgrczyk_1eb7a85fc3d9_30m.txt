@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 235605109_FOLLOW_dwarkesh_sp_mgrczyk_1eb7a85fc3d9.txt
+Original SHA-256: 3d5f3f59dabcbf68ec95dcba32f755694d6740c00636396195057898fbedc094
+Change: FOLLOW @dwarkesh_sp (ID 1209960539390201864) -> @mgrczyk (ID 820465327913865216)
+Original observation (UTC): 2026-12-31T23:56:05.109Z
+Verified at (UTC): 2027-01-01T00:26:10.472Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T23:56:06.057Z
+Profile response SHA-256: f4bcae79328b53f7f0ea239787f57d474f6f85117a4bfc2e1d88782e7b392b4f
+Latest visible post (UTC): 2026-12-28T03:03:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1136
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T00:26:09.840Z to 2027-01-01T00:26:10.238Z, HTTP 200, SHA-256 c9c048bf3354e6065af5d8fa3f8a9eb2e91b7ce2e0be8f763406c53809481bec
+Page 2: 2027-01-01T00:26:10.241Z to 2027-01-01T00:26:10.472Z, HTTP 200, SHA-256 0c591a1ba3820c8c955dc4f93b5e6e5fe5f4e862544b8fd9a69c7a6ab2fed7f7
+Private snapshot SHA-256 (uncompressed): 226b464273e423ae8be6fabfad934fa8543f1701831a19630f7855a1150d25ca
