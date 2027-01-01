@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 005408178_FOLLOW_alive__stevenstrogatz_dd8f9369a55d.txt
+Original SHA-256: da0f79e8f6f24cf6693a373ffa0c4793da72379c4a0e8e27f98a474b662ee4db
+Change: FOLLOW @alive_ (ID 14470738) -> @stevenstrogatz (ID 579299426)
+Original observation (UTC): 2027-01-01T00:54:08.178Z
+Verified at (UTC): 2027-01-01T01:24:15.736Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T00:54:10.413Z
+Profile response SHA-256: 20f5d4535f5dd9a1d276d7a16e12c50060a617514c8dff3b195b7d654d5d880d
+Latest visible post (UTC): 2026-12-28T19:17:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4557
+GET https://api.twitter.com/2/users/14470738/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T01:24:13.861Z to 2027-01-01T01:24:14.217Z, HTTP 200, SHA-256 d1f7b8e39ab9bdac7d6574924b949bc98fad99b42fd2c86f670f99aacf7e2d42
+Page 2: 2027-01-01T01:24:14.220Z to 2027-01-01T01:24:14.651Z, HTTP 200, SHA-256 c217b67310121309756344e93fe5ea1c15808aaa0b7857800e6184498e0be388
+Page 3: 2027-01-01T01:24:14.656Z to 2027-01-01T01:24:15.009Z, HTTP 200, SHA-256 8145387db3cef13b4eab693bbd6493a84065b52d7b9dacfa68e418608933bb88
+Page 4: 2027-01-01T01:24:15.015Z to 2027-01-01T01:24:15.421Z, HTTP 200, SHA-256 f4249187dd71ae59eb0f904877cabf5a35d077564d0c8089d60ee825968f8a04
+Page 5: 2027-01-01T01:24:15.425Z to 2027-01-01T01:24:15.736Z, HTTP 200, SHA-256 1c139d79e1eea3c22e79a23214d6f7be0c15f900c77586a9fd02c0e228313c03
+Private snapshot SHA-256 (uncompressed): 101e39609639c37cddf12d4bf61eb3782a901e6f7583f136077ae3da0de2af78
