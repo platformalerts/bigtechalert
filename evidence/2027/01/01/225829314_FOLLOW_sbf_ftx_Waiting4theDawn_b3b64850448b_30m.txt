@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 225829314_FOLLOW_sbf_ftx_Waiting4theDawn_b3b64850448b.txt
+Original SHA-256: 9ecd717122360c23d8b24ff90b17b72645d1b238e0c5c6e9894ed77bd8a3d241
+Change: FOLLOW @sbf_ftx (ID 1110877798820777986) -> @Waiting4theDawn (ID 1728318237853822976)
+Original observation (UTC): 2027-01-01T22:58:29.314Z
+Verified at (UTC): 2027-01-01T23:28:37.702Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T22:58:39.069Z
+Profile response SHA-256: 57f544f2678046864749ee8240ec4167a32aa6f85b7e1bf637b96425d68bd429
+Latest visible post (UTC): 2027-01-01T18:10:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3410
+GET https://api.twitter.com/2/users/1110877798820777986/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T23:28:35.784Z to 2027-01-01T23:28:36.432Z, HTTP 200, SHA-256 e760052ab414d09b0ff03f3adf58a52ff580d1feceacad6b6f7cb077e8c588de
+Page 2: 2027-01-01T23:28:36.434Z to 2027-01-01T23:28:36.968Z, HTTP 200, SHA-256 ef06b14c324dd8aa72d047f61fc43da1a52ab42eaa0dc6415ee83999578b0fcd
+Page 3: 2027-01-01T23:28:36.977Z to 2027-01-01T23:28:37.360Z, HTTP 200, SHA-256 841922276ecf7b7a7e92035dc5bdf8d1cb46f62785dbed40510badafebf5834f
+Page 4: 2027-01-01T23:28:37.370Z to 2027-01-01T23:28:37.702Z, HTTP 200, SHA-256 d9945d90cd5d4561243a7426dbd3f0af52e696a59e48dc7da7dd52cb9be3c212
+Private snapshot SHA-256 (uncompressed): 78139fef5b8ae33e46694bdb314cba77c35d285b8c53974fe98774bc150e2494
