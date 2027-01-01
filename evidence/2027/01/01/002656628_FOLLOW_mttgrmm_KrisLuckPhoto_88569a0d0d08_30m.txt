@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 002656628_FOLLOW_mttgrmm_KrisLuckPhoto_88569a0d0d08.txt
+Original SHA-256: b5bb890529d8d4d57d1af0bd3419f0488f6b0bd09f4c90a2492d4fa4da038782
+Change: FOLLOW @mttgrmm (ID 3256920204) -> @KrisLuckPhoto (ID 1059948007599235072)
+Original observation (UTC): 2027-01-01T00:26:56.628Z
+Verified at (UTC): 2027-01-01T00:57:04.155Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T00:27:02.365Z
+Profile response SHA-256: d4530d34be3c89bac140b5b46075491136724ba3b35d384fb01244b7dc76df9e
+Latest visible post (UTC): 2026-12-31T22:55:12Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 782
+GET https://api.twitter.com/2/users/3256920204/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T00:57:03.858Z to 2027-01-01T00:57:04.155Z, HTTP 200, SHA-256 120dee2cf5737a28e4609c7dba50b897d3a4617ef543fe43a80ec04ab6e23c94
+Private snapshot SHA-256 (uncompressed): 0eba499245d3f3010f4be14f3f84f8ae4a9a959f0ec68a797d7ecaaebef4963d
