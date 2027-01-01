@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 223405695_FOLLOW_ibab_TheRealRPuri_f97f461acca3.txt
+Original SHA-256: 0a088e0889f3ca2930d656a95b781bf449c7097f32956cded3d13fcb3b874a9a
+Change: FOLLOW @ibab (ID 1233216503626924033) -> @TheRealRPuri (ID 2402715362)
+Original observation (UTC): 2027-01-01T22:34:05.695Z
+Verified at (UTC): 2027-01-01T23:04:15.226Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2027-01-01T22:34:10.762Z
+Profile response SHA-256: 65fff88f0cc016836fbd033c5196cc89bdf1c05a8b2fac41b0d56f6e1ae1d23c
+Latest visible post (UTC): 2026-04-21T12:27:44Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 913
+GET https://api.twitter.com/2/users/1233216503626924033/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T23:04:14.856Z to 2027-01-01T23:04:15.226Z, HTTP 200, SHA-256 f4b1786e79e49de97fb1a5352a77dedf9644ff8de418f1458729b3c7c76fa395
+Private snapshot SHA-256 (uncompressed): 3439b765675be80871a7b486f533e9b3642ea4c4729e3a82104d9b8af7d5486b
