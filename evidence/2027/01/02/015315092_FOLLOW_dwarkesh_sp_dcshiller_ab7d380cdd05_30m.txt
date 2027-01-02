@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 015315092_FOLLOW_dwarkesh_sp_dcshiller_ab7d380cdd05.txt
+Original SHA-256: cfb4ab1d20621d16ee69a34f62fef81bf78fcd2ed5dc0ae7969103219fc3e40a
+Change: FOLLOW @dwarkesh_sp (ID 1209960539390201864) -> @dcshiller (ID 2783161332)
+Original observation (UTC): 2027-01-02T01:53:15.092Z
+Verified at (UTC): 2027-01-02T02:23:19.471Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T01:53:22.553Z
+Profile response SHA-256: 921a8b3098df7bb70b52156192791af2f098fed7e42e78b7cd3de9afaf1c420d
+Latest visible post (UTC): 2027-01-01T19:11:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1139
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T02:23:18.843Z to 2027-01-02T02:23:19.222Z, HTTP 200, SHA-256 0622c28bd2f6fee6076edb92d3024a06da9fcd9e0a2e2575eda3ba7a527161bd
+Page 2: 2027-01-02T02:23:19.224Z to 2027-01-02T02:23:19.471Z, HTTP 200, SHA-256 4b483509d0f47c3dedffe569bfc2bbcc114b7df839e4a7cc756711ebcdd09746
+Private snapshot SHA-256 (uncompressed): 768abe5b7fe42047e89db5c71c2763991b982ce4689e0f350bce9f1210fe0704
