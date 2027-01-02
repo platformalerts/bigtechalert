@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 073614634_FOLLOW_timsweeneyepic_EKokemoor_97d3a47acabe
+Change: FOLLOW (inferred from account IDs)
+Source: @timsweeneyepic (ID 1686323288) https://x.com/timsweeneyepic
+Target: @EKokemoor (ID 1159179478582603776) https://x.com/EKokemoor
+X account fields (JSON extract): {"id":"1159179478582603776","name":"Evelyn Kokemoor","username":"EKokemoor"}
+Observed at (UTC): 2027-01-02T07:36:14.634Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1287
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T01:27:04.962Z to 2027-01-02T01:27:05.356Z, HTTP 200, SHA-256 22b7a6f4f18a29bb6b5a143c54a721cce706317c74ef5f9a49044b2aae3b3aa6
+Page 2: 2027-01-02T01:27:05.362Z to 2027-01-02T01:27:05.646Z, HTTP 200, SHA-256 1c0c8bbbfa424c193f178809d7da7019a69320dab9f538ed762eeb7209a72e3c
+Private snapshot SHA-256 (uncompressed): d7ff1a9aa3bf4c027695db1024541625c857718f85ce1be0f12368e015d9cd25
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1288
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T07:36:13.967Z to 2027-01-02T07:36:14.355Z, HTTP 200, SHA-256 a0113ef08ecf9ea287ee61bcdee7420573235999b01c52e4ffc7e00de4fcba0c
+Page 2: 2027-01-02T07:36:14.356Z to 2027-01-02T07:36:14.634Z, HTTP 200, SHA-256 98658118f8c4daec0744d88f9d01810c2da06cc7dbf8d9ffd0277adf531d6f15
+Private snapshot SHA-256 (uncompressed): 7e129ac902f5e57ed2dd47967d823c4da0dfcadcfd3e4c3ba43a946ca9a458b6
