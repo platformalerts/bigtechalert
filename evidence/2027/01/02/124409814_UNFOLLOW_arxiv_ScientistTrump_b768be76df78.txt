@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 124409814_UNFOLLOW_arxiv_ScientistTrump_b768be76df78
+Change: UNFOLLOW (inferred from account IDs)
+Source: @arxiv (ID 808633423300624384) https://x.com/arxiv
+Target: @ScientistTrump (ID 749779355694313472) https://x.com/ScientistTrump
+X account fields (JSON extract): {"id":"749779355694313472","name":"Donald J. Trump, Ph.D.","username":"ScientistTrump"}
+Observed at (UTC): 2027-01-02T12:44:09.814Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 184
+GET https://api.twitter.com/2/users/808633423300624384/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T21:15:10.373Z to 2027-01-01T21:15:10.662Z, HTTP 200, SHA-256 b532fd5836b16222053f248202a2b5b6171f092eeb7178d76ceb5c92c2cb023d
+Private snapshot SHA-256 (uncompressed): 4333cbdb32b846d342ff2e176cecb66e90f116128ab99db23d2b914102832a8c
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 183
+GET https://api.twitter.com/2/users/808633423300624384/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T12:44:09.555Z to 2027-01-02T12:44:09.814Z, HTTP 200, SHA-256 2ad2017c7625dc2096c620a9ae379eb7de3ef22a37e173a4a3a7bf61e46473bd
+Private snapshot SHA-256 (uncompressed): 70d5bb03cc8a137eef4772488ba0283acf93c1823f5cf17fcaae8a5165dde763
