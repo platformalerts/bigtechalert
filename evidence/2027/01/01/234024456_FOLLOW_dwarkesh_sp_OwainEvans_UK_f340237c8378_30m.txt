@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234024456_FOLLOW_dwarkesh_sp_OwainEvans_UK_f340237c8378.txt
+Original SHA-256: f1b119efb0db0cbba6644cca9da861d235825e3ab5163e240d75f3f132a220a5
+Change: FOLLOW @dwarkesh_sp (ID 1209960539390201864) -> @OwainEvans_UK (ID 1247872005912891392)
+Original observation (UTC): 2027-01-01T23:40:24.456Z
+Verified at (UTC): 2027-01-02T00:10:32.456Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T23:40:31.057Z
+Profile response SHA-256: e93bdee39d96744b3a658dbe3484d486e1a805590e0931acd954360beecc679a
+Latest visible post (UTC): 2027-01-01T14:15:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1138
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T00:10:31.635Z to 2027-01-02T00:10:32.209Z, HTTP 200, SHA-256 8e1a77d95ddd666ef2c0412df72b6d30b68ea38c8fd68f4ce122984165ac0719
+Page 2: 2027-01-02T00:10:32.213Z to 2027-01-02T00:10:32.456Z, HTTP 200, SHA-256 3d79912ecf8d54615c97d7a008fd5b686c199dd30ab963e806c2bce0f26b953b
+Private snapshot SHA-256 (uncompressed): 1f1dee05cabfb2e62a442592443cc55d3fe23c86268e7970cbbd8e3d135137c8
