@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 124409814_UNFOLLOW_arxiv_ScientistTrump_b768be76df78.txt
+Original SHA-256: a8f63b45b9db91be95e75936ee441b0663e3fb5cbb166b991121b6c9a7125994
+Change: UNFOLLOW @arxiv (ID 808633423300624384) -> @ScientistTrump (ID 749779355694313472)
+Original observation (UTC): 2027-01-02T12:44:09.814Z
+Verified at (UTC): 2027-01-02T13:14:10.157Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2027-01-02T12:44:12.511Z
+Profile response SHA-256: 948413d184f85b466cd123bf6e76998dc2052d6f8077b165de7baf6f216ee22c
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 183
+GET https://api.twitter.com/2/users/808633423300624384/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T13:14:09.849Z to 2027-01-02T13:14:10.157Z, HTTP 200, SHA-256 2ad2017c7625dc2096c620a9ae379eb7de3ef22a37e173a4a3a7bf61e46473bd
+Private snapshot SHA-256 (uncompressed): d776c733c2e3ebb53a8a9db98af0f2a95ea3b9409a3d97dec02560fe74544c11
