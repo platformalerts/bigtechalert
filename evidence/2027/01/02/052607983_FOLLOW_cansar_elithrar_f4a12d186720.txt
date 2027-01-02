@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 052607983_FOLLOW_cansar_elithrar_f4a12d186720
+Change: FOLLOW (inferred from account IDs)
+Source: @cansar (ID 15775613) https://x.com/cansar
+Target: @elithrar (ID 7419782) https://x.com/elithrar
+X account fields (JSON extract): {"id":"7419782","name":"Matt Silverlock 🐀","username":"elithrar"}
+Observed at (UTC): 2027-01-02T05:26:07.983Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 376
+GET https://api.twitter.com/2/users/15775613/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T04:04:05.030Z to 2027-01-02T04:04:05.356Z, HTTP 200, SHA-256 77e9b96633cff642f21f43ecf670da1a24ac883543844ef0cd9d05520f7a9656
+Private snapshot SHA-256 (uncompressed): 4258abec5a1fb7438747683b00fdaf9fa63fdcd609df4b80f1471df6eb69b9c9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 377
+GET https://api.twitter.com/2/users/15775613/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T05:26:07.684Z to 2027-01-02T05:26:07.983Z, HTTP 200, SHA-256 e78079c8ca8bf930e463bd9e925d12c5932ea8df14436819ebbe40e73d5d931a
+Private snapshot SHA-256 (uncompressed): 889e28155b862eda50189f9eada992fdc118bed4c94f78e270a45e739f701749
