@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 073614634_FOLLOW_timsweeneyepic_EKokemoor_97d3a47acabe.txt
+Original SHA-256: 8ee95a0d6966f4f429fad1da7786b9c98f4e4175bcff5409dcc13162d9c39161
+Change: FOLLOW @timsweeneyepic (ID 1686323288) -> @EKokemoor (ID 1159179478582603776)
+Original observation (UTC): 2027-01-02T07:36:14.634Z
+Verified at (UTC): 2027-01-02T08:06:25.519Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T07:36:18.117Z
+Profile response SHA-256: 5474de3ac71e1c943f1cf010d551967f43296c63463e6d082bea5d32472ab7d6
+Latest visible post (UTC): 2027-01-02T05:11:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1288
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T08:06:24.861Z to 2027-01-02T08:06:25.263Z, HTTP 200, SHA-256 a0113ef08ecf9ea287ee61bcdee7420573235999b01c52e4ffc7e00de4fcba0c
+Page 2: 2027-01-02T08:06:25.267Z to 2027-01-02T08:06:25.519Z, HTTP 200, SHA-256 98658118f8c4daec0744d88f9d01810c2da06cc7dbf8d9ffd0277adf531d6f15
+Private snapshot SHA-256 (uncompressed): 3ddf9b4ef0d7ad63e4de55682c637ec1c01d54402cc7593d4790e3eaa349e6b6
