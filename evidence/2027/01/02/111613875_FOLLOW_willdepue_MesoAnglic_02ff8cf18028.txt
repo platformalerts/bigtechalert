@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 111613875_FOLLOW_willdepue_MesoAnglic_02ff8cf18028
+Change: FOLLOW (inferred from account IDs)
+Source: @willdepue (ID 998575387067142144) https://x.com/willdepue
+Target: @MesoAnglic (ID 1846189391674298368) https://x.com/MesoAnglic
+X account fields (JSON extract): {"id":"1846189391674298368","name":"Zoso (will deactivate in september, check pinned)","username":"MesoAnglic"}
+Observed at (UTC): 2027-01-02T11:16:13.875Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2931
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T12:40:32.655Z to 2027-01-01T12:40:33.073Z, HTTP 200, SHA-256 5317476cf78b31a930b0e5c055e10e760e034c5005dc908901ae0aa7e932bae0
+Page 2: 2027-01-01T12:40:33.078Z to 2027-01-01T12:40:33.521Z, HTTP 200, SHA-256 d8c48cce55d9d21352a5784eab523cb4df70f664e31fcff78b37c247828f5b68
+Page 3: 2027-01-01T12:40:33.530Z to 2027-01-01T12:40:33.902Z, HTTP 200, SHA-256 57ecf2eb2800e5d414a5145aa8e73f85d03441d6c817cad3846d40c427b96723
+Private snapshot SHA-256 (uncompressed): fdf96b87c3c337b7cd243cda23e101c82e54b9260885b9f595fc2fd11f1003f6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2934
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T11:16:12.718Z to 2027-01-02T11:16:13.090Z, HTTP 200, SHA-256 abc8308c47a5da621e96b7bf07bada4e7a30f1a17814c1652ee873c1a6d2ef9c
+Page 2: 2027-01-02T11:16:13.097Z to 2027-01-02T11:16:13.485Z, HTTP 200, SHA-256 4b34d5e12ce06a5e02cc0e7709905a4185b86e33e61e3fa89bbe098dfe0ebda8
+Page 3: 2027-01-02T11:16:13.490Z to 2027-01-02T11:16:13.875Z, HTTP 200, SHA-256 3f9e6d871ec239085e2512d88453b8f79175ad1a16219c6dd247959b6a457ddb
+Private snapshot SHA-256 (uncompressed): e4e639030628e58c5621c46fe29ba961471f6824e635a74f273a79b85c49f084
