@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 150121101_FOLLOW_jietang_BangzhengL_c6710e1ebe85
+Change: FOLLOW (inferred from account IDs)
+Source: @jietang (ID 14776186) https://x.com/jietang
+Target: @BangzhengL (ID 1458953824882683905) https://x.com/BangzhengL
+X account fields (JSON extract): {"id":"1458953824882683905","name":"Bangzheng Li","username":"BangzhengL"}
+Observed at (UTC): 2027-01-02T15:01:21.101Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 533
+GET https://api.twitter.com/2/users/14776186/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T04:48:04.452Z to 2027-01-02T04:48:04.746Z, HTTP 200, SHA-256 ebe5605dfd24b3afca86a43e774bcd92c60f56a6d9896d4f9b6341877bc9654a
+Private snapshot SHA-256 (uncompressed): 2ef2464f4e6504ff9a243b484971112bfe263e9415fc97e2fb6e6484fa80d567
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 534
+GET https://api.twitter.com/2/users/14776186/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T15:01:20.795Z to 2027-01-02T15:01:21.101Z, HTTP 200, SHA-256 d37d9390367ea381c0954db0bed27c934c55908b8f7a815c2d7575a56d987677
+Private snapshot SHA-256 (uncompressed): 4d3b72057bb4844a6a7b6e42e492f9eebb835b6858e7851a5839238aaa8fac17
