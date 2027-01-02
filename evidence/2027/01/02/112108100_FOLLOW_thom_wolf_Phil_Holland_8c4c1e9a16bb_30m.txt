@@ -1,0 +1,32 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 112108100_FOLLOW_thom_wolf_Phil_Holland_8c4c1e9a16bb.txt
+Original SHA-256: 0b251e28d686cf33dd6aeff7ab3e96852cf25937c515e551cd7140030a5b845a
+Change: FOLLOW @thom_wolf (ID 246939962) -> @Phil_Holland (ID 8475752)
+Original observation (UTC): 2027-01-02T11:21:08.100Z
+Verified at (UTC): 2027-01-02T11:51:12.497Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T11:21:10.501Z
+Profile response SHA-256: f2db443d4199e5a68f07664c181faecea17a2363eb8f4bc58b82393ed4e03816
+Latest visible post (UTC): 2027-01-02T08:05:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 8357
+GET https://api.twitter.com/2/users/246939962/following?max_results=1000
+Pages: 9 (no further token)
+Page 1: 2027-01-02T11:51:08.848Z to 2027-01-02T11:51:09.260Z, HTTP 200, SHA-256 204e10e392d714b361687b3112010971b7fa4b0b129ca8e107ab29ed80d9887f
+Page 2: 2027-01-02T11:51:09.264Z to 2027-01-02T11:51:09.607Z, HTTP 200, SHA-256 4bb1cb7646ae607112558d7cda8b0168e14956e1c5e2c822005a91ce49d299cb
+Page 3: 2027-01-02T11:51:09.619Z to 2027-01-02T11:51:09.993Z, HTTP 200, SHA-256 76384410ccce7f88cc0ee8cb886c33ae3274144cdb5dba96e3c5151eb7fb97a9
+Page 4: 2027-01-02T11:51:10.004Z to 2027-01-02T11:51:10.487Z, HTTP 200, SHA-256 2b2f6fd956fd051be2bc8e8df723dbe6ca1bfdcbff14c8207e8314686cfae7ef
+Page 5: 2027-01-02T11:51:10.498Z to 2027-01-02T11:51:10.939Z, HTTP 200, SHA-256 e3d4037177b1361558f62e0751c91fb185bf72899e3b4ee55c63e08bb24a0ab0
+Page 6: 2027-01-02T11:51:10.949Z to 2027-01-02T11:51:11.341Z, HTTP 200, SHA-256 cd8be6e6e26c906978bf3a3bda04e1a1fe94c390942ab10400923460c3390a50
+Page 7: 2027-01-02T11:51:11.352Z to 2027-01-02T11:51:11.807Z, HTTP 200, SHA-256 e815c0c555e52d80a03b6ece1c27e72f2c9895ab8652ee6cd2626b68bf79ed89
+Page 8: 2027-01-02T11:51:11.818Z to 2027-01-02T11:51:12.228Z, HTTP 200, SHA-256 7b91e867b2e968e0e3072555ee4dafc62cf86017307453afdeff325591a110b5
+Page 9: 2027-01-02T11:51:12.238Z to 2027-01-02T11:51:12.497Z, HTTP 200, SHA-256 de46d1b79174f3a76b7a2df1ef32d406274e86e1641a0dd7c3673be55ffbf438
+Private snapshot SHA-256 (uncompressed): badf07d9a4bc3b5603a7230a99d037e3af8ff75a7ad049a10069dca2addf20ba
