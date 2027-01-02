@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 050005689_UNFOLLOW_brendaneich_galts_gooch_f72c5fcecd55.txt
+Original SHA-256: 63d8ccd3760a678184a56047596476584f764194bfe8a8bc940a0f31a32280c3
+Change: UNFOLLOW @brendaneich (ID 9533042) -> @galts_gooch (ID 1349078342838976520)
+Original observation (UTC): 2027-01-02T05:00:05.689Z
+Verified at (UTC): 2027-01-02T05:30:10.651Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-02T05:00:10.076Z
+Profile response SHA-256: 471432e453dfae9f221d1c598cbfc92f565b22b2084bdf426cc0820f5cff91cf
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1865
+GET https://api.twitter.com/2/users/9533042/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T05:30:09.857Z to 2027-01-02T05:30:10.265Z, HTTP 200, SHA-256 9038c70e77616769d13af2b32b9cb404a88d688dfb0e3050cf232be4c04f30af
+Page 2: 2027-01-02T05:30:10.268Z to 2027-01-02T05:30:10.651Z, HTTP 200, SHA-256 cffc3b748182ce5d700bb38ee94dbf5d5da0ae824922d608172dafb409501f20
+Private snapshot SHA-256 (uncompressed): 97efc6323beab1a2b80968e71fedb30e29c210538c31abb54c33db23a2e39288
