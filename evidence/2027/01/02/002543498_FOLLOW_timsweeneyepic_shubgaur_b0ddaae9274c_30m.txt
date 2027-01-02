@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 002543498_FOLLOW_timsweeneyepic_shubgaur_b0ddaae9274c.txt
+Original SHA-256: f057c5fd7277604d1e97d5332b4915af36c2f07fdbdd2c681676690a218d4732
+Change: FOLLOW @timsweeneyepic (ID 1686323288) -> @shubgaur (ID 3302979348)
+Original observation (UTC): 2027-01-02T00:25:43.498Z
+Verified at (UTC): 2027-01-02T00:55:54.044Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T00:25:47.047Z
+Profile response SHA-256: e8823d9055228b86515cf8cbb84bf9dbd16b542cde9eb0c41f7ebb6d8e7a2c5a
+Latest visible post (UTC): 2027-01-01T23:29:47Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1287
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T00:55:53.290Z to 2027-01-02T00:55:53.714Z, HTTP 200, SHA-256 22b7a6f4f18a29bb6b5a143c54a721cce706317c74ef5f9a49044b2aae3b3aa6
+Page 2: 2027-01-02T00:55:53.718Z to 2027-01-02T00:55:54.044Z, HTTP 200, SHA-256 1c0c8bbbfa424c193f178809d7da7019a69320dab9f538ed762eeb7209a72e3c
+Private snapshot SHA-256 (uncompressed): 10e9ef17c88d67c1aecaea5276575ec052910b9ad56adcac31622a0ae605e9ef
