@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 004706963_FOLLOW_trq212_JoshuaKushner_2879660bf0c7
+Change: FOLLOW (inferred from account IDs)
+Source: @trq212 (ID 352806502) https://x.com/trq212
+Target: @JoshuaKushner (ID 24617301) https://x.com/JoshuaKushner
+X account fields (JSON extract): {"id":"24617301","name":"Joshua Kushner","username":"JoshuaKushner"}
+Observed at (UTC): 2027-01-02T00:47:06.963Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2120
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T21:01:27.682Z to 2026-12-31T21:01:28.013Z, HTTP 200, SHA-256 4ac5f524385bf737fde2b3c2cc662c9b08bed4d2cd7fb71f98c148b0c545b34d
+Page 2: 2026-12-31T21:01:28.018Z to 2026-12-31T21:01:28.452Z, HTTP 200, SHA-256 cf3aec8370559d5aaa4997fbbf98b6dd61ba3d90634e2d49e40f27f803313f6d
+Page 3: 2026-12-31T21:01:28.457Z to 2026-12-31T21:01:28.686Z, HTTP 200, SHA-256 d551e0c3b76440d4216b393bfaf9c7399d1999fd52f69f76e102b5e720e1d876
+Private snapshot SHA-256 (uncompressed): cc68263a3b87a197cbb213e0bbeda0c756d891d1519b140e96564dd3a186ce74
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2122
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T00:47:05.852Z to 2027-01-02T00:47:06.283Z, HTTP 200, SHA-256 ba790608ecfddc0e2f4c2b08445db58a90dedf2216b18e6d8d0c5f7a3c6687f5
+Page 2: 2027-01-02T00:47:06.288Z to 2027-01-02T00:47:06.701Z, HTTP 200, SHA-256 c37a6bfdeddb27f855e2d932316327e722b02caf52f68f4f17dc2e0f804f18f7
+Page 3: 2027-01-02T00:47:06.705Z to 2027-01-02T00:47:06.963Z, HTTP 200, SHA-256 a777d84bc62bd02a20d5ea91ec1442d4df401d7c7d3e4020235c74a6f55dd3c0
+Private snapshot SHA-256 (uncompressed): 4202645eb56babe5d754427a857e3d69b4cdcffcef6ffbef19d029d2fec84826
