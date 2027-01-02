@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 111011318_FOLLOW_alexolegimas_eva_roytburg_516871ac152f
+Change: FOLLOW (inferred from account IDs)
+Source: @alexolegimas (ID 1761533439566639105) https://x.com/alexolegimas
+Target: @eva_roytburg (ID 1962563586808532992) https://x.com/eva_roytburg
+X account fields (JSON extract): {"id":"1962563586808532992","name":"Eva Roytburg","username":"eva_roytburg"}
+Observed at (UTC): 2027-01-02T11:10:11.318Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2195
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T17:10:26.345Z to 2027-01-01T17:10:26.808Z, HTTP 200, SHA-256 13708f215cfb5bdde22751cbbe2c01ab515f18a92c7b08ce7627f21029eca8df
+Page 2: 2027-01-01T17:10:26.812Z to 2027-01-01T17:10:27.284Z, HTTP 200, SHA-256 06a1c4ae11ae26eb51563c9d1bfc7056a4e7b570bbf96f92dc30f52a68f442c5
+Page 3: 2027-01-01T17:10:27.291Z to 2027-01-01T17:10:27.548Z, HTTP 200, SHA-256 9136a61128f5a8b8e90dab401fa5fdbf8549fdc4f325687be29e2f6a5b139d82
+Private snapshot SHA-256 (uncompressed): 8de1aed8fa208b9e6ffe47ff947430162ee418d72217d7e31835e0331b9eec77
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2196
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T11:10:10.239Z to 2027-01-02T11:10:10.663Z, HTTP 200, SHA-256 dde1ce71a78a7b33819b60d6484bc0220992aa3389116cc3ffd07ae428ea34f0
+Page 2: 2027-01-02T11:10:10.668Z to 2027-01-02T11:10:11.070Z, HTTP 200, SHA-256 25d05618f9c39dacf289ca4805508fffdc2808dd5698c7ff345aa184ce10bb43
+Page 3: 2027-01-02T11:10:11.076Z to 2027-01-02T11:10:11.318Z, HTTP 200, SHA-256 7c087a44f9c52289c1ada9db267392a726fee52278654ddf3c3e153f6e4e8303
+Private snapshot SHA-256 (uncompressed): e682493dbaf6e0423efcc0a4f59777af68dc73abf8451f46667d93712feeaa28
