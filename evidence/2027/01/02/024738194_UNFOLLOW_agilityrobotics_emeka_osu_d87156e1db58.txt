@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 024738194_UNFOLLOW_agilityrobotics_emeka_osu_d87156e1db58
+Change: UNFOLLOW (inferred from account IDs)
+Source: @agilityrobotics (ID 3216567403) https://x.com/agilityrobotics
+Target: @emeka_osu (ID 811151730121515009) https://x.com/emeka_osu
+X account fields (JSON extract): {"id":"811151730121515009","name":"Osu Joshua Emeka","username":"emeka_osu"}
+Observed at (UTC): 2027-01-02T02:47:38.194Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1772
+GET https://api.twitter.com/2/users/3216567403/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T13:14:19.708Z to 2027-01-01T13:14:20.084Z, HTTP 200, SHA-256 c384741f62a4f3609d6723af88cd780bfba35d3fd1c326b3111e19c8644e7d51
+Page 2: 2027-01-01T13:14:20.086Z to 2027-01-01T13:14:20.459Z, HTTP 200, SHA-256 29488c94a0add074ccaf4bd43c972771afeb76aa0e26734a9825594d4d96a9c9
+Private snapshot SHA-256 (uncompressed): d37c3a4332523a66895a8defb450ed2aff7727883a9a7f6ce67cf42d22de81bb
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1770
+GET https://api.twitter.com/2/users/3216567403/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T02:47:37.404Z to 2027-01-02T02:47:37.807Z, HTTP 200, SHA-256 508a6fd2d38822969e25554853fc1484a028c5170556bad9ceac61df2a212c03
+Page 2: 2027-01-02T02:47:37.811Z to 2027-01-02T02:47:38.194Z, HTTP 200, SHA-256 eff534a4526730bad310463da7cfdb0acb8680f94d677e5d0b49f0f5920f93c4
+Private snapshot SHA-256 (uncompressed): 3b414432fbe345e20c74bfc62396d86dbccd1dd60f46934d1631c33a64cbad2d
