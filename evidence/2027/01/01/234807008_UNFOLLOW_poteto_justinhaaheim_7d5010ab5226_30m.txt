@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234807008_UNFOLLOW_poteto_justinhaaheim_7d5010ab5226.txt
+Original SHA-256: 3eb6cc3a01905eac5a9f130bf44782963adc87edd49cb96852b0c2047c6cba6f
+Change: UNFOLLOW @poteto (ID 2832427459) -> @justinhaaheim (ID 21378943)
+Original observation (UTC): 2027-01-01T23:48:07.008Z
+Verified at (UTC): 2027-01-02T00:18:13.255Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T23:48:15.259Z
+Profile response SHA-256: bbbf2ffb336561f95328e3c11a30782375f6e571e3955f892b8e4ee4c4000e8c
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 911
+GET https://api.twitter.com/2/users/2832427459/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T00:18:12.884Z to 2027-01-02T00:18:13.255Z, HTTP 200, SHA-256 4e173fdb0bc0142905971d226ed44dbead99aff7551bec310ffa543f7335b07e
+Private snapshot SHA-256 (uncompressed): b4685e11853194297b2a555ceeced614941932c28b50026f6b5919825ed9da9f
