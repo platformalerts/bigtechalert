@@ -1,0 +1,27 @@
+Platform Alerts | X following list observation
+Evidence ID: 104108106_UNFOLLOW_chrispark_Trend1430797_53f99f02a0e5
+Change: UNFOLLOW (inferred from account IDs)
+Source: @chrispark (ID 2533341854) https://x.com/chrispark
+Target: @Trend1430797 (ID 2022025291817013248) https://x.com/Trend1430797
+X account fields (JSON extract): {"id":"2022025291817013248","name":"Trend Vault💫Mia","username":"Trend1430797"}
+Observed at (UTC): 2027-01-02T10:41:08.106Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2001
+GET https://api.twitter.com/2/users/2533341854/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T13:30:07.488Z to 2026-12-31T13:30:08.009Z, HTTP 200, SHA-256 0774371c7bf6aa2a7b4426cb8a4385eb7758b970393453b9058470e42e2de390
+Page 2: 2026-12-31T13:30:08.012Z to 2026-12-31T13:30:08.458Z, HTTP 200, SHA-256 b24e8c31e6ca715db8a7d8fd8e05ef5d1c2f58095b5d50d39206cb2904380ce8
+Page 3: 2026-12-31T13:30:08.463Z to 2026-12-31T13:30:08.690Z, HTTP 200, SHA-256 82969a6ab94173aa2a1bb7762cb128b700f60facfc31b98d40e0e56181e6d54c
+Private snapshot SHA-256 (uncompressed): b273e35e9ad8af5e6a515f51baa74cc0f08a19e2ac3fb7cbc13998dc64ba909b
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2000
+GET https://api.twitter.com/2/users/2533341854/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T10:41:07.208Z to 2027-01-02T10:41:07.620Z, HTTP 200, SHA-256 c0e9409c29b89c5d650f05f4ce29d9c620bd7273b353d296fd048af2dd931596
+Page 2: 2027-01-02T10:41:07.626Z to 2027-01-02T10:41:08.106Z, HTTP 200, SHA-256 18100c16a3e0b71cac23ca365645b67501f8b75520c63a16ba300a1318f7a594
+Private snapshot SHA-256 (uncompressed): c71d37599891c2e3163f03c4695e35f60f78fc81cf1c6c8549f4492af2e2b565
