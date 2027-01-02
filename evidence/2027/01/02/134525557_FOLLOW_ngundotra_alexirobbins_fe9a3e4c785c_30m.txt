@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 134525557_FOLLOW_ngundotra_alexirobbins_fe9a3e4c785c.txt
+Original SHA-256: 61bfdc9c9e537024e841a0b0a1e2c3b48b2551291edfca9b448c51bcf02474e3
+Change: FOLLOW @ngundotra (ID 2316628692) -> @alexirobbins (ID 384201102)
+Original observation (UTC): 2027-01-02T13:45:25.557Z
+Verified at (UTC): 2027-01-02T14:15:35.562Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T13:45:36.483Z
+Profile response SHA-256: f9f79a23ece0e41d99f122238d7151ad57e90abb2f3850eea0edcf023a8539fc
+Latest visible post (UTC): 2027-01-02T01:55:12Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5906
+GET https://api.twitter.com/2/users/2316628692/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2027-01-02T14:15:32.843Z to 2027-01-02T14:15:33.257Z, HTTP 200, SHA-256 c9c6aeaa03183a563372894ebe9425a269798c7712cfec9c1fa1be237fcdb0f8
+Page 2: 2027-01-02T14:15:33.262Z to 2027-01-02T14:15:33.657Z, HTTP 200, SHA-256 2a44826eb589a8d60d52d0e74bdc052a3f2719f3996d814e3fe9d1b8f8c461dd
+Page 3: 2027-01-02T14:15:33.664Z to 2027-01-02T14:15:34.097Z, HTTP 200, SHA-256 415f3f5fce4d6ce013c94a34862a103f958862ee8c21515b038fa85d92c1bf87
+Page 4: 2027-01-02T14:15:34.101Z to 2027-01-02T14:15:34.588Z, HTTP 200, SHA-256 06311b8865273fc47b8dffa7e402652bd92ae2c7bda28c830bebd284ed8a1d01
+Page 5: 2027-01-02T14:15:34.600Z to 2027-01-02T14:15:35.142Z, HTTP 200, SHA-256 080917f1089a283d7a43b0f69c3f0c23b45d508f14cb0762b401a90dcb0700be
+Page 6: 2027-01-02T14:15:35.151Z to 2027-01-02T14:15:35.562Z, HTTP 200, SHA-256 65fa28c4df68a14548394634be1f4c00478e03fbe1110754f2cd2e9cfb4456b3
+Private snapshot SHA-256 (uncompressed): d6dc57fe6817ea4a670dfff2c151670262a4593c11791e2a2a8d8e99775f3a43
