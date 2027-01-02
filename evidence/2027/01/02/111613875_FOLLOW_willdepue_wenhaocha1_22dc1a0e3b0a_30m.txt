@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 111613875_FOLLOW_willdepue_wenhaocha1_22dc1a0e3b0a.txt
+Original SHA-256: acfb598c90a2df7bd5d87f8fe041ae8a42ed3fb0033a45c45bff5114cb7b9845
+Change: FOLLOW @willdepue (ID 998575387067142144) -> @wenhaocha1 (ID 1483945570595127298)
+Original observation (UTC): 2027-01-02T11:16:13.875Z
+Verified at (UTC): 2027-01-02T11:46:16.128Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T11:16:19.745Z
+Profile response SHA-256: 5e5d15497d336da8b3e71f423b59d057272c5b00f92d4cc157e3f9ba3e93e9da
+Latest visible post (UTC): 2027-01-02T09:23:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2934
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T11:46:14.848Z to 2027-01-02T11:46:15.170Z, HTTP 200, SHA-256 abc8308c47a5da621e96b7bf07bada4e7a30f1a17814c1652ee873c1a6d2ef9c
+Page 2: 2027-01-02T11:46:15.174Z to 2027-01-02T11:46:15.642Z, HTTP 200, SHA-256 4b34d5e12ce06a5e02cc0e7709905a4185b86e33e61e3fa89bbe098dfe0ebda8
+Page 3: 2027-01-02T11:46:15.652Z to 2027-01-02T11:46:16.128Z, HTTP 200, SHA-256 3f9e6d871ec239085e2512d88453b8f79175ad1a16219c6dd247959b6a457ddb
+Private snapshot SHA-256 (uncompressed): aeec23aa8f596a8ba7dc233152b71b5dbd8d8d0518195e83beb9c1737601b08a
