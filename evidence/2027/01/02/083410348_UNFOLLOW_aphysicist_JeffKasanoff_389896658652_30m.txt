@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 083410348_UNFOLLOW_aphysicist_JeffKasanoff_389896658652.txt
+Original SHA-256: 5c8baa34be2e913398b8ad39971916666c05a1070a32bb61500e169d2fc3f10f
+Change: UNFOLLOW @aphysicist (ID 24197908) -> @JeffKasanoff (ID 3396291323)
+Original observation (UTC): 2027-01-02T08:34:10.348Z
+Verified at (UTC): 2027-01-02T09:04:21.141Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-02T08:34:15.338Z
+Profile response SHA-256: 93fec998ef5d0c800ed7f0fb6534456a4e4b60c0f46312f943c88cc923220015
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5053
+GET https://api.twitter.com/2/users/24197908/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2027-01-02T09:04:18.843Z to 2027-01-02T09:04:19.251Z, HTTP 200, SHA-256 7edd643894ebd6da9e58b667fb219afda7b88211ebf6b8150bd6fd202b4c9b8a
+Page 2: 2027-01-02T09:04:19.255Z to 2027-01-02T09:04:19.643Z, HTTP 200, SHA-256 4b5f419262d75062d588d6a1ac7209235c9549501627f5489595edd85dee68e7
+Page 3: 2027-01-02T09:04:19.648Z to 2027-01-02T09:04:20.066Z, HTTP 200, SHA-256 0a456cf567b71e006f578e65eb97e196d442f5fa0601193eff5e19dd21e53145
+Page 4: 2027-01-02T09:04:20.071Z to 2027-01-02T09:04:20.526Z, HTTP 200, SHA-256 5e53c7eef115f1dbe3800c28ff7b22ae7d15b5c1b1187ac9e96bc958055e22e2
+Page 5: 2027-01-02T09:04:20.534Z to 2027-01-02T09:04:20.909Z, HTTP 200, SHA-256 5137e3b89834cd7f4f5f37e83cbfd0145ae656c4a6a3e163526e48a610ff8a83
+Page 6: 2027-01-02T09:04:20.915Z to 2027-01-02T09:04:21.141Z, HTTP 200, SHA-256 638f081767550ca5c763bdce974d0f2ffffaf0ce8fac3de0c5e93d6eb63f1bf2
+Private snapshot SHA-256 (uncompressed): 90c386f4ea4f07cc730a02b472aff1ea680184b78dabf95ca4dd4045e2708cad
