@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 112124160_FOLLOW_photomatt_matthew_d_white_6d4b9a1b230d
+Change: FOLLOW (inferred from account IDs)
+Source: @photomatt (ID 13479) https://x.com/photomatt
+Target: @matthew_d_white (ID 2375883943) https://x.com/matthew_d_white
+X account fields (JSON extract): {"id":"2375883943","name":"Matt White","username":"matthew_d_white"}
+Observed at (UTC): 2027-01-02T11:21:24.160Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4793
+GET https://api.twitter.com/2/users/13479/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T18:05:25.448Z to 2027-01-01T18:05:25.930Z, HTTP 200, SHA-256 baa9f1e8f171d419dab9013b5246660b543676774c1856838f019eed015c251e
+Page 2: 2027-01-01T18:05:25.933Z to 2027-01-01T18:05:26.417Z, HTTP 200, SHA-256 e63498802640d2d7e1ccd412a6e1b3dd67d9519a990e56833cacb29ded52249c
+Page 3: 2027-01-01T18:05:26.420Z to 2027-01-01T18:05:26.772Z, HTTP 200, SHA-256 46a36ed5b4e1c488cbf2f5acbfdadfa1f0beb07b66255099f4f689f96885c884
+Page 4: 2027-01-01T18:05:26.778Z to 2027-01-01T18:05:27.182Z, HTTP 200, SHA-256 3cf62596fdbd1c411a9a9ee009b17ee44481a392f54f7ce60eef06f1b7d42a5a
+Page 5: 2027-01-01T18:05:27.187Z to 2027-01-01T18:05:27.531Z, HTTP 200, SHA-256 d76a43e92f25ac55afc85cd7ae1a543db6f3bb27a22cadf4ba4a00757e0c36c5
+Private snapshot SHA-256 (uncompressed): 1d80d4af18997f7371b7da90c779ba0a6913b59891ad0eccb48e1bb2100800e8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4795
+GET https://api.twitter.com/2/users/13479/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-02T11:21:21.964Z to 2027-01-02T11:21:22.516Z, HTTP 200, SHA-256 a5720b3ffa73d9d22f32e4aaf5715a3f95bd6721963d9864c47d60dceea948fb
+Page 2: 2027-01-02T11:21:22.519Z to 2027-01-02T11:21:22.890Z, HTTP 200, SHA-256 3d0ee6473d99ec5cf994c9730c051fb37ce39979161c9a27b3cf827d4ac5efbb
+Page 3: 2027-01-02T11:21:22.893Z to 2027-01-02T11:21:23.343Z, HTTP 200, SHA-256 c57134a5b84d29f51699c788cee6e1acf3452d4e7f742cb2f1ca6570592da5c4
+Page 4: 2027-01-02T11:21:23.347Z to 2027-01-02T11:21:23.846Z, HTTP 200, SHA-256 6313099a933ce1ec6b131edeb79eb063bf2b3f683fa46d0852bf3210269dbd2c
+Page 5: 2027-01-02T11:21:23.850Z to 2027-01-02T11:21:24.160Z, HTTP 200, SHA-256 0c18b305a168ddbb1fe79e78566f0e0974a72022ff065288344b929e54bbad16
+Private snapshot SHA-256 (uncompressed): 110bc4b1dad7ed003116fbd39084aab7444efaccb9fac295276355f701aa00a9
