@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 001637991_FOLLOW_kalshi_TrumpAccounts_f2b3d3995724.txt
+Original SHA-256: 2bf31871b23b057b6fbf6025d6fe5e3f1ff6be724b92b1aea8950c17ec207f8d
+Change: FOLLOW @kalshi (ID 1071484733543079936) -> @TrumpAccounts (ID 1992961913656070144)
+Original observation (UTC): 2027-01-02T00:16:37.991Z
+Verified at (UTC): 2027-01-02T00:46:48.623Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T00:16:47.021Z
+Profile response SHA-256: 06c17512299f941354e07349547f57ec268ec09c425efcb37ac0b694cdd63a26
+Latest visible post (UTC): 2026-12-31T19:27:39Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1991
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T00:46:47.859Z to 2027-01-02T00:46:48.260Z, HTTP 200, SHA-256 77618588b8812f72293e69d0b61d433cc7f0801bc2f2a6e3776a2bc105a2c1d8
+Page 2: 2027-01-02T00:46:48.264Z to 2027-01-02T00:46:48.623Z, HTTP 200, SHA-256 a7524b9cb11bdbc974cdfa3a3c5b4e8dea9dd5053b1d527c878ea3e1b9641c0d
+Private snapshot SHA-256 (uncompressed): 8870ac0bd65c27a553ae690bbcddb4787c5d877f4b65b4217707f246f73c3b6a
