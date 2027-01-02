@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 111613875_FOLLOW_willdepue_trevorkoverko_1cb8f358bbf5.txt
+Original SHA-256: 21b13e86ccbf4f22a0f12549825dbab14b4137e559e9047d157df9b713397b3c
+Change: FOLLOW @willdepue (ID 998575387067142144) -> @trevorkoverko (ID 220271144)
+Original observation (UTC): 2027-01-02T11:16:13.875Z
+Verified at (UTC): 2027-01-02T11:46:16.128Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T11:16:19.418Z
+Profile response SHA-256: 09f57169cf1a7bbda1da1cd7050c0da57c10bd1a6cea93d57ac5b659c9f2dda1
+Latest visible post (UTC): 2026-12-18T03:35:47Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2934
+GET https://api.twitter.com/2/users/998575387067142144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T11:46:14.848Z to 2027-01-02T11:46:15.170Z, HTTP 200, SHA-256 abc8308c47a5da621e96b7bf07bada4e7a30f1a17814c1652ee873c1a6d2ef9c
+Page 2: 2027-01-02T11:46:15.174Z to 2027-01-02T11:46:15.642Z, HTTP 200, SHA-256 4b34d5e12ce06a5e02cc0e7709905a4185b86e33e61e3fa89bbe098dfe0ebda8
+Page 3: 2027-01-02T11:46:15.652Z to 2027-01-02T11:46:16.128Z, HTTP 200, SHA-256 3f9e6d871ec239085e2512d88453b8f79175ad1a16219c6dd247959b6a457ddb
+Private snapshot SHA-256 (uncompressed): aeec23aa8f596a8ba7dc233152b71b5dbd8d8d0518195e83beb9c1737601b08a
