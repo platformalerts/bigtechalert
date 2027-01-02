@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 002020177_FOLLOW_friedberg_Kalshi_16931ab4de80
+Change: FOLLOW (inferred from account IDs)
+Source: @friedberg (ID 16359535) https://x.com/friedberg
+Target: @Kalshi (ID 1071484733543079936) https://x.com/Kalshi
+X account fields (JSON extract): {"id":"1071484733543079936","name":"Kalshi","username":"Kalshi"}
+Observed at (UTC): 2027-01-02T00:20:20.177Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 992
+GET https://api.twitter.com/2/users/16359535/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T23:36:20.464Z to 2027-01-01T23:36:20.949Z, HTTP 200, SHA-256 0bf66fe166170f657b51d93ae33b098ecea8d95499c2563db6120268a5ddd203
+Private snapshot SHA-256 (uncompressed): 116e464c06ebb999f6ad128de963ef44c28d2086de08361e704108e18774a311
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 993
+GET https://api.twitter.com/2/users/16359535/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T00:20:19.765Z to 2027-01-02T00:20:20.177Z, HTTP 200, SHA-256 7aa39fed16c7ab32d4ddcb73dec5c13df6677b6192fb60d97d13c5906eb1c600
+Private snapshot SHA-256 (uncompressed): ddbff63b09aca2fbc265c79fad016cd487fa0da9cfc20e803e2117594594a0bb
