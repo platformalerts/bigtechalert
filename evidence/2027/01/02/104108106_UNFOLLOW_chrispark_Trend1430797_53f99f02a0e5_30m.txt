@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 104108106_UNFOLLOW_chrispark_Trend1430797_53f99f02a0e5.txt
+Original SHA-256: 035cfd82a6518a420a4972a07b6c5da0e1318ee6672eeaf36662f3e36994a2e6
+Change: UNFOLLOW @chrispark (ID 2533341854) -> @Trend1430797 (ID 2022025291817013248)
+Original observation (UTC): 2027-01-02T10:41:08.106Z
+Verified at (UTC): 2027-01-02T11:11:15.450Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-02T10:41:09.384Z
+Profile response SHA-256: 80dd5ba644252a57393742529f3736f060b0eed7298d3e457928e190234c877e
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2000
+GET https://api.twitter.com/2/users/2533341854/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T11:11:14.540Z to 2027-01-02T11:11:14.912Z, HTTP 200, SHA-256 c0e9409c29b89c5d650f05f4ce29d9c620bd7273b353d296fd048af2dd931596
+Page 2: 2027-01-02T11:11:14.916Z to 2027-01-02T11:11:15.450Z, HTTP 200, SHA-256 18100c16a3e0b71cac23ca365645b67501f8b75520c63a16ba300a1318f7a594
+Private snapshot SHA-256 (uncompressed): 4815ea3a72bcb06ffc3324974c53435d71c833335a09b451b1f760c98dae9d32
