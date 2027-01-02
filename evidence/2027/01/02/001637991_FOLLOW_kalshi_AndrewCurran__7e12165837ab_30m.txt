@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 001637991_FOLLOW_kalshi_AndrewCurran__7e12165837ab.txt
+Original SHA-256: 8477d09b7e8c7a77b23fd12e891c7daadea5933dcadf97133283546094ddb64a
+Change: FOLLOW @kalshi (ID 1071484733543079936) -> @AndrewCurran_ (ID 1538525334781370368)
+Original observation (UTC): 2027-01-02T00:16:37.991Z
+Verified at (UTC): 2027-01-02T00:46:48.623Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T00:16:46.581Z
+Profile response SHA-256: 416008c6460bc287a799ae03877c2133a7d02f754497c93ac14c24325747b957
+Latest visible post (UTC): 2027-01-02T00:15:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1991
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T00:46:47.859Z to 2027-01-02T00:46:48.260Z, HTTP 200, SHA-256 77618588b8812f72293e69d0b61d433cc7f0801bc2f2a6e3776a2bc105a2c1d8
+Page 2: 2027-01-02T00:46:48.264Z to 2027-01-02T00:46:48.623Z, HTTP 200, SHA-256 a7524b9cb11bdbc974cdfa3a3c5b4e8dea9dd5053b1d527c878ea3e1b9641c0d
+Private snapshot SHA-256 (uncompressed): 8870ac0bd65c27a553ae690bbcddb4787c5d877f4b65b4217707f246f73c3b6a
