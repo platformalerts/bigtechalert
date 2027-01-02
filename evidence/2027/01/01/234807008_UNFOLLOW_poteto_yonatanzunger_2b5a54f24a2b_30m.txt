@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234807008_UNFOLLOW_poteto_yonatanzunger_2b5a54f24a2b.txt
+Original SHA-256: d68c1efee02b9c97c5c7d9ead9a8ef9ba20b740c25e133e054a83b04c404fc78
+Change: UNFOLLOW @poteto (ID 2832427459) -> @yonatanzunger (ID 240569603)
+Original observation (UTC): 2027-01-01T23:48:07.008Z
+Verified at (UTC): 2027-01-02T00:18:13.255Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T23:48:15.567Z
+Profile response SHA-256: 4a5c3e029fd8268cffc0f2c69f444e17d97d103b02b5b2aa9f29531005304066
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 911
+GET https://api.twitter.com/2/users/2832427459/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T00:18:12.884Z to 2027-01-02T00:18:13.255Z, HTTP 200, SHA-256 4e173fdb0bc0142905971d226ed44dbead99aff7551bec310ffa543f7335b07e
+Private snapshot SHA-256 (uncompressed): b4685e11853194297b2a555ceeced614941932c28b50026f6b5919825ed9da9f
