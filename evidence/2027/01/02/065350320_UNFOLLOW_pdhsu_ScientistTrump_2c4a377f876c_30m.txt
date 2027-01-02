@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 065350320_UNFOLLOW_pdhsu_ScientistTrump_2c4a377f876c.txt
+Original SHA-256: f1292b37e31c42fd3a5d8c0fdd8ae331cec9ab3d10561f98b033d0ac16bf132b
+Change: UNFOLLOW @pdhsu (ID 24828810) -> @ScientistTrump (ID 749779355694313472)
+Original observation (UTC): 2027-01-02T06:53:50.320Z
+Verified at (UTC): 2027-01-02T07:23:56.462Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2027-01-02T06:53:58.126Z
+Profile response SHA-256: 948413d184f85b466cd123bf6e76998dc2052d6f8077b165de7baf6f216ee22c
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3331
+GET https://api.twitter.com/2/users/24828810/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-02T07:23:55.127Z to 2027-01-02T07:23:55.450Z, HTTP 200, SHA-256 6191346cc92ab0a7e3fe7f3c9ff4f3470b74cb768919b291ac1e8ab90275c4b7
+Page 2: 2027-01-02T07:23:55.453Z to 2027-01-02T07:23:55.820Z, HTTP 200, SHA-256 a683510455c5dd8b75bc081a9349fa028b357d91af1d6d5ef9d59dd3b71e5552
+Page 3: 2027-01-02T07:23:55.824Z to 2027-01-02T07:23:56.199Z, HTTP 200, SHA-256 b7af06e6c1dc569c43d5dd864cc796364bd002a1ddc032407aa309af3cc87c9b
+Page 4: 2027-01-02T07:23:56.206Z to 2027-01-02T07:23:56.462Z, HTTP 200, SHA-256 7a490486dde803df67a618033ec11d280764ee6600d82b0f8115e311e49fd6f0
+Private snapshot SHA-256 (uncompressed): f72f736e9008719a39dd8065c77544b0d682309e2f28be35a9ac5a52231e5da6
