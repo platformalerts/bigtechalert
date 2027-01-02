@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 093712410_FOLLOW_sundarpichai_MohitOnceAgain_13027e17eccf.txt
+Original SHA-256: f5df3dac2a44a45f70cb3b71b57f5aecd5f407323d55e9221ea10bc4324a2938
+Change: FOLLOW @sundarpichai (ID 14130366) -> @MohitOnceAgain (ID 981585804026724352)
+Original observation (UTC): 2027-01-02T09:37:12.410Z
+Verified at (UTC): 2027-01-02T10:07:23.109Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T09:37:22.043Z
+Profile response SHA-256: 55bfc02359ffad7ab2e9bdab6e334fc3789c6b5d723f0b526174ee916d97553c
+Latest visible post (UTC): 2027-01-02T08:18:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 212
+GET https://api.twitter.com/2/users/14130366/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T10:07:22.848Z to 2027-01-02T10:07:23.109Z, HTTP 200, SHA-256 227f2e135b3acb8c828653e61b8c6440b79162d90c4185130f7eef4ec1ad28dc
+Private snapshot SHA-256 (uncompressed): 76c66e642a3e12c188f3c48f8a19fd8ac0f2c10e39249d81815543a2c2ea08bb
