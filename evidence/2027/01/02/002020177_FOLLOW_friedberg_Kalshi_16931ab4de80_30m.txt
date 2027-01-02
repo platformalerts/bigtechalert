@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 002020177_FOLLOW_friedberg_Kalshi_16931ab4de80.txt
+Original SHA-256: c434ebe3986908cf8a87f6a3552ece48d33110bf1be925fdca4c9efb30c07521
+Change: FOLLOW @friedberg (ID 16359535) -> @Kalshi (ID 1071484733543079936)
+Original observation (UTC): 2027-01-02T00:20:20.177Z
+Verified at (UTC): 2027-01-02T00:50:25.765Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T00:20:22.576Z
+Profile response SHA-256: 069b68650668de248012efa8e9f4bfe066892231a51a27d1c8807fe0bc0d2848
+Latest visible post (UTC): 2027-01-02T00:19:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 993
+GET https://api.twitter.com/2/users/16359535/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T00:50:25.195Z to 2027-01-02T00:50:25.765Z, HTTP 200, SHA-256 7aa39fed16c7ab32d4ddcb73dec5c13df6677b6192fb60d97d13c5906eb1c600
+Private snapshot SHA-256 (uncompressed): 6f1002ff1e00b38d2be8d47182374eafb4161261b37451158f26173d3419f248
