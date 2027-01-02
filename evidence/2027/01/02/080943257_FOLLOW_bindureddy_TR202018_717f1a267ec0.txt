@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 080943257_FOLLOW_bindureddy_TR202018_717f1a267ec0
+Change: FOLLOW (inferred from account IDs)
+Source: @bindureddy (ID 6398252) https://x.com/bindureddy
+Target: @TR202018 (ID 1480671453578096643) https://x.com/TR202018
+X account fields (JSON extract): {"id":"1480671453578096643","name":"TR20","username":"TR202018"}
+Observed at (UTC): 2027-01-02T08:09:43.257Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 310
+GET https://api.twitter.com/2/users/6398252/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T16:35:11.048Z to 2026-12-31T16:35:11.328Z, HTTP 200, SHA-256 80d027832b5486b788bfc3cbf3c4f0fa70d9d056bca1d645acdcd616bb619842
+Private snapshot SHA-256 (uncompressed): c1888e68de3c06e551bac4914e1e496cfb77cf02fc46deadaa3b6848501018d8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 311
+GET https://api.twitter.com/2/users/6398252/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T08:09:42.991Z to 2027-01-02T08:09:43.257Z, HTTP 200, SHA-256 acce6fe7f70110e62ce3b9c13bbc555cff7fee2c28a54c5fd566756a501a9fa5
+Private snapshot SHA-256 (uncompressed): c7ac31a730ba11d67cb0334df6e3a9fd69531ea8c3190a3be8130d2003f89a81
