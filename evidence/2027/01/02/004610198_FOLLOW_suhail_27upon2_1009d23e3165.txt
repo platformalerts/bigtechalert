@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 004610198_FOLLOW_suhail_27upon2_1009d23e3165
+Change: FOLLOW (inferred from account IDs)
+Source: @suhail (ID 793023) https://x.com/suhail
+Target: @27upon2 (ID 757396885086703616) https://x.com/27upon2
+X account fields (JSON extract): {"id":"757396885086703616","name":"Sriraam","username":"27upon2"}
+Observed at (UTC): 2027-01-02T00:46:10.198Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 737
+GET https://api.twitter.com/2/users/793023/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T17:43:07.336Z to 2026-12-31T17:43:07.749Z, HTTP 200, SHA-256 7b3063abdd219d8f2cb5500b63a6ac71a5f7e776984b6d58083323adabe93c2c
+Private snapshot SHA-256 (uncompressed): 4cef5ce294d2b9d3484d49fe5866640d53b561bfe6faa279b8ab9e416caf0c34
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 738
+GET https://api.twitter.com/2/users/793023/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T00:46:09.830Z to 2027-01-02T00:46:10.198Z, HTTP 200, SHA-256 9e8b00ea2fc83ba23f6a4ae572e16b81ffad15b9c6b7f17cf383dd491ce37225
+Private snapshot SHA-256 (uncompressed): 5d835646a134c5d3d0cedac218d97864104d329b62a36fc6c328f89a38b35fa8
