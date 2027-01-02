@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 142624057_UNFOLLOW_evanspiegel_smg_smudge_a3c9c55e8e50.txt
+Original SHA-256: 0caf367d124f6ff2c355eda96cc7d882a4d303437778d8a033e54b92da0e59ad
+Change: UNFOLLOW @evanspiegel (ID 230287527) -> @smg_smudge (ID 810566054166614016)
+Original observation (UTC): 2027-01-02T14:26:24.057Z
+Verified at (UTC): 2027-01-02T14:56:29.923Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T14:26:31.142Z
+Profile response SHA-256: e719c8f36d04ee16304aad5cbbc8a7ab05c7f7ff68f4752032c78447c34cd0a8
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 53
+GET https://api.twitter.com/2/users/230287527/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T14:56:29.692Z to 2027-01-02T14:56:29.923Z, HTTP 200, SHA-256 af373f28e1db56df6ceee5be92ccbec4a4ac6c24736dd0635b22f5d243620e4a
+Private snapshot SHA-256 (uncompressed): 9e7757bb3796e9dd45dda98cbc99b68dc2016e7266fd880af94f4a73522ef749
