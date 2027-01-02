@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 065350320_UNFOLLOW_pdhsu_ScientistTrump_2c4a377f876c
+Change: UNFOLLOW (inferred from account IDs)
+Source: @pdhsu (ID 24828810) https://x.com/pdhsu
+Target: @ScientistTrump (ID 749779355694313472) https://x.com/ScientistTrump
+X account fields (JSON extract): {"id":"749779355694313472","name":"Donald J. Trump, Ph.D.","username":"ScientistTrump"}
+Observed at (UTC): 2027-01-02T06:53:50.320Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3332
+GET https://api.twitter.com/2/users/24828810/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T16:23:15.393Z to 2027-01-01T16:23:15.838Z, HTTP 200, SHA-256 6191346cc92ab0a7e3fe7f3c9ff4f3470b74cb768919b291ac1e8ab90275c4b7
+Page 2: 2027-01-01T16:23:15.843Z to 2027-01-01T16:23:16.358Z, HTTP 200, SHA-256 a683510455c5dd8b75bc081a9349fa028b357d91af1d6d5ef9d59dd3b71e5552
+Page 3: 2027-01-01T16:23:16.363Z to 2027-01-01T16:23:16.749Z, HTTP 200, SHA-256 b497f85e2e85e015d99e5b4a69a1557bbfc1171c0948ab6f4102751fb76d1e95
+Page 4: 2027-01-01T16:23:16.755Z to 2027-01-01T16:23:17.077Z, HTTP 200, SHA-256 cc6e5f6bdff06b156bc0b1ab1f0963e94658da2412ce5ed4cf0773307319e0e2
+Private snapshot SHA-256 (uncompressed): cd4ec654a28f3351e76d9036fe940086251d6969fa5b6ee700c70230a9a01e92
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3331
+GET https://api.twitter.com/2/users/24828810/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-02T06:53:48.712Z to 2027-01-02T06:53:49.240Z, HTTP 200, SHA-256 6191346cc92ab0a7e3fe7f3c9ff4f3470b74cb768919b291ac1e8ab90275c4b7
+Page 2: 2027-01-02T06:53:49.242Z to 2027-01-02T06:53:49.639Z, HTTP 200, SHA-256 a683510455c5dd8b75bc081a9349fa028b357d91af1d6d5ef9d59dd3b71e5552
+Page 3: 2027-01-02T06:53:49.646Z to 2027-01-02T06:53:50.048Z, HTTP 200, SHA-256 b7af06e6c1dc569c43d5dd864cc796364bd002a1ddc032407aa309af3cc87c9b
+Page 4: 2027-01-02T06:53:50.055Z to 2027-01-02T06:53:50.320Z, HTTP 200, SHA-256 7a490486dde803df67a618033ec11d280764ee6600d82b0f8115e311e49fd6f0
+Private snapshot SHA-256 (uncompressed): b14edf0a681a3574656e4d4ce2d26b580d080f604dc2058e6c6ecc0804602374
