@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 124924442_FOLLOW_lindayax_clachko_94cba4221acf.txt
+Original SHA-256: ac40e49ceb55a6c4e1a5fb3c2a8bedd2238e1b7bb9eaecc8d1edd43147c47b43
+Change: FOLLOW @lindayax (ID 548263294) -> @clachko (ID 191072545)
+Original observation (UTC): 2027-01-02T12:49:24.442Z
+Verified at (UTC): 2027-01-02T13:19:33.537Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2027-01-02T12:49:33.078Z
+Profile response SHA-256: ab06016a4119c43753b4960dd568c809e27cfb4919697554985dd71df992aef1
+Latest visible post (UTC): 2026-05-23T18:19:11Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1671
+GET https://api.twitter.com/2/users/548263294/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T13:19:32.843Z to 2027-01-02T13:19:33.172Z, HTTP 200, SHA-256 70938c757eff5ff489f56d702e4649b39ca91cd087ce92e01ea6ea0cd8a1cb1c
+Page 2: 2027-01-02T13:19:33.178Z to 2027-01-02T13:19:33.537Z, HTTP 200, SHA-256 b25d3c005bf751c5b9cad8b107c98d6d7a52a71bf9935623891b4c06bff9bd54
+Private snapshot SHA-256 (uncompressed): 24de1a2805e5694225d151262ed9bd2cae3122c0357732b479e33615740363db
