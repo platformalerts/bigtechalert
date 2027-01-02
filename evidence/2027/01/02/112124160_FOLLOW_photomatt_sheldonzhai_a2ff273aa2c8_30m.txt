@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 112124160_FOLLOW_photomatt_sheldonzhai_a2ff273aa2c8.txt
+Original SHA-256: 6bd2b0cda5f96b3806231e9f53afd2d66811be908e0731bb0af052785b08388c
+Change: FOLLOW @photomatt (ID 13479) -> @sheldonzhai (ID 2006505617817743360)
+Original observation (UTC): 2027-01-02T11:21:24.160Z
+Verified at (UTC): 2027-01-02T11:51:35.977Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T11:21:32.185Z
+Profile response SHA-256: 25c6b538d311a193a8cef9a67ce89e391c5fb58c3702444cb2aa84886112475e
+Latest visible post (UTC): 2027-01-02T10:50:32Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4795
+GET https://api.twitter.com/2/users/13479/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-02T11:51:33.851Z to 2027-01-02T11:51:34.273Z, HTTP 200, SHA-256 a5720b3ffa73d9d22f32e4aaf5715a3f95bd6721963d9864c47d60dceea948fb
+Page 2: 2027-01-02T11:51:34.275Z to 2027-01-02T11:51:34.937Z, HTTP 200, SHA-256 3d0ee6473d99ec5cf994c9730c051fb37ce39979161c9a27b3cf827d4ac5efbb
+Page 3: 2027-01-02T11:51:34.944Z to 2027-01-02T11:51:35.298Z, HTTP 200, SHA-256 c57134a5b84d29f51699c788cee6e1acf3452d4e7f742cb2f1ca6570592da5c4
+Page 4: 2027-01-02T11:51:35.300Z to 2027-01-02T11:51:35.643Z, HTTP 200, SHA-256 6313099a933ce1ec6b131edeb79eb063bf2b3f683fa46d0852bf3210269dbd2c
+Page 5: 2027-01-02T11:51:35.645Z to 2027-01-02T11:51:35.977Z, HTTP 200, SHA-256 0c18b305a168ddbb1fe79e78566f0e0974a72022ff065288344b929e54bbad16
+Private snapshot SHA-256 (uncompressed): ac773d6fdd4afa7e7b0e24a0f1d8503358878af7242f6e3311cc5769294fef23
