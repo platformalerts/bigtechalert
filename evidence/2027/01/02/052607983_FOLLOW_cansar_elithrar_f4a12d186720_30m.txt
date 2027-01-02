@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 052607983_FOLLOW_cansar_elithrar_f4a12d186720.txt
+Original SHA-256: f7e4432fcbc8416736b5c2e527c9d4d821a26c5555c54c2cd5c3f7486b2f150e
+Change: FOLLOW @cansar (ID 15775613) -> @elithrar (ID 7419782)
+Original observation (UTC): 2027-01-02T05:26:07.983Z
+Verified at (UTC): 2027-01-02T05:56:17.233Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T05:26:10.058Z
+Profile response SHA-256: 34217b9ec12efeaa6057fea2a70e6011b6581ad16586170987b2b4ccaa7fef13
+Latest visible post (UTC): 2027-01-02T04:05:35Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 377
+GET https://api.twitter.com/2/users/15775613/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T05:56:16.927Z to 2027-01-02T05:56:17.233Z, HTTP 200, SHA-256 e78079c8ca8bf930e463bd9e925d12c5932ea8df14436819ebbe40e73d5d931a
+Private snapshot SHA-256 (uncompressed): 636047fe16216dec4826276d67fe7cd1d120c533af9668f943cfd418d33cb0bd
