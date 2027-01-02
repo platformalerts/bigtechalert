@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 001637991_FOLLOW_kalshi_TrumpAccounts_f2b3d3995724
+Change: FOLLOW (inferred from account IDs)
+Source: @kalshi (ID 1071484733543079936) https://x.com/kalshi
+Target: @TrumpAccounts (ID 1992961913656070144) https://x.com/TrumpAccounts
+X account fields (JSON extract): {"id":"1992961913656070144","name":"Trump Accounts","username":"TrumpAccounts"}
+Observed at (UTC): 2027-01-02T00:16:37.991Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1987
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T11:37:23.313Z to 2027-01-01T11:37:23.720Z, HTTP 200, SHA-256 94377086ed5693db2add04a76b56a0113829415bbe41943b72fe9986ce174a51
+Page 2: 2027-01-01T11:37:23.725Z to 2027-01-01T11:37:24.074Z, HTTP 200, SHA-256 98d25e720984513ed3326bcdee30714ad456269f6919def8449a38d32d123dd0
+Private snapshot SHA-256 (uncompressed): eebd42b047c5ab35c090d0076875e6b4a512ab93f8328f0463324ebfc6f7ad05
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1991
+GET https://api.twitter.com/2/users/1071484733543079936/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T00:16:37.117Z to 2027-01-02T00:16:37.494Z, HTTP 200, SHA-256 77618588b8812f72293e69d0b61d433cc7f0801bc2f2a6e3776a2bc105a2c1d8
+Page 2: 2027-01-02T00:16:37.499Z to 2027-01-02T00:16:37.991Z, HTTP 200, SHA-256 a7524b9cb11bdbc974cdfa3a3c5b4e8dea9dd5053b1d527c878ea3e1b9641c0d
+Private snapshot SHA-256 (uncompressed): 98c447dab626cfd1da1a1293d9fd49697b1b19263c40053cb6abd1b060b5e00e
