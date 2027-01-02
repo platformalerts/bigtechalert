@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 044804746_FOLLOW_jietang__LuoFuli_3ee17e77398c
+Change: FOLLOW (inferred from account IDs)
+Source: @jietang (ID 14776186) https://x.com/jietang
+Target: @_LuoFuli (ID 1721721873095155712) https://x.com/_LuoFuli
+X account fields (JSON extract): {"id":"1721721873095155712","name":"Fuli Luo","username":"_LuoFuli"}
+Observed at (UTC): 2027-01-02T04:48:04.746Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 532
+GET https://api.twitter.com/2/users/14776186/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T20:18:17.210Z to 2026-12-31T20:18:17.492Z, HTTP 200, SHA-256 3e38ade255eee06a239899e383735bb219888a5ba40582e3e1b2bee5efe6af4e
+Private snapshot SHA-256 (uncompressed): f78e75df8e2d97beb941930cb1aa2b897684d01aedf3db826d73ea0d3eb036b9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 533
+GET https://api.twitter.com/2/users/14776186/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T04:48:04.452Z to 2027-01-02T04:48:04.746Z, HTTP 200, SHA-256 ebe5605dfd24b3afca86a43e774bcd92c60f56a6d9896d4f9b6341877bc9654a
+Private snapshot SHA-256 (uncompressed): 2ef2464f4e6504ff9a243b484971112bfe263e9415fc97e2fb6e6484fa80d567
