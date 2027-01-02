@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 111011318_FOLLOW_alexolegimas_eva_roytburg_516871ac152f.txt
+Original SHA-256: c7423ce8cb88c6d0b90612c3e614d37d70bcd977dce38476bbafddcab76c254a
+Change: FOLLOW @alexolegimas (ID 1761533439566639105) -> @eva_roytburg (ID 1962563586808532992)
+Original observation (UTC): 2027-01-02T11:10:11.318Z
+Verified at (UTC): 2027-01-02T11:40:16.875Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T11:10:20.019Z
+Profile response SHA-256: 9e89986e8eca6221a3d9e59707a7629496151b1f8fe705eb616065a8e98fb62b
+Latest visible post (UTC): 2027-01-01T17:10:06Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2196
+GET https://api.twitter.com/2/users/1761533439566639105/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T11:40:15.852Z to 2027-01-02T11:40:16.180Z, HTTP 200, SHA-256 dde1ce71a78a7b33819b60d6484bc0220992aa3389116cc3ffd07ae428ea34f0
+Page 2: 2027-01-02T11:40:16.184Z to 2027-01-02T11:40:16.620Z, HTTP 200, SHA-256 25d05618f9c39dacf289ca4805508fffdc2808dd5698c7ff345aa184ce10bb43
+Page 3: 2027-01-02T11:40:16.627Z to 2027-01-02T11:40:16.875Z, HTTP 200, SHA-256 7c087a44f9c52289c1ada9db267392a726fee52278654ddf3c3e153f6e4e8303
+Private snapshot SHA-256 (uncompressed): 79e737f19f53b61b3f2750084e9ee9a4d6bb8166783100d91b2b36ce384091a9
