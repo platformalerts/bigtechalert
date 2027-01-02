@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 091008591_FOLLOW_kevinweil_BrennpunktUA_48955aab80d8.txt
+Original SHA-256: 633e8d12f33e783c1d956b206450190a8e8b0aae144a168de1725c90e5af4b5c
+Change: FOLLOW @kevinweil (ID 3452911) -> @BrennpunktUA (ID 1360804620155695106)
+Original observation (UTC): 2027-01-02T09:10:08.591Z
+Verified at (UTC): 2027-01-02T09:40:14.964Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T09:10:18.082Z
+Profile response SHA-256: 8e879b0851901515ab380957b7a18bbfa87ec63126572e12d0c872531bfd95f4
+Latest visible post (UTC): 2027-01-02T04:02:31Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2776
+GET https://api.twitter.com/2/users/3452911/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T09:40:13.856Z to 2027-01-02T09:40:14.201Z, HTTP 200, SHA-256 00b1ca1089151ec37b746ce44ffd80b6d80cd13312d789a5050a3f1e9deb6cb6
+Page 2: 2027-01-02T09:40:14.204Z to 2027-01-02T09:40:14.648Z, HTTP 200, SHA-256 6e75eddf0f0cb632229555ca2ba7e1198bd31a654f8b3d808e095bf31177e85c
+Page 3: 2027-01-02T09:40:14.650Z to 2027-01-02T09:40:14.964Z, HTTP 200, SHA-256 450ab0c41d9349af87cb14b61a5777ec931a7987f4d582243ee7059ae3e89163
+Private snapshot SHA-256 (uncompressed): 7ff763420df19686910fd222826f243e02e7678b086e72b02b49324f4a46860f
