@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 050005689_UNFOLLOW_brendaneich_galts_gooch_f72c5fcecd55
+Change: UNFOLLOW (inferred from account IDs)
+Source: @brendaneich (ID 9533042) https://x.com/brendaneich
+Target: @galts_gooch (ID 1349078342838976520) https://x.com/galts_gooch
+X account fields (JSON extract): {"id":"1349078342838976520","name":"homer","username":"galts_gooch"}
+Observed at (UTC): 2027-01-02T05:00:05.689Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1866
+GET https://api.twitter.com/2/users/9533042/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T23:43:33.608Z to 2027-01-01T23:43:34.004Z, HTTP 200, SHA-256 6e8cf93a9e9d84f0faf06bcc8b06812004eef382f28ecd15d18db114ac90fb82
+Page 2: 2027-01-01T23:43:34.009Z to 2027-01-01T23:43:34.329Z, HTTP 200, SHA-256 6791a6c9c7b2488370b28dcca379d88ef3c0a7ed7bdb3625cdea50b91ed588d9
+Private snapshot SHA-256 (uncompressed): 3b0794b18cc8ef6accfb8ae3b13279fbc117c7875dad6b6a0bde53e4afa6a133
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1865
+GET https://api.twitter.com/2/users/9533042/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T05:00:04.961Z to 2027-01-02T05:00:05.352Z, HTTP 200, SHA-256 9038c70e77616769d13af2b32b9cb404a88d688dfb0e3050cf232be4c04f30af
+Page 2: 2027-01-02T05:00:05.356Z to 2027-01-02T05:00:05.689Z, HTTP 200, SHA-256 cffc3b748182ce5d700bb38ee94dbf5d5da0ae824922d608172dafb409501f20
+Private snapshot SHA-256 (uncompressed): 5ac80d43c71fdd70e3effd4021ced306c62a4d364424da815081e0a8f4a28be6
