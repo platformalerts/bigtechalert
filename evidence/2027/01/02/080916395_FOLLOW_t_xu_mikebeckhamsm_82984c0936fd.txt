@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 080916395_FOLLOW_t_xu_mikebeckhamsm_82984c0936fd
+Change: FOLLOW (inferred from account IDs)
+Source: @t_xu (ID 39055217) https://x.com/t_xu
+Target: @mikebeckhamsm (ID 27806308) https://x.com/mikebeckhamsm
+X account fields (JSON extract): {"id":"27806308","name":"Mike Beckham","username":"mikebeckhamsm"}
+Observed at (UTC): 2027-01-02T08:09:16.395Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 450
+GET https://api.twitter.com/2/users/39055217/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T08:29:32.261Z to 2027-01-01T08:29:32.595Z, HTTP 200, SHA-256 d676d9400abbdfb086539220931f0791a62524bbf2e03d2812f585e4c5fceed5
+Private snapshot SHA-256 (uncompressed): f6e1a479580402d4c7891ca9882574444746cc13f3c0d5651122caac45ce6d16
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 451
+GET https://api.twitter.com/2/users/39055217/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T08:09:16.126Z to 2027-01-02T08:09:16.395Z, HTTP 200, SHA-256 ccd2ac0e1bdad8ff2837e81f616dc4ffb23d0b0449b2cf653c5bca2b9cda1d07
+Private snapshot SHA-256 (uncompressed): 124408678cdf2631f57d91812e2ec1a7b607f7b3edb0373e82df27bb544cd552
