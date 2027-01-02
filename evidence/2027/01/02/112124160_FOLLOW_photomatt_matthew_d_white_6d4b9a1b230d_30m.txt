@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 112124160_FOLLOW_photomatt_matthew_d_white_6d4b9a1b230d.txt
+Original SHA-256: f5f715128925969ab290c005bd933ef19159a280813d14a876e8cca8fd37810a
+Change: FOLLOW @photomatt (ID 13479) -> @matthew_d_white (ID 2375883943)
+Original observation (UTC): 2027-01-02T11:21:24.160Z
+Verified at (UTC): 2027-01-02T11:51:35.977Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T11:21:31.554Z
+Profile response SHA-256: fb961aef3b736d473af971f430c3181047ffacb7d69cf49cd853942302cd6791
+Latest visible post (UTC): 2027-01-02T02:48:27Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4795
+GET https://api.twitter.com/2/users/13479/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-02T11:51:33.851Z to 2027-01-02T11:51:34.273Z, HTTP 200, SHA-256 a5720b3ffa73d9d22f32e4aaf5715a3f95bd6721963d9864c47d60dceea948fb
+Page 2: 2027-01-02T11:51:34.275Z to 2027-01-02T11:51:34.937Z, HTTP 200, SHA-256 3d0ee6473d99ec5cf994c9730c051fb37ce39979161c9a27b3cf827d4ac5efbb
+Page 3: 2027-01-02T11:51:34.944Z to 2027-01-02T11:51:35.298Z, HTTP 200, SHA-256 c57134a5b84d29f51699c788cee6e1acf3452d4e7f742cb2f1ca6570592da5c4
+Page 4: 2027-01-02T11:51:35.300Z to 2027-01-02T11:51:35.643Z, HTTP 200, SHA-256 6313099a933ce1ec6b131edeb79eb063bf2b3f683fa46d0852bf3210269dbd2c
+Page 5: 2027-01-02T11:51:35.645Z to 2027-01-02T11:51:35.977Z, HTTP 200, SHA-256 0c18b305a168ddbb1fe79e78566f0e0974a72022ff065288344b929e54bbad16
+Private snapshot SHA-256 (uncompressed): ac773d6fdd4afa7e7b0e24a0f1d8503358878af7242f6e3311cc5769294fef23
