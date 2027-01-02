@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 052409449_FOLLOW_addyosmani_emiliemc_003ddf986573
+Change: FOLLOW (inferred from account IDs)
+Source: @addyosmani (ID 35432643) https://x.com/addyosmani
+Target: @emiliemc (ID 21978309) https://x.com/emiliemc
+X account fields (JSON extract): {"id":"21978309","name":"Emilie Choi 🛡️","username":"emiliemc"}
+Observed at (UTC): 2027-01-02T05:24:09.449Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2840
+GET https://api.twitter.com/2/users/35432643/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T22:01:29.646Z to 2027-01-01T22:01:30.008Z, HTTP 200, SHA-256 8252c7041422da829d024444c864f8fca11f7470178daa1f088195f1891a6ebf
+Page 2: 2027-01-01T22:01:30.010Z to 2027-01-01T22:01:30.351Z, HTTP 200, SHA-256 ee9141aa838da2b0e3cdfa004cc444a45da394535dc48d3fbc3b30eea9cbac90
+Page 3: 2027-01-01T22:01:30.356Z to 2027-01-01T22:01:30.812Z, HTTP 200, SHA-256 2fe9ebc7f58691f6a3979611ab24845d41e4ec758c9cc4082cc0cbab4a847698
+Private snapshot SHA-256 (uncompressed): 53898cfa1fdab766c484a0d0808be116531352d599415194edff1bd30288ba21
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2842
+GET https://api.twitter.com/2/users/35432643/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T05:24:08.359Z to 2027-01-02T05:24:08.723Z, HTTP 200, SHA-256 81ce53cccd9f2dc88bd9434c7f194328b57049f555320791c6a19a5ae7312ef9
+Page 2: 2027-01-02T05:24:08.729Z to 2027-01-02T05:24:09.097Z, HTTP 200, SHA-256 d062ae6cf499e75dfd32496127a0e1651b25e1cba68cdcc1f596d3e3feec6261
+Page 3: 2027-01-02T05:24:09.101Z to 2027-01-02T05:24:09.449Z, HTTP 200, SHA-256 d0db8aa78b14baa90c856fdbca2ff110696b78bc1b273f0b28caca0ee13ff0bc
+Private snapshot SHA-256 (uncompressed): 371d7dc3e452869af90a193d40163b479f942173dab2c3f34ff72dff5ded631f
