@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234807008_FOLLOW_poteto_LIRIK_37caac0a2c04.txt
+Original SHA-256: 33e5985f979157bf407b97f5d278852e80ab2423cb6a59e114b7d47e55222012
+Change: FOLLOW @poteto (ID 2832427459) -> @LIRIK (ID 520680837)
+Original observation (UTC): 2027-01-01T23:48:07.008Z
+Verified at (UTC): 2027-01-02T00:18:13.255Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2027-01-01T23:48:15.047Z
+Profile response SHA-256: 7c02c71348592ed730e07f0ae5c824671ffd6ceb06510cbcf5245bd3fb331e76
+Latest visible post (UTC): 2026-03-26T20:06:49Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 911
+GET https://api.twitter.com/2/users/2832427459/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T00:18:12.884Z to 2027-01-02T00:18:13.255Z, HTTP 200, SHA-256 4e173fdb0bc0142905971d226ed44dbead99aff7551bec310ffa543f7335b07e
+Private snapshot SHA-256 (uncompressed): b4685e11853194297b2a555ceeced614941932c28b50026f6b5919825ed9da9f
