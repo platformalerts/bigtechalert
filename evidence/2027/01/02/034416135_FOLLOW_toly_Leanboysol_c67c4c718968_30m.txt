@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 034416135_FOLLOW_toly_Leanboysol_c67c4c718968.txt
+Original SHA-256: b9e785cf05e662d751af0e906dbfe4c6866ab3390d729b99bff7a447a067b82a
+Change: FOLLOW @toly (ID 2327407569) -> @Leanboysol (ID 1703527897061871616)
+Original observation (UTC): 2027-01-02T03:44:16.135Z
+Verified at (UTC): 2027-01-02T04:14:27.493Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T03:44:17.436Z
+Profile response SHA-256: d0afa9bedcefc23538d5c20ce0f72e71ea06c81b3014a4d6bf9dd061ef96ecca
+Latest visible post (UTC): 2027-01-01T18:41:33Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 7544
+GET https://api.twitter.com/2/users/2327407569/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2027-01-02T04:14:24.361Z to 2027-01-02T04:14:24.754Z, HTTP 200, SHA-256 0dd03c3282a2d4f7db13ee973896fb444132aabedc14e7f96f2b83d85b600a06
+Page 2: 2027-01-02T04:14:24.756Z to 2027-01-02T04:14:25.135Z, HTTP 200, SHA-256 d859eef24d83296e8d1efb5718b9c1a2bef6d9b4a67a7c60955bff734dab347c
+Page 3: 2027-01-02T04:14:25.142Z to 2027-01-02T04:14:25.600Z, HTTP 200, SHA-256 8931be1ad020c6cc21be5a0fcf8612e59103b9339cbc927052060617cc446afc
+Page 4: 2027-01-02T04:14:25.606Z to 2027-01-02T04:14:25.965Z, HTTP 200, SHA-256 68c2790bcf408aa78e85f53ca6ab09f58e7b530d07cc115de7ec81af70b2afbe
+Page 5: 2027-01-02T04:14:25.975Z to 2027-01-02T04:14:26.381Z, HTTP 200, SHA-256 85034d965d107e033f0ccf57cde95d7a7857b9cf0d10cb1f600a46d6c10318fe
+Page 6: 2027-01-02T04:14:26.392Z to 2027-01-02T04:14:26.809Z, HTTP 200, SHA-256 e0fffe0d3e325b38dcb409da0c06d09a21cfdf2fdb1482ca4ec92a1d809fe254
+Page 7: 2027-01-02T04:14:26.822Z to 2027-01-02T04:14:27.176Z, HTTP 200, SHA-256 f7ab1f23c72af57596fe3673a8c698b592afae083e39ebe02d5639d5e5d08b95
+Page 8: 2027-01-02T04:14:27.192Z to 2027-01-02T04:14:27.493Z, HTTP 200, SHA-256 843e7ff404a9e0e17908521a3d94b5cda29aa00c82f1b3337c9078366ddde6c2
+Private snapshot SHA-256 (uncompressed): f9b3b418e3d44e92d277875578eb0d94fe197844ffaca98d62b84e8737dd6e64
