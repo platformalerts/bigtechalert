@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 142624057_UNFOLLOW_evanspiegel_smg_smudge_a3c9c55e8e50
+Change: UNFOLLOW (inferred from account IDs)
+Source: @evanspiegel (ID 230287527) https://x.com/evanspiegel
+Target: @smg_smudge (ID 810566054166614016) https://x.com/smg_smudge
+X account fields (JSON extract): {"id":"810566054166614016","name":"暴论姐","username":"smg_smudge"}
+Observed at (UTC): 2027-01-02T14:26:24.057Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 54
+GET https://api.twitter.com/2/users/230287527/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T09:58:05.067Z to 2027-01-01T09:58:05.293Z, HTTP 200, SHA-256 78bdd6fa72e2105c52a21ab74fbf287cd989cecef9786060c0c98ef20cadeddc
+Private snapshot SHA-256 (uncompressed): b67e1e0fc439435700150933c0e72e5ad8d75bc22994eb4cc385df2450bc0482
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 53
+GET https://api.twitter.com/2/users/230287527/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T14:26:23.808Z to 2027-01-02T14:26:24.057Z, HTTP 200, SHA-256 af373f28e1db56df6ceee5be92ccbec4a4ac6c24736dd0635b22f5d243620e4a
+Private snapshot SHA-256 (uncompressed): 8bfa2ac3e574ea9b0c4876fff1e67d473958d12b806596f23d39b68e50a728f8
