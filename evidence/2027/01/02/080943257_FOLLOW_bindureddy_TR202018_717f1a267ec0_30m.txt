@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 080943257_FOLLOW_bindureddy_TR202018_717f1a267ec0.txt
+Original SHA-256: c9dc153051bcf22639fcd443d71a1f482a5be2af2572d6fec3755122fa944887
+Change: FOLLOW @bindureddy (ID 6398252) -> @TR202018 (ID 1480671453578096643)
+Original observation (UTC): 2027-01-02T08:09:43.257Z
+Verified at (UTC): 2027-01-02T08:39:48.129Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T08:09:50.099Z
+Profile response SHA-256: 619ff85068868a5d49cec8e99889846cc695a02e2c683cb61d17384a23308569
+Latest visible post (UTC): 2027-01-02T07:57:26Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 311
+GET https://api.twitter.com/2/users/6398252/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T08:39:47.840Z to 2027-01-02T08:39:48.129Z, HTTP 200, SHA-256 acce6fe7f70110e62ce3b9c13bbc555cff7fee2c28a54c5fd566756a501a9fa5
+Private snapshot SHA-256 (uncompressed): e0561756afa3c2e119ca4d13748e694530c522a31caff07064d8980a092028cb
