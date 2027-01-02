@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 093712410_FOLLOW_sundarpichai_MohitOnceAgain_13027e17eccf
+Change: FOLLOW (inferred from account IDs)
+Source: @sundarpichai (ID 14130366) https://x.com/sundarpichai
+Target: @MohitOnceAgain (ID 981585804026724352) https://x.com/MohitOnceAgain
+X account fields (JSON extract): {"id":"981585804026724352","name":"Tanaji Jr","username":"MohitOnceAgain"}
+Observed at (UTC): 2027-01-02T09:37:12.410Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 211
+GET https://api.twitter.com/2/users/14130366/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T00:12:06.140Z to 2027-01-02T00:12:06.394Z, HTTP 200, SHA-256 125194eecbe6328ecb367500ccf5a4e0d4818855cf865e8b0888e73b0e95d8b5
+Private snapshot SHA-256 (uncompressed): 9c761478d68a42346aa9962b6a528d9977f853b628be6ce1a698b5d66581ac4e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 212
+GET https://api.twitter.com/2/users/14130366/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T09:37:12.168Z to 2027-01-02T09:37:12.410Z, HTTP 200, SHA-256 227f2e135b3acb8c828653e61b8c6440b79162d90c4185130f7eef4ec1ad28dc
+Private snapshot SHA-256 (uncompressed): 26498f64815c010271f38359ccdf91a64175f9c67a46d37fb7fa1ad44f2449f3
