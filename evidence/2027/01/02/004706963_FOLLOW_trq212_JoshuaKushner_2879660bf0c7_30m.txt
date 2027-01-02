@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004706963_FOLLOW_trq212_JoshuaKushner_2879660bf0c7.txt
+Original SHA-256: f3cf00b0d4f1b152928676bcfa967f75c2f08dc3c718c9ba298ff6065fe8c8c1
+Change: FOLLOW @trq212 (ID 352806502) -> @JoshuaKushner (ID 24617301)
+Original observation (UTC): 2027-01-02T00:47:06.963Z
+Verified at (UTC): 2027-01-02T01:17:12.749Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T00:47:11.049Z
+Profile response SHA-256: 8cce6b5d9d73bc368b349e4f4bf0479c4a32af5f63e0b7207785342661e9c00e
+Latest visible post (UTC): 2026-12-27T17:03:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2122
+GET https://api.twitter.com/2/users/352806502/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T01:17:11.710Z to 2027-01-02T01:17:12.070Z, HTTP 200, SHA-256 ba790608ecfddc0e2f4c2b08445db58a90dedf2216b18e6d8d0c5f7a3c6687f5
+Page 2: 2027-01-02T01:17:12.072Z to 2027-01-02T01:17:12.494Z, HTTP 200, SHA-256 c37a6bfdeddb27f855e2d932316327e722b02caf52f68f4f17dc2e0f804f18f7
+Page 3: 2027-01-02T01:17:12.501Z to 2027-01-02T01:17:12.749Z, HTTP 200, SHA-256 a777d84bc62bd02a20d5ea91ec1442d4df401d7c7d3e4020235c74a6f55dd3c0
+Private snapshot SHA-256 (uncompressed): bcdb568855cfd0aa2d04ced928331f7a23a33125ca3eedfc942fc42fe8a78855
