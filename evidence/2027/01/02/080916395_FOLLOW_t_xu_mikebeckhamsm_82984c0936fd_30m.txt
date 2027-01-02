@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 080916395_FOLLOW_t_xu_mikebeckhamsm_82984c0936fd.txt
+Original SHA-256: 82430d25d1763acc56a66386423595107de6465d18f19a7748f8043e99949a4c
+Change: FOLLOW @t_xu (ID 39055217) -> @mikebeckhamsm (ID 27806308)
+Original observation (UTC): 2027-01-02T08:09:16.395Z
+Verified at (UTC): 2027-01-02T08:39:26.604Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T08:09:17.610Z
+Profile response SHA-256: 2f072617efbd40e04a631e3141676dda0e11a70ab7cc896a80c94907f3af1a0f
+Latest visible post (UTC): 2027-01-01T23:00:39Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 451
+GET https://api.twitter.com/2/users/39055217/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T08:39:26.325Z to 2027-01-02T08:39:26.604Z, HTTP 200, SHA-256 ccd2ac0e1bdad8ff2837e81f616dc4ffb23d0b0449b2cf653c5bca2b9cda1d07
+Private snapshot SHA-256 (uncompressed): 095565d5a3f178bbeaff662599b5619ebc9ec6254e181db830d58b93cc90814e
