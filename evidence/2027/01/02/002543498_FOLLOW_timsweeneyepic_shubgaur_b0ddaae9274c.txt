@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 002543498_FOLLOW_timsweeneyepic_shubgaur_b0ddaae9274c
+Change: FOLLOW (inferred from account IDs)
+Source: @timsweeneyepic (ID 1686323288) https://x.com/timsweeneyepic
+Target: @shubgaur (ID 3302979348) https://x.com/shubgaur
+X account fields (JSON extract): {"id":"3302979348","name":"shub","username":"shubgaur"}
+Observed at (UTC): 2027-01-02T00:25:43.498Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1286
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T14:26:09.953Z to 2027-01-01T14:26:10.386Z, HTTP 200, SHA-256 0fd44e2ce409e1d87bffc781a01f5e8a7c2bc3bb5a35d02934599b594ee6da0e
+Page 2: 2027-01-01T14:26:10.392Z to 2027-01-01T14:26:10.659Z, HTTP 200, SHA-256 745e460b099d16bf700ec2ff60efcd6c2418499b9dd08d339784247635270519
+Private snapshot SHA-256 (uncompressed): 6158aa0f9b003434f1acc1fbe4d8a9027d7bad3e31621fa50b8bf9adfed32a74
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1287
+GET https://api.twitter.com/2/users/1686323288/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T00:25:42.871Z to 2027-01-02T00:25:43.221Z, HTTP 200, SHA-256 22b7a6f4f18a29bb6b5a143c54a721cce706317c74ef5f9a49044b2aae3b3aa6
+Page 2: 2027-01-02T00:25:43.226Z to 2027-01-02T00:25:43.498Z, HTTP 200, SHA-256 1c0c8bbbfa424c193f178809d7da7019a69320dab9f538ed762eeb7209a72e3c
+Private snapshot SHA-256 (uncompressed): c04e9a946d81cc41cb8a514baf9d4aecb305eeb821badee41ad684e95e41b08b
