@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 034557978_FOLLOW_stephengillett_harrymack_c4058c40e252
+Change: FOLLOW (inferred from account IDs)
+Source: @stephengillett (ID 16847211) https://x.com/stephengillett
+Target: @harrymack (ID 842644661139210241) https://x.com/harrymack
+X account fields (JSON extract): {"id":"842644661139210241","name":"Harry Mack","username":"harrymack"}
+Observed at (UTC): 2027-01-02T03:45:57.978Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 969
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T22:33:35.853Z to 2027-01-01T22:33:36.283Z, HTTP 200, SHA-256 6cc6a21b61ba9e0697358f87d65deb116bc83aaa7446590862e424e9e8445556
+Private snapshot SHA-256 (uncompressed): ca3841917075170334113277337b0b46c748ee7108c39ca3713d3048a743e033
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 972
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T03:45:57.626Z to 2027-01-02T03:45:57.978Z, HTTP 200, SHA-256 5f1320fa2928d4972564dd5d1090bb7d57183f8435212bda8acbd2c0a9582417
+Private snapshot SHA-256 (uncompressed): ccbefe914863aad5cfaf7deb64bc970481a4d20441968c26160343d7fa23379c
