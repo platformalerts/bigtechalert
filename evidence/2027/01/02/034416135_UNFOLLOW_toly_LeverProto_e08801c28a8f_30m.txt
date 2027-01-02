@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 034416135_UNFOLLOW_toly_LeverProto_e08801c28a8f.txt
+Original SHA-256: 1fcdc49595bcb861d61823eb23986b7bf48b61e9f17205ea467eb20cdc1bc4da
+Change: UNFOLLOW @toly (ID 2327407569) -> @LeverProto (ID 2120230390883368961)
+Original observation (UTC): 2027-01-02T03:44:16.135Z
+Verified at (UTC): 2027-01-02T04:14:27.493Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-02T03:44:20.532Z
+Profile response SHA-256: b1fcb5d217b600a5fb81c0e7b0ede31639c56e347f23efc08aea70e9e7ed6ff5
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 7544
+GET https://api.twitter.com/2/users/2327407569/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2027-01-02T04:14:24.361Z to 2027-01-02T04:14:24.754Z, HTTP 200, SHA-256 0dd03c3282a2d4f7db13ee973896fb444132aabedc14e7f96f2b83d85b600a06
+Page 2: 2027-01-02T04:14:24.756Z to 2027-01-02T04:14:25.135Z, HTTP 200, SHA-256 d859eef24d83296e8d1efb5718b9c1a2bef6d9b4a67a7c60955bff734dab347c
+Page 3: 2027-01-02T04:14:25.142Z to 2027-01-02T04:14:25.600Z, HTTP 200, SHA-256 8931be1ad020c6cc21be5a0fcf8612e59103b9339cbc927052060617cc446afc
+Page 4: 2027-01-02T04:14:25.606Z to 2027-01-02T04:14:25.965Z, HTTP 200, SHA-256 68c2790bcf408aa78e85f53ca6ab09f58e7b530d07cc115de7ec81af70b2afbe
+Page 5: 2027-01-02T04:14:25.975Z to 2027-01-02T04:14:26.381Z, HTTP 200, SHA-256 85034d965d107e033f0ccf57cde95d7a7857b9cf0d10cb1f600a46d6c10318fe
+Page 6: 2027-01-02T04:14:26.392Z to 2027-01-02T04:14:26.809Z, HTTP 200, SHA-256 e0fffe0d3e325b38dcb409da0c06d09a21cfdf2fdb1482ca4ec92a1d809fe254
+Page 7: 2027-01-02T04:14:26.822Z to 2027-01-02T04:14:27.176Z, HTTP 200, SHA-256 f7ab1f23c72af57596fe3673a8c698b592afae083e39ebe02d5639d5e5d08b95
+Page 8: 2027-01-02T04:14:27.192Z to 2027-01-02T04:14:27.493Z, HTTP 200, SHA-256 843e7ff404a9e0e17908521a3d94b5cda29aa00c82f1b3337c9078366ddde6c2
+Private snapshot SHA-256 (uncompressed): f9b3b418e3d44e92d277875578eb0d94fe197844ffaca98d62b84e8737dd6e64
