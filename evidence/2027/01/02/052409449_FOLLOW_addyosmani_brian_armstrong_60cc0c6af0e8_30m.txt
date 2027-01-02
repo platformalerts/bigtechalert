@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 052409449_FOLLOW_addyosmani_brian_armstrong_60cc0c6af0e8.txt
+Original SHA-256: 9085f3c0d0934ae0bfc8705a9205e26b94af1c74890340425ef7cd6cd24321a0
+Change: FOLLOW @addyosmani (ID 35432643) -> @brian_armstrong (ID 14379660)
+Original observation (UTC): 2027-01-02T05:24:09.449Z
+Verified at (UTC): 2027-01-02T05:54:20.021Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T05:24:17.922Z
+Profile response SHA-256: b52b19dbacc91defd792588a7f78e43d803cc4284b1e8b17ef88178d56c0b2f7
+Latest visible post (UTC): 2027-01-01T20:25:16Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2842
+GET https://api.twitter.com/2/users/35432643/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T05:54:18.852Z to 2027-01-02T05:54:19.254Z, HTTP 200, SHA-256 81ce53cccd9f2dc88bd9434c7f194328b57049f555320791c6a19a5ae7312ef9
+Page 2: 2027-01-02T05:54:19.257Z to 2027-01-02T05:54:19.674Z, HTTP 200, SHA-256 d062ae6cf499e75dfd32496127a0e1651b25e1cba68cdcc1f596d3e3feec6261
+Page 3: 2027-01-02T05:54:19.676Z to 2027-01-02T05:54:20.021Z, HTTP 200, SHA-256 d0db8aa78b14baa90c856fdbca2ff110696b78bc1b273f0b28caca0ee13ff0bc
+Private snapshot SHA-256 (uncompressed): a0b15118da2a9b78124bd79424a30c7fcaf8a6a549b3d5eae15737237e614c21
