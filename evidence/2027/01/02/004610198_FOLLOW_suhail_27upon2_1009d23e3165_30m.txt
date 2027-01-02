@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004610198_FOLLOW_suhail_27upon2_1009d23e3165.txt
+Original SHA-256: e96875ae087e56057598a3111f0159ed724120f5d8bdd4b5f5f54774fd682956
+Change: FOLLOW @suhail (ID 793023) -> @27upon2 (ID 757396885086703616)
+Original observation (UTC): 2027-01-02T00:46:10.198Z
+Verified at (UTC): 2027-01-02T01:16:18.229Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T00:46:16.071Z
+Profile response SHA-256: 6dda84ccec2e0167bf977af2792e2c7711d8a152e69afd8d9e1074339bc8110d
+Latest visible post (UTC): 2027-01-01T03:16:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 738
+GET https://api.twitter.com/2/users/793023/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T01:16:17.846Z to 2027-01-02T01:16:18.229Z, HTTP 200, SHA-256 9e8b00ea2fc83ba23f6a4ae572e16b81ffad15b9c6b7f17cf383dd491ce37225
+Private snapshot SHA-256 (uncompressed): 1226a4adecd3cc418786763fed085f8f49ffa107805466d7bee4cf233f6dc299
