@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 130319470_FOLLOW_sendilpalani_CaltransDist3_2304045b170d
+Change: FOLLOW (inferred from account IDs)
+Source: @sendilpalani (ID 1009323691451166720) https://x.com/sendilpalani
+Target: @CaltransDist3 (ID 509080304) https://x.com/CaltransDist3
+X account fields (JSON extract): {"id":"509080304","name":"Caltrans District 3","username":"CaltransDist3"}
+Observed at (UTC): 2027-01-02T13:03:19.470Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 230
+GET https://api.twitter.com/2/users/1009323691451166720/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T21:10:15.763Z to 2027-01-01T21:10:16.068Z, HTTP 200, SHA-256 17c5183befbc77410cf34cfdfcbe89bf2a0777533d96f0ad3b108d02d293f982
+Private snapshot SHA-256 (uncompressed): 105560df1975d1e107160375ae0e6a5963ab1323469b3b518057bf553233b5bb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 231
+GET https://api.twitter.com/2/users/1009323691451166720/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T13:03:19.211Z to 2027-01-02T13:03:19.470Z, HTTP 200, SHA-256 f8e14209dc26bffaf9cf097a2e46961079c9f4990cc34cc162ed7339806e141d
+Private snapshot SHA-256 (uncompressed): d6bd0d4fa00ff0743007f79163e2d77dc9d90b38faf07b1f510a5c4aebc26bce
