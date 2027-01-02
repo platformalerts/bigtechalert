@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064911921_FOLLOW_jeiting_BrandonTheBull_1859727cb252.txt
+Original SHA-256: 5768236297427d9fc8609502d642729f94a8c3c6fc7f5e22dbe9c389cbb6c648
+Change: FOLLOW @jeiting (ID 2381521) -> @BrandonTheBull (ID 1458587351152828420)
+Original observation (UTC): 2027-01-02T06:49:11.921Z
+Verified at (UTC): 2027-01-02T07:19:15.390Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T06:49:15.896Z
+Profile response SHA-256: cdf2aa07cf77bd64371c24eb8a4f423e058d6d95d5387c4f08ffadc7b654791e
+Latest visible post (UTC): 2027-01-02T06:27:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5122
+GET https://api.twitter.com/2/users/2381521/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2027-01-02T07:19:12.941Z to 2027-01-02T07:19:13.494Z, HTTP 200, SHA-256 bba4d98c1b3255ac6a3ed39cc2e07f52c9e7bdf5c28a1c70da99e445f4c0349e
+Page 2: 2027-01-02T07:19:13.497Z to 2027-01-02T07:19:13.926Z, HTTP 200, SHA-256 bf6ef0f0cb59871492808ba36dd0fa7f30d2fb3bff9228f5a0b7ba48d0c45e36
+Page 3: 2027-01-02T07:19:13.930Z to 2027-01-02T07:19:14.364Z, HTTP 200, SHA-256 fc21902483cef05eb62b3d3569a2633e958c744f857bb7868f2f05262ce8e40b
+Page 4: 2027-01-02T07:19:14.367Z to 2027-01-02T07:19:14.770Z, HTTP 200, SHA-256 af70220070a48c6da6e1140dbe011f31fda45ae5241d881f49e9690a65326516
+Page 5: 2027-01-02T07:19:14.777Z to 2027-01-02T07:19:15.142Z, HTTP 200, SHA-256 cf0cbc8b3a1ab1932fb6cc576d7b376893fd42ec617bde28ac1220314d364174
+Page 6: 2027-01-02T07:19:15.147Z to 2027-01-02T07:19:15.390Z, HTTP 200, SHA-256 b6be96bd231fe424beb1eec5963e1e821c8373f9bf3f75df5115765cf5ce7a06
+Private snapshot SHA-256 (uncompressed): 45c0e61e320f527a802c1239778dd4bb391a10762ec130816bde40c82ae5c77d
