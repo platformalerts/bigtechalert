@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 085608267_FOLLOW_bchesky_VinceWardHoops_b27aff90431c.txt
+Original SHA-256: 5225abf246c55a5a3089d32a4b02e6fd8a477bc8ea83cecd851ea3e195afbef1
+Change: FOLLOW @bchesky (ID 12901712) -> @VinceWardHoops (ID 2112336459227078656)
+Original observation (UTC): 2027-01-02T08:56:08.267Z
+Verified at (UTC): 2027-01-02T09:26:13.078Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T08:56:17.570Z
+Profile response SHA-256: 0dcc1d3b93126f54146e9d3a9f3d99f3a499f182aa1739f22b5664d1ef39005d
+Latest visible post (UTC): 2027-01-02T01:18:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 161
+GET https://api.twitter.com/2/users/12901712/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T09:26:12.847Z to 2027-01-02T09:26:13.078Z, HTTP 200, SHA-256 1b33f9f62eca9aad40dfef1e28407577123813b8dd4137979bf9ee9b59175e8d
+Private snapshot SHA-256 (uncompressed): a6090e6a1e4789328a98d6f51fb09cef6ec8cd384d5bf3f26ccf6fb78e4dedbf
