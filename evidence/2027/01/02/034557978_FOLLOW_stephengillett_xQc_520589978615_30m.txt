@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 034557978_FOLLOW_stephengillett_xQc_520589978615.txt
+Original SHA-256: 88d2463d995d383c0f16e815a3c506f29f23dc7f736a49bb1fb4f6c96ca75e60
+Change: FOLLOW @stephengillett (ID 16847211) -> @xQc (ID 785651770697523200)
+Original observation (UTC): 2027-01-02T03:45:57.978Z
+Verified at (UTC): 2027-01-02T04:16:02.092Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T03:46:00.608Z
+Profile response SHA-256: 329e115a0829ff85bff84873ccb1946c52dd4b89f1906d8420bd9939684cf717
+Latest visible post (UTC): 2027-01-01T08:47:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 972
+GET https://api.twitter.com/2/users/16847211/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T04:16:01.596Z to 2027-01-02T04:16:02.092Z, HTTP 200, SHA-256 5f1320fa2928d4972564dd5d1090bb7d57183f8435212bda8acbd2c0a9582417
+Private snapshot SHA-256 (uncompressed): 6a8ec2880a6cfd28e3858ecbcf0326295f2d50f9675086213954ed15e19e9bee
