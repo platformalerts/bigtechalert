@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 074417392_UNFOLLOW_tobyphln_ScientistTrump_706c235625d2.txt
+Original SHA-256: abd30033194fa5d12921b55df829a33ba16cf49597eca56f774a334c4496791a
+Change: UNFOLLOW @tobyphln (ID 1023014000) -> @ScientistTrump (ID 749779355694313472)
+Original observation (UTC): 2027-01-02T07:44:17.392Z
+Verified at (UTC): 2027-01-02T08:14:19.875Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2027-01-02T07:44:19.019Z
+Profile response SHA-256: 948413d184f85b466cd123bf6e76998dc2052d6f8077b165de7baf6f216ee22c
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 642
+GET https://api.twitter.com/2/users/1023014000/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T08:14:19.576Z to 2027-01-02T08:14:19.875Z, HTTP 200, SHA-256 a4fe4d5bf19a3cf87242cb09ad7ac8e489dec402d562ec1d798fab9b1c7798b2
+Private snapshot SHA-256 (uncompressed): 725015d6216734f1ee53c03c21bc4c3de2188fc40a87723de47ee848dc5924bb
