@@ -1,6 +1,6 @@
 # Archived X screenshot — @elonmusk
 
-> **Repost unavailable. Cause unknown.**  
+> **Repost likely undone**  
 > X `post.delete` event · 2027-01-01 14:37:03 UTC  
 > [Observation record](./removal.json)
 
