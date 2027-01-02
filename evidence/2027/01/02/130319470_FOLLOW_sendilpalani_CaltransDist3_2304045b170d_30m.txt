@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 130319470_FOLLOW_sendilpalani_CaltransDist3_2304045b170d.txt
+Original SHA-256: c64fa1f07e06cfb9f7776d5ef9496ecff53d57272879800fa80ef11552272223
+Change: FOLLOW @sendilpalani (ID 1009323691451166720) -> @CaltransDist3 (ID 509080304)
+Original observation (UTC): 2027-01-02T13:03:19.470Z
+Verified at (UTC): 2027-01-02T13:33:27.108Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T13:03:23.046Z
+Profile response SHA-256: a9a88c50a7896c110e7b9c089f637547389961d1c9b1d512956a99c04e626d11
+Latest visible post (UTC): 2027-01-02T04:18:08Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 231
+GET https://api.twitter.com/2/users/1009323691451166720/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T13:33:26.851Z to 2027-01-02T13:33:27.108Z, HTTP 200, SHA-256 f8e14209dc26bffaf9cf097a2e46961079c9f4990cc34cc162ed7339806e141d
+Private snapshot SHA-256 (uncompressed): 68d02e1e932022096db68010bec2b418469a72d07163dc5c803e8491cd74c385
