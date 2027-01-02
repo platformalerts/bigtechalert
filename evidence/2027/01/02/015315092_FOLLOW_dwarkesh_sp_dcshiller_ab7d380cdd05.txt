@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 015315092_FOLLOW_dwarkesh_sp_dcshiller_ab7d380cdd05
+Change: FOLLOW (inferred from account IDs)
+Source: @dwarkesh_sp (ID 1209960539390201864) https://x.com/dwarkesh_sp
+Target: @dcshiller (ID 2783161332) https://x.com/dcshiller
+X account fields (JSON extract): {"id":"2783161332","name":"Derek Shiller","username":"dcshiller"}
+Observed at (UTC): 2027-01-02T01:53:15.092Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1138
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T00:01:05.947Z to 2027-01-02T00:01:06.416Z, HTTP 200, SHA-256 8e1a77d95ddd666ef2c0412df72b6d30b68ea38c8fd68f4ce122984165ac0719
+Page 2: 2027-01-02T00:01:06.421Z to 2027-01-02T00:01:06.681Z, HTTP 200, SHA-256 3d79912ecf8d54615c97d7a008fd5b686c199dd30ab963e806c2bce0f26b953b
+Private snapshot SHA-256 (uncompressed): e6655d95038d854f8014b8c4e0c72a4570670343b77f889fcfaf88cda69ed647
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1139
+GET https://api.twitter.com/2/users/1209960539390201864/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T01:53:14.420Z to 2027-01-02T01:53:14.832Z, HTTP 200, SHA-256 0622c28bd2f6fee6076edb92d3024a06da9fcd9e0a2e2575eda3ba7a527161bd
+Page 2: 2027-01-02T01:53:14.838Z to 2027-01-02T01:53:15.092Z, HTTP 200, SHA-256 4b483509d0f47c3dedffe569bfc2bbcc114b7df839e4a7cc756711ebcdd09746
+Private snapshot SHA-256 (uncompressed): 1b4afb4f6c7ec720f8eeb5f055cc4a401e647c70984351626dda218cf97cd0e8
