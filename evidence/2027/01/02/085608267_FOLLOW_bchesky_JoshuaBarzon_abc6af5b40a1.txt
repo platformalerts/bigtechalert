@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 085608267_FOLLOW_bchesky_JoshuaBarzon_abc6af5b40a1
+Change: FOLLOW (inferred from account IDs)
+Source: @bchesky (ID 12901712) https://x.com/bchesky
+Target: @JoshuaBarzon (ID 1422660397115576322) https://x.com/JoshuaBarzon
+X account fields (JSON extract): {"id":"1422660397115576322","name":"Josh Barzon","username":"JoshuaBarzon"}
+Observed at (UTC): 2027-01-02T08:56:08.267Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 159
+GET https://api.twitter.com/2/users/12901712/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T16:41:21.842Z to 2027-01-01T16:41:22.086Z, HTTP 200, SHA-256 a7a4094c86c2b140d2afa94020a602ccb982c2f69893fd995a4fe7c7f53e1c52
+Private snapshot SHA-256 (uncompressed): 2cd6a351dc9601c5432ea382387939171176a3a9fdb5ebd311fd0ca3914ab4e0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 161
+GET https://api.twitter.com/2/users/12901712/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T08:56:08.023Z to 2027-01-02T08:56:08.267Z, HTTP 200, SHA-256 1b33f9f62eca9aad40dfef1e28407577123813b8dd4137979bf9ee9b59175e8d
+Private snapshot SHA-256 (uncompressed): 3e38f17bd9fdb88ddc52a1834b5c4ee0752b76046b6ad68cb214a4399c369717
